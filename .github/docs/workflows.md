@@ -6,7 +6,7 @@ the others.
 
 ## check
 
-On every push and pull request: every workflow file parses as YAML (GitHub silently skips an invalid one), `ruff`, tests, `logos validate`, and on a pull request `logos regress-check` (no older version of a logo comes back). Blocks the merge on any error.
+On every push, and on every pull request that changes more than data (`data/`, `logos/`, `sources/`, `missing/`): every workflow file parses as YAML (GitHub silently skips an invalid one), `ruff`, tests, `logos validate`, and `logos regress-check HEAD^1` (no older version of a logo comes back). Blocks the merge on any error. The data pull requests of the workflows are not checked here: `publish.sh` and `sync.sh` run `logos validate` and `logos regress-check` before merging them (GitHub holds the check of a pull request opened by the workflow token for approval, and it turns into a failure once merged).
 
 ## validate_issue
 

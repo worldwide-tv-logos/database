@@ -1,7 +1,15 @@
 name: check
 on:
   push:
+  # Pull requests that only change data are opened by the workflows (harvest, update...): publish.sh and sync.sh run
+  # `logos validate` and `logos regress-check` before merging them, and GitHub holds the check of a pull request opened
+  # by the workflow token for approval, which turns into a failure once it is merged. They are checked on push instead.
   pull_request:
+    paths-ignore:
+      - 'data/**'
+      - 'logos/**'
+      - 'sources/**'
+      - 'missing/**'
 permissions:
   contents: read
 jobs:
@@ -18,6 +26,5 @@ jobs:
       - run: uv run ruff check worldwide_tv_logos tests
       - run: uv run pytest -q
       - run: uv run logos validate
-      - name: no older version of a logo comes back (HEAD is the pull request merged into main, HEAD^1 is main)
-        if: github.event_name == 'pull_request'
+      - name: no older version of a logo comes back (HEAD^1 is main before this pull request or this push)
         run: uv run logos regress-check HEAD^1
