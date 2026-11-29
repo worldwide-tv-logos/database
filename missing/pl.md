@@ -1,6 +1,6 @@
 # Poland: channels without a logo
 
-282 of 356 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+282 of 357 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -34,6 +34,7 @@
 | `ch_tqnd8kgyhw` | Mixtape TV | MixtapeTV.pl |
 | `ch_8sw940bx3j` | Moconomy | Moconomy.pl |
 | `ch_458vpte2nc` | Murator TV | MuratorTV.pl |
+| `ch_31afbmfnmp` | PanerexTV | PanerexTV.pl |
 | `ch_54xq6g9s56` | PinoTV | PinoTV.pl |
 | `ch_hvms7ma205` | Polsat Film 2 | PolsatFilm2.pl |
 | `ch_yp6xrmk88f` | Polsat Reality | PolsatReality.pl |

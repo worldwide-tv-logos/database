@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-332 of 654 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+332 of 655 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -215,6 +215,7 @@
 | `ch_rjv8h71ygz` | PTV Linares | PTVLinares.es |
 | `ch_q03pptr0c4` | PTV Malaga | PTVMalaga.es |
 | `ch_pwzh5k97fz` | Punt 3 | Punt3.es |
+| `ch_a0m4p8sqkc` | Radio 4 | Radio4.es |
 | `ch_ek67zjn3q9` | Radio Bocairent TV | RadioBocairentTV.es |
 | `ch_vyw9f9asa8` | Radio Carnaval TV | RadioCarnavalTV.es |
 | `ch_q2b4cxx91a` | Radio Television Marbella | RadioTelevisionMarbella.es |

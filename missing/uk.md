@@ -1,9 +1,12 @@
 # United Kingdom: channels without a logo
 
-459 of 594 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+458 of 597 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
+| `ch_400bmtf0ec` | 570 Barcelona | 570Barcelona.uk |
+| `ch_4acsgfyws7` | 570 League 1 | 570League1.uk |
+| `ch_6jr8629s88` | 570 Premier league | 570Premierleague.uk |
 | `ch_qa2gcpcn3h` | 8 Out Of 10 Cats | 8OutOf10Cats.uk |
 | `ch_fqcvktvpe6` | 92 News UK | 92NewsUK.uk |
 | `ch_dtvevwsv0s` | A+ Kids TV | APlusKidsTV.uk |
@@ -118,6 +121,7 @@
 | `ch_v5d826r9nj` | Ocean News Network | OceanNewsNetwork.uk |
 | `ch_fzgttwatae` | Pet & Pal | PetPal.uk |
 | `ch_p3w4xz1eyp` | Planet Eat TV | PlanetEatTV.uk |
+| `ch_6rm0syvqdh` | QVC2 | QVC2.uk |
 | `ch_2kvabjs0ta` | RAW TV | RAWTV.uk |
 | `ch_yk1t2e6kkg` | RTN Somali TV | RTNSomaliTV.uk |
 | `ch_14fxe1mjg0` | Setanta Sports | SetantaSports.uk |
