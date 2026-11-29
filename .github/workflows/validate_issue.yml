@@ -77,7 +77,7 @@ jobs:
           claude_args: |
             --permission-mode default
             --max-turns 25
-            --allowedTools "Read,WebFetch,WebSearch,Bash(uv run logos find:*),Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos find:*),Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*)"
       - name: review by Claude (approves or refuses)
         if: success() && env.HAS_CLAUDE == 'true' && !contains(github.event.issue.labels.*.name, 'logos:request')
         uses: anthropics/claude-code-action@v1
@@ -107,7 +107,7 @@ jobs:
           claude_args: |
             --permission-mode default
             --max-turns 30
-            --allowedTools "Read,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(uv run logos find:*),Bash(uv run logos channel:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(uv run logos find:*),Bash(uv run logos channel:*)"
       - name: a channel approved -> added right away (update), its logo looked for next (harvest, mode new)
         if: success() && contains(join(github.event.issue.labels.*.name, ','), 'channels:')
         env:
@@ -132,7 +132,7 @@ jobs:
           claude_args: |
             --permission-mode default
             --max-turns 40
-            --allowedTools "Read,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos verdict:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos verdict:*)"
       - name: pull request with the logo found (merged when Claude says ready unless AUTO_MERGE is false)
         if: success() && env.HAS_CLAUDE == 'true' && contains(github.event.issue.labels.*.name, 'logos:request')
         env:

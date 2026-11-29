@@ -68,8 +68,14 @@ def site_check(db: Database, iptv: IptvOrg, cc: str, out: Path, size: int = 150,
             if (u['id'], url) in rejected:
                 continue
             cand = evaluate(Candidate('website', url), ctx.get)
-            if not cand.error and not same_logo(ours, cand.data):
-                found.append(cand)
+            if cand.error:
+                continue
+            try:
+                if same_logo(ours, cand.data):
+                    continue
+            except image.ImageError:      # nothing left once trimmed (a blank image named "logo"): not a logo
+                continue
+            found.append(cand)
         if found:
             cases.append((u, ours, site, found[:2], web.screenshot(site.url)))
             log(f'{u["id"]}: our logo is not on {site.url}, {len(found)} other logo(s) there')

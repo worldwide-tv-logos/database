@@ -158,7 +158,7 @@ jobs:
           claude_args: |
             --permission-mode default
             --max-turns 400
-            --allowedTools "Read,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos alias-remove:*),Bash(uv run logos verdict:*),Bash(uv run logos sheet:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos alias-remove:*),Bash(uv run logos verdict:*),Bash(uv run logos sheet:*)"
       - name: why Claude stopped
         if: steps.review.outcome == 'failure'
         run: |
