@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-332 of 655 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+388 of 655 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,7 +18,6 @@
 | `ch_kq3n1ewj2e` | 3Cat Exclusiu 3 | 3CatExclusiu3.es |
 | `ch_p74dmyrtcx` | 7 La Rioja | 7LaRioja.es |
 | `ch_fb4ht1y6d5` | 7TV | 7TV.es |
-| `ch_bj9z5v3kf8` | 8 TV Cadiz | 8TVCadiz.es |
 | `ch_qrt68xqf65` | 9 la Loma TV | 9laLomaTV.es |
 | `ch_r2g92kzxee` | 987tv | 987tv.es |
 | `ch_penrrx3fcd` | AC Principado TV | ACPrincipadoTV.es |
@@ -27,9 +26,7 @@
 | `ch_cvtdf8errw` | Actualidad 360 | Actualidad360.es |
 | `ch_nkf2dq3wkm` | Ahora TV | AhoraTV.es |
 | `ch_tmk9r4kqy6` | Alcarria TV | AlcarriaTV.es |
-| `ch_sgbnrhsvxb` | Almeria 24h TV | Almeria24hTV.es |
 | `ch_5y1cz8xx1m` | Alquiler HD | AlquilerHD.es |
-| `ch_t4p8exk0rk` | Altoaragon TV | AltoaragonTV.es |
 | `ch_wjfrery7tg` | Anime Vision | AnimeVision.es |
 | `ch_4x846hsbbt` | Anime Vision Classics | AnimeVisionClassics.es |
 | `ch_81zzgsw3gg` | Aqui No Hay Quien Viva | AquiNoHayQuienViva.es |
@@ -40,13 +37,10 @@
 | `ch_1rchf6sfz1` | Atresplayer Multicine | AtresplayerMulticine.es |
 | `ch_0cb8wx066j` | Axarquia TV | AxarquiaTV.es |
 | `ch_c5r2m7byvb` | AXN CEE | AXNCEE.es |
-| `ch_0fcxrvnr3q` | Bailen TV | BailenTV.es |
 | `ch_gxqhbnketm` | BCN Gospel TV | BCNGospelTV.es |
 | `ch_n0vgndbf0g` | BDN | BDN.es |
 | `ch_4jjjx9fss0` | Betania TV | BetaniaTV.es |
-| `ch_tyj82er4wm` | Biosfera TV | BiosferaTV.es |
 | `ch_r01gasf3gs` | Caceres TeVe | CaceresTeVe.es |
-| `ch_nzeaxq8nft` | Cadena Elite | CadenaElite.es |
 | `ch_qtjm9yhjg2` | Calamocha TV | CalamochaTV.es |
 | `ch_mjcfmhm4v6` | Campina Sur TV | CampinaSurTV.es |
 | `ch_mp22jd4e0c` | Canal 1 Mar Menor Torre Pacheco | Canal1MarMenorTorrePacheco.es |
@@ -57,21 +51,16 @@
 | `ch_852zyngyfe` | Canal 25 TV | Canal25TV.es |
 | `ch_kqx1ng3xjb` | Canal 4 Catalunya | Canal4Catalunya.es |
 | `ch_sspwdpcj98` | Canal 4 Mancha Centro | Canal4ManchaCentro.es |
-| `ch_waswy1yjbk` | Canal 45 | Canal45.es |
 | `ch_g9prs5v724` | Canal 56 | Canal56.es |
 | `ch_km0v1w5s54` | Canal 6 | Canal6.es |
 | `ch_qg4qtjapje` | Canal Blau | CanalBlau.es |
 | `ch_ftjpfx6xdx` | Canal Portada | CanalPortada.es |
 | `ch_axhj7h5ck6` | Canal Taronja Osona i Moianes | CanalTaronjaOsonaiMoianes.es |
-| `ch_bcn081cm78` | Canal Terrassa | CanalTerrassa.es |
-| `ch_sj4qgmarnr` | Canal Terres de l'Ebre | CanalTerresdelEbre.es |
 | `ch_7kwa603ev2` | Canal4 TV | Canal4TV.es |
 | `ch_sc3x1144aj` | Cancionero TV | CancioneroTV.es |
 | `ch_8yxc4r42r1` | Cap Terre | CapTerre.es |
 | `ch_eg0dexdh77` | Cetelmon TV | CetelmonTV.es |
-| `ch_endjyh9g5a` | Cine Feel Good | CineFeelGood.es |
 | `ch_9wmeytepkw` | Cine Friki | CineFriki.es |
-| `ch_0tapnc1k8z` | Cines Verdi | CinesVerdi.es |
 | `ch_4h8yb9dp6b` | Ciudades del Ocio TV | CiudadesdelOcioTV.es |
 | `ch_j4emm6ftvh` | Clan Internacional | ClanInternacional.es |
 | `ch_wkbd51sxrx` | Clipmobile | Clipmobile.es |
@@ -92,8 +81,6 @@
 | `ch_rqrvxp12ca` | El 33/SX3 | El33SX3.es |
 | `ch_5xbh02edbx` | El Camino de Santiago TV | ElCaminodeSantiagoTV.es |
 | `ch_vjbw8228aj` | El Club de la Comedia | ElClubdelaComedia.es |
-| `ch_0081f24y42` | El Futuro en tu mano | ElFuturoentumano.es |
-| `ch_cqg9saw57s` | El Hormiguero | ElHormiguero.es |
 | `ch_mx3pq19t80` | El Pais TV | ElPaisTV.es |
 | `ch_azhx6hafx1` | Elche 7 TV | Elche7TV.es |
 | `ch_d152fff96f` | Emporda TV | EmpordaTV.es |
@@ -109,10 +96,7 @@
 | `ch_9bgvnyht41` | EWTN Espana | EWTNEspana.es |
 | `ch_cdhbfmxm7g` | Family Movies | FamilyMovies.es |
 | `ch_mampgpbqhn` | Famypanc TV | FamypancTV.es |
-| `ch_0esekdm2yx` | Fibwi | Fibwi.es |
-| `ch_235fm80zsm` | Film&Co | FilmCo.es |
 | `ch_0zpsd2ebrg` | Fion TV | FionTV.es |
-| `ch_wn650m72vg` | Fisica o Quimica | FisicaoQuimica.es |
 | `ch_3jf5bfcg3q` | Fitel TV | FitelTV.es |
 | `ch_yktrh625f7` | Fuerteventura TV | FuerteventuraTV.es |
 | `ch_hjkmsbns0z` | Futbol Replay | FutbolReplay.es |
@@ -121,29 +105,19 @@
 | `ch_y5rdzqj8x9` | GCM TV | GCMTV.es |
 | `ch_5dmgnkpnkg` | Gol Classics | GolClassics.es |
 | `ch_vvv626ddsd` | Gran Canaria TV | GranCanariaTV.es |
-| `ch_mb8j4ckttp` | Guada TV | GuadaTV.es |
 | `ch_qtdcnpjq1c` | Hamaika Telebista | HamaikaTelebista.es |
 | `ch_jr2dtztnw1` | Hispasat 4K TV | Hispasat4KTV.es |
-| `ch_jx4hxar522` | Historia Y Vida | HistoriaYVida.es |
 | `ch_fmfmqqb0b0` | HOLA! Play | HOLAPlay.es |
 | `ch_jpqe81ezzs` | HQM Arabic | HQMArabic.es |
-| `ch_17zdce3zmq` | HQM Baladas | HQMBaladas.es |
-| `ch_a192nf33n3` | HQM Blues | HQMBlues.es |
 | `ch_hp6jjqs7gc` | HQM Chill Out | HQMChillOut.es |
 | `ch_nf3hadrt75` | HQM Classic | HQMClassic.es |
-| `ch_n78x4etyyb` | HQM Dance | HQMDance.es |
 | `ch_e4xbn93j59` | HQM Folk | HQMFolk.es |
-| `ch_a0d7me41r9` | HQM Gym | HQMGym.es |
 | `ch_x0qf64rr2a` | HQM Hip Hop | HQMHipHop.es |
 | `ch_3mt2j35nxm` | HQM Hits | HQMHits.es |
 | `ch_6qvkspv26r` | HQM Jazz | HQMJazz.es |
 | `ch_r7aza80p83` | HQM Kids | HQMKids.es |
-| `ch_880f8ghk4m` | HQM Latin | HQMLatin.es |
-| `ch_rsfvqsp8ar` | HQM Pop | HQMPop.es |
 | `ch_rtryp3xby9` | HQM Relax | HQMRelax.es |
 | `ch_dpw85zhtdh` | HQM Remember | HQMRemember.es |
-| `ch_m9ra4rtvtx` | HQM Rock | HQMRock.es |
-| `ch_c9jkb6mwfj` | HQM Spanish | HQMSpanish.es |
 | `ch_wqjj20aqrz` | Huelva Conecta TV | HuelvaConectaTV.es |
 | `ch_0jbqnpf8hf` | Huesca TV | HuescaTV.es |
 | `ch_9fc87hxqtb` | Iberalia 100% Pesca | Iberalia100Pesca.es |
@@ -155,7 +129,6 @@
 | `ch_bns32mywbw` | Intercomarcal TV | IntercomarcalTV.es |
 | `ch_87qa3ew9mj` | Islatel | Islatel.es |
 | `ch_ekc8byywa0` | Kidz | Kidz.es |
-| `ch_02bndgbjfv` | KinoKazka | KinoKazka.es |
 | `ch_kg58m1dgwp` | Krolus TV | KrolusTV.es |
 | `ch_fgdsnrv26v` | La 1 Canarias | La1Canarias.es |
 | `ch_86gqckz7n4` | La 1 Catalunya | La1Catalunya.es |
@@ -176,14 +149,10 @@
 | `ch_5p23eq2mjx` | Logos TV Estudio | LogosTVEstudio.es |
 | `ch_j03xz4n1vx` | Logos TV Kids | LogosTVKids.es |
 | `ch_hxjjj58b10` | LokuraFm TV | LokuraFmTV.es |
-| `ch_kt2paqxr8r` | M95 Television Marbella | M95TelevisionMarbella.es |
 | `ch_ac1kcrj7p0` | Malaga 24h | Malaga24h.es |
 | `ch_0wntgjn4xh` | Mannersache TV | MannersacheTV.es |
 | `ch_bpyz3a80p4` | Mar TV | MarTV.es |
-| `ch_fvpaxrgh17` | Mas Jerez | MasJerez.es |
 | `ch_x990m9ph0n` | Mataro Televisio | MataroTelevisio.es |
-| `ch_n9m1t6wazn` | Medi TV | MediTV.es |
-| `ch_7dvjh7ta7p` | Mijas 3.40TV | Mijas340TV.es |
 | `ch_7yqwk1wfbp` | Molahits TV | MolahitsTV.es |
 | `ch_1shjddr3e8` | Moto ADV |  |
 | `ch_3p304wy2wn` | Multideporte | Multideporte.es |
@@ -192,13 +161,11 @@
 | `ch_b89jbkfsw7` | Navarra TV 2 | NavarraTV2.es |
 | `ch_a4hyv2jj89` | NIUS | NIUS.es |
 | `ch_y000xzbnqp` | Noroeste TV | NoroesteTV.es |
-| `ch_sr72krhrke` | Nortevision | Nortevision.es |
 | `ch_fthxqdxkkt` | OcioNews TV | OcioNewsTV.es |
 | `ch_qcn0sevcr6` | Oizmendi Telebista | OizmendiTelebista.es |
 | `ch_gm1fkpx6kq` | Olot TV | OlotTV.es |
 | `ch_zqvs87hgf3` | Olympic Channel | OlympicChannel.es |
 | `ch_xr6h55qync` | Onda 15 TV | Onda15TV.es |
-| `ch_g3rbds6y5w` | Onda Algeciras | OndaAlgeciras.es |
 | `ch_28jmefxfwy` | Onda Gran Canaria | OndaGranCanaria.es |
 | `ch_vtzcq086fc` | Onda Madrid | OndaMadrid.es |
 | `ch_ncmzwzvqrq` | Onda Valencia TV | OndaValenciaTV.es |
@@ -213,7 +180,6 @@
 | `ch_tmy0r0pqp4` | PTV Cordoba | PTVCordoba.es |
 | `ch_145ztcs547` | PTV Granada | PTVGranada.es |
 | `ch_rjv8h71ygz` | PTV Linares | PTVLinares.es |
-| `ch_q03pptr0c4` | PTV Malaga | PTVMalaga.es |
 | `ch_pwzh5k97fz` | Punt 3 | Punt3.es |
 | `ch_a0m4p8sqkc` | Radio 4 | Radio4.es |
 | `ch_ek67zjn3q9` | Radio Bocairent TV | RadioBocairentTV.es |
@@ -237,53 +203,34 @@
 | `ch_ddjrt867zm` | RTV Eume | RTVEume.es |
 | `ch_h18wy3654j` | RTV Manilva | RTVManilva.es |
 | `ch_cw763v07s1` | RTV Tarifa | RTVTarifa.es |
-| `ch_cn7y88dvyz` | RTV Vida | RTVVida.es |
-| `ch_vnfvp5cnm0` | RTVE La Revuelta | RTVELaRevuelta.es |
 | `ch_vt8crc38he` | RTVE Play event 1 | RTVEPlayevent1.es |
 | `ch_j0xg36xf28` | RTVE Play event 3 | RTVEPlayevent3.es |
 | `ch_4gw0ehp2gp` | RTVE Play event 4 | RTVEPlayevent4.es |
-| `ch_2pq74fbevt` | Runtime Accion | RuntimeAccion.es |
-| `ch_fy522jc4vv` | Runtime Cine Series | RuntimeCineSeries.es |
-| `ch_298mxrcd93` | Runtime Clasicos | RuntimeClasicos.es |
-| `ch_n8kw5wbst1` | Runtime Comedia | RuntimeComedia.es |
-| `ch_f6k71rrs7d` | Runtime Crimen | RuntimeCrimen.es |
-| `ch_dm5kz8d403` | Runtime Romance | RuntimeRomance.es |
-| `ch_dsebwv9tkn` | Runtime Series | RuntimeSeries.es |
-| `ch_4f40qrs7k0` | Runtime Thriller | RuntimeThriller.es |
 | `ch_yswnyypak3` | Sal Television | SalTelevision.es |
-| `ch_2t7jzc84g2` | Solidaria TV | SolidariaTV.es |
 | `ch_248sj79n2m` | Sophia TV | SophiaTV.es |
 | `ch_an4wn7vt20` | Storie Criminali | StorieCriminali.es |
 | `ch_w2m6zeq1r7` | STZ Telebista | STZTelebista.es |
 | `ch_2cnqhy6rwq` | Surf Channel |  |
 | `ch_qza0eb1y91` | Taroteame | Taroteame.es |
 | `ch_zq05spddj8` | TEF | TEF.es |
-| `ch_wd7n25fan6` | Tele Safor | TeleSafor.es |
 | `ch_9q9ebzm53s` | TeleBilbao | TeleBilbao.es |
 | `ch_ab79qnm3r3` | Telecija | Telecija.es |
-| `ch_vatzc5wcyz` | Teleganes | Teleganes.es |
 | `ch_g97nyejppg` | Telemino | Telemino.es |
 | `ch_3y4bezs02v` | Telemotril | Telemotril.es |
-| `ch_2dhf9kpj01` | TeleRibera | TeleRibera.es |
-| `ch_w9yd5w8mw2` | Televisio Castello | TelevisioCastello.es |
 | `ch_x5gqyhw792` | Television Aranda | TelevisionAranda.es |
-| `ch_kta83yzfsg` | Television Consciente | TelevisionConsciente.es |
 | `ch_00dtcbqanf` | Television de San Vicente | TelevisiondeSanVicente.es |
 | `ch_6k5xgn6d3c` | Terror por Movistar Plus+ | TerrorporMovistarPlusPlus.es |
 | `ch_bb5s0wxthf` | TG7 | TG7.es |
 | `ch_80x9jtq8tg` | Thader TV | ThaderTV.es |
 | `ch_2f57xxdn62` | Tito TV | TitoTV.es |
 | `ch_kjpve2cnt9` | Torrevision | Torrevision.es |
-| `ch_8z6vsahe0j` | TPA9 HD | TPA9HD.es |
 | `ch_3pk303ekb2` | Trebujena TV | TrebujenaTV.es |
 | `ch_jgyavaphs9` | Tuya La Janda Television | TuyaLaJandaTelevision.es |
 | `ch_6f4kb0c7hf` | TV Benavente | TVBenavente.es |
 | `ch_998b2arwkt` | TV Bergueda | TVBergueda.es |
 | `ch_hjk3matp08` | TV Carmona | TVCarmona.es |
-| `ch_28q6rbvz43` | TV Costa Brava | TVCostaBrava.es |
 | `ch_hrtrevpvhd` | TV Ferrol | TVFerrol.es |
 | `ch_d9dw8frgbg` | TV Girona | TVGirona.es |
-| `ch_xs4ey2rcfd` | TV Hellin | TVHellin.es |
 | `ch_0wramdg2m5` | TV Sabadell-Valles | TVSabadellValles.es |
 | `ch_5bcp4t7v8h` | TV Sant Cugat | TVSantCugat.es |
 | `ch_teddrqtk1c` | TV Shows | TVShows.es |
@@ -311,9 +258,7 @@
 | `ch_qde7tkrzt7` | TVOMIX | TVOMIX.es |
 | `ch_aj3854py7h` | TVReus | TVReus.es |
 | `ch_gjmyd0n3g5` | UDTV | UDTV.es |
-| `ch_rjrtbq6k0q` | Une Vinalopo | UneVinalopo.es |
 | `ch_5rs9bzcx9j` | Univers TV | UniversTV.es |
-| `ch_531dyf8qmr` | Valles Visio | VallesVisio.es |
 | `ch_vgy34pc5js` | Vamos Bar por Movistar Plus+ | VamosBarporMovistarPlusPlus.es |
 | `ch_cjgapagwqc` | Ventdelnord TV | VentdelnordTV.es |
 | `ch_56kcxxvhfk` | Verbena TV | VerbenaTV.es |
@@ -321,7 +266,6 @@
 | `ch_kn9sw8ne3b` | Vision 6 TV | Vision6TV.es |
 | `ch_gd5av9m35y` | Viva Murcia TV | VivaMurciaTV.es |
 | `ch_2mzxbazqhk` | Viva TV | VivaTV.es |
-| `ch_n1f383mwbm` | Vivamovil | Vivamovil.es |
 | `ch_6apgwj0cv4` | VOTV | VOTV.es |
 | `ch_0rq01zpttn` | Voyages & Saveurs | VoyagesSaveurs.es |
 | `ch_w6gwqqftff` | Xaloa Telebista | XaloaTelebista.es |

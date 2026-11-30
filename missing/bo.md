@@ -1,6 +1,6 @@
 # Bolivia: channels without a logo
 
-96 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+106 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -41,7 +41,6 @@
 | `ch_w0cvcc3ht7` | Canal 8 Vision Cruz | Canal8VisionCruz.bo |
 | `ch_epec3gmskk` | Canal Guia ABE | CanalGuiaABE.bo |
 | `ch_ytff216na8` | Catolica TV | CatolicaTV.bo |
-| `ch_1d65t583m6` | CEACOM TV | CEACOMTV.bo |
 | `ch_ws0zskbthk` | Chapaca de Television | ChapacadeTelevision.bo |
 | `ch_zns13c0wrf` | Clitel HD | ClitelHD.bo |
 | `ch_bb46spb29s` | Conectatel TV | ConectatelTV.bo |
@@ -70,33 +69,26 @@
 | `ch_v7k5gmnpkz` | Marvision TV | MarvisionTV.bo |
 | `ch_h2ky32d1hw` | MegaTV | MegaTV.bo |
 | `ch_wwpsftwv6a` | MegaTV Yacuiba | MegaTVYacuiba.bo |
-| `ch_7bzjxxsdb5` | Metro TV | MetroTV.bo |
-| `ch_kw2wwtnygs` | Neox Studio Channel | NeoxStudioChannel.bo |
 | `ch_9kexxj8x6q` | ONCE TV | ONCETV.bo |
 | `ch_zcath1bp0k` | Palenque TV | PalenqueTV.bo |
 | `ch_r8q8ex3g1z` | PAT | PAT.bo |
 | `ch_393ctbjrry` | Posdata TV | PosdataTV.bo |
 | `ch_aj390f15sd` | Potosi TV Satelital | PotosiTVSatelital.bo |
 | `ch_88bjwpvb2g` | Provinciana TV | ProvincianaTV.bo |
-| `ch_gcjnktq0jf` | PTV | PTV.bo |
 | `ch_6rk667dwzg` | RA Television | RATelevision.bo |
 | `ch_mkyh64dwz4` | Radio Acer | RadioAcer.bo |
 | `ch_bsyfe4ps4c` | Radio Activa 91.9 | RadioActiva919.bo |
 | `ch_e3sy18n25e` | Radio Centro | RadioCentro.bo |
 | `ch_f90e8d51mg` | Radio Clasica TV | RadioClasicaTV.bo |
 | `ch_yx2qrsprwc` | Radio Gente | RadioGente.bo |
-| `ch_jy0hz2zanx` | Radio Kawsachun Coca | RadioKawsachunCoca.bo |
-| `ch_7keznm833z` | Radio Kollasuyo | RadioKollasuyo.bo |
 | `ch_q84ek71hkk` | Radio Mega TV Amazonia | RadioMegaTVAmazonia.bo |
 | `ch_n7trrmrc1n` | Radio San Gabriel | RadioSanGabriel.bo |
-| `ch_gbq1n13zec` | Radio Television Ichilo | RadioTelevisionIchilo.bo |
 | `ch_nbjn08rec7` | Radio TV Mega | RadioTVMega.bo |
 | `ch_7nwcmgtr1y` | Red America TV | RedAmericaTV.bo |
 | `ch_kq3v9era4n` | Red CCTV | RedCCTV.bo |
 | `ch_p77cmj8jss` | Red Rubi | RedRubi.bo |
 | `ch_ezkaykvtzq` | Red TV Shop | RedTVShop.bo |
 | `ch_h2fang36hf` | RedADvenir TV | RedADvenirTV.bo |
-| `ch_jqfj5eg4jw` | RTP | RTP.bo |
 | `ch_kxqnqme2ar` | RTV Norte | RTVNorte.bo |
 | `ch_thgh73b08k` | SEO TV 1 FHD | SEOTV1FHD.bo |
 | `ch_yhes2fnp9y` | SEO TV 2 Kids | SEOTV2Kids.bo |
@@ -108,8 +100,6 @@
 | `ch_0pt75kv8w0` | Siglo XXI TV | SigloXXITV.bo |
 | `ch_y2tg2d8y4z` | SNTV HD | SNTVHD.bo |
 | `ch_rn70bbshhs` | Sol TV | SolTV.bo |
-| `ch_zkfp6d8z9y` | Solidaria TV Bolivia | SolidariaTVBolivia.bo |
-| `ch_zcveyhhfae` | SPC Canal 15 | SPCCanal15.bo |
 | `ch_sre3av5bvg` | SURTV | SURTV.bo |
 | `ch_k5xpy5pmzw` | TDT Multimedia | TDTMultimedia.bo |
 | `ch_7ehd53ybgm` | TELE 6 | TELE6.bo |

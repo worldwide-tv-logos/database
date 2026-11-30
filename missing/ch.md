@@ -1,11 +1,10 @@
 # Switzerland: channels without a logo
 
-97 of 161 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+101 of 171 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_wmq04g7t9a` | 6ter Switzerland | 6terSwitzerland.ch |
-| `ch_bbhte1m76f` | 7+ | 7Plus.ch |
 | `ch_bk0z67w1mt` | 7+/Nick Schweiz | 7PlusNickSchweiz.ch |
 | `ch_qbtt8485d8` | Alpen-Welle TV | AlpenWelleTV.ch |
 | `ch_4akbj558tg` | Blue Action | BlueAction.ch |
@@ -27,7 +26,6 @@
 | `ch_6n3cmnv8gt` | JLM TV | JLMTV.ch |
 | `ch_8xjm1jjqmx` | kabel eins Schweiz | kabeleinsSchweiz.ch |
 | `ch_b8825skm67` | Kabelio Infokanal | KabelioInfokanal.ch |
-| `ch_4pesynw3b2` | Kanal 9 | Kanal9.ch |
 | `ch_b8vex11k3a` | Label TV 1 | LabelTV1.ch |
 | `ch_k6eysx00q9` | Label TV 2 | LabelTV2.ch |
 | `ch_xzk8fd1ck2` | Latinos 1 TV | Latinos1TV.ch |
@@ -40,7 +38,6 @@
 | `ch_h99bb855nc` | MySports Preview |  |
 | `ch_4zbynfjsj4` | Newcomer TV | NewcomerTV.ch |
 | `ch_77h0fhgw2q` | Radio 3i | Radio3i.ch |
-| `ch_0f1jpgqmh5` | Radio OneFive | RadioOneFive.ch |
 | `ch_tmvfrsrvcs` | Radio Pilatus TV | RadioPilatusTV.ch |
 | `ch_x737dmj7gc` | REGA-TV | REGATV.ch |
 | `ch_htx2zqqzbv` | RegioTVplus | RegioTVplus.ch |
@@ -60,6 +57,7 @@
 | `ch_a5ga164ksp` | Televista | Televista.ch |
 | `ch_307zsg1wpn` | TF 1 Switzerland | TF1Switzerland.ch |
 | `ch_y44rnxjazk` | TFX Switzerland | TFXSwitzerland.ch |
+| `ch_qpfdw165j4` | Time2Rlx | Time2Rlx.ch |
 | `ch_ngjghyj29q` | TV Oberwallis | TVOberwallis.ch |
 | `ch_dqcbrr1w5t` | TV Onex | TVOnex.ch |
 | `ch_g9erymhb42` | TV Rheintal | TVRheintal.ch |
@@ -67,4 +65,12 @@
 | `ch_wcx07j88b3` | Vernier Visions | VernierVisions.ch |
 | `ch_syhjga91m3` | W9 Switzerland | W9Switzerland.ch |
 | `ch_5sy5mvhxgc` | Wedo Movies Nordics | WedoMoviesNordics.ch |
-| `ch_m6v0rwe4m0` | Wedo TV Amor | WedoTVAmor.ch |
+| `ch_a2enmna38e` | wedotv Amor | wedotvAmor.ch |
+| `ch_fg4srghdgf` | wedotv amor: Piel Salvaje | wedotvamorPielSalvaje.ch |
+| `ch_30pbnhdsr0` | wedotv Auta | wedotvAuta.ch |
+| `ch_xp1kfx9ey0` | wedotv Big Stories | wedotvBigStories.ch |
+| `ch_b9g90qbd32` | wedotv Cars | wedotvCars.ch |
+| `ch_dncc1cnxc7` | wedotv Movies | wedotvMovies.ch |
+| `ch_s3x85gbnqq` | wedotv Sports | wedotvSports.ch |
+| `ch_wap03x41h8` | wedotv True Stories | wedotvTrueStories.ch |
+| `ch_z73vt3pcqk` | wedotv: Legacy | wedotvLegacy.ch |

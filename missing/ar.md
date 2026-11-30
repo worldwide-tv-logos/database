@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-214 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+234 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -14,7 +14,6 @@
 | `ch_bzhqrrxx8t` | ANIMESTATION | ANIMESTATION.ar |
 | `ch_9h38fnb69k` | Antena 91 | Antena91.ar |
 | `ch_x01phpn2n1` | Astro Net | AstroNet.ar |
-| `ch_32qhdmm4t5` | Atcco Canal 2 | AtccoCanal2.ar |
 | `ch_1e705nhdf8` | ATV Argentina | ATVArgentina.ar |
 | `ch_mx4sgsj2cm` | Aunar | Aunar.ar |
 | `ch_qjejs7k55q` | AVC HD | AVCHD.ar |
@@ -30,19 +29,16 @@
 | `ch_g3asd2c5dk` | Canal 10 de Junin | Canal10deJunin.ar |
 | `ch_6q1630fcqx` | Canal 10 Neuquen | Canal10Neuquen.ar |
 | `ch_r7a4n7aq4w` | Canal 10 San Rafael | Canal10SanRafael.ar |
-| `ch_grxq83h6gt` | Canal 11 La Cumbre | Canal11LaCumbre.ar |
 | `ch_v84kdvb41f` | Canal 11 La Rioja | Canal11LaRioja.ar |
 | `ch_4pxx1kavyy` | Canal 13 La Rioja | Canal13LaRioja.ar |
 | `ch_kbb2bm5gxb` | Canal 13 San Juan | Canal13SanJuan.ar |
 | `ch_a8a7bcxbvn` | Canal 16 Pacifico TV | Canal16PacificoTV.ar |
-| `ch_wq4z726e61` | Canal 2 Caleta Video Cable | Canal2CaletaVideoCable.ar |
 | `ch_54152qmsmg` | Canal 2 Canada Rosquin | Canal2CanadaRosquin.ar |
 | `ch_r08afyaz1f` | Canal 2 Ceres | Canal2Ceres.ar |
 | `ch_ccmnnvxny8` | Canal 2 CPTV | Canal2CPTV.ar |
 | `ch_7h7pswxzs9` | Canal 2 de TV Fuego | Canal2deTVFuego.ar |
 | `ch_4wg3611q10` | Canal 2 de Ushuaia | Canal2deUshuaia.ar |
 | `ch_wmesffa873` | Canal 2 Dean Funes | Canal2DeanFunes.ar |
-| `ch_jmn82b72wt` | Canal 2 Gualeguay | Canal2Gualeguay.ar |
 | `ch_ywh9c5901a` | Canal 2 Jesus Maria | Canal2JesusMaria.ar |
 | `ch_6s4k2943jv` | Canal 2 Jujuy | Canal2Jujuy.ar |
 | `ch_a087fcsw22` | Canal 2 Misiones | Canal2Misiones.ar |
@@ -57,7 +53,6 @@
 | `ch_m1x8eywrwv` | Canal 29 Ensenada | Canal29Ensenada.ar |
 | `ch_xwxj3h5daq` | Canal 3 Arroyito | Canal3Arroyito.ar |
 | `ch_0690q0m2db` | Canal 3 de TV Fuego | Canal3deTVFuego.ar |
-| `ch_7h1rtaz07w` | Canal 3 Las Heras | Canal3LasHeras.ar |
 | `ch_nhyts4ejq4` | Canal 3 Mendoza | Canal3Mendoza.ar |
 | `ch_4b2n8agzrt` | Canal 3 Puerto Rico | Canal3PuertoRico.ar |
 | `ch_wgsgpdkgjh` | Canal 3 Trelew | Canal3Trelew.ar |
@@ -73,7 +68,6 @@
 | `ch_1fwk7bs4qc` | Canal 4 Lobos | Canal4Lobos.ar |
 | `ch_qgg8j0sr2p` | Canal 4 Pergamino | Canal4Pergamino.ar |
 | `ch_1r4emw38pz` | Canal 4 Tartagal | Canal4Tartagal.ar |
-| `ch_zje5sv8d82` | Canal 4 Teleaire | Canal4Teleaire.ar |
 | `ch_xcceb75dd1` | Canal 4 Villa Dolores | Canal4VillaDolores.ar |
 | `ch_qwq14zkda8` | Canal 40 Caucete | Canal40Caucete.ar |
 | `ch_vhcbz0r36y` | Canal 5 Airevision | Canal5Airevision.ar |
@@ -81,9 +75,7 @@
 | `ch_g6jpng7tbd` | Canal 5 Colon | Canal5Colon.ar |
 | `ch_j2dpqwaw6g` | Canal 5 General Alvear | Canal5GeneralAlvear.ar |
 | `ch_s63cdhve0p` | Canal 5 Monte Caseros | Canal5MonteCaseros.ar |
-| `ch_81w6xaqhqx` | Canal 5 Pico Truncado | Canal5PicoTruncado.ar |
 | `ch_geej4t94zz` | Canal 5 Quilmes | Canal5Quilmes.ar |
-| `ch_gqj8561h4j` | Canal 5 San Clemente | Canal5SanClemente.ar |
 | `ch_ymwhaafp58` | Canal 5 San Jose | Canal5SanJose.ar |
 | `ch_gzc6gfebs5` | Canal 5 Santa Fe | Canal5SantaFe.ar |
 | `ch_btw951szmh` | Canal 6 BBT Salto | Canal6BBTSalto.ar |
@@ -93,7 +85,6 @@
 | `ch_3vnyfj9j8w` | Canal 6 Moreno | Canal6Moreno.ar |
 | `ch_tb88bdv1r7` | Canal 6 Posadas | Canal6Posadas.ar |
 | `ch_w54kcrcbvy` | Canal 6 Telesur | Canal6Telesur.ar |
-| `ch_8bs8ch1v0d` | Canal 6 Viento Recio | Canal6VientoRecio.ar |
 | `ch_8ndzstv1a3` | Canal 7 Ibarreta | Canal7Ibarreta.ar |
 | `ch_6k0d522spg` | Canal 7 Jacobacci | Canal7Jacobacci.ar |
 | `ch_1ysfgxbaem` | Canal 79 La Costa | Canal79LaCosta.ar |
@@ -120,7 +111,6 @@
 | `ch_1jm4jgwdv2` | Canal Showsport | CanalShowsport.ar |
 | `ch_2tk9jxn46a` | Canal Siete Colon | CanalSieteColon.ar |
 | `ch_xhdm0r2x0b` | Canal TDC | CanalTDC.ar |
-| `ch_nkzga7sjaq` | Canal U | CanalU.ar |
 | `ch_v0rr364tbr` | Canal VEO | CanalVEO.ar |
 | `ch_r97rk6kxa6` | Canal XFN | CanalXFN.ar |
 | `ch_aypmxn23p6` | Canal10 Entre Rios | Canal10EntreRios.ar |
@@ -136,7 +126,6 @@
 | `ch_d88z3jpb0a` | Comarca TV | ComarcaTV.ar |
 | `ch_btk4rz049v` | Complejo Dance | ComplejoDance.ar |
 | `ch_ff08mbhtvs` | Conexion Educativa | ConexionEducativa.ar |
-| `ch_fs6ntah48v` | Construir TV | ConstruirTV.ar |
 | `ch_kmada6qpk2` | Cordoba TV | CordobaTV.ar |
 | `ch_78x25s000s` | CPEtv | CPEtv.ar |
 | `ch_r0vkwc7s5c` | CVision TV | CVisionTV.ar |
@@ -149,7 +138,6 @@
 | `ch_7vt00cmytr` | El Histonauta TV | ElHistonautaTV.ar |
 | `ch_wrz2z2fcjf` | El Once | ElOnce.ar |
 | `ch_9naqdeg0e4` | El Sauce TV | ElSauceTV.ar |
-| `ch_awkz6j3j7v` | El Trece Internacional Latin America | ElTreceInternacionalLatinAmerica.ar |
 | `ch_yyfwx8vepy` | ENTV Viedma | ENTVViedma.ar |
 | `ch_7yd7mecvtq` | EPS TV | EPSTV.ar |
 | `ch_908mdxw3fc` | Fenix TV | FenixTV.ar |
@@ -166,7 +154,6 @@
 | `ch_c3n0ryc365` | Link TV | LinkTV.ar |
 | `ch_3wm6mfhcf8` | Litus TV | LitusTV.ar |
 | `ch_9h4f8h2e95` | Live Peru TV Streaming | LivePeruTVStreaming.ar |
-| `ch_gxksn9113a` | LN+ Musica 104.9 | LNPlusMusica1049.ar |
 | `ch_v0dmgwnjss` | Los Primeros TV | LosPrimerosTV.ar |
 | `ch_k12rwna0cd` | LT17 | LT17.ar |
 | `ch_bwf7tvd6sh` | LTO Television | LTOTelevision.ar |
@@ -190,7 +177,6 @@
 | `ch_myast9jdme` | Play Television | PlayTelevision.ar |
 | `ch_he3m619y0w` | Plim Plim | PlimPlim.ar |
 | `ch_cc53f9tpfw` | PowerHD | PowerHD.ar |
-| `ch_sz4kw313zs` | Primired | Primired.ar |
 | `ch_c62tthmtfy` | Quantica TV | QuanticaTV.ar |
 | `ch_2pm43r4nwk` | Quatro TV | QuatroTV.ar |
 | `ch_zjfj9d1y0n` | Quiero Musica en mi Idioma | QuieroMusicaenmiIdioma.ar |
@@ -220,20 +206,15 @@
 | `ch_sx0hega4qn` | TechScience 365 | TechScience365.ar |
 | `ch_7zkthq5an0` | Telecinco | Telecinco.ar |
 | `ch_0pd4mdsjnf` | Telecondor Satelital | TelecondorSatelital.ar |
-| `ch_x6kgkv0kkg` | Telecreativa | Telecreativa.ar |
 | `ch_89a48sep95` | Telediario TV | TelediarioTV.ar |
 | `ch_48v6m2hnkc` | Telediez | Telediez.ar |
-| `ch_3x52vst200` | Telefe Interior | TelefeInterior.ar |
-| `ch_xp1nbcz7kv` | TeleJunin | TeleJunin.ar |
 | `ch_6rsqncbnqr` | TeleMix | TeleMix.ar |
 | `ch_fweze4phwx` | Telenord | Telenord.ar |
 | `ch_4vb8eg946n` | Telpin TV Canal 2 HD | TelpinTVCanal2HD.ar |
-| `ch_akxx4xqhgg` | The BD Network | TheBDNetwork.ar |
 | `ch_90qeh4qcyx` | Tierra Mia TV | TierraMiaTV.ar |
 | `ch_vc6yyjvzzf` | TIV Television | TIVTelevision.ar |
 | `ch_e326bptga8` | Toonizaki | Toonizaki.ar |
 | `ch_w9rrc2fzb2` | TRU | TRU.ar |
-| `ch_vsjt6nw66d` | TV Estacion Mix | TVEstacionMix.ar |
 | `ch_00h9hcbbbw` | TV Mana Argentina | TVManaArgentina.ar |
 | `ch_4key8vcmas` | TV Solidaria | TVSolidaria.ar |
 | `ch_7qc5g30mf0` | TV Universidad | TVUniversidad.ar |
@@ -247,7 +228,6 @@
 | `ch_25wf9prdxa` | Uniteve | Uniteve.ar |
 | `ch_dfg594br45` | Urban Mix | UrbanMix.ar |
 | `ch_0k4jzc762x` | Urbana TeVe | UrbanaTeVe.ar |
-| `ch_ty5ehffaj3` | VariedTV | VariedTV.ar |
 | `ch_zh2aapr5ga` | Video Club | VideoClub.ar |
 | `ch_qtqetrj720` | Villa Mantero TV | VillaManteroTV.ar |
 | `ch_vmv5krzp2w` | VIVE TV | VIVETV.ar |

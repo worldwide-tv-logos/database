@@ -1,11 +1,10 @@
 # Austria: channels without a logo
 
-88 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+93 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_j1mv6snfq0` | Abimago TV | AbimagoTV.at |
-| `ch_38510m2ktb` | ARF | ARF.at |
 | `ch_nn475mbye9` | ATV Aichfeld | ATVAichfeld.at |
 | `ch_e5meq7e8fr` | GipsyTv Wien | GipsyTvWien.at |
 | `ch_636a2w6pap` | HiWay TV | HiWayTV.at |
@@ -14,15 +13,12 @@
 | `ch_qza0bwf3t9` | K19 | K19.at |
 | `ch_yw2s2wwcv4` | KBTV | KBTV.at |
 | `ch_kbecp97f35` | KIT-TV | KITTV.at |
-| `ch_8952s5r2q8` | Landeck TV | LandeckTV.at |
 | `ch_ybkp7myhka` | Linz-Land TV | LinzLandTV.at |
-| `ch_dmaysb15q4` | LT1 | LT1.at |
 | `ch_byxjywvntg` | MurauTV | MurauTV.at |
 | `ch_029ha2p6th` | ORF 2 Karnten | ORF2Karnten.at |
 | `ch_fyqzfpypdn` | Premium Channel | PremiumChannel.at |
 | `ch_e62cmdw4my` | PTV Vienna | PTVVienna.at |
 | `ch_0d32j8z4z9` | Qufstein.TV | QufsteinTV.at |
-| `ch_59xksc7jf9` | R9 | R9.at |
 | `ch_62nd664kav` | STV1 Regionalfernsehen | STV1Regionalfernsehen.at |
 | `ch_9khbnbh34b` | Swamiji TV American | SwamijiTVAmerican.at |
 | `ch_008mtr6ext` | Swamiji TV Australian | SwamijiTVAustralian.at |
@@ -31,7 +27,6 @@
 | `ch_gnqtez78d7` | The Cycling Channel | TheCyclingChannel.at |
 | `ch_59y9z30dhe` | Uppera Balkan | UpperaBalkan.at |
 | `ch_dnffeh2y0b` | UPPERA Community TV | UPPERACommunityTV.at |
-| `ch_84nq8zrd79` | Viyana TV | ViyanaTV.at |
 | `ch_bx5ae9kbqq` | VM1 Sehen | VM1Sehen.at |
 | `ch_2bk0tx88sh` | Wachauer Fernsehen | WachauerFernsehen.at |
 | `ch_m3h3vpacvc` | Waidwerk-TV | WaidwerkTV.at |

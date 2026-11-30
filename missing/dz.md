@@ -1,13 +1,11 @@
 # Algeria: channels without a logo
 
-18 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+20 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
-| `ch_0x0z90304t` | 4Kids TV | 4KidsTV.dz |
 | `ch_ebsgg9mxzw` | Alsir TV | AlsirTV.dz |
 | `ch_mjjvkdgrej` | Amou Yazid TV | AmouYazidTV.dz |
-| `ch_w5dqhkr9fn` | Aures TV | AuresTV.dz |
 | `ch_wqwq81480z` | Bahia TV | BahiaTV.dz |
 | `ch_72gtyqe593` | El Hayat TV | ElHayatTV.dz |
 | `ch_yz51r7h2cr` | El Hidhab TV | ElHidhabTV.dz |

@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1639 of 5019 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1639 of 5021 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -1580,6 +1580,7 @@
 | `ch_9vmpgxbjgm` | Loop Unwind | LoopUnwind.us |
 | `ch_4esvm107dc` | Los archivos del FBI | LosarchivosdelFBI.us |
 | `ch_xfbw7hk7f2` | Los Asesinatos de Midsomer | LosAsesinatosdeMidsomer.us |
+| `ch_bg1jy1zbfy` | Lost Cartoon Treasures | LostCartoonTreasures.us |
 | `ch_qf5pgm5qpd` | Louis La Brocante | LouisLaBrocante.us |
 | `ch_8dpdpetzxb` | Loupe | Loupe.us |
 | `ch_na04t90adc` | Loupe 4K | Loupe4K.us |
@@ -2881,6 +2882,7 @@
 | `ch_5mntqwysdd` | Toku | Toku.us |
 | `ch_x701pmm9j7` | TokuSHOUTsu | TokuSHOUTsu.us |
 | `ch_f0zdz71krn` | Toon Goggles en Espanol | ToonGogglesenEspanol.us |
+| `ch_fdkgtb3pb4` | Toon Time | ToonTime.us |
 | `ch_10yw94b9y0` | Toonami Aftermath | ToonamiAftermath.us |
 | `ch_g3mamhvbah` | ToonGoggles | ToonGoggles.us |
 | `ch_j1ff4d6q5x` | Toosheh TV | TooshehTV.us |

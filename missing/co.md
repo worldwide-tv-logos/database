@@ -1,27 +1,19 @@
 # Colombia: channels without a logo
 
-248 of 502 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+295 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
-| `ch_qk8xebtbqs` | Acuario Television | AcuarioTelevision.co |
 | `ch_h24kv0809z` | Aguachica Online | AguachicaOnline.co |
-| `ch_h5ft8687pd` | Amaga Television | AmagaTelevision.co |
 | `ch_t8ywb36921` | America TV El Santuario | AmericaTVElSantuario.co |
 | `ch_sdaazc6vce` | Amordiscos | Amordiscos.co |
-| `ch_3n005bzdh6` | ANC Television | ANCTelevision.co |
 | `ch_jk56xyzpzp` | Angeles Television | AngelesTelevision.co |
 | `ch_fn8zj7dkvg` | Anserma Canal Local CCP | AnsermaCanalLocalCCP.co |
-| `ch_jzasj6t69k` | Antena 4 Jardin | Antena4Jardin.co |
 | `ch_7b096p0wb0` | Apacibol TV | ApacibolTV.co |
-| `ch_axw4jm78db` | Asanpas Television | AsanpasTelevision.co |
-| `ch_9y46ds7e9r` | Aupabe TV | AupabeTV.co |
-| `ch_fhnyc0zdg6` | Aupan TV | AupanTV.co |
 | `ch_q992w55zfq` | Aupur Television | AupurTelevision.co |
 | `ch_qxqz5qnfd6` | Avivamiento TV | AvivamientoTV.co |
 | `ch_54d89favdn` | Azufral Canal Regional | AzufralCanalRegional.co |
 | `ch_6hrtm3e089` | Barak TV | BarakTV.co |
-| `ch_aammrqzscp` | Bendicion Channel | BendicionChannel.co |
 | `ch_xx2ss7pqz8` | Big TV | BigTV.co |
 | `ch_f04xw6r9p1` | C4 Television | C4Television.co |
 | `ch_2bmvc4r7t7` | Cable Nobsa TV | CableNobsaTV.co |
@@ -38,16 +30,13 @@
 | `ch_bxn8vrb8ws` | Canal 8 Digioriente | Canal8Digioriente.co |
 | `ch_s4v71r8tbr` | Canal 8 Sincelejo | Canal8Sincelejo.co |
 | `ch_vd0sd00zmm` | Canal 8 TV+ | Canal8TVPlus.co |
-| `ch_gpetks4pdw` | Canal 9 Cosespu | Canal9Cosespu.co |
 | `ch_59qc0yznp0` | Canal APG | CanalAPG.co |
 | `ch_2wts73cha0` | Canal Calima TV | CanalCalimaTV.co |
 | `ch_t0gd8jr5w1` | Canal CHD | CanalCHD.co |
-| `ch_9d8sv8rpym` | Canal Cine Dios | CanalCineDios.co |
 | `ch_60vbr7he2y` | Canal Doce | CanalDoce.co |
 | `ch_4d1h8wmphp` | Canal FBN | CanalFBN.co |
 | `ch_kz6h47k3ad` | Canal Guanevision | CanalGuanevision.co |
 | `ch_gbdj6p69t9` | Canal Mas Television | CanalMasTelevision.co |
-| `ch_6d7t6stfsr` | Canal Nortevision | CanalNortevision.co |
 | `ch_t52tdqk4p0` | Canal Nova TV | CanalNovaTV.co |
 | `ch_p4wvv632e9` | Canal PyC | CanalPyC.co |
 | `ch_ztz7x8b06x` | Canal Regional FTV | CanalRegionalFTV.co |
@@ -56,30 +45,23 @@
 | `ch_em15v235k7` | Canal Santa Marta TV | CanalSantaMartaTV.co |
 | `ch_reqyrvsb3y` | Canal Simitv | CanalSimitv.co |
 | `ch_atwrfkjk0x` | Canal SURTV | CanalSURTV.co |
-| `ch_heg7h07kyc` | Canal TeleAndina | CanalTeleAndina.co |
 | `ch_9hcjy9qrxn` | Canal Telefamilia | CanalTelefamilia.co |
 | `ch_27hv9myxtg` | Canal Telemontes de Maria | CanalTelemontesdeMaria.co |
 | `ch_ynajtxegx2` | Canal TeleNorte | CanalTeleNorte.co |
-| `ch_bb4j7xfpzt` | Canal Telesantiago | CanalTelesantiago.co |
 | `ch_rfazb25jgk` | Canal TRO | CanalTRO.co |
 | `ch_ymyzr6mmmy` | Canal Tronc TV | CanalTroncTV.co |
 | `ch_3dmcgpcsg3` | Canal TV3 | CanalTV3.co |
 | `ch_jjqbjetpwd` | Canal UTV | CanalUTV.co |
-| `ch_dk3axgx5qz` | Canal Womtv | CanalWomtv.co |
-| `ch_d6bacgb63e` | Canal Zona 6 TV | CanalZona6TV.co |
 | `ch_c16pmwmx29` | Canal Zona D TV | CanalZonaDTV.co |
 | `ch_zkdkeprjy3` | Capsos TV | CapsosTV.co |
-| `ch_wpfrwsdr7p` | Caracol HD2 | CaracolHD2.co |
 | `ch_mwmpvf0xns` | Carare TV | CarareTV.co |
 | `ch_dp8x0tcnjq` | CDB Radio y TV | CDBRadioyTV.co |
-| `ch_qmw7zrn4by` | Chamorro Television | ChamorroTelevision.co |
 | `ch_dtw2emem2c` | Champion TV | ChampionTV.co |
 | `ch_s6vndscxg1` | Chavo TV | ChavoTV.co |
 | `ch_dmqv80ygce` | Citara TV | CitaraTV.co |
 | `ch_2ar3a3wwa6` | Claro Musica TV | ClaroMusicaTV.co |
 | `ch_ykppsfwz23` | CMB Television | CMBTelevision.co |
 | `ch_xssg6ee51p` | CNC Boyaca | CNCBoyaca.co |
-| `ch_pwex488gwp` | CNC Cordoba | CNCCordoba.co |
 | `ch_vc03bfxbns` | CNC HD Online | CNCHDOnline.co |
 | `ch_223gh938f2` | CNC La Union | CNCLaUnion.co |
 | `ch_vd8d905a4r` | CNC Medellin | CNCMedellin.co |
@@ -93,7 +75,7 @@
 | `ch_wq7042jx2y` | CTV Barranquilla | CTVBarranquilla.co |
 | `ch_r64km97npa` | Cuapac TV | CuapacTV.co |
 | `ch_bxgkxvt9wv` | Cucuta TV | CucutaTV.co |
-| `ch_nnej4mcfhm` | Cumaral TV | CumaralTV.co |
+| `ch_hqbckt13es` | DHE | DHE.co |
 | `ch_x16tpv6tx4` | Educa Tigo | EducaTigo.co |
 | `ch_389e89xk5p` | Edupol | Edupol.co |
 | `ch_sta56bh7x5` | Edupol 2 | Edupol2.co |
@@ -102,21 +84,16 @@
 | `ch_c75m87gtx5` | Eduvision | Eduvision.co |
 | `ch_kex75e3t69` | EDV TV | EDVTV.co |
 | `ch_e5a61wf4ys` | El Tiempo TV | ElTiempoTV.co |
-| `ch_jdcd0tstx2` | ElCanal.co | ElCanalco.co |
 | `ch_m5yapyf1gg` | EMCALI TV | EMCALITV.co |
 | `ch_eh4yfqzfcm` | Emisora Comunitaria 104.1 FM | EmisoraComunitaria1041FM.co |
-| `ch_4d9z81b4aq` | Emisora Las Vegas | EmisoraLasVegas.co |
 | `ch_ex20xh3y1p` | Enlace Television | EnlaceTelevision.co |
 | `ch_qgjcxdjmph` | EsperanzaTV Colombia | EsperanzaTVColombia.co |
 | `ch_52x3p3cmpm` | Evol Television | EvolTelevision.co |
 | `ch_vq1wgdkd2w` | Famili Channel | FamiliChannel.co |
-| `ch_hn4542q841` | Full Musica | FullMusica.co |
 | `ch_yeke710g2q` | Galeras TV | GalerasTV.co |
 | `ch_e0y9dnd696` | Gamarra TV | GamarraTV.co |
 | `ch_71hz21c8ax` | Girardot Television | GirardotTelevision.co |
-| `ch_m3wx8bvqq3` | Global Television | GlobalTelevision.co |
 | `ch_6m4xjgddc8` | Guasca FM 88.9 | GuascaFM889.co |
-| `ch_2wv3t5pfzj` | Heliconia Radio TV | HeliconiaRadioTV.co |
 | `ch_pf4k7vfq0y` | Hits Channel | HitsChannel.co |
 | `ch_7c0skk3m1b` | Honda TV Canal 6 | HondaTVCanal6.co |
 | `ch_w4ghs9m5kk` | Huila TV | HuilaTV.co |
@@ -131,16 +108,13 @@
 | `ch_qc1hm62dpb` | La Popular Stereo TV | LaPopularStereoTV.co |
 | `ch_dp4rjfzpr9` | Latina Stereo 103.5 FM | LatinaStereo1035FM.co |
 | `ch_0bwq409jgj` | LCD Television | LCDTelevision.co |
-| `ch_x40fjv2ea1` | Link TV | LinkTV.co |
 | `ch_r13cq2rnwm` | Lo Nuestro Digital Radio TV | LoNuestroDigitalRadioTV.co |
 | `ch_bs0myp9bbk` | Luna Estereo 106.4 FM | LunaEstereo1064FM.co |
 | `ch_a1ktgva44v` | Magazin 7:40 | Magazin740.co |
 | `ch_3frk1qvxsp` | Marina Stereo | MarinaStereo.co |
-| `ch_vb9gyghjzx` | Marsella TV | MarsellaTV.co |
 | `ch_beq7fvmc6s` | Mas Norte TV | MasNorteTV.co |
 | `ch_fg4cnj46rn` | MasMusica FM | MasMusicaFM.co |
 | `ch_cprhzh4p7e` | MaxTV | MaxTV.co |
-| `ch_1y5cqp5219` | MCI Television | MCITelevision.co |
 | `ch_89mya45xcq` | Melody Channel | MelodyChannel.co |
 | `ch_7cmnqvbq64` | Memorias FM Pop Latino | MemoriasFMPopLatino.co |
 | `ch_1g3p4dcyfa` | Memorias TV Classic | MemoriasTVClassic.co |
@@ -149,14 +123,12 @@
 | `ch_ke2dfw7ak3` | Memorias TV Tropical | MemoriasTVTropical.co |
 | `ch_c3s4d73mjd` | Metro TV | MetroTV.co |
 | `ch_jv20s2f29n` | Mi Canal | MiCanal.co |
-| `ch_wjqxjabqhe` | Mi Senal Colombia | MiSenalColombia.co |
 | `ch_km6drfngrr` | MITV Canal 20 | MITVCanal20.co |
 | `ch_289tdr1sg5` | Momento24 | Momento24.co |
 | `ch_cpv5yk3hj8` | MoniTV | MoniTV.co |
 | `ch_mcx6ws6vr7` | Montevision | Montevision.co |
 | `ch_evw50z6x1q` | Mundo Mas | MundoMas.co |
 | `ch_c3kcfjh730` | Nacion TV | NacionTV.co |
-| `ch_svwaztw2h6` | Necocli TV | NecocliTV.co |
 | `ch_mrdgspkykn` | Negocios Ditu | NegociosDitu.co |
 | `ch_5w73q2he4g` | Neo TV | NeoTV.co |
 | `ch_x65rqmnbzt` | Nosotros TV | NosotrosTV.co |
@@ -164,17 +136,14 @@
 | `ch_ksxsnd9pxs` | Noticias RCN | NoticiasRCN.co |
 | `ch_n3fvmkftn3` | Notivision | Notivision.co |
 | `ch_3b9sc8ddhp` | NSTV | NSTV.co |
-| `ch_tbkfkqbjs0` | Nuestro Llano TV | NuestroLlanoTV.co |
 | `ch_4n9fj6nd7y` | Oasis TV | OasisTV.co |
 | `ch_687n4btmta` | Occidente TV | OccidenteTV.co |
 | `ch_07e5q40p3w` | Ondambiental TV | OndambientalTV.co |
-| `ch_b4jget83cz` | Origen Channel | OrigenChannel.co |
 | `ch_4x1k354v46` | Oro Oro TV | OroOroTV.co |
 | `ch_y14hwdp9b7` | Parranda Vallenata | ParrandaVallenata.co |
 | `ch_hw9kstkg2q` | Paso TV | PasoTV.co |
 | `ch_sa2a7bqm2a` | PS Television | PSTelevision.co |
 | `ch_rf4t99k44e` | PSC Television | PSCTelevision.co |
-| `ch_qvbaycxq65` | PSI Television | PSITelevision.co |
 | `ch_2hjwk5ktr3` | Quinchia Television | QuinchiaTelevision.co |
 | `ch_tts5fx3phj` | Radiola TV | RadiolaTV.co |
 | `ch_az1z8r7nc1` | Radios Unidas Television | RadiosUnidasTelevision.co |
@@ -189,11 +158,8 @@
 | `ch_fya4g7hvsq` | Rumba TV | RumbaTV.co |
 | `ch_rc2ek13tq9` | Safari Television | SafariTelevision.co |
 | `ch_sny9m571hw` | Salsa Latina FM | SalsaLatinaFM.co |
-| `ch_pv5ddxqfpz` | San Alberto TV | SanAlbertoTV.co |
-| `ch_85n0p2ec1t` | San Rafael TV | SanRafaelTV.co |
 | `ch_h181v921hr` | San Vicente TV | SanVicenteTV.co |
 | `ch_dnf3erne15` | SAN.tv | SANtv.co |
-| `ch_e67mayvxjr` | Santel TV | SantelTV.co |
 | `ch_dd7x4n3y6n` | Satel Canal 4 | SatelCanal4.co |
 | `ch_fxxwwdaqjj` | Segovision | Segovision.co |
 | `ch_91y30fx09a` | Senal Villeta Dulce | SenalVilletaDulce.co |
@@ -207,11 +173,9 @@
 | `ch_05yrsp9rb1` | Survision TV | SurvisionTV.co |
 | `ch_gcscwctdt9` | Tamesis TeVe | TamesisTeVe.co |
 | `ch_f34x9maqc1` | Tele Mocoa Canal 10 | TeleMocoaCanal10.co |
-| `ch_e10dmw1tsr` | Tele Vid | TeleVid.co |
 | `ch_m5c75gfmt1` | TeleAmalfi | TeleAmalfi.co |
 | `ch_0gjnp0p2ct` | TeleAndes | TeleAndes.co |
 | `ch_s0h6vw9ekg` | Teleantioquia Plus | TeleantioquiaPlus.co |
-| `ch_t9jwjek9tq` | Telebolivar | Telebolivar.co |
 | `ch_pt29eqvg5m` | Telecanal | Telecanal.co |
 | `ch_1ttgw0gz58` | Telecaribe Plus | TelecaribePlus.co |
 | `ch_pmqypawx2z` | TeleCesar | TeleCesar.co |
@@ -222,22 +186,18 @@
 | `ch_2qh0k77k8x` | Telemusica TV | TelemusicaTV.co |
 | `ch_9jkrrs2435` | Telenet Television | TelenetTelevision.co |
 | `ch_qatx34jm4f` | Teleputumayo | Teleputumayo.co |
-| `ch_sq0m0gfkg0` | TeleQuindio | TeleQuindio.co |
 | `ch_bph3zgc71q` | TeleTumaco | TeleTumaco.co |
 | `ch_p9akqd8qbb` | TeveColombia | TeveColombia.co |
 | `ch_jp9ez5w241` | Tolima Grande Television | TolimaGrandeTelevision.co |
-| `ch_fnwfatzmww` | Trece | Trece.co |
 | `ch_1t621k01fy` | Tropical TV | TropicalTV.co |
 | `ch_eytn6kr5zs` | Tu Universo TV | TuUniversoTV.co |
 | `ch_4bd4ff35dh` | Turbo Television | TurboTelevision.co |
 | `ch_jpmzzkp0pd` | TV Bunde | TVBunde.co |
 | `ch_fftp40vax5` | TV Choachi | TVChoachi.co |
 | `ch_n2xcedje7j` | TV Frontera | TVFrontera.co |
-| `ch_wb5tat7xwp` | TV Golfo Uraba | TVGolfoUraba.co |
 | `ch_2287g65c6x` | TV Mojana Canal 4 | TVMojanaCanal4.co |
 | `ch_j7qgrwrdbt` | TV Norte Noticias | TVNorteNoticias.co |
 | `ch_2xr8jcyckf` | TV Orinoquia | TVOrinoquia.co |
-| `ch_e12yzababj` | TV Penol | TVPenol.co |
 | `ch_tp7e8zcrrx` | TV PLUS San Onofre | TVPLUSSanOnofre.co |
 | `ch_at6b1egbaj` | TV Rivera | TVRivera.co |
 | `ch_8yb0cvmtax` | TV San Jorge | TVSanJorge.co |
@@ -248,13 +208,7 @@
 | `ch_zc5en7nwj7` | TVC Vallenato | TVCVallenato.co |
 | `ch_0pgavdmqkn` | TVGracia | TVGracia.co |
 | `ch_sra8v09cyn` | UAO Play | UAOPlay.co |
-| `ch_y56jbna086` | Ultra Casanare TV | UltraCasanareTV.co |
-| `ch_vkygtqrzah` | Ultrahit Television | UltrahitTelevision.co |
-| `ch_821ptyv8s5` | UMC TV | UMCTV.co |
 | `ch_e7xhzekmq9` | UNAB TV | UNABTV.co |
 | `ch_dkwv9yxg42` | Une Manizales | UneManizales.co |
-| `ch_d0m1xh5d27` | Uraba Television | UrabaTelevision.co |
-| `ch_jp1dg6kh8y` | Veo Television | VeoTelevision.co |
-| `ch_17p56ah45n` | Viboral Television | ViboralTelevision.co |
 | `ch_ah9ztsz9h5` | Voz del Cielo TV | VozdelCieloTV.co |
 | `ch_ap6m943y8n` | Yarumal TV | YarumalTV.co |

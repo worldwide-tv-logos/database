@@ -1,12 +1,11 @@
 # Belgium: channels without a logo
 
-125 of 159 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+127 of 159 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_2yapc3cfh8` | AVS | AVS.be |
 | `ch_jjhbp0x5xt` | BAM-TV | BAMTV.be |
-| `ch_h8shhywzw6` | Be 1+1hr | Be1Plus1hr.be |
 | `ch_hxqkrmh5bp` | Belgian Federal Parliament | BelgianFederalParliament.be |
 | `ch_sx89qh7e6y` | City Music TV | CityMusicTV.be |
 | `ch_6fzmc3525c` | EbS | EbS.be |
@@ -32,7 +31,6 @@
 | `ch_wp8xsf6nrw` | Proximus 11 | Proximus11.be |
 | `ch_wbxx9pnn6g` | Q-music Vlaanderen | QmusicVlaanderen.be |
 | `ch_8fzy89f1dm` | RTV Mech | RTVMech.be |
-| `ch_bnfq4gbkpj` | Sterk TV | SterkTV.be |
 | `ch_rz8v3eeq8k` | Studio 100 Hits | Studio100Hits.be |
 | `ch_ncrgq6xj12` | TipikVision | TipikVision.be |
 | `ch_1hwyd41p7g` | TV Oost | TVOost.be |

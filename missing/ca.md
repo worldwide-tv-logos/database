@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-265 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+288 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -53,9 +53,7 @@
 | `ch_a6gm1m6v75` | Avis de recherche | Avisderecherche.ca |
 | `ch_ffsfcrc86s` | Azan TV | AzanTV.ca |
 | `ch_59xsgtff05` | BBC Toronto Gaunda Punjab | BBCTorontoGaundaPunjab.ca |
-| `ch_8b9zce86qa` | Beacon TV | BeaconTV.ca |
 | `ch_dcgtp3frva` | Belmedia TV | BelmediaTV.ca |
-| `ch_vcvrf0sknx` | Boomerang | Boomerang.ca |
 | `ch_93yffcj667` | C Malayalam TV | CMalayalamTV.ca |
 | `ch_3t99y0yawg` | Cable 14 Hamilton | Cable14Hamilton.ca |
 | `ch_tjf487pfcn` | Canada One | CanadaOne.ca |
@@ -78,21 +76,14 @@
 | `ch_bpcrj15bsv` | CityNews Toronto | CityNewsToronto.ca |
 | `ch_gf0ng6ke8w` | CityNews Vancouver | CityNewsVancouver.ca |
 | `ch_e061cwcgdj` | CityNews Winnipeg | CityNewsWinnipeg.ca |
-| `ch_p23n63tmhz` | CKNO-FM | CKNOFM.ca |
 | `ch_q51rh8h4s2` | Classical FM | ClassicalFM.ca |
 | `ch_jx662w4vpg` | Classique TV | ClassiqueTV.ca |
-| `ch_r8mfae1fgd` | Crave 3 | Crave3.ca |
-| `ch_s592qqtpxv` | Crave 4 | Crave4.ca |
 | `ch_0z0df2j0xe` | CTB TV | CTBTV.ca |
 | `ch_2x3c8nyb8e` | CTV 2 Alberta | CTV2Alberta.ca |
-| `ch_4nr6yr1cn0` | CTV Speed Channel | CTVSpeedChannel.ca |
-| `ch_97yb8prcbp` | CTV Wild Channel | CTVWildChannel.ca |
 | `ch_5t9bg31hcy` | Declassified | Declassified.ca |
 | `ch_1jc2xtmqfb` | DesheBideshe TV | DesheBidesheTV.ca |
 | `ch_g7dtn0kx5f` | Deshi TV | DeshiTV.ca |
 | `ch_d1qq62pzwm` | Discovery Velocity | DiscoveryVelocity.ca |
-| `ch_tnevwq0eay` | E! | E.ca |
-| `ch_3fsvmsjn4g` | EET TV | EETTV.ca |
 | `ch_3g3yhek734` | EMCI TV America | EMCITVAmerica.ca |
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |
@@ -118,7 +109,6 @@
 | `ch_9btbywj56j` | iTV Latin Music | iTVLatinMusic.ca |
 | `ch_zyydhdw4rg` | iTV Turkish Music | iTVTurkishMusic.ca |
 | `ch_jetzaq0vny` | iTV Urban Music | iTVUrbanMusic.ca |
-| `ch_t977hwqykx` | Jess TV | JessTV.ca |
 | `ch_hb5rxkgm6a` | Jhankar TV | JhankarTV.ca |
 | `ch_1ygv1xv2cc` | Just For Laughs Stand-Up | JustForLaughsStandUp.ca |
 | `ch_c7jhdmj0pq` | Kidoodle.TV | KidoodleTV.ca |
@@ -132,7 +122,6 @@
 | `ch_9jr8nfx1nf` | Living Springs TV | LivingSpringsTV.ca |
 | `ch_dke3pbmj5w` | LS Times TV | LSTimesTV.ca |
 | `ch_8x13bez32d` | LTT TV | LTTTV.ca |
-| `ch_7tw97kjdjn` | MHZ | MHZ.ca |
 | `ch_p8m1ep3n2e` | Miracle Channel | MiracleChannel.ca |
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
@@ -155,7 +144,6 @@
 | `ch_ze9w70hey4` | NHL Centre Ice Extra Info Channel | NHLCentreIceExtraInfoChannel.ca |
 | `ch_x0h3bx6hm2` | Nicktoons | Nicktoons.ca |
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
-| `ch_zpyc69snw9` | Odyssey | Odyssey.ca |
 | `ch_55e96gmnsq` | One | One.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
@@ -237,14 +225,12 @@
 | `ch_6wjk26ewv2` | Stingray Jazz Cafe | StingrayJazzCafe.ca |
 | `ch_phbq3vy024` | Stingray Jazz Masters / Geants du Jazz | StingrayJazzMastersGeantsduJazz.ca |
 | `ch_yvybmvew3s` | Stingray Jazz Now / Jazz d'aujourd'hui | StingrayJazzNowJazzdaujourdhui.ca |
-| `ch_jpzh551qtd` | Stingray Juicebox | StingrayJuicebox.ca |
 | `ch_ssqtf5brcv` | Stingray Jukebox Oldies | StingrayJukeboxOldies.ca |
 | `ch_a56z5gpj3t` | Stingray Kids Stuff | StingrayKidsStuff.ca |
 | `ch_2jmgw94gda` | Stingray Latino Tropical | StingrayLatinoTropical.ca |
 | `ch_7crge016f0` | Stingray Latino Urbana | StingrayLatinoUrbana.ca |
 | `ch_x1dqmrvqhc` | Stingray Le Palmares | StingrayLePalmares.ca |
 | `ch_kvvsfrmd3x` | Stingray Masterworks | StingrayMasterworks.ca |
-| `ch_4qchsphdmw` | Stingray Maximum Party | StingrayMaximumParty.ca |
 | `ch_6h5er7ysjt` | Stingray Memories | StingrayMemories.ca |
 | `ch_31sdjygd5t` | Stingray Mousses musique | StingrayMoussesmusique.ca |
 | `ch_gt5md1m3kr` | Stingray Musique Boutchoux | StingrayMusiqueBoutchoux.ca |
@@ -257,11 +243,8 @@
 | `ch_nqen1qhbqt` | Stingray Power Hits | StingrayPowerHits.ca |
 | `ch_fgg3gbb37s` | Stingray Retro Latino | StingrayRetroLatino.ca |
 | `ch_kydbzp0c2p` | Stingray Riddim | StingrayRiddim.ca |
-| `ch_z53ra4qsr5` | Stingray Rock | StingrayRock.ca |
 | `ch_8aafzq3tq8` | Stingray Rock Alternative | StingrayRockAlternative.ca |
 | `ch_mjrc8ypsc7` | Stingray Rock en Espanol | StingrayRockenEspanol.ca |
-| `ch_fp2efczmhk` | Stingray Romance Latino | StingrayRomanceLatino.ca |
-| `ch_dw0xvhm6sw` | Stingray Smooth Jazz | StingraySmoothJazz.ca |
 | `ch_hphkvqgzr4` | Stingray Smooth Jazz Christmas | StingraySmoothJazzChristmas.ca |
 | `ch_2f8wg68zyr` | Stingray Souln R&B | StingraySoulnRB.ca |
 | `ch_khzc70e99k` | Stingray Souvenirs | StingraySouvenirs.ca |
@@ -274,7 +257,6 @@
 | `ch_33hm1ap15r` | Stingray Urban Beat | StingrayUrbanBeat.ca |
 | `ch_fm8883m2cg` | Super Channel Quest |  |
 | `ch_qsh0gb1gq8` | TAG TV | TAGTV.ca |
-| `ch_r034yjzav6` | Talentvision | Talentvision.ca |
 | `ch_78dyehsvt1` | Tamazgha Monde TV | TamazghaMondeTV.ca |
 | `ch_rnw9wj7g3g` | Tamil Entertainment Television | TamilEntertainmentTelevision.ca |
 | `ch_j78ev1p8jy` | TamilVision-TV | TamilVisionTV.ca |
@@ -286,7 +268,6 @@
 | `ch_86asmm1bms` | Tele a la carte 6 | Telealacarte6.ca |
 | `ch_9ard5fvt62` | Tele Culturelle Medias | TeleCulturelleMedias.ca |
 | `ch_r2pbceat9f` | Telebimbi | Telebimbi.ca |
-| `ch_458vengvvq` | TeleNinos | TeleNinos.ca |
 | `ch_5xz31vt3ea` | Teletoon French | TeletoonFrench.ca |
 | `ch_t9dgcmf8r4` | Telile TV | TelileTV.ca |
 | `ch_xg6q0md4ra` | The Channel TV | TheChannelTV.ca |
@@ -295,8 +276,6 @@
 | `ch_ec195n87hz` | TLN en Espanol | TLNenEspanol.ca |
 | `ch_37mmkhh6vw` | Toronto 360 TV | Toronto360TV.ca |
 | `ch_8agz1s3nzz` | TQ5 TV | TQ5TV.ca |
-| `ch_7jrx8c4g84` | TSN4 | TSN4.ca |
-| `ch_nbxh1vab8w` | TSN5 | TSN5.ca |
 | `ch_ns6722fzm4` | TV 16 Toronto | TV16Toronto.ca |
 | `ch_j5vy4knt8t` | TV Punjab | TVPunjab.ca |
 | `ch_dh0a4xcpqt` | TV Temis | TVTemis.ca |
@@ -325,8 +304,6 @@
 | `ch_eqkkde1mg4` | Venus 9 | Venus9.ca |
 | `ch_vf1am63gcs` | Venus Information Channel | VenusInformationChannel.ca |
 | `ch_9nqejy2vsh` | Venus Preview | VenusPreview.ca |
-| `ch_nkdjy0mn0m` | Watan-e-Maa TV | WataneMaaTV.ca |
-| `ch_jj4xjajvdm` | Water Television Network | WaterTelevisionNetwork.ca |
 | `ch_5qrhvmngfg` | WCGtv | WCGtv.ca |
 | `ch_7yg1hpdzt6` | WildBrainTV | WildBrainTV.ca |
 | `ch_cfnvw5x931` | WWE Network | WWENetwork.ca |

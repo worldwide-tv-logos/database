@@ -1,12 +1,11 @@
 # Brazil: channels without a logo
 
-278 of 798 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+325 of 798 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_mdp3ajmsq0` | +SBT Novelas | PlusSBTNovelas.br |
 | `ch_75nfdpapae` | 1001 Noites | 1001Noites.br |
-| `ch_48gspe5rb7` | AgroBrasil TV | AgroBrasilTV.br |
 | `ch_x5g87wq32j` | AgroCanal | AgroCanal.br |
 | `ch_7yfdces73c` | Aish TV | AishTV.br |
 | `ch_dg30ee7bkf` | All Sports | AllSports.br |
@@ -18,14 +17,11 @@
 | `ch_8xdz2etp6m` | Ascame TV | AscameTV.br |
 | `ch_v9z5w20tb2` | Assembleia Legislativa TV | AssembleiaLegislativaTV.br |
 | `ch_yecj4ysaed` | Aula Parana | AulaParana.br |
-| `ch_xwrz0pn8b6` | AWTV | AWTV.br |
 | `ch_fc34rbm4e0` | Band | Band.br |
 | `ch_npkev81c38` | Band Alternativo | BandAlternativo.br |
 | `ch_8zeycqq596` | Band Amazonas | BandAmazonas.br |
 | `ch_a7k1mpcpzv` | Band Bahia | BandBahia.br |
-| `ch_h7zeka7f5s` | Band Ceara | BandCeara.br |
 | `ch_vap7agj7t7` | Band Curitiba | BandCuritiba.br |
-| `ch_80ya9ksz0f` | Band Internacional | BandInternacional.br |
 | `ch_5m1rhp00kx` | Band Minas Gerais | BandMinasGerais.br |
 | `ch_wjsz5wvwgx` | Band Nacional | BandNacional.br |
 | `ch_hvvmgbdyhv` | Band Rede | BandRede.br |
@@ -38,7 +34,6 @@
 | `ch_ynd4sb79ex` | Bem TV | BemTV.br |
 | `ch_swyjmbs9eq` | Best Brasil | BestBrasil.br |
 | `ch_7s8cy4a04q` | BMTV | BMTV.br |
-| `ch_wgm163p9xz` | Boa Vontade TV | BoaVontadeTV.br |
 | `ch_d7pz8ecg34` | Boas Novas Belem | BoasNovasBelem.br |
 | `ch_q39t8emhg7` | Box Kids TV | BoxKidsTV.br |
 | `ch_r7458ck8jj` | Cabo Frio TV | CaboFrioTV.br |
@@ -52,8 +47,6 @@
 | `ch_77dnmwmz2a` | Canal Libras | CanalLibras.br |
 | `ch_28cxawa4eh` | Canal Metropolitano de Noticias | CanalMetropolitanodeNoticias.br |
 | `ch_jwkpzjvajm` | Canal Ricos | CanalRicos.br |
-| `ch_xv0raj3f8m` | Canal Rural | CanalRural.br |
-| `ch_6ax9ezd1n4` | Canal Saude | CanalSaude.br |
 | `ch_8ch6fhbdkd` | Canal START | CanalSTART.br |
 | `ch_3jf6cke07c` | Cartoon Network Live 2 | CartoonNetworkLive2.br |
 | `ch_q9bzhnmz1q` | Cartoon Network Live Latin America | CartoonNetworkLiveLatinAmerica.br |
@@ -94,7 +87,6 @@
 | `ch_ffj8gmpga0` | Damasio Educacional 9 | DamasioEducacional9.br |
 | `ch_nfepwxc1p1` | Demais TV | DemaisTV.br |
 | `ch_fc9awvrj57` | Despertar TV | DespertarTV.br |
-| `ch_pyehas7s9f` | Discovery Kids Live | DiscoveryKidsLive.br |
 | `ch_k45yz1enmg` | Discovery Kids Live Latin America | DiscoveryKidsLiveLatinAmerica.br |
 | `ch_pnvph31y9h` | DTCom Sat 1 | DTComSat1.br |
 | `ch_p8tpby8kph` | DTCom Sat 2 | DTComSat2.br |
@@ -107,9 +99,7 @@
 | `ch_x3vkg9yas4` | EPTV Ribeirao Preto e regiao | EPTVRibeiraoPretoeregiao.br |
 | `ch_wjq01kj8v1` | EPTV Sao Carlos e Araraquara | EPTVSaoCarloseAraraquara.br |
 | `ch_507edkayv7` | EPTV Sul de Minas | EPTVSuldeMinas.br |
-| `ch_1674z3kx69` | ESPN Extra | ESPNExtra.br |
 | `ch_f3z9tgfgwh` | Estude em casa | Estudeemcasa.br |
-| `ch_qf136w3366` | Fala Litoral | FalaLitoral.br |
 | `ch_1k7athbgb8` | Fonte TV | FonteTV.br |
 | `ch_01p6dtvqke` | Fora Tedio TV | ForaTedioTV.br |
 | `ch_h7ga41thsg` | Fox Box Web | FoxBoxWeb.br |
@@ -200,7 +190,6 @@
 | `ch_vqdx25kemm` | RDTV | RDTV.br |
 | `ch_p7c6v15mzv` | Record | Record.br |
 | `ch_hr891cbw2b` | RecordTV Americas | RecordTVAmericas.br |
-| `ch_hka6qfbdwa` | RecordTV Rio Preto | RecordTVRioPreto.br |
 | `ch_bwz9dydrec` | RecordTV Sao Paulo | RecordTVSaoPaulo.br |
 | `ch_mkcyjv7gnc` | Rede Amazonica | RedeAmazonica.br |
 | `ch_34e0rq0zzn` | Rede Amazonica Ariquemes | RedeAmazonicaAriquemes.br |
@@ -223,7 +212,6 @@
 | `ch_5z169z19q8` | Rede Genesis | RedeGenesis.br |
 | `ch_amas03tmdx` | Rede Mais | RedeMais.br |
 | `ch_veassxs5w9` | Rede Mao Amiga | RedeMaoAmiga.br |
-| `ch_80a12pv3xh` | Rede Massa | RedeMassa.br |
 | `ch_582v7sbe8z` | Rede Meio Norte | RedeMeioNorte.br |
 | `ch_a9ktf20pm1` | Rede Metropole | RedeMetropole.br |
 | `ch_tykm29v7s7` | Rede NGT | RedeNGT.br |
@@ -242,10 +230,8 @@
 | `ch_mcka7cghxn` | Rede Vida Educacao | RedeVidaEducacao.br |
 | `ch_bkeqf81qqb` | Rede Vida Educacao 2 | RedeVidaEducacao2.br |
 | `ch_gxy0f58wp6` | Rede Web TV | RedeWebTV.br |
-| `ch_ejmn5s3za0` | RedeTV! Tocantins | RedeTVTocantins.br |
 | `ch_shk8dj331t` | Residencia Saude | ResidenciaSaude.br |
 | `ch_v35k1x93p2` | Retro Cartoon | RetroCartoon.br |
-| `ch_4za4tbzw84` | RIT TV | RITTV.br |
 | `ch_cx87vvk56j` | RPC TV | RPCTV.br |
 | `ch_tbyb3e5jdg` | RPC TV Curitiba | RPCTVCuritiba.br |
 | `ch_vz3hxy9d9e` | RPC TV Foz do Iguacu | RPCTVFozdoIguacu.br |
@@ -253,15 +239,12 @@
 | `ch_qyegbjq52j` | RPC TV Paranavai | RPCTVParanavai.br |
 | `ch_0fenr0a91e` | RPC TV Ponta Grossa | RPCTVPontaGrossa.br |
 | `ch_vyf1dd23n0` | Santa Cecilia TV | SantaCeciliaTV.br |
-| `ch_sqj4ssbp3h` | SBT Cuiaba | SBTCuiaba.br |
 | `ch_w8na51nrvr` | SBT Internacional America | SBTInternacionalAmerica.br |
 | `ch_8esvqx1g2d` | SBT Kids | SBTKids.br |
 | `ch_xm0q1f8zz4` | SBT MS | SBTMS.br |
 | `ch_tw1dhe1m0k` | SBT Nacional | SBTNacional.br |
-| `ch_rx073vp2je` | SBT Para | SBTPara.br |
 | `ch_dmcgb01zpn` | SBT Rio Grande | SBTRioGrande.br |
 | `ch_gs41xyn0ww` | SBT Rondonopolis | SBTRondonopolis.br |
-| `ch_y9as9fhh1a` | SBT Sinop | SBTSinop.br |
 | `ch_n38hacdfvb` | Series Classic | SeriesClassic.br |
 | `ch_3affe4cqw2` | SESC TV | SESCTV.br |
 | `ch_48h8agr68t` | Show da Fe | ShowdaFe.br |
@@ -276,7 +259,6 @@
 | `ch_rf8es3ssnk` | Superflix TV | SuperflixTV.br |
 | `ch_megxctpwwx` | Tabela Conmebol TV | TabelaConmebolTV.br |
 | `ch_k52yq3b4sz` | Tela Brasil TV | TelaBrasilTV.br |
-| `ch_5hkx9f1tcq` | Tela Viva | TelaViva.br |
 | `ch_f8n0fvmf6z` | Telecine Action | TelecineAction.br |
 | `ch_4j5m7qmmy2` | Telecine Touch | TelecineTouch.br |
 | `ch_xkhv4nn2d3` | TNT Sports 3 | TNTSports3.br |
@@ -286,7 +268,6 @@
 | `ch_x88xxb3zdn` | TV A7 Plus | TVA7Plus.br |
 | `ch_2e3dgttsam` | TV Adorar | TVAdorar.br |
 | `ch_wpf5e99db2` | TV ALBA | TVALBA.br |
-| `ch_w01767nvha` | TV Aldeia | TVAldeia.br |
 | `ch_p054ke4v6f` | TV Allamanda | TVAllamanda.br |
 | `ch_nab8qrzh08` | TV ALMG | TVALMG.br |
 | `ch_5p30mmn04h` | TV Alternativa | TVAlternativa.br |
@@ -294,7 +275,6 @@
 | `ch_vt56bqtvx3` | TV Alterosa Interior | TVAlterosaInterior.br |
 | `ch_1qrjrst0sk` | TV Alterosa Zona da Mata | TVAlterosaZonadaMata.br |
 | `ch_rqw7k927fk` | TV Altiora | TVAltiora.br |
-| `ch_2zw17s8s5c` | TV Alvorada | TVAlvorada.br |
 | `ch_ab401avfga` | TV Amapa | TVAmapa.br |
 | `ch_n1yvm40d8w` | TV Aracati | TVAracati.br |
 | `ch_xdvwm4t11g` | TV Arapuan | TVArapuan.br |
@@ -308,15 +288,12 @@
 | `ch_565pbsfdn2` | TV Birigui | TVBirigui.br |
 | `ch_6enjvn0jpx` | TV BNO | TVBNO.br |
 | `ch_wmsfgq53ry` | TV Boqueirao | TVBoqueirao.br |
-| `ch_vqsf7t39w1` | TV Brasil Oeste | TVBrasilOeste.br |
 | `ch_40r15dcsgz` | TV BRICS Portuguese | TVBRICSPortuguese.br |
 | `ch_a63ckd2tmn` | TV Brusque | TVBrusque.br |
-| `ch_yzvdadm3z8` | TV Cabo Branco | TVCaboBranco.br |
 | `ch_zqmj0kmxep` | TV Cachoeira | TVCachoeira.br |
 | `ch_8gkp9tm75s` | TV CAJUI WEB | TVCAJUIWEB.br |
 | `ch_t7cfjg3nxd` | TV Camara 2 | TVCamara2.br |
 | `ch_zj018a1n37` | TV Camara Porto Alegre | TVCamaraPortoAlegre.br |
-| `ch_3tr2gn7qjt` | TV Cancao Nova | TVCancaoNova.br |
 | `ch_yn8k4fddzv` | TV Cancao Nova Cachoeira Paulista | TVCancaoNovaCachoeiraPaulista.br |
 | `ch_f7y1p7c1yh` | TV Cancao Nova Internacional | TVCancaoNovaInternacional.br |
 | `ch_ha44w3v82a` | TV Cancao Nova Rede | TVCancaoNovaRede.br |
@@ -325,17 +302,14 @@
 | `ch_pd1xq6gzhv` | TV Capital Lucelia | TVCapitalLucelia.br |
 | `ch_wb2r3fzmaw` | TV Capixaba | TVCapixaba.br |
 | `ch_p6sm7mnjyx` | TV Carioca | TVCarioca.br |
-| `ch_8yne0a68b7` | TV Centro America | TVCentroAmerica.br |
 | `ch_7kyffdzmmq` | TV Centro America Cuiaba | TVCentroAmericaCuiaba.br |
 | `ch_2rgpjzaws5` | TV Centro America Rondonopolis | TVCentroAmericaRondonopolis.br |
 | `ch_2jpyr00fzw` | TV Centro America Sinop | TVCentroAmericaSinop.br |
 | `ch_a2cjzrv8kj` | TV Cidade Canal 9 | TVCidadeCanal9.br |
 | `ch_zgpzpz46x3` | TV Cidade de Petropolis | TVCidadedePetropolis.br |
-| `ch_5bymx07fb2` | TV Cidade Fortaleza | TVCidadeFortaleza.br |
 | `ch_f5jb30ytaa` | TV Cidade Londrina | TVCidadeLondrina.br |
 | `ch_4cpc0r72xf` | TV Cidade Oeste | TVCidadeOeste.br |
 | `ch_zpvfe0g9de` | TV Cidade Sao Luiz | TVCidadeSaoLuiz.br |
-| `ch_n7bqr3myfn` | TV Cidade Verde | TVCidadeVerde.br |
 | `ch_5dy1kxhypz` | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br |
 | `ch_bpykg3sgg0` | TV Cidade Verde Piaui | TVCidadeVerdePiaui.br |
 | `ch_8rrg38tn2k` | TV Cinec | TVCinec.br |
@@ -343,14 +317,11 @@
 | `ch_0z5q7xq0e8` | TV CN Agitos | TVCNAgitos.br |
 | `ch_z5xpbn0n4j` | TV COM Santos | TVCOMSantos.br |
 | `ch_12a3bjtwjb` | TV Cordeiro | TVCordeiro.br |
-| `ch_n0mwgcp318` | TV Correio | TVCorreio.br |
 | `ch_dxdy95c0ys` | TV Cultura Paulista | TVCulturaPaulista.br |
-| `ch_w2tgq6z0j1` | TV Curuca | TVCuruca.br |
 | `ch_9xq57aqysw` | TV das Artes | TVdasArtes.br |
 | `ch_bp24pt39q9` | TV Diario do Sertao | TVDiariodoSertao.br |
 | `ch_fjh0s8skwz` | TV Diario Mogi das Cruzes | TVDiarioMogidasCruzes.br |
 | `ch_f5y5g7jv44` | TV Difusao | TVDifusao.br |
-| `ch_bhw6206qzt` | TV Difusora Leste | TVDifusoraLeste.br |
 | `ch_tkb4v1c3sx` | TV Difusora Sao Luis | TVDifusoraSaoLuis.br |
 | `ch_xj04sh2wzq` | TV Digital Birigui | TVDigitalBirigui.br |
 | `ch_j8b6n2jh6v` | TV Diversa | TVDiversa.br |
@@ -374,7 +345,6 @@
 | `ch_jtz71qph2d` | TV Globo Nordeste | TVGloboNordeste.br |
 | `ch_wkz2j3bdd6` | TV Goiania Band | TVGoianiaBand.br |
 | `ch_b2xbdn4cd3` | TV GRANDE NATAL HDTV BRASIL | TVGRANDENATALHDTVBRASIL.br |
-| `ch_wwwy88e59z` | TV Grande Rio | TVGrandeRio.br |
 | `ch_xtzm4bd790` | TV Grao Para | TVGraoPara.br |
 | `ch_3qabwb7prf` | TV Guanandi | TVGuanandi.br |
 | `ch_eyt35cq8e9` | TV Guara | TVGuara.br |
@@ -387,17 +357,13 @@
 | `ch_0cbxmvwd5y` | TV Integracao Araxa | TVIntegracaoAraxa.br |
 | `ch_w7zt3van0m` | TV Integracao Ituiutaba | TVIntegracaoItuiutaba.br |
 | `ch_t21f323w6w` | TV Integracao Zona da Mata | TVIntegracaoZonadaMata.br |
-| `ch_zv2cckn71c` | TV Interativa | TVInterativa.br |
 | `ch_zentqx0epk` | TV Iracema | TVIracema.br |
 | `ch_gzeba19gyx` | TV J.SID | TVJSID.br |
 | `ch_yesm48a1fh` | TV Japi | TVJapi.br |
-| `ch_5tvhg5ae2a` | TV Jornal Caruaru | TVJornalCaruaru.br |
 | `ch_9ttvtr035t` | TV Jornal do Nordeste | TVJornaldoNordeste.br |
 | `ch_mwx3sx7tja` | TV La Verdad | TVLaVerdad.br |
 | `ch_t1d2f8yha6` | TV Latinasat Brasil | TVLatinasatBrasil.br |
-| `ch_zym0zjc3m0` | TV Leste | TVLeste.br |
 | `ch_j1z7tk19m9` | TV Liberal | TVLiberal.br |
-| `ch_bq8pwqxfk4` | TV Liberdade | TVLiberdade.br |
 | `ch_t4d5kab74v` | TV Life America | TVLifeAmerica.br |
 | `ch_hs0x5xx9ch` | TV Maanaim | TVMaanaim.br |
 | `ch_3j21qnaad3` | TV Mais Familia | TVMaisFamilia.br |
@@ -409,7 +375,6 @@
 | `ch_zk3mx35kap` | TV Mirante Imperatriz | TVMiranteImperatriz.br |
 | `ch_7nddz2ja7x` | TV Mon | TVMon.br |
 | `ch_wv7955rqm8` | TV Morena Campo Grande | TVMorenaCampoGrande.br |
-| `ch_6x0fytm7a0` | TV Morena Ponta Pora | TVMorenaPontaPora.br |
 | `ch_akesmybyz0` | TV Mundo Maior | TVMundoMaior.br |
 | `ch_q1qwrsvn2x` | TV Naipi | TVNaipi.br |
 | `ch_0cceb4a4z8` | TV Nazare | TVNazare.br |
@@ -418,8 +383,6 @@
 | `ch_s8mwdz7yxj` | TV Omindare | TVOmindare.br |
 | `ch_hpg36792fa` | TV Padre Cicero | TVPadreCicero.br |
 | `ch_p6c4zg5js7` | TV Pai Eterno | TVPaiEterno.br |
-| `ch_8wwqph26s5` | TV Pajucara | TVPajucara.br |
-| `ch_4nrf6g0epm` | TV Pampa Norte | TVPampaNorte.br |
 | `ch_5bnjj573ea` | TV Pantanal MS | TVPantanalMS.br |
 | `ch_mk17deg6zh` | TV Paraense | TVParaense.br |
 | `ch_fp7pk89e3t` | TV Parana Turismo | TVParanaTurismo.br |
@@ -430,7 +393,6 @@
 | `ch_c9jeq87acj` | TV Plan | TVPlan.br |
 | `ch_4d653c3nmx` | TV Pocos | TVPocos.br |
 | `ch_59028jaesq` | TV Ponta do Seixas | TVPontadoSeixas.br |
-| `ch_wgc8hsfdxc` | TV Ponta Negra | TVPontaNegra.br |
 | `ch_sw13m1anym` | TV Precabura | TVPrecabura.br |
 | `ch_p01gcaxbyv` | TV Profissao | TVProfissao.br |
 | `ch_qzk320h4xe` | TV Reme | TVReme.br |
@@ -441,19 +403,15 @@
 | `ch_82d3kxvm9v` | TV Sagres | TVSagres.br |
 | `ch_acw5cn5sje` | TV Sandegi | TVSandegi.br |
 | `ch_80516tdanr` | TV Sao Raimundo | TVSaoRaimundo.br |
-| `ch_k3kfv9ejwh` | TV Sergipe | TVSergipe.br |
 | `ch_7ws1bj3x4h` | TV Sete Lagoas | TVSeteLagoas.br |
 | `ch_jd2q8bk46j` | TV Shoptime | TVShoptime.br |
 | `ch_m1apcg5ypd` | TV Sim Cachoeiro | TVSimCachoeiro.br |
 | `ch_qve427834j` | TV Sim Colatina | TVSimColatina.br |
 | `ch_zbfwh2aknd` | TV Sim Sao Mateus | TVSimSaoMateus.br |
 | `ch_hntkqqcmdb` | TV Subae | TVSubae.br |
-| `ch_at8dsa9e33` | TV Sucesso | TVSucesso.br |
 | `ch_k2ezdxspd9` | TV Sul de Minas | TVSuldeMinas.br |
 | `ch_tr76rymne8` | TV Tapajos | TVTapajos.br |
-| `ch_aqx0gfp3kt` | TV Taroba Cascavel | TVTarobaCascavel.br |
 | `ch_j4zkwhbbg6` | TV Taroba Londrina | TVTarobaLondrina.br |
-| `ch_51nxq3j0q5` | TV TEM Bauru | TVTEMBauru.br |
 | `ch_y4wea4hkvj` | TV TEM Itapetininga | TVTEMItapetininga.br |
 | `ch_36x7fagjc4` | TV TEM Sao Jose do Rio Preto | TVTEMSaoJosedoRioPreto.br |
 | `ch_c94ydw2cmh` | TV Thathi Campinas | TVThathiCampinas.br |
@@ -462,19 +420,15 @@
 | `ch_9dr8v36yms` | TV Tropical | TVTropical.br |
 | `ch_vd76ykkrsp` | TV Turfe | TVTurfe.br |
 | `ch_5gsvd7x18p` | TV UFOP | TVUFOP.br |
-| `ch_qs5nm876eh` | TV Uniao Fortaleza | TVUniaoFortaleza.br |
 | `ch_vqb57sgs7x` | TV Uniao Natal | TVUniaoNatal.br |
 | `ch_eay4qc8twq` | TV UniSantos | TVUniSantos.br |
 | `ch_zyyfwney2e` | TV Universitaria | TVUniversitaria.br |
 | `ch_xj1pb0b14p` | TV Vale do Uruara | TVValedoUruara.br |
-| `ch_hrcnj5f6fb` | TV Vanguarda Taubate | TVVanguardaTaubate.br |
-| `ch_vp8q7zc7f3` | TV Vareza Grande | TVVarezaGrande.br |
 | `ch_0ab6b85gha` | TV Verdade | TVVerdade.br |
 | `ch_wea9vwg7r1` | TV Verdes Campos | TVVerdesCampos.br |
 | `ch_jyr9hc1cdc` | TV Verdes Campos Sat | TVVerdesCamposSat.br |
 | `ch_x9dspqy1b7` | TV Verdes Mares | TVVerdesMares.br |
 | `ch_j3btk3cg6r` | TV Verdes Mares Cariri | TVVerdesMaresCariri.br |
-| `ch_9ej98k3cv7` | TV Vila Real | TVVilaReal.br |
 | `ch_tp1s34sp8e` | TV Walter Abrahao | TVWalterAbrahao.br |
 | `ch_p3174pge21` | TV Web Camocim | TVWebCamocim.br |
 | `ch_qkcj3mbqyn` | TV Web Parana | TVWebParana.br |
@@ -484,7 +438,6 @@
 | `ch_12zp9eg9xa` | TVCOM Maceio | TVCOMMaceio.br |
 | `ch_ehd0bjhtt0` | TVideoNews | TVideoNews.br |
 | `ch_t07qq7mcxa` | TVitape | TVitape.br |
-| `ch_efmbwyfp6z` | TVLatinaSat | TVLatinaSat.br |
 | `ch_7ka1a8gkc1` | TVMaster | TVMaster.br |
 | `ch_4ksa2d1w79` | TVMatic Comedy | TVMaticComedy.br |
 | `ch_3wqbxf78tj` | TVMatic Crafts | TVMaticCrafts.br |

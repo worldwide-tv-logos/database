@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-411 of 591 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+424 of 591 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -12,7 +12,6 @@
 | `ch_7qjrgdevkc` | A+ | APlus.fr |
 | `ch_2tdkaz3bkd` | A+ International | APlusInternational.fr |
 | `ch_nancn2wnph` | AFP TV | AFPTV.fr |
-| `ch_qa6tn09s80` | Africa 24 English | Africa24English.fr |
 | `ch_cm7thd6sxf` | Africa Sports TV | AfricaSportsTV.fr |
 | `ch_4d39wqse5j` | Africanews English | AfricanewsEnglish.fr |
 | `ch_gvvjmey2z6` | Afro Novelas | AfroNovelas.fr |
@@ -27,7 +26,6 @@
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
 | `ch_mzy2ja2p4r` | Beur TV | BeurTV.fr |
 | `ch_bsxnpxd1z1` | BFM TV Vertical | BFMTVVertical.fr |
-| `ch_y0fc1ckdj6` | BIP TV | BIPTV.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
@@ -52,7 +50,6 @@
 | `ch_xr3j6xs0wg` | Cannes Lerins TV | CannesLerinsTV.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
-| `ch_yqdxybzfpz` | Cine Nanar | CineNanar.fr |
 | `ch_h1zym0mynk` | Ciné+ Club |  |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
 | `ch_3bds95ytc0` | Cuisines | Cuisines.fr |
@@ -64,7 +61,6 @@
 | `ch_ggt6ea4jhr` | Equidia Pro 1 | EquidiaPro1.fr |
 | `ch_ksmsxxfwbw` | Equidia Pro 2 | EquidiaPro2.fr |
 | `ch_3fy6st473a` | ESJ TV | ESJTV.fr |
-| `ch_qmp22cgg56` | Euromed TV | EuromedTV.fr |
 | `ch_r68bwym6qd` | Euronews Hungarian | EuronewsHungarian.fr |
 | `ch_93b7bwmc5a` | Euronews Russian | EuronewsRussian.fr |
 | `ch_8kxmf9s8rj` | Evandis Gospel TV | EvandisGospelTV.fr |
@@ -76,7 +72,6 @@
 | `ch_z7fv51cgf9` | FashionTV L'Original | FashionTVLOriginal.fr |
 | `ch_ra11y5hmd7` | FashionTV New York | FashionTVNewYork.fr |
 | `ch_zxwya4nsm1` | FashionTV Paris L'Original | FashionTVParisLOriginal.fr |
-| `ch_a3rfn9dzgt` | FashionTV PG16 | FashionTVPG16.fr |
 | `ch_xeprg3jeny` | FashionTV Singapore | FashionTVSingapore.fr |
 | `ch_f7h2hqng8q` | FashionTV Tokyo | FashionTVTokyo.fr |
 | `ch_v6p4t8gs4w` | Francophonie24 | Francophonie24.fr |
@@ -91,10 +86,8 @@
 | `ch_2y2d3v71v3` | Horyaal 24 TV | Horyaal24TV.fr |
 | `ch_0m78gn3t0e` | Hotbird 4K1 | Hotbird4K1.fr |
 | `ch_04s1hgtvsj` | Humanity | Humanity.fr |
-| `ch_8xbvsjx98n` | Into Crime | IntoCrime.fr |
 | `ch_9f8brd5bwn` | Iran Nama | IranNama.fr |
 | `ch_9br57s2tj3` | Kanal Turan | KanalTuran.fr |
-| `ch_9n2fk41wdw` | Kanaldude | Kanaldude.fr |
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
@@ -115,7 +108,6 @@
 | `ch_fymdpjrvjb` | NLM TV | NLMTV.fr |
 | `ch_a293as68yj` | Nollywood TV Epic | NollywoodTVEpic.fr |
 | `ch_580vf5gd4q` | OCS | OCS.fr |
-| `ch_nv3xc8prk7` | OCtele | OCtele.fr |
 | `ch_ewj2q93cy7` | OFIVE TV | OFIVETV.fr |
 | `ch_57pmn0ng16` | P2M TV | P2MTV.fr |
 | `ch_swjmrptyk3` | Persiana Docs | PersianaDocs.fr |
@@ -142,7 +134,6 @@
 | `ch_91kekx8nek` | Puissance TV | PuissanceTV.fr |
 | `ch_x70v5590pz` | Radio Frontieres | RadioFrontieres.fr |
 | `ch_s8apcnjhc8` | Radio Karaoke | RadioKaraoke.fr |
-| `ch_cavaf09hqx` | Radio Soleil des Tropiques | RadioSoleildesTropiques.fr |
 | `ch_nzzhk6261h` | Reveil TV SAT | ReveilTVSAT.fr |
 | `ch_56zkvd83gf` | RMC Sport Access 2 | RMCSportAccess2.fr |
 | `ch_6v9gh02y82` | RTVHF | RTVHF.fr |
@@ -150,7 +141,6 @@
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
 | `ch_4ymctnbqty` | Short Films TV | ShortFilmsTV.fr |
 | `ch_7mr9mpxje0` | Sikka TV | SikkaTV.fr |
-| `ch_kzgyse2ke3` | SQOOL TV | SQOOLTV.fr |
 | `ch_jp59qaqgmf` | Sud1ere | Sud1ere.fr |
 | `ch_c2byardkqh` | Sundance TV | SundanceTV.fr |
 | `ch_v31gfex1s9` | Tebeo TV | TebeoTV.fr |
@@ -170,11 +160,9 @@
 | `ch_jsqfgew69z` | TV Pitchoun Kids Music | TVPitchounKidsMusic.fr |
 | `ch_rn3fdfysk4` | TV Sud Provence | TVSudProvence.fr |
 | `ch_7x06np5nem` | TV Tarn | TVTarn.fr |
-| `ch_d2et4w7kw8` | TV Vendee | TVVendee.fr |
 | `ch_n4ge9kefsx` | TV5Monde Latin America | TV5MondeLatinAmerica.fr |
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
 | `ch_nj7han827y` | TV7 Colmar | TV7Colmar.fr |
-| `ch_ccxfc5d10e` | TVLibertes | TVLibertes.fr |
 | `ch_9ak554hwc8` | Ultra Nature | UltraNature.fr |
 | `ch_cy0gfys2z0` | ViaGuadeloupe | ViaGuadeloupe.fr |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
@@ -182,5 +170,4 @@
 | `ch_zg4acsyj3a` | VOIE TV | VOIETV.fr |
 | `ch_nvmb43psve` | Vosges TV | VosgesTV.fr |
 | `ch_k0mk0vwkyd` | Wataaa TV | WataaaTV.fr |
-| `ch_w2meq8jph7` | WatsUp TV | WatsUpTV.fr |
 | `ch_vkc5qsf23y` | XilamTV | XilamTV.fr |

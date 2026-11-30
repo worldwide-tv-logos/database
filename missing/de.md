@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-529 of 682 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+547 of 682 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -19,11 +19,9 @@
 | `ch_y4259naydt` | Cira TV | CiraTV.de |
 | `ch_1jyg4kj1n7` | CroTV HD | CroTVHD.de |
 | `ch_00y2tqw68t` | Da Vinci Asia | DaVinciAsia.de |
-| `ch_y4jy5g28ff` | DASDING 90.8 | DASDING908.de |
 | `ch_2qyzra8fw8` | DAZN FAST | DAZNFAST.de |
 | `ch_2q9jbf70qd` | Deutschlands GayChat | DeutschlandsGayChat.de |
 | `ch_02p0j6c2ja` | Eagle Cinema Aktion | EagleCinemaAktion.de |
-| `ch_ed3brkgq0m` | EchtJetzt TV | EchtJetztTV.de |
 | `ch_zmqp3vq3yb` | Elbe Elster Fernsehen | ElbeElsterFernsehen.de |
 | `ch_x5z89n2ygr` | Elbekanal | Elbekanal.de |
 | `ch_nfdk4wc5cb` | ERF Web-TV | ERFWebTV.de |
@@ -47,14 +45,11 @@
 | `ch_49jmy0g7xw` | KultKrimi | KultKrimi.de |
 | `ch_aetbmy4jg1` | KulturMD | KulturMD.de |
 | `ch_fp14rm9stz` | KW TV Wildau | KWTVWildau.de |
-| `ch_bg46amjrve` | labor14 | labor14.de |
 | `ch_96q6c2daed` | Lalish TV | LalishTV.de |
 | `ch_z7pqpg2jbt` | Landlust TV | LandlustTV.de |
-| `ch_fq0kdw53rj` | Lausitz TV | LausitzTV.de |
 | `ch_9cxa31r8n6` | MC EU | MCEU.de |
 | `ch_4dtrf9bh5k` | MC TV | MCTV.de |
 | `ch_yzec55baqm` | Mein TV Shop | MeinTVShop.de |
-| `ch_8z2pe35b7q` | Meissen Fernsehen | MeissenFernsehen.de |
 | `ch_t9kqkmf0d7` | Mission Erweckung der Welt | MissionErweckungderWelt.de |
 | `ch_pmb5er4s7p` | Mittel Erzgebirgs Fernsehen | MittelErzgebirgsFernsehen.de |
 | `ch_xakr72b063` | MOMENTS | MOMENTS.de |
@@ -74,22 +69,17 @@
 | `ch_7z75vzazhz` | Oberlausitz TV | OberlausitzTV.de |
 | `ch_qpf5yn4mag` | Oeins | Oeins.de |
 | `ch_kqkt8nf3xd` | OF-TV Offenbach | OFTVOffenbach.de |
-| `ch_5k2c0h590y` | Offener Kanal Wernigerode | OffenerKanalWernigerode.de |
 | `ch_a35yhcrbtm` | OK Dessau | OKDessau.de |
 | `ch_2st8gr9fc2` | OK Fulda | OKFulda.de |
 | `ch_b675dzwx49` | OK Giessen | OKGiessen.de |
-| `ch_y40sq90xyg` | OK Kaiserslautern | OKKaiserslautern.de |
 | `ch_qa3cntthht` | OK Kassel | OKKassel.de |
 | `ch_jdfpcs377y` | OK Magdeburg | OKMagdeburg.de |
 | `ch_qwm5dt2z69` | OK Merseburg-Querfurt | OKMerseburgQuerfurt.de |
 | `ch_c92924asrz` | OK Rhein-Main | OKRheinMain.de |
-| `ch_hfebw36vdb` | OK Salzwedel | OKSalzwedel.de |
 | `ch_ygnx32a4zy` | OK Stendal | OKStendal.de |
 | `ch_yqmatz2mrb` | OK Suedwestpfalz | OKSuedwestpfalz.de |
-| `ch_2bscy1c83f` | OK Trier | OKTrier.de |
 | `ch_t385nr0cys` | OK Wernigerode | OKWernigerode.de |
 | `ch_s1p4hsj15k` | oldenburg eins | oldenburgeins.de |
-| `ch_jjs5g9gxsr` | One Adria | OneAdria.de |
 | `ch_z244rbtn92` | Ost West 24 | OstWest24.de |
 | `ch_ecza99x96h` | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de |
 | `ch_n21qm9kp9x` | Parlamentsfernsehen 3 | Parlamentsfernsehen3.de |
@@ -114,18 +104,13 @@
 | `ch_spj3jwdzyz` | RTL Nord Niedersachsen & Bremen | RTLNordNiedersachsenBremen.de |
 | `ch_0tf8a47cgm` | RTL West | RTLWest.de |
 | `ch_ck0wpwnxsa` | RWE Erfurt | RWEErfurt.de |
-| `ch_73t8j9yf4h` | Saale Info TV | SaaleInfoTV.de |
 | `ch_264ftr1gw2` | Saarland Fernsehen 1 | SaarlandFernsehen1.de |
 | `ch_dxrgdjtca1` | Saarland Fernsehen 2 | SaarlandFernsehen2.de |
 | `ch_gbc1rb6ykj` | Sachsen Eins | SachsenEins.de |
-| `ch_hhqpcx54gk` | Sachsen Fernsehen Lausitz | SachsenFernsehenLausitz.de |
-| `ch_5236z5t8e8` | Sachsen Fernsehen Vogtland | SachsenFernsehenVogtland.de |
 | `ch_zygjxxje7w` | Santhora Short Film | SanthoraShortFilm.de |
 | `ch_gsawxb9d1r` | Santhora TV | SanthoraTV.de |
-| `ch_kz52pnqag0` | Schlager Deluxe | SchlagerDeluxe.de |
 | `ch_najkjkb4pw` | SchwarzRotGoldTV | SchwarzRotGoldTV.de |
 | `ch_2wjjvpwtna` | Seenluft24 | Seenluft24.de |
-| `ch_66bpcbtpy4` | Sender Neu Jerusalem | SenderNeuJerusalem.de |
 | `ch_j6mjncrk11` | Shop 24 Direct | Shop24Direct.de |
 | `ch_eeag5vkzkw` | Sky Sport Kompakt 4 | SkySportKompakt4.de |
 | `ch_qhtn75c9dh` | Sky Sport Kompakt 5 | SkySportKompakt5.de |
@@ -133,13 +118,11 @@
 | `ch_4asxa56xek` | Sophia TV Espanol | SophiaTVEspanol.de |
 | `ch_wbm679xyts` | Sophia TV Francais | SophiaTVFrancais.de |
 | `ch_327cmf3gds` | Sophia TV Portugues | SophiaTVPortugues.de |
-| `ch_7p3804vs9r` | Souvenirs from Earth TV | SouvenirsfromEarthTV.de |
 | `ch_fmxspr1kwh` | SRF | SRF.de |
 | `ch_mhjvyk7qp3` | SWR 3 Visual Radio | SWR3VisualRadio.de |
 | `ch_krhe9japqj` | Teins TV | TeinsTV.de |
 | `ch_htqdp2vqdq` | Telebom | Telebom.de |
 | `ch_dxhj5vdt6w` | Teledom | Teledom.de |
-| `ch_yffkvhpx11` | Terra Mater WILD | TerraMaterWILD.de |
 | `ch_x8ad619r4r` | Tesas TV | TesasTV.de |
 | `ch_btdj83szbt` | Tide TV | TideTV.de |
 | `ch_kcnnc0yjbn` | TOP SCI-FI | TOPSCIFI.de |
@@ -154,6 +137,5 @@
 | `ch_8escx8qrrq` | TVRUS+ | TVRUSPlus.de |
 | `ch_e4weqqrsa7` | Vodafone TV | VodafoneTV.de |
 | `ch_gc2a12e12r` | WDR 1 Live | WDR1Live.de |
-| `ch_kvnmaks8pa` | Wismar TV | WismarTV.de |
 | `ch_1jeq5jcrn0` | WTV | WTV.de |
 | `ch_w9qrjfxg7h` | YOL TV | YOLTV.de |
