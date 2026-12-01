@@ -1,11 +1,10 @@
 # New Zealand: channels without a logo
 
-60 of 72 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+61 of 72 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_v6w24x64vb` | Global Kingdom TV Channel | GlobalKingdomTVChannel.nz |
-| `ch_aph6zf9k8r` | Hope Channel New Zealand | HopeChannelNewZealand.nz |
 | `ch_wwebsqd3m1` | JONES! too | JONEStoo.nz |
 | `ch_prz64mbt5j` | Sky Arena | SkyArena.nz |
 | `ch_krj4b0f348` | Sky Box Office 040 | SkyBoxOffice040.nz |

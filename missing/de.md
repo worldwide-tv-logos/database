@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-547 of 682 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+547 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -21,6 +21,7 @@
 | `ch_00y2tqw68t` | Da Vinci Asia | DaVinciAsia.de |
 | `ch_2qyzra8fw8` | DAZN FAST | DAZNFAST.de |
 | `ch_2q9jbf70qd` | Deutschlands GayChat | DeutschlandsGayChat.de |
+| `ch_2ae3m83t1t` | Disney TV | DisneyTV.de |
 | `ch_02p0j6c2ja` | Eagle Cinema Aktion | EagleCinemaAktion.de |
 | `ch_zmqp3vq3yb` | Elbe Elster Fernsehen | ElbeElsterFernsehen.de |
 | `ch_x5z89n2ygr` | Elbekanal | Elbekanal.de |

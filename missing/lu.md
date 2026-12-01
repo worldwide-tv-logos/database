@@ -1,6 +1,6 @@
 # Luxembourg: channels without a logo
 
-13 of 24 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+15 of 24 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,8 +8,6 @@
 | `ch_p2pp9payv1` | Direct One TV | DirectOneTV.lu |
 | `ch_1mp62hm6ss` | Esch TV | EschTV.lu |
 | `ch_5xv4wpd50b` | Lucky Jack.tv | LuckyJacktv.lu |
-| `ch_4f1e346anv` | Luxembourg Global Radio TV | LuxembourgGlobalRadioTV.lu |
-| `ch_gv58rhek93` | Mamer TV | MamerTV.lu |
 | `ch_dmfax72cy6` | MierschTV | MierschTV.lu |
 | `ch_yf1mnj3z3r` | Petange Info TV | PetangeInfoTV.lu |
 | `ch_982gv9d86m` | RTL Gold | RTLGold.lu |

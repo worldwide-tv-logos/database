@@ -1,10 +1,11 @@
 # Poland: channels without a logo
 
-282 of 357 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+291 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_wzdy14y72g` | 2x2 | 2x2.pl |
+| `ch_1f4xdk82dv` | ATM Rozrywka | ATMRozrywka.pl |
 | `ch_wx15svdjez` | ATM Rozrywka REWORK | ATMRozrywkaREWORK.pl |
 | `ch_et1072kqey` | Bialogardzka Telewizja Kablowa | BialogardzkaTelewizjaKablowa.pl |
 | `ch_b5jzqtvhqq` | Bigtime | Bigtime.pl |
@@ -20,33 +21,25 @@
 | `ch_080wdq5pzy` | Eska Hity na Czasie | EskaHitynaCzasie.pl |
 | `ch_vxcyznfaew` | Eska Rock Dobrze Rockuje | EskaRockDobrzeRockuje.pl |
 | `ch_5hp9jq0d1v` | Eurosport 4 Polska | Eurosport4Polska.pl |
-| `ch_64pqdg6vc4` | FILMBOX+ Love & Crime | FILMBOXPlusLoveCrime.pl |
 | `ch_njtrqj00s2` | Gramy Dalej | GramyDalej.pl |
 | `ch_pn4yd7wq0b` | Hard Knocks Fighting Championship | HardKnocksFightingChampionship.pl |
 | `ch_6n08caz7fn` | HiDance | HiDance.pl |
 | `ch_e86zb7ghxp` | HiMusic | HiMusic.pl |
 | `ch_cvpsn848hm` | Hope Channel Polska | HopeChannelPolska.pl |
 | `ch_0pnxzq4zas` | HTS Slubice | HTSSlubice.pl |
-| `ch_43f7n8fsst` | ITVN Europe | ITVNEurope.pl |
-| `ch_a2606tnymp` | Kanal ZERO TV | KanalZEROTV.pl |
 | `ch_5rcqwt75s2` | Kapitan Bomba TV | KapitanBombaTV.pl |
-| `ch_7agz3py255` | MiniMini+ | MiniMiniPlus.pl |
 | `ch_tqnd8kgyhw` | Mixtape TV | MixtapeTV.pl |
 | `ch_8sw940bx3j` | Moconomy | Moconomy.pl |
 | `ch_458vpte2nc` | Murator TV | MuratorTV.pl |
 | `ch_31afbmfnmp` | PanerexTV | PanerexTV.pl |
 | `ch_54xq6g9s56` | PinoTV | PinoTV.pl |
-| `ch_hvms7ma205` | Polsat Film 2 | PolsatFilm2.pl |
-| `ch_yp6xrmk88f` | Polsat Reality | PolsatReality.pl |
 | `ch_3k97d8qsrs` | Poradnik Zdrowie TV | PoradnikZdrowieTV.pl |
-| `ch_am6qxb6m0r` | Porucznik Kabura TV | PorucznikKaburaTV.pl |
 | `ch_bj8f4pjt7y` | Prime Fight |  |
 | `ch_msd011gvd6` | Radio RAM | RadioRAM.pl |
 | `ch_zzvay8j83a` | Radiowa Czworka | RadiowaCzworka.pl |
 | `ch_mdsfpbpgt2` | Red Carpet TV International | RedCarpetTVInternational.pl |
 | `ch_8en9z0kys9` | Remonty TV | RemontyTV.pl |
 | `ch_0bmgny0gsh` | Royalworld | Royalworld.pl |
-| `ch_zgtqew6yfb` | RTVP | RTVP.pl |
 | `ch_e37jf9ah7n` | SAYHi | SAYHi.pl |
 | `ch_rf199avxs4` | Sport Klub | SportKlub.pl |
 | `ch_ntz3kqtghn` | Super Express TV | SuperExpressTV.pl |
@@ -77,5 +70,4 @@
 | `ch_v5wm1scpx6` | VOD 204 | VOD204.pl |
 | `ch_a974bf215a` | wedotv Auta | wedotvAuta.pl |
 | `ch_dsy2cb7chs` | World Billiards | WorldBilliards.pl |
-| `ch_1p61znbsbs` | Zachodniopomorska Telewizja | ZachodniopomorskaTelewizja.pl |
 | `ch_cgyta3fv2b` | Zee One | ZeeOne.pl |

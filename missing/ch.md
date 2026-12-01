@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-101 of 171 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+101 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -65,10 +65,8 @@
 | `ch_wcx07j88b3` | Vernier Visions | VernierVisions.ch |
 | `ch_syhjga91m3` | W9 Switzerland | W9Switzerland.ch |
 | `ch_5sy5mvhxgc` | Wedo Movies Nordics | WedoMoviesNordics.ch |
-| `ch_a2enmna38e` | wedotv Amor | wedotvAmor.ch |
 | `ch_fg4srghdgf` | wedotv amor: Piel Salvaje | wedotvamorPielSalvaje.ch |
 | `ch_30pbnhdsr0` | wedotv Auta | wedotvAuta.ch |
-| `ch_xp1kfx9ey0` | wedotv Big Stories | wedotvBigStories.ch |
 | `ch_b9g90qbd32` | wedotv Cars | wedotvCars.ch |
 | `ch_dncc1cnxc7` | wedotv Movies | wedotvMovies.ch |
 | `ch_s3x85gbnqq` | wedotv Sports | wedotvSports.ch |

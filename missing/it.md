@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-274 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+331 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,13 +11,11 @@
 | `ch_w0gbvhmj1a` | 7 RadioVisione | 7RadioVisione.it |
 | `ch_vsc73zss4e` | 7 STORIA | 7STORIA.it |
 | `ch_af2sd06faa` | 7 YOU & ME | 7YOUME.it |
-| `ch_v6ewhzas0c` | A2i TV | A2iTV.it |
 | `ch_ktz8pfjvyr` | A3 | A3.it |
 | `ch_ttzynb3c65` | ABC TV | ABCTV.it |
 | `ch_a4tr8sh5jb` | Agrigento TV | AgrigentoTV.it |
 | `ch_j4y31nf51w` | Air Italia | AirItalia.it |
 | `ch_ptcdxgckrm` | Alma TV | AlmaTV.it |
-| `ch_b5hrr283f5` | AltoAdige TV | AltoAdigeTV.it |
 | `ch_x9038y30rd` | Antenna 2 TV | Antenna2TV.it |
 | `ch_qwvnq63y1x` | Antenna Sud Extra | AntennaSudExtra.it |
 | `ch_dxxga1057h` | Antenna Tre | AntennaTre.it |
@@ -29,7 +27,6 @@
 | `ch_ryj127t7z1` | Arte Network Orler Canale Due | ArteNetworkOrlerCanaleDue.it |
 | `ch_frcg54d7dj` | Arte Network Orler Canale Uno | ArteNetworkOrlerCanaleUno.it |
 | `ch_91ammf9m8f` | Azzurra TV | AzzurraTV.it |
-| `ch_vc2jqgqnn6` | Babayaga TV | BabayagaTV.it |
 | `ch_ewxepk7qcc` | Bella Liguria TV | BellaLiguriaTV.it |
 | `ch_y00f6xp6x2` | Bergamo TV | BergamoTV.it |
 | `ch_60zzrpyzfp` | BFC Forbes | BFCForbes.it |
@@ -44,12 +41,9 @@
 | `ch_8w6w5yqk8s` | Canale 165 | Canale165.it |
 | `ch_0aqktqrq7r` | Canale 21 Extra | Canale21Extra.it |
 | `ch_28rzxas7qr` | Canale 3 Toscana | Canale3Toscana.it |
-| `ch_wxf3xx3pyq` | Canale 48 | Canale48.it |
 | `ch_mr7n828ewt` | Canale 58 | Canale58.it |
-| `ch_s2tfq34y16` | Canale 8 | Canale8.it |
 | `ch_w4kmhm7z6n` | Canale 88 | Canale88.it |
 | `ch_535ckca7a2` | Canale Europa TV | CanaleEuropaTV.it |
-| `ch_s002266251` | Canale Italia | CanaleItalia.it |
 | `ch_ptetx1hv1b` | Canale Italia 83 | CanaleItalia83.it |
 | `ch_wc7mgx8ddr` | Canale Italia 84 | CanaleItalia84.it |
 | `ch_g8tm9vb243` | Capri Casino | CapriCasino.it |
@@ -66,18 +60,12 @@
 | `ch_1gwbn1atth` | DI.TV 80 | DITV80.it |
 | `ch_w2qw96nfkq` | Di.TV 92 | DiTV92.it |
 | `ch_y5s0p2awpv` | Donna Shopping | DonnaShopping.it |
-| `ch_s4w3zjx3n4` | Emilia-Romagna 24 | EmiliaRomagna24.it |
-| `ch_ac3stjbvt1` | Entella TV | EntellaTV.it |
 | `ch_mn1a6z6x3h` | Epiqa | Epiqa.it |
-| `ch_e4vwgwxgja` | Etna Espresso Channel | EtnaEspressoChannel.it |
 | `ch_w4kn9mry4b` | eTv Marche | eTvMarche.it |
 | `ch_st45rmetrs` | Euro Indie Music Chart TV | EuroIndieMusicChartTV.it |
-| `ch_pvad4zv25z` | Euro TV | EuroTV.it |
 | `ch_zaghjzrxt1` | Extra TV | ExtraTV.it |
 | `ch_jprhv9n2qs` | Fano TV | FanoTV.it |
 | `ch_gtxxz44n6p` | Fire TV | FireTV.it |
-| `ch_nkf016hr1q` | FM TV | FMTV.it |
-| `ch_mnkn0wzbzy` | Genius 240 | Genius240.it |
 | `ch_fssnj6qp9a` | Giornale Radio News TV | GiornaleRadioNewsTV.it |
 | `ch_hjpvt0z4hm` | Giovanni Paolo TV | GiovanniPaoloTV.it |
 | `ch_fmamr02q7z` | GO-TV Canale 163 | GOTVCanale163.it |
@@ -87,54 +75,42 @@
 | `ch_dn1kqptnym` | Granducato TV | GranducatoTV.it |
 | `ch_8fak1c4p4n` | GRP VERATV | GRPVERATV.it |
 | `ch_2f87qt6zgk` | History Lab | HistoryLab.it |
-| `ch_8fcfy406cj` | HopeMedia Italia | HopeMediaItalia.it |
 | `ch_k66gbyrc9w` | Il13 | Il13.it |
 | `ch_07wzdz4mdj` | Info Media News | InfoMediaNews.it |
-| `ch_38egn001mn` | Inter TV | InterTV.it |
 | `ch_fvr1fheep3` | Italia 7 | Italia7.it |
 | `ch_rbn4a1t2mg` | Italia Channel | ItaliaChannel.it |
 | `ch_nadg7g63ex` | Italia2TV | Italia2TV.it |
-| `ch_fqkawxebms` | Italiana | Italiana.it |
-| `ch_gqdp7t4k8z` | Iunior TV | IuniorTV.it |
 | `ch_v6xyyasc6h` | Kiss Kiss Napoli TV | KissKissNapoliTV.it |
 | `ch_ggmcqd73qm` | Kiss Kiss TV | KissKissTV.it |
 | `ch_b0at9dd5h6` | La 9 | La9.it |
 | `ch_b72dptkcgh` | La Grande Italia | LaGrandeItalia.it |
 | `ch_80qf23w72n` | La Nuova TV | LaNuovaTV.it |
-| `ch_av8p940xar` | La Tr3 | LaTr3.it |
 | `ch_3q6a7t7b5d` | La TR3 Marsala | LaTR3Marsala.it |
-| `ch_dcq47cafjq` | La4 Italia | La4Italia.it |
-| `ch_mknds8yf0p` | Le Cronache TV | LeCronacheTV.it |
 | `ch_e4syyx3m12` | Life 120 Channel | Life120Channel.it |
 | `ch_9h592s5zfc` | Lira TV | LiraTV.it |
 | `ch_34xqrbgzzw` | Lombardia Radio TV | LombardiaRadioTV.it |
 | `ch_y3nh7njywp` | Love in Venice | LoveinVenice.it |
 | `ch_gd2p6xdyd5` | Lucania Channel | LucaniaChannel.it |
-| `ch_gzvzbnr9v5` | Luna TV | LunaTV.it |
 | `ch_w11n907wbr` | Maria Vision Italia | MariaVisionItalia.it |
 | `ch_f04c6wd079` | Media TV | MediaTV.it |
 | `ch_t7r49y9kye` | MEDIA24 | MEDIA24.it |
 | `ch_ynh4cygtwx` | MediaText | MediaText.it |
 | `ch_txtqbpjf0z` | MediterraniaTV | MediterraniaTV.it |
 | `ch_jadw3ek1z8` | Medjugorje Italia TV | MedjugorjeItaliaTV.it |
-| `ch_vmzzccv2nb` | Milanow | Milanow.it |
 | `ch_mnrkf5kp5h` | Mojito TV | MojitoTV.it |
 | `ch_457rcb0cxb` | Mondo Kids | MondoKids.it |
 | `ch_rjeypvkppz` | Motor TV | MotorTV.it |
 | `ch_yxpr86f0ya` | NewSignal | NewSignal.it |
-| `ch_5xvk9pdy48` | NoiTV | NoiTV.it |
 | `ch_h65yyxs9eb` | NSL | NSL.it |
 | `ch_cb7v28gy8n` | NTN | NTN.it |
 | `ch_8wvqwqd5nt` | Nuova TV 1 | NuovaTV1.it |
 | `ch_a0ekqjfrq1` | Nuova TV 2 | NuovaTV2.it |
-| `ch_73qb54pm34` | Odeon 24 | Odeon24.it |
 | `ch_qs5cd6dev5` | Onda Novara TV | OndaNovaraTV.it |
 | `ch_53r3nspba1` | Onda TV | OndaTV.it |
 | `ch_9zgq5w24k7` | ORF 1 Sudtirol | ORF1Sudtirol.it |
 | `ch_gf88n6ehvg` | Orler TV | OrlerTV.it |
 | `ch_x3sckax522` | Otto Channel | OttoChannel.it |
 | `ch_sv89pnqem7` | Paci Contemporary Channel | PaciContemporaryChannel.it |
-| `ch_j1k1f85x21` | Padre Pio TV | PadrePioTV.it |
 | `ch_qyefhkp922` | Paradise TV | ParadiseTV.it |
 | `ch_efqd974nhg` | Partenope TV | PartenopeTV.it |
 | `ch_9nzxqh1azc` | Passione Lotto | PassioneLotto.it |
@@ -142,7 +118,6 @@
 | `ch_a90j3mab9p` | Prima Tivvu | PrimaTivvu.it |
 | `ch_k43dx700dw` | Prima TV Napoli | PrimaTVNapoli.it |
 | `ch_gh81c1fvyc` | PrimAntenna TV | PrimAntennaTV.it |
-| `ch_s26ycvjtbw` | Primocanale | Primocanale.it |
 | `ch_sw7yyy50kw` | Quarto Canale Flegreo | QuartoCanaleFlegreo.it |
 | `ch_7pwfap1np2` | Radio 105 TV | Radio105TV.it |
 | `ch_cmxpkja2kd` | Radio 51 TV | Radio51TV.it |
@@ -150,7 +125,6 @@
 | `ch_3p0escksh7` | Radio Birikina TV | RadioBirikinaTV.it |
 | `ch_h8m8b9fw4p` | Radio Bruno TV | RadioBrunoTV.it |
 | `ch_tag9jagz50` | Radio Capital TiVu | RadioCapitalTiVu.it |
-| `ch_9w4f9ppsnw` | Radio Capital TV | RadioCapitalTV.it |
 | `ch_18khxfrq7s` | Radio Ibiza TV | RadioIbizaTV.it |
 | `ch_w7gfs1e5nm` | Radio Iglesias Sardegna | RadioIglesiasSardegna.it |
 | `ch_yb6krv16x7` | Radio Marte TV | RadioMarteTV.it |
@@ -162,38 +136,28 @@
 | `ch_6w6j4yczse` | Radio Studio Delta TV | RadioStudioDeltaTV.it |
 | `ch_rcst9syzps` | Radio Taormina Sicilia | RadioTaorminaSicilia.it |
 | `ch_3gtjb93104` | Radio Ticino Channel | RadioTicinoChannel.it |
-| `ch_fyhnqnvjnw` | Radio Zeta | RadioZeta.it |
 | `ch_rkwrm0qswb` | Radiolina TV | RadiolinaTV.it |
 | `ch_1jgx38px51` | RadioMusica TV | RadioMusicaTV.it |
 | `ch_zw8czsnvd4` | Rainbow | Rainbow.it |
-| `ch_acqjzadm8n` | Rei TV | ReiTV.it |
-| `ch_9vayekz6n2` | Rete 55 | Rete55.it |
 | `ch_5ffe158ah2` | Rete 8 | Rete8.it |
 | `ch_dr90va9j1y` | Rete 8 Sport | Rete8Sport.it |
 | `ch_fg6gf22n57` | Rete 8 VGA | Rete8VGA.it |
 | `ch_y8g8ex52pe` | Rete 82+ | Rete82Plus.it |
 | `ch_2ccsf26ppf` | Rete Biella TV | ReteBiellaTV.it |
-| `ch_2szvbadjgh` | Rete Chiara | ReteChiara.it |
-| `ch_w9hhwqbbxb` | Rete Oro | ReteOro.it |
 | `ch_zwwje7h1z6` | Rete TV Italia | ReteTVItalia.it |
-| `ch_nghsj6q6yw` | Retecapri | Retecapri.it |
 | `ch_t0286ep5tw` | Retemia | Retemia.it |
 | `ch_89xq53e622` | Retesole Lazio | RetesoleLazio.it |
 | `ch_j4d0x691qx` | Roma TV 82 | RomaTV82.it |
 | `ch_2aeh54z338` | Romantica TV | RomanticaTV.it |
-| `ch_bxrrhfdsj3` | Rossini TV | RossiniTV.it |
 | `ch_amxk0p77te` | RTC Quarta Rete | RTCQuartaRete.it |
-| `ch_ekfcnz6a3d` | RTL 102.5 Best | RTL1025Best.it |
 | `ch_hrcn98cryb` | RTL 102.5 Bro&Sis | RTL1025BroSis.it |
 | `ch_2msdb5jcw2` | RTL 102.5 Napule | RTL1025Napule.it |
 | `ch_qaw3ggd3qf` | RTL 102.5 Traffic | RTL1025Traffic.it |
 | `ch_skqf8nwsp3` | RTM TV | RTMTV.it |
 | `ch_vychxttjdk` | RTP | RTP.it |
 | `ch_vexgn42gwa` | RTTR Trento | RTTRTrento.it |
-| `ch_g3rp23nbbs` | RTV Ilirida | RTVIlirida.it |
 | `ch_dbkfbaq7mw` | RTV Ilirida Music | RTVIliridaMusic.it |
 | `ch_3jbt4af7ga` | RTV38 | RTV38.it |
-| `ch_h0znqrrvs4` | S1 TV | S1TV.it |
 | `ch_a3gd7wa8pv` | Sfera TV | SferaTV.it |
 | `ch_b8n079jmjy` | Sharing TV | SharingTV.it |
 | `ch_6b4ca7dbp1` | Sicilia TV | SiciliaTV.it |
@@ -202,7 +166,6 @@
 | `ch_qn79wtfj7a` | Sisal TV 3 | SisalTV3.it |
 | `ch_ean6drn5wr` | Sisal TV 4 | SisalTV4.it |
 | `ch_3cecrkr2wt` | Sisal TV 5 | SisalTV5.it |
-| `ch_8s6ppv0tvp` | Sky Atlantic Maratone | SkyAtlanticMaratone.it |
 | `ch_gf9yqdk9sr` | Sky Calcio 10 | SkyCalcio10.it |
 | `ch_0n7cddtwak` | Sky Calcio 11 | SkyCalcio11.it |
 | `ch_ybpkq3853b` | Sky Cinema Action | SkyCinemaAction.it |
@@ -229,10 +192,8 @@
 | `ch_vcb25bvve5` | Sky Primafila 26 | SkyPrimafila26.it |
 | `ch_7ntvztkf46` | Sky Primafila 27 | SkyPrimafila27.it |
 | `ch_7tqey96rz9` | Sky Primafila 28 | SkyPrimafila28.it |
-| `ch_72bygetewe` | Sky Serie Anime | SkySerieAnime.it |
 | `ch_8mmgv5x335` | Sky Sport 254 | SkySport254.it |
 | `ch_bq5yf9jdxz` | Sky Sport Bar 1 | SkySportBar1.it |
-| `ch_a3w1kkc1j6` | Sky Sport Bar 3 | SkySportBar3.it |
 | `ch_erjdhdtqwq` | Sky Voices | SkyVoices.it |
 | `ch_5s50x805ag` | SL48 TV | SL48TV.it |
 | `ch_fvqve2jpkp` | SNAI Virtuali 1 | SNAIVirtuali1.it |
@@ -247,11 +208,9 @@
 | `ch_n49ktq95wb` | Stereo 5 TV | Stereo5TV.it |
 | `ch_j04q8g4yad` | Studio 100 Puglia | Studio100Puglia.it |
 | `ch_9dcvsx90c7` | Super J TV Teramo | SuperJTVTeramo.it |
-| `ch_mb1nrtadhj` | Super Six | SuperSix.it |
 | `ch_kc3qmv5p79` | Super TV | SuperTV.it |
 | `ch_8mg7qapzs7` | T9 | T9.it |
 | `ch_1cxzb6g7yc` | Taurianova TV | TaurianovaTV.it |
-| `ch_w87ngz0beq` | TCI | TCI.it |
 | `ch_71qnexewth` | Tele A | TeleA.it |
 | `ch_bvdqy7f6m9` | Tele Abruzzo | TeleAbruzzo.it |
 | `ch_00wnegjm7j` | Tele Clusone | TeleClusone.it |
@@ -263,13 +222,11 @@
 | `ch_46p0bzx8jw` | Tele Radio Sciacca | TeleRadioSciacca.it |
 | `ch_t94f7yf7h9` | Tele Roma Uno | TeleRomaUno.it |
 | `ch_qs0znsykdq` | Tele Shopping | TeleShopping.it |
-| `ch_4yy2297r0k` | Teleacras | Teleacras.it |
 | `ch_h38wrysstv` | Telearte | Telearte.it |
 | `ch_f9p685q63e` | Telecity Lombardia | TelecityLombardia.it |
 | `ch_h8z2q3ygzk` | Telecity Piemonte | TelecityPiemonte.it |
 | `ch_8htk1jryr4` | Telecity Valle d'Aosta | TelecityValledAosta.it |
 | `ch_et6zgye9vx` | Telecolor Lombardia | TelecolorLombardia.it |
-| `ch_k9h5ynyje3` | Telegela 647 | Telegela647.it |
 | `ch_42115hvee1` | Telegranda | Telegranda.it |
 | `ch_sxhk5aa38j` | Teleiblea 89 | Teleiblea89.it |
 | `ch_cggjexywp2` | Telejato | Telejato.it |
@@ -278,7 +235,6 @@
 | `ch_5mawstgd59` | Telelombardia | Telelombardia.it |
 | `ch_0n5be4mb10` | TeleMajg | TeleMajg.it |
 | `ch_geepgrg6sx` | TeleMia Extra | TeleMiaExtra.it |
-| `ch_0dz7e8snfw` | TeleMistretta | TeleMistretta.it |
 | `ch_95e631yvm6` | Telemolise | Telemolise.it |
 | `ch_zhnas1916k` | teleMonteneve | teleMonteneve.it |
 | `ch_4wxz9wpwxk` | TeleNordest | TeleNordest.it |
@@ -292,21 +248,15 @@
 | `ch_hqac9vfgyw` | TelePordenone | TelePordenone.it |
 | `ch_qadahzv6pg` | TeleRama | TeleRama.it |
 | `ch_6aadrd585j` | TeleReggio | TeleReggio.it |
-| `ch_dmp6p3xv19` | Teleregione | Teleregione.it |
 | `ch_rwm54f0x3m` | Teleromagna | Teleromagna.it |
 | `ch_5jw04w6pzf` | TeleSanDomenico | TeleSanDomenico.it |
 | `ch_rtct5xcqpb` | Telesirio Web TV | TelesirioWebTV.it |
 | `ch_4pd760bfvd` | Telestense | Telestense.it |
 | `ch_f2xdskmar6` | Telesud | Telesud.it |
 | `ch_0wfbqc6c7y` | TeleTerni | TeleTerni.it |
-| `ch_8ze0kd18r7` | Teletricolore | Teletricolore.it |
-| `ch_fhw1gz8mm1` | Teletruria | Teletruria.it |
 | `ch_sj423jkdew` | TeleTusciaSabina 2000 | TeleTusciaSabina2000.it |
 | `ch_jw3f93scb8` | Teleuniverso | Teleuniverso.it |
-| `ch_d6jykcsxs1` | TeleVenezia | TeleVenezia.it |
 | `ch_jbtwawb1xp` | TeleVideo Agrigento | TeleVideoAgrigento.it |
-| `ch_6es7h5yv9f` | Ten TV | TenTV.it |
-| `ch_t2t9e0234d` | Tesory Channel | TesoryChannel.it |
 | `ch_1y6qynxams` | Tevere TV | TevereTV.it |
 | `ch_6xvxfne8w7` | The Map Report TV | TheMapReportTV.it |
 | `ch_744wa20tqr` | Tiziana Lotto | TizianaLotto.it |
@@ -317,15 +267,12 @@
 | `ch_gqp8hfq2f1` | TRC Bologna | TRCBologna.it |
 | `ch_cthm6eh8w0` | TRC Modena | TRCModena.it |
 | `ch_mgb9yrz9xd` | Tremedia TV | TremediaTV.it |
-| `ch_12x45bc4r0` | Trentino TV | TrentinoTV.it |
 | `ch_vhhgpdygvy` | TRG Media | TRGMedia.it |
 | `ch_69q0pt8cdp` | TSN Lecco | TSNLecco.it |
-| `ch_rh45162ajd` | TSN Visual Radio | TSNVisualRadio.it |
 | `ch_75ddxm6g10` | TT2 Teletutto | TT2Teletutto.it |
 | `ch_4z8mb3gnht` | TT24 Teletutto | TT24Teletutto.it |
 | `ch_5thjm8vy3f` | TV Campane 1 | TVCampane1.it |
 | `ch_ph78cztxgh` | TV Campane 2 | TVCampane2.it |
-| `ch_bpw0x1enyr` | TV Luna | TVLuna.it |
 | `ch_9rxycy2caf` | TV Qui Modena | TVQuiModena.it |
 | `ch_9sw39mkqse` | TV Sei | TVSei.it |
 | `ch_nc0en5ezvc` | TV Yes Italia | TVYesItalia.it |
@@ -340,14 +287,10 @@
 | `ch_8hsz3s0tqd` | Unire TV 1 | UnireTV1.it |
 | `ch_1f49kev9s1` | Unire TV 2 | UnireTV2.it |
 | `ch_2jj0wnac4m` | Video 33 | Video33.it |
-| `ch_bs399q59fm` | Video Calabria | VideoCalabria.it |
 | `ch_sqh7xnt57w` | Video Rola | VideoRola.it |
-| `ch_38kn08tqg6` | VideoRegione | VideoRegione.it |
 | `ch_1az4dv6za7` | Videostar Canale 193 | VideostarCanale193.it |
 | `ch_dge52jev2c` | Visual Radio | VisualRadio.it |
-| `ch_gydma7e2a7` | Vuemme | Vuemme.it |
 | `ch_pp6812pfma` | Wedding TV | WeddingTV.it |
-| `ch_7qt5eryrp6` | Well TV | WellTV.it |
 | `ch_8q7gt85bpy` | Yvii TV Sicilia | YviiTVSicilia.it |
 | `ch_k0egwz1st8` | Zelig | Zelig.it |
 | `ch_wh9xprwed5` | Zerouno TV Music | ZerounoTVMusic.it |

@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-295 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+296 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -75,7 +75,6 @@
 | `ch_wq7042jx2y` | CTV Barranquilla | CTVBarranquilla.co |
 | `ch_r64km97npa` | Cuapac TV | CuapacTV.co |
 | `ch_bxgkxvt9wv` | Cucuta TV | CucutaTV.co |
-| `ch_hqbckt13es` | DHE | DHE.co |
 | `ch_x16tpv6tx4` | Educa Tigo | EducaTigo.co |
 | `ch_389e89xk5p` | Edupol | Edupol.co |
 | `ch_sta56bh7x5` | Edupol 2 | Edupol2.co |

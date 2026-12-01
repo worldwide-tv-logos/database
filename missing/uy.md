@@ -1,6 +1,6 @@
 # Uruguay: channels without a logo
 
-87 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+96 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -19,7 +19,6 @@
 | `ch_f8ffze8k8p` | Canal 3 Colonia | Canal3Colonia.uy |
 | `ch_atzm5jrqqg` | Canal 38 RBTV | Canal38RBTV.uy |
 | `ch_rtt5arcmrg` | Canal 4 Chuy | Canal4Chuy.uy |
-| `ch_e3scnxwdcg` | Canal 4 Internacional | Canal4Internacional.uy |
 | `ch_n1k3ptg69k` | Canal 4 Juan Lacaze | Canal4JuanLacaze.uy |
 | `ch_yz1pw6mt4q` | Canal 4 Paysandu | Canal4Paysandu.uy |
 | `ch_9kbd40cvkm` | Canal 4 Salto | Canal4Salto.uy |
@@ -27,26 +26,20 @@
 | `ch_16z4e440bq` | Canal 5 Salto | Canal5Salto.uy |
 | `ch_nd7mwxgp37` | Canal 6 Ciudad de la Costa | Canal6CiudaddelaCosta.uy |
 | `ch_a6387bgvhp` | Canal 6 Durazno | Canal6Durazno.uy |
-| `ch_9rn5ghthy4` | Canal 8 | Canal8.uy |
 | `ch_46fxm3w89b` | Canal 8 Artigas | Canal8Artigas.uy |
 | `ch_y5dkxbagd9` | Canal 8 Eventos HD | Canal8EventosHD.uy |
-| `ch_7bz7w0jgzr` | Canal 8 Mercedes | Canal8Mercedes.uy |
 | `ch_egydebt0vm` | Canal 8 Rivera | Canal8Rivera.uy |
 | `ch_kt4myx7h4j` | Canal 8 Trinidad | Canal8Trinidad.uy |
 | `ch_n0qm5t8q5r` | Canal 9 Palmitas | Canal9Palmitas.uy |
 | `ch_vgeaccmcwe` | Canelones Capital TV | CanelonesCapitalTV.uy |
-| `ch_aac3mpn8tt` | Charrua Television | CharruaTelevision.uy |
 | `ch_cs0ezggmwr` | Del Este TV | DelEsteTV.uy |
-| `ch_7jr9wham14` | Desde El Sur TV | DesdeElSurTV.uy |
 | `ch_gt9vt3c370` | Dexary | Dexary.uy |
 | `ch_jd36nhe9kk` | Eventos MC HD | EventosMCHD.uy |
 | `ch_82yxpm2152` | Eventos MC HD 2 | EventosMCHD2.uy |
 | `ch_jj957q5d3r` | Eventos MC HD 3 | EventosMCHD3.uy |
 | `ch_qm4erf0d3z` | Eventos TV | EventosTV.uy |
 | `ch_q3s3ra4nnb` | FTC | FTC.uy |
-| `ch_yx265qgyv6` | La Costa TV | LaCostaTV.uy |
 | `ch_6ecqqy5hjq` | Latina TV Paysandu | LatinaTVPaysandu.uy |
-| `ch_2a4jmvr124` | Maronas Entertainment | MaronasEntertainment.uy |
 | `ch_g932c130m2` | MAS BUS | MASBUS.uy |
 | `ch_depcj2ejr7` | Mi Movil TV | MiMovilTV.uy |
 | `ch_nh9617qa0j` | MIEM | MIEM.uy |
@@ -59,7 +52,6 @@
 | `ch_x59ky3bhpd` | NS Eventos 2 | NSEventos2.uy |
 | `ch_vty27qk3ta` | NS Eventos 3 | NSEventos3.uy |
 | `ch_a90bwrskwf` | Nuevo Berlin Cable Canal | NuevoBerlinCableCanal.uy |
-| `ch_de5k413xvm` | Perfiles TV | PerfilesTV.uy |
 | `ch_jjycnwj3v6` | Plazacanal | Plazacanal.uy |
 | `ch_13x3qqa0xn` | RDTV | RDTV.uy |
 | `ch_xz0egmkw64` | Teve+ Florida | TevePlusFlorida.uy |
@@ -67,5 +59,4 @@
 | `ch_3nqzdn1syv` | TUtv | TUtv.uy |
 | `ch_erdd62b3ev` | TV ABC Palmira | TVABCPalmira.uy |
 | `ch_jsm9ncf9fs` | TV Universal Uruguay | TVUniversalUruguay.uy |
-| `ch_dv0c03qypn` | TV5 Artigas | TV5Artigas.uy |
 | `ch_d598arr94m` | Uruguay Natural TV | UruguayNaturalTV.uy |

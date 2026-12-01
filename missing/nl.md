@@ -1,6 +1,6 @@
 # Netherlands: channels without a logo
 
-264 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+269 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_hmajrze52s` | Assen TV | AssenTV.nl |
 | `ch_zrv2ra5ygt` | BredaNu TV | BredaNuTV.nl |
 | `ch_bx8jt8z9s2` | BTL TV | BTLTV.nl |
-| `ch_tr7symaec8` | DocuBox | DocuBox.nl |
 | `ch_thbxqn3z93` | Docustream | Docustream.nl |
 | `ch_0067c1e3d7` | Dramastream | Dramastream.nl |
 | `ch_cqj74c0dwy` | DRTV | DRTV.nl |
@@ -16,7 +15,6 @@
 | `ch_4vmvr68k2n` | Fashionstream | Fashionstream.nl |
 | `ch_062bm0eat6` | Faststream | Faststream.nl |
 | `ch_3rcc0pbn1p` | Fightstream | Fightstream.nl |
-| `ch_gpv3tzq9dn` | Gigant FM | GigantFM.nl |
 | `ch_d4s1w9vj8p` | GL8 | GL8.nl |
 | `ch_824rbtfhn8` | GO-RTV | GORTV.nl |
 | `ch_72gft8dmjh` | GO-TV | GOTV.nl |
@@ -30,7 +28,6 @@
 | `ch_3ha32jrhr0` | LEO Middelse TV | LEOMiddelseTV.nl |
 | `ch_t1b50dct0e` | Loco TV | LocoTV.nl |
 | `ch_dxes53bs7r` | LOK TV | LOKTV.nl |
-| `ch_q9qfz28s7c` | Lokaal 7 | Lokaal7.nl |
 | `ch_7z7bqvmafw` | Meer TV | MeerTV.nl |
 | `ch_h2bs7bcmbg` | Meppel TV | MeppelTV.nl |
 | `ch_d03em2n3ce` | MLA TV | MLATV.nl |
@@ -51,9 +48,7 @@
 | `ch_sj50xkajrw` | RTV Connect TV | RTVConnectTV.nl |
 | `ch_8pz8nxwh75` | RTV Focus TV | RTVFocusTV.nl |
 | `ch_7cf3xqsnr5` | RTV Horizon | RTVHorizon.nl |
-| `ch_gwghkwr4z6` | RTV Meppel | RTVMeppel.nl |
 | `ch_rzmfks11mh` | RTV NOF Achtkarspelen & Tytsjerksteradiel | RTVNOFAchtkarspelenTytsjerksteradiel.nl |
-| `ch_v45m3zzrzx` | RTV NOF Noardeast Fryslan & Dantumadiel | RTVNOFNoardeastFryslanDantumadiel.nl |
 | `ch_5wrvb728yz` | RTV Noord Extra | RTVNoordExtra.nl |
 | `ch_jchwh4c4jj` | RTV Rijnmond Extra | RTVRijnmondExtra.nl |
 | `ch_hgs4y1j1g4` | RTV Scheldemond | RTVScheldemond.nl |

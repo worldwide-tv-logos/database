@@ -1,13 +1,12 @@
 # Mexico: channels without a logo
 
-210 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+229 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_72r40ja6pa` | 15TV | 15TV.mx |
 | `ch_deacgdtzpw` | Allende TV | AllendeTV.mx |
 | `ch_h3k7jt9e8k` | AMX Noticias | AMXNoticias.mx |
-| `ch_n3xj2wqheh` | Anesma TV | AnesmaTV.mx |
 | `ch_94z3mqwzxx` | Antena Lince UAdeO | AntenaLinceUAdeO.mx |
 | `ch_jeavsjxmh4` | Aprende en casa 3.2 | Aprendeencasa32.mx |
 | `ch_htecpp8y4c` | Aprende TV | AprendeTV.mx |
@@ -20,9 +19,7 @@
 | `ch_wp0jdeqzbg` | Beat Box | BeatBox.mx |
 | `ch_69qv3rj9sy` | BITV | BITV.mx |
 | `ch_cyp6zgjt97` | C9NTV | C9NTV.mx |
-| `ch_tdwtgq26nk` | Cadena Sur Multimedios | CadenaSurMultimedios.mx |
 | `ch_k86xkd86ky` | California Medios TV | CaliforniaMediosTV.mx |
-| `ch_ha78nnhkst` | Canal 10 Durango | Canal10Durango.mx |
 | `ch_c8jzky4m6a` | Canal 10 TV | Canal10TV.mx |
 | `ch_s5dmsr83qt` | Canal 10.1 | Canal101.mx |
 | `ch_er9qsezvcf` | Canal 12 Durango | Canal12Durango.mx |
@@ -55,7 +52,6 @@
 | `ch_5j6dfx9h4v` | Canal 30 Stars TV | Canal30StarsTV.mx |
 | `ch_0f68f3gnft` | Canal 33 Tijuana | Canal33Tijuana.mx |
 | `ch_npap35nmwk` | Canal 4 de Matehuala | Canal4deMatehuala.mx |
-| `ch_48wnvcv6jn` | Canal 5 TV Cozumel | Canal5TVCozumel.mx |
 | `ch_9vgm0k2cm0` | Canal 6 de Tamazula | Canal6deTamazula.mx |
 | `ch_kpszfesqdz` | Canal 6 Tv | Canal6Tv.mx |
 | `ch_3kjd1a5rve` | Canal 6 TV Cable Hidalguense | Canal6TVCableHidalguense.mx |
@@ -74,7 +70,6 @@
 | `ch_563qpamwg6` | Citro 6 TV La Imagen de Alamo | Citro6TVLaImagendeAlamo.mx |
 | `ch_3sk096adbv` | City Channel | CityChannel.mx |
 | `ch_3zk1zy4spa` | Claro Cinema | ClaroCinema.mx |
-| `ch_atq7gyqj4d` | Claro Sports | ClaroSports.mx |
 | `ch_t5j8xxjk47` | CNR Television | CNRTelevision.mx |
 | `ch_j88ebdpyzk` | Conecta TV | ConectaTV.mx |
 | `ch_fqwn8vvd53` | CorTV | CorTV.mx |
@@ -83,7 +78,6 @@
 | `ch_ephdz2hb4z` | D99 TV | D99TV.mx |
 | `ch_crmqez8yr2` | De Pelicula Clasico | DePeliculaClasico.mx |
 | `ch_rafs5tqcmx` | De Pelicula Latin America | DePeliculaLatinAmerica.mx |
-| `ch_g2ay344p7z` | Despierta TV | DespiertaTV.mx |
 | `ch_kbdqzzp9vm` | Eclipse TV | EclipseTV.mx |
 | `ch_ptq61cjed2` | Efekto TV | EfektoTV.mx |
 | `ch_4q1bdnpc29` | El Chavo TV | ElChavoTV.mx |
@@ -105,7 +99,6 @@
 | `ch_zqtxtmqqwc` | ILCE Canal 15 Summa Saberes | ILCECanal15SummaSaberes.mx |
 | `ch_zbd5xae12q` | Imagen Multicast | ImagenMulticast.mx |
 | `ch_a2nbt8rk6t` | Imagen Radio | ImagenRadio.mx |
-| `ch_kzb6qp4dmm` | Imagen UABC TV | ImagenUABCTV.mx |
 | `ch_xv9vnycqr9` | IMRyT | IMRyT.mx |
 | `ch_617mj5tt99` | Ingenio TV | IngenioTV.mx |
 | `ch_p9nb70daq2` | ITV Deportes | ITVDeportes.mx |
@@ -120,7 +113,6 @@
 | `ch_1x2b1twzwm` | Las Estrellas Latin America | LasEstrellasLatinAmerica.mx |
 | `ch_emk6m9eyv2` | Liga Mexicana de Beisbol | LigaMexicanadeBeisbol.mx |
 | `ch_172zqhz9ey` | Lobo+ | LoboPlus.mx |
-| `ch_zrvyvb1mfq` | Los Altos Television | LosAltosTelevision.mx |
 | `ch_aky0jtv5wf` | Maria Vision | MariaVision.mx |
 | `ch_a6j0hmn6qd` | Maussan Television | MaussanTelevision.mx |
 | `ch_x9qq16vvpd` | Mayavision | Mayavision.mx |
@@ -140,7 +132,6 @@
 | `ch_g6r0e7edsz` | Multimedios Puebla | MultimediosPuebla.mx |
 | `ch_k185m1q656` | Multimedios Saltillo | MultimediosSaltillo.mx |
 | `ch_5sazv2hs5t` | MVM Noticias | MVMNoticias.mx |
-| `ch_ewsetabpxf` | MVS TV | MVSTV.mx |
 | `ch_kht38qx227` | MyTime Movie Network | MyTimeMovieNetwork.mx |
 | `ch_q72yyy1z7e` | N+ Bajio | NPlusBajio.mx |
 | `ch_z9h069dr30` | National Geographic | NationalGeographic.mx |
@@ -158,8 +149,6 @@
 | `ch_15vekjpcgy` | Radar TV 71 | RadarTV71.mx |
 | `ch_pfrbxbbk30` | Radio y Television Budokan | RadioyTelevisionBudokan.mx |
 | `ch_wfdww7edxy` | Radio y Television Crisol de la Alegria | RadioyTelevisionCrisoldelaAlegria.mx |
-| `ch_3dq9gzwk5q` | Radio y Television UASLP | RadioyTelevisionUASLP.mx |
-| `ch_2rfmpprkh5` | Radiotele | Radiotele.mx |
 | `ch_tv3tmr22cg` | Raly TV | RalyTV.mx |
 | `ch_vzz4kzy38p` | RCG TV | RCGTV.mx |
 | `ch_avjve9yhqc` | RCG TV 2 | RCGTV2.mx |
@@ -204,11 +193,9 @@
 | `ch_cz8yr6pdah` | SQCS Canal 4 | SQCSCanal4.mx |
 | `ch_qndj5g6959` | Star Channel | StarChannel.mx |
 | `ch_0y36hfq2yz` | Suma TV | SumaTV.mx |
-| `ch_x23czf9fwq` | Super9 TV | Super9TV.mx |
 | `ch_p17p57cx56` | TDN Mexico | TDNMexico.mx |
 | `ch_p5jhbw7hjc` | Tele 10 | Tele10.mx |
 | `ch_mx9tmvvb62` | Tele Cienega | TeleCienega.mx |
-| `ch_f1wej45vc0` | Tele Mexico | TeleMexico.mx |
 | `ch_r2qdedt51b` | Tele Saltillo | TeleSaltillo.mx |
 | `ch_vs742gvs9v` | Tele UV | TeleUV.mx |
 | `ch_y2bjc28yab` | Tele Yucatan | TeleYucatan.mx |
@@ -252,15 +239,12 @@
 | `ch_6r7nzreze6` | TV Cuatro 4.4 | TVCuatro44.mx |
 | `ch_7e4bn6kpqd` | TV Guanajuato | TVGuanajuato.mx |
 | `ch_amhmm2jvp5` | TV Hot | TVHot.mx |
-| `ch_q9njf44sdv` | TV Independencia | TVIndependencia.mx |
 | `ch_bf96j50g4w` | TV Libertad | TVLibertad.mx |
-| `ch_7w7vfmq7ag` | TV Lobo | TVLobo.mx |
 | `ch_1qaaz0erqp` | TV Mar Los Cabos | TVMarLosCabos.mx |
 | `ch_k7s74f34ce` | TV Mar Puerto Vallarta | TVMarPuertoVallarta.mx |
 | `ch_65sbhvtg4a` | TV Mexiquense | TVMexiquense.mx |
 | `ch_e0msj31sc5` | TV UAT | TVUAT.mx |
 | `ch_y85t26zqd7` | TV UJED | TVUJED.mx |
-| `ch_7kbxrx63s7` | TV Universidad | TVUniversidad.mx |
 | `ch_aq7h7wk15p` | TVC | TVC.mx |
 | `ch_gvg01pwhp4` | TVC Deportes 2 | TVCDeportes2.mx |
 | `ch_njr2arvkph` | TVeo Canal | TVeoCanal.mx |
@@ -271,7 +255,6 @@
 | `ch_9c2mj3rtz7` | TVX Canal 18 | TVXCanal18.mx |
 | `ch_tjtzh4bsqj` | UMTV | UMTV.mx |
 | `ch_4cxtk117ny` | Unison TV | UnisonTV.mx |
-| `ch_yh7rpbpdy2` | Uno TV | UnoTV.mx |
 | `ch_g27trk3cnt` | Veracidad Channel | VeracidadChannel.mx |
 | `ch_5ay6br0mtv` | Veracruz Multimedios TV | VeracruzMultimediosTV.mx |
 | `ch_wb1znc713z` | Vextremo | Vextremo.mx |
@@ -290,14 +273,12 @@
 | `ch_xehq8fcrsw` | XEFB-TDT | XEFBTDT.mx |
 | `ch_jtbqs9dpxh` | XEFE-TDT | XEFETDT.mx |
 | `ch_h1bgszkknj` | XETV-TDT2 | XETVTDT2.mx |
-| `ch_1sr5daytrd` | XEVT 104.1 FM | XEVT1041FM.mx |
 | `ch_e70y1cgp5d` | XEWT-TDT | XEWTTDT.mx |
 | `ch_r7k3sryaa4` | XHBZC-TDT | XHBZCTDT.mx |
 | `ch_9g9wtrx2xv` | XHCCA-TDT | XHCCATDT.mx |
 | `ch_j48ayjkj7s` | XHG-TDT | XHGTDT.mx |
 | `ch_jwvr309trx` | XHICCH-TDT | XHICCHTDT.mx |
 | `ch_f9tx9y3bbz` | XHILA-TDT | XHILATDT.mx |
-| `ch_69cx42rmyq` | XHMNL-TDT | XHMNLTDT.mx |
 | `ch_wmwq63wtpt` | XHRIO-TV | XHRIOTV.mx |
 | `ch_stgj258d44` | XHS-TV | XHSTV.mx |
 | `ch_40bmn2tmde` | XHST-TDT | XHSTTDT.mx |
