@@ -693,6 +693,21 @@ def cmd_guide_aliases(args, db: Database) -> int:
     return 0
 
 
+def cmd_alias_add(args, db: Database) -> int:
+    """A guide alias proven by hand (same programmes as the channel's other guide, a grabber's channel list...)."""
+    c = _channel(db, args.channel)
+    if c is None:
+        return 1
+    old = db.aliases.get((args.source, args.epg_id))
+    if old and old.channel != c.id and not args.replace:
+        print(f'`{args.source}:{args.epg_id}` is already the alias of {old.channel}; --replace to change it')
+        return 1
+    for change in ops.set_alias(db, args.epg_id, args.source, c.id):
+        print(change)
+    db.save()
+    return 0
+
+
 def cmd_alias_remove(args, db: Database) -> int:
     for change in ops.remove_alias(db, args.epg_id, args.source):
         print(change)
@@ -1148,6 +1163,12 @@ def main(argv: list[str] | None = None) -> int:
     p = sub.add_parser('guide-aliases', help='add the aliases of the iptv-epg guide of a country found by name')
     p.add_argument('--country', required=True)
     p.set_defaults(func=cmd_guide_aliases)
+    p = sub.add_parser('alias-add', help='add a guide alias: a guide channel ID of a source is this channel')
+    p.add_argument('source', help='guide source, e.g. iptv-epg-de or an epg feed ID')
+    p.add_argument('epg_id', help='channel ID in that guide')
+    p.add_argument('channel', help='our ID, slug, iptv-org or Wikidata ID')
+    p.add_argument('--replace', action='store_true', help='change an alias that points to another channel')
+    p.set_defaults(func=cmd_alias_add)
     p = sub.add_parser('alias-remove', help='remove a guide alias')
     p.add_argument('source')
     p.add_argument('epg_id')
