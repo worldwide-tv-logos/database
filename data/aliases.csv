@@ -1,4 +1,6 @@
 epg_id,source,channel
+846C79D6-18F8-4A4D-ACFA-2C18DCCB6398,beinsports-mena,ch_vsc4qe0d2b
+8C1EC4FC-35E6-4866-A75D-37FCFAE18839,beinsports-mena,ch_y686wefeh3
 Canal21.ar,iptv-epg-ar,ch_vvxhp1ghe5
 CanalDeLaCiudad.ar,iptv-epg-ar,ch_9yw78f9sn9
 ELNueve.ar,iptv-epg-ar,ch_fjmk76mp12
@@ -857,3 +859,4 @@ LATELE.uy,iptv-epg-uy,ch_281wfrtnwa
 TCCVIVO.uy,iptv-epg-uy,ch_8ykxqr374q
 TVCIUDAD.uy,iptv-epg-uy,ch_e96n16ed36
 VTVPLUS.uy,iptv-epg-uy,ch_zawfa0y3je
+RTS.sn,xmltvfr,ch_x0140g7nbe

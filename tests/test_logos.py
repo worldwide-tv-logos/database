@@ -613,6 +613,16 @@ def test_guide_aliases_only_for_channels_with_a_logo(db, monkeypatch):
     assert cli.validate(Database(db.root).load(), IPTV) == []
 
 
+def test_alias_add_by_hand_never_moves_an_alias_silently(db):
+    root = ['--root', str(db.root)]
+    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', 'tf1.fr']) == 0
+    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', F3]) == 1          # points to TF1 already
+    assert Database(db.root).load().aliases[('iptv-epg-de', 'TF1.de')].channel == TF1
+    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', F3, '--replace']) == 0
+    assert Database(db.root).load().aliases[('iptv-epg-de', 'TF1.de')].channel == F3
+    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'X.de', 'no-such-channel']) == 1
+
+
 def test_bulk_adds_the_iptv_org_logos_that_pass_the_rules(db):
     logos = [{'channel': 'TF1.fr', 'feed': '', 'url': 'https://x.org/tf1.svg', 'format': 'SVG'},
              {'channel': 'France3.fr', 'feed': '', 'url': 'https://x.org/f3.png', 'format': 'PNG', 'width': 250,
