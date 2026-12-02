@@ -623,6 +623,16 @@ def test_alias_add_by_hand_never_moves_an_alias_silently(db):
     assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'X.de', 'no-such-channel']) == 1
 
 
+def test_an_edition_alias_needs_its_own_logo_or_its_channels(db):
+    ops.set_logo(db, F3, png(1000, 400), 'https://example.org/f3.png')
+    assert db.shown_logo(ALS) is db.logos[(F3, '')] and db.shown_logo(BIS) is None
+    ops.set_alias(db, 'France3Alsace.fr', 'iptv-epg-fr', ALS)       # France 3 Alsace shows the logo of France 3
+    ops.set_alias(db, 'TF1Bis.fr', 'iptv-epg-fr', BIS)              # TF1 Bis: no logo at all
+    db.save()
+    errors = cli.validate(Database(db.root).load(), IPTV)
+    assert [e for e in errors if 'aliases.csv' in e] == [f'data/aliases.csv iptv-epg-fr:TF1Bis.fr: no logo for {BIS}']
+
+
 def test_bulk_adds_the_iptv_org_logos_that_pass_the_rules(db):
     logos = [{'channel': 'TF1.fr', 'feed': '', 'url': 'https://x.org/tf1.svg', 'format': 'SVG'},
              {'channel': 'France3.fr', 'feed': '', 'url': 'https://x.org/f3.png', 'format': 'PNG', 'width': 250,
