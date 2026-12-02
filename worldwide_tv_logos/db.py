@@ -190,6 +190,15 @@ class Database:
     def path(self, rel: str) -> Path:
         return self.root / rel
 
+    def shown_logo(self, cid: str) -> Logo | None:
+        """The logo shown for a channel: its own, or for an edition without one, its main channel's (an edition gets
+        its own logo only when it differs: DAZN 1 Germany shows the logo of DAZN 1)."""
+        logo = self.logos.get((cid, ''))
+        c = self.channels.get(cid)
+        if logo is None and c is not None and c.parent and c.status != 'merged':
+            logo = self.logos.get((c.parent, ''))
+        return logo
+
     def source_files(self, logo: Logo) -> list[Path]:
         """The original of a logo (one expected); none for a variant, made from the logo's original."""
         folder = self.root / 'sources'

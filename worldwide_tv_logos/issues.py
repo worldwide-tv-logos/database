@@ -198,7 +198,7 @@ def validate(req: Request, db: Database, downloader=None) -> list[str]:
                 return [f'no alias `{source}:{epg_id}` for {label} in this repository']
             if req.kind == 'aliases:add' and known is not None and known.channel != cid:
                 return [f'`{source}:{epg_id}` is already the alias of `{known.channel}`: remove it there first']
-            if req.kind == 'aliases:add' and not _has_logo(db, cid):
+            if req.kind == 'aliases:add' and db.shown_logo(cid) is None:
                 return [f'no logo for {label} yet: an alias needs a logo to point to']
     except ops.RequestError as exc:
         return [str(exc)]

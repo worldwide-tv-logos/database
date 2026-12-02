@@ -65,7 +65,7 @@ def validate(db: Database, iptv, warnings: list[str] | None = None) -> list[str]
         if path.is_file() and path not in originals:
             errors.append(f'{path.relative_to(db.root).as_posix()}: original of no logo')
     for alias in db.aliases.values():
-        if (alias.channel, '') not in db.logos:
+        if db.shown_logo(alias.channel) is None:
             errors.append(f'data/aliases.csv {alias.source}:{alias.epg_id}: no logo for {alias.channel}')
     for code in db.countries:
         if not re.match(r'^[a-z]{2}$', code):
@@ -592,7 +592,7 @@ def cmd_reject(args, db: Database) -> int:
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(base.path(rel).read_bytes())
     for key, alias in list(db.aliases.items()):         # a new logo refused: its guide aliases go with it
-        if (alias.channel, '') not in db.logos:
+        if db.shown_logo(alias.channel) is None:
             del db.aliases[key]
     db.save()
     if args.unconfirmed:
@@ -678,7 +678,7 @@ def cmd_guide_aliases(args, db: Database) -> int:
     added = []
     for epg_id, us in sorted(found.items()):
         u = us[0]
-        if len(us) == 1 and (u['id'], '') in db.logos:   # unambiguous, and an alias needs a logo
+        if len(us) == 1 and db.shown_logo(u['id']):   # unambiguous, and an alias needs a logo (an edition's: its own or its channel's)
             ops.set_alias(db, epg_id, source, u['id'])
             added.append((epg_id, u))
     db.save()
@@ -960,7 +960,7 @@ def cmd_lookup(args, db: Database) -> int:
     found = guides.lookup(db, args.text, (args.country or '').lower(), data)
     for m in found:
         c = db.channels[m['channel']]
-        logo = db.logos.get((c.id, '')) or (db.logos.get((c.parent, '')) if c.parent else None)
+        logo = db.shown_logo(c.id)
         print(f"{m['score']:.2f}  {c.id}  {c.name} ({c.country})  {m['how']}  {logo.url if logo else 'no logo'}")
     if data is None:
         print('(no .api/guides.json: guide IDs are not looked up; `logos export` makes it)')
