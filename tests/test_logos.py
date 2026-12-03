@@ -1288,6 +1288,7 @@ def test_guides_json_lookup_and_publication(db, tmp_path):
     channels = {c['id']: c for c in site.channels_json(db)['channels']}
     assert channels[ALS]['logo'] == channels[F3]['logo'] and channels[ALS]['logo_from'] == F3   # the channel's logo
     assert channels[F3]['iptv'] == 'France3.fr' and channels[BIS]['logo'] is None
+    assert channels[ALS]['iptv_ids'] == ['France3.fr@Alsace'] and channels[F3]['iptv_ids'] == ['France3.fr']
 
 
 def _drawing(fill, box=None, outline=None, size=(400, 160)):

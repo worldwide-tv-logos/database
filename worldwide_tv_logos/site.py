@@ -36,9 +36,12 @@ def channels_json(db: Database) -> dict:
         return x.url if x else None
 
     ids: dict[str, dict[str, str]] = {}
+    iptv_ids: dict[str, set[str]] = {}          # every iptv-org ID of a channel, former ones too (guides still use them)
     for x in db.external_ids.values():
         if x.source in ('iptv-org', 'iptv-org-feed', 'wikidata'):
             ids.setdefault(x.channel_id, {})['wikidata' if x.source == 'wikidata' else 'iptv'] = x.external_id
+        if x.source in ('iptv-org', 'iptv-org-feed', 'iptv-org-former', 'iptv-org-feed-former'):
+            iptv_ids.setdefault(x.channel_id, set()).add(x.external_id)
     out = []
     for c in sorted(db.channels.values(), key=lambda c: (c.country, c.slug)):
         source = c.id
@@ -46,7 +49,8 @@ def channels_json(db: Database) -> dict:
             source = c.parent
         out.append({'id': c.id, 'slug': c.slug, 'name': c.name, 'aliases': c.alias_list, 'country': c.country,
                     'status': c.status, 'parent': c.parent or None, 'website': c.website or None,
-                    'iptv': ids.get(c.id, {}).get('iptv'), 'wikidata': ids.get(c.id, {}).get('wikidata'),
+                    'iptv': ids.get(c.id, {}).get('iptv'), 'iptv_ids': sorted(iptv_ids.get(c.id, ())),
+                    'wikidata': ids.get(c.id, {}).get('wikidata'),
                     'logo': logo(source), 'logo_white': logo(source, 'white'),
                     'logo_from': source if source != c.id else None})
     return {'version': 1, 'channels': out}
