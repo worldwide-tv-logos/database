@@ -18,7 +18,7 @@ jobs:
           ref: main
       - uses: astral-sh/setup-uv@v10.3.3
       - run: uv sync
-      # the TV guides and iptv-org data read by the export (each file says how long it stays valid)
+      # the iptv-org data read by the export (each file says how long it stays valid)
       - uses: actions/cache@v4
         with:
           path: .cache

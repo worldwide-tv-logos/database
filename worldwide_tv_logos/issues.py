@@ -7,11 +7,9 @@ from dataclasses import dataclass, field
 from worldwide_tv_logos import image, net, ops, registry
 from worldwide_tv_logos.db import Database
 
-KINDS = ('logos:add', 'logos:edit', 'logos:remove', 'logos:request', 'aliases:add', 'aliases:remove',
-         'channels:add', 'channels:edit')
+KINDS = ('logos:add', 'logos:edit', 'logos:remove', 'logos:request', 'channels:add', 'channels:edit')
 # form label -> field name (labels of the issue forms, without « (optional) »)
-FIELDS = {'channel id': 'channel', 'feed id': 'feed', 'logo url': 'url', 'epg id': 'epg_id',
-          'epg source': 'source', 'reason': 'reason', 'notes': 'notes', 'channel name': 'name', 'country': 'country',
+FIELDS = {'channel id': 'channel', 'feed id': 'feed', 'logo url': 'url', 'reason': 'reason', 'notes': 'notes', 'channel name': 'name', 'country': 'country',
           'website': 'website', 'other names': 'aliases', 'main channel': 'parent', 'status': 'status',
           'iptv-org id': 'iptv', 'wikidata id': 'wikidata'}
 EMPTY = {'', '_no response_', '~', 'none', '-'}
@@ -186,20 +184,8 @@ def validate(req: Request, db: Database, downloader=None) -> list[str]:
         elif req.kind == 'logos:remove':
             if not _has_logo(db, cid):
                 return [f'no logo for {label} in this repository']
-        elif req.kind == 'logos:request':
-            if _has_logo(db, cid):
-                return [f'{label} already has a logo']
-        elif req.kind in ('aliases:add', 'aliases:remove'):
-            epg_id, source = req.get('epg_id'), req.get('source')
-            if not (epg_id and source):
-                return ['EPG ID and EPG source are required']
-            known = db.aliases.get((source, epg_id))
-            if req.kind == 'aliases:remove' and (known is None or known.channel != cid):
-                return [f'no alias `{source}:{epg_id}` for {label} in this repository']
-            if req.kind == 'aliases:add' and known is not None and known.channel != cid:
-                return [f'`{source}:{epg_id}` is already the alias of `{known.channel}`: remove it there first']
-            if req.kind == 'aliases:add' and db.shown_logo(cid) is None:
-                return [f'no logo for {label} yet: an alias needs a logo to point to']
+        elif req.kind == 'logos:request' and _has_logo(db, cid):
+            return [f'{label} already has a logo']
     except ops.RequestError as exc:
         return [str(exc)]
     return []
@@ -223,11 +209,4 @@ def apply(req: Request, db: Database, downloader=None) -> list[str]:
         return ops.set_logo(db, cid, data, f'issue #{req.number}')
     if req.kind == 'logos:remove':
         return ops.remove_logo(db, cid)
-    if req.kind == 'aliases:add':
-        return ops.set_alias(db, req.get('epg_id'), req.get('source'), cid)
-    if req.kind == 'aliases:remove':
-        known = db.aliases.get((req.get('source'), req.get('epg_id')))
-        if known is None or known.channel != cid:
-            raise ops.RequestError(f'no alias `{req.get("source")}:{req.get("epg_id")}` for {label} any more')
-        return ops.remove_alias(db, req.get('epg_id'), req.get('source'))
     raise ops.RequestError('a logo request is fulfilled by a logos/add request with an image, not by approval')

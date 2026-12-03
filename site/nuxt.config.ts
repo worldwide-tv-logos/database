@@ -1,5 +1,5 @@
 // Website of worldwide-tv-logos (GitHub Pages), based on the Nuxt UI docs template.
-// Its data (countries, channels, logos, logos.json, aliases.json) is built by `uv run logos export` into ../.api/:
+// Its data (countries, channels, logos, logos.json) is built by `uv run logos export` into ../.api/:
 // served as public files by `npm run dev`, and copied next to the generated pages by the deploy workflow.
 // The pages fetch it in the browser; the list of countries gives the pages to prerender.
 import { existsSync, readFileSync } from 'node:fs'

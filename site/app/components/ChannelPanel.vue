@@ -1,16 +1,9 @@
 <script setup lang="ts">
-import type { TableColumn } from '@nuxt/ui'
-import type { Alias, Channel } from '~/composables/useCatalog'
+import type { Channel } from '~/composables/useCatalog'
 
 const props = defineProps<{ channel: Channel }>()
 const ch = computed(() => props.channel)
 // the main edition uses the channel logo: listed only when it has a logo of its own
-const aliasColumns: TableColumn<Alias>[] = [
-  { accessorKey: 'epg_id', header: 'Guide ID' },
-  { accessorKey: 'source', header: 'Guide' },
-  { accessorKey: 'feed', header: 'Edition' },
-  { id: 'actions', header: '' }
-]
 const editions = computed(() => ch.value.feeds.filter(f => !(f.is_main && !mainLogo(ch.value, f.id))))
 </script>
 
@@ -114,52 +107,5 @@ const editions = computed(() => ch.value.feeds.filter(f => !(f.is_main && !mainL
       </div>
     </section>
 
-    <section>
-      <h3 class="text-lg font-semibold text-highlighted">
-        TV guide IDs
-      </h3>
-      <p class="mb-3 text-sm text-muted">
-        IDs that TV guides (EPG) use for this channel or its editions.
-      </p>
-      <UTable
-        v-if="ch.aliases.length"
-        :data="ch.aliases"
-        :columns="aliasColumns"
-        class="rounded-lg border border-default"
-      >
-        <template #epg_id-cell="{ row }">
-          <span class="font-mono">{{ row.original.epg_id }}</span>
-        </template>
-        <template #feed-cell="{ row }">
-          {{ row.original.feed || 'channel' }}
-        </template>
-        <template #actions-cell="{ row }">
-          <UButton
-            :to="forms.aliasRemove(ch.id, row.original)"
-            target="_blank"
-            label="Remove"
-            color="error"
-            variant="ghost"
-            size="xs"
-          />
-        </template>
-      </UTable>
-      <p
-        v-else
-        class="text-sm text-muted"
-      >
-        None yet.
-      </p>
-      <UButton
-        :to="forms.aliasAdd(ch.id)"
-        target="_blank"
-        icon="i-lucide-link"
-        label="Add a guide ID"
-        color="neutral"
-        variant="outline"
-        size="sm"
-        class="mt-3"
-      />
-    </section>
   </div>
 </template>

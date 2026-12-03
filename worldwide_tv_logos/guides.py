@@ -1,28 +1,31 @@
-"""Matching the channels of public TV guides (EPG) with ours (roadmap step 6): `guides.json`, rebuilt every night.
+"""Finding our channels from what a user holds (`logos lookup`): our ID, a slug, an iptv-org or Wikidata ID, a TV
+guide channel ID, or a channel name.
 
-Guide IDs are never stored as data: each guide's channel list is read again and matched every night, so a guide that
-renames its IDs is followed without anything to maintain. The only stored guide IDs are the aliases confirmed by
-review (data/aliases.csv), which win over the automatic matching.
+TV guides are mapped to our channels by worldwide-tv-logos/epg (its `mapping/aliases.csv`, iptv-org IDs and names),
+which publishes the result in `mapping.json`: a guide channel ID is looked up there (read once a day). The same file
+gives the harvests the iptv-epg guide channel of a channel (`epg_aliases`), to find its logo.
 
-Score of a match:
-    1.0   confirmed: an alias of data/aliases.csv
-    0.95  same ID: the guide uses the channel's iptv-org ID (case aside)
-    0.9   by name: one channel of the country only has this main name (its name, or its iptv-org ID)
+Score of a name:
+    0.9   one channel of the country only has this main name (its name, or its iptv-org ID)
     0.7   by another name only (iptv-org's other names are sometimes loose), or one channel of another country only
     0.5   ambiguous: several channels have it (each listed, at most three)
-Quality and timeshift versions (`TF1 HD`, `TF1 +1`) are matched with their channel, whose logo they show. The search
-of the website uses the matches of 0.9 and more.
+Quality and timeshift versions (`TF1 HD`, `TF1 +1`) are matched with their channel, whose logo they show.
 """
 from __future__ import annotations
 
+import json
 import re
+import time
+from pathlib import Path
 
-from worldwide_tv_logos import registry
+from worldwide_tv_logos import net, registry
 from worldwide_tv_logos.db import Database
 from worldwide_tv_logos.sources.names import key
 
-SURE = 0.9                                  # from this score a match is used by the search of the website
-
+SURE = 0.9
+EPG_MAPPING_URL = 'https://worldwide-tv-logos.github.io/epg/mapping.json'
+EPG_MAPPING_MAX_AGE = 86400
+EPG_SCORES = {'alias': 1.0, 'iptv-org ID': 0.95, 'name': 0.9}
 
 VERSION_RE = re.compile(r'(?:\s*(?:\+\s*1|\bHD\b|\bFHD\b|\bUHD\b|\b4K\b|\bSD\b|\bTV\b))+\s*$', re.IGNORECASE)
 
@@ -65,96 +68,48 @@ def _found(index: dict, part: str, cc: str, keys: set[str]) -> set[str]:
     return set().union(*hits) if hits else set()
 
 
-def match(db: Database, guide: str, cc: str, channels: list[dict], index=None, iptv_ids=None) -> dict[str, list]:
-    """{guide channel ID: [{channel, score, how}]} for the channels of one guide of country `cc`
-    ([{id, names}], or [{id, keys}]); channels found nowhere are left out."""
+def match_name(db: Database, name: str, cc: str, index=None) -> list[dict]:
+    """[{channel, score, how}] for a channel name in country `cc`; [] when found nowhere."""
     index = _names_index(db) if index is None else index
-    if iptv_ids is None:
-        iptv_ids = {x.external_id.lower(): x.channel_id for x in db.external_ids.values()
-                    if x.source in ('iptv-org', 'iptv-org-feed')}
-    confirmed = {a.epg_id: a.channel for a in db.aliases.values() if a.source == guide and a.channel in db.channels}
-    out: dict[str, list] = {}
-    for g in channels:
-        gid = g['id']
-        if gid in confirmed:
-            out[gid] = [{'channel': confirmed[gid], 'score': 1.0, 'how': 'confirmed'}]
-            continue
-        same = iptv_ids.get(gid.lower())
-        if same in db.channels:
-            out[gid] = [{'channel': same, 'score': 0.95, 'how': 'same ID'}]
-            continue
-        keys = set(g.get('keys') or ())
-        for n in g.get('names') or ():
-            keys |= name_keys(n)
-        if not g.get('names') and '.' in gid:              # an ID made of the name: France3.fr
-            keys |= name_keys(gid.rsplit('.', 1)[0])
-        keys.discard('')
-        for part, where, score, how in (('main', cc, SURE, 'name'), ('other', cc, 0.7, 'other name'),
-                                        ('any', '', 0.7, 'name, another country')):
-            found = _found(index, part, where, keys)
-            if len(found) == 1:
-                out[gid] = [{'channel': found.pop(), 'score': score, 'how': how}]
-                break
-            if 1 < len(found) <= 3:
-                out[gid] = [{'channel': c, 'score': 0.5, 'how': f'{how}, ambiguous'} for c in sorted(found)]
-                break
-            if found:                                        # more than three: too common a name
-                break
-    return out
+    keys = name_keys(name) - {''}
+    for part, where, score, how in (('main', cc, SURE, 'name'), ('other', cc, 0.7, 'other name'),
+                                    ('any', '', 0.7, 'name, another country')):
+        found = _found(index, part, where, keys)
+        if len(found) == 1:
+            return [{'channel': found.pop(), 'score': score, 'how': how}]
+        if 1 < len(found) <= 3:
+            return [{'channel': c, 'score': 0.5, 'how': f'{how}, ambiguous'} for c in sorted(found)]
+        if found:                                            # more than three: too common a name
+            return []
+    return []
 
 
-def iptv_epg_guides(db: Database, downloader=None, log=print) -> list[tuple[str, str, list[dict]]]:
-    """(guide name, country, channels) of the iptv-epg guides of the followed countries (cached one day)."""
-    from worldwide_tv_logos.sources.iptvepg import load_iptv_epg
-    out = []
-    for cc in sorted(db.countries):
+def epg_mapping(root: Path, downloader=None, log=print) -> dict:
+    """mapping.json of worldwide-tv-logos/epg ({feeds: {source: {mapped: {guide ID: [channel, how]}}}}), cached one
+    day in .cache/epg/; {} when it cannot be read (never blocking)."""
+    path = Path(root) / '.cache' / 'epg' / 'mapping.json'
+    if not path.is_file() or time.time() - path.stat().st_mtime > EPG_MAPPING_MAX_AGE:
         try:
-            channels = load_iptv_epg(db.root, cc, downloader)
-        except Exception as exc:  # noqa: BLE001 - a guide that cannot be read is skipped, never blocking
-            log(f'iptv-epg guide of `{cc}` unavailable ({exc})')
-            continue
-        if channels:
-            out.append((f'iptv-epg-{cc}', cc, channels))
-    return out
+            data = (downloader or net.download)(EPG_MAPPING_URL, accept='application/json')
+            json.loads(data)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        except Exception as exc:  # noqa: BLE001 - the copy of the day before serves, else nothing
+            log(f'mapping.json of epg unavailable ({exc})')
+            if not path.is_file():
+                return {}
+    return json.loads(path.read_text(encoding='utf-8'))
 
 
-def xmltv_se_guides(db: Database, log=print) -> list[tuple[str, str, list[dict]]]:
-    """(guide name, country, channels) of the xmltv.se IDs (the names of its logo collection), by country."""
-    from worldwide_tv_logos import sources
-    from worldwide_tv_logos.sources import xmltvse
-    try:
-        files = xmltvse.index(sources.Context(root=db.root, cc='', log=log))
-    except Exception as exc:  # noqa: BLE001
-        log(f'xmltv-se index unavailable ({exc})')
-        return []
-    countries = {c.country for c in db.channels.values()}
-    by_cc: dict[str, dict[str, dict]] = {}
-    for f in files:
-        gid = f[:-4].rsplit('_', 1)[0] if '_' in f else f[:-4]
-        cc, keys = xmltvse.keys_of(gid)
-        cc = 'uk' if cc == 'gb' else cc
-        if cc in countries and gid not in by_cc.get(cc, {}):
-            by_cc.setdefault(cc, {})[gid] = {'id': gid, 'names': [], 'keys': sorted(keys)}
-    return [('xmltv-se', cc, list(chs.values())) for cc, chs in sorted(by_cc.items())]
+def epg_aliases(root: Path, cc: str, downloader=None, log=print) -> dict[str, str]:
+    """{our channel: guide ID} of the reviewed aliases of the iptv-epg guide of a country, in epg's mapping."""
+    mapped = epg_mapping(root, downloader, log).get('feeds', {}).get(f'iptv-epg-{cc}', {}).get('mapped', {})
+    return {cid: gid for gid, (cid, how) in mapped.items() if how == 'alias'}
 
 
-def build(db: Database, guides: list[tuple[str, str, list[dict]]]) -> dict:
-    """The content of guides.json: {version, guides: {guide: {guide channel ID: [{channel, score, how}]}}}."""
-    index = _names_index(db)
-    iptv_ids = {x.external_id.lower(): x.channel_id for x in db.external_ids.values()
-                if x.source in ('iptv-org', 'iptv-org-feed')}
-    out: dict[str, dict] = {}
-    for name, cc, channels in guides:
-        out.setdefault(name, {}).update(match(db, name, cc, channels, index, iptv_ids))
-    for a in db.aliases.values():                            # confirmed aliases of guides not read this night
-        if a.channel in db.channels:
-            out.setdefault(a.source, {})[a.epg_id] = [{'channel': a.channel, 'score': 1.0, 'how': 'confirmed'}]
-    return {'version': 1, 'guides': {g: dict(sorted(m.items())) for g, m in sorted(out.items())}}
-
-
-def lookup(db: Database, text: str, cc: str = '', guides_data: dict | None = None) -> list[dict]:
-    """Channels for what a user holds: our ID, a slug, an iptv-org or Wikidata ID, a guide channel ID (with
-    guides.json), or a channel name (in country `cc`, or anywhere): [{channel, score, how}]."""
+def lookup(db: Database, text: str, cc: str = '', mapping: dict | None = None) -> list[dict]:
+    """Channels for what a user holds: our ID, a slug, an iptv-org or Wikidata ID, a guide channel ID (in epg's
+    mapping), or a channel name (in country `cc`, or anywhere): [{channel, score, how}]."""
     c = registry.resolve(db, text.strip()) or registry.resolve(db, text.strip().lower())
     if c is None:                                            # another project's ID, case aside
         low = text.strip().lower()
@@ -162,16 +117,15 @@ def lookup(db: Database, text: str, cc: str = '', guides_data: dict | None = Non
                   if x.external_id.lower() == low and x.channel_id in db.channels), None)
     if c is not None:
         return [{'channel': c.id, 'score': 1.0, 'how': 'ID'}]
-    found = []
-    for name, matches in (guides_data or {}).get('guides', {}).items():
-        found += [dict(m, how=f'{m["how"]} ({name})') for m in matches.get(text, ())]
+    mapping = epg_mapping(db.root) if mapping is None else mapping
+    found = [{'channel': cid, 'score': EPG_SCORES.get(how, 0.5), 'how': f'{how} ({source})'}
+             for source, feed in mapping.get('feeds', {}).items()
+             for cid, how in [feed.get('mapped', {}).get(text, (None, None))] if cid in db.channels]
     if found:
         return sorted(found, key=lambda m: -m['score'])
     index = _names_index(db)
-    if cc:
-        found = match(db, '', cc, [{'id': text, 'names': [text]}], index).get(text, [])
-        if found:
-            return found
+    if cc and (found := match_name(db, text, cc, index)):
+        return found
     for part, score, how in (('any', SURE, 'name'), ('any other', 0.7, 'other name')):   # anywhere: at most ten
         hits = sorted(_found(index, part, '', name_keys(text)))
         if hits:

@@ -1,4 +1,4 @@
-"""Changes to the database: add or replace a logo, remove one, add an alias. Used by `import` and `update`."""
+"""Changes to the database: add or replace a logo, remove one, move them. Used by `import` and `update`."""
 from __future__ import annotations
 
 import tempfile
@@ -6,7 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from worldwide_tv_logos import image, registry
-from worldwide_tv_logos.db import EPG_ID_RE, Alias, Channel, Database, Logo
+from worldwide_tv_logos.db import Channel, Database, Logo
 
 
 class RequestError(ValueError):
@@ -91,32 +91,11 @@ def remove_logo(db: Database, channel: str) -> list[str]:
         logo = db.logos.pop(k)
         remove_files(db, logo)
         out.append(f'removed {logo.file}')
-    for key, alias in list(db.aliases.items()):
-        if alias.channel == channel:
-            del db.aliases[key]
-            out.append(f'removed alias {alias.source}:{alias.epg_id}')
     return out
 
 
-def set_alias(db: Database, epg_id: str, source: str, channel: str) -> list[str]:
-    if channel not in db.channels:
-        raise RequestError(f'`{channel}` is not a channel ID of our registry')
-    if not EPG_ID_RE.match(epg_id) or not EPG_ID_RE.match(source):
-        raise RequestError('EPG id and EPG source must not contain spaces, commas or quotes')
-    alias = Alias(epg_id, source, channel)
-    old = db.aliases.get(alias.key)
-    db.aliases[alias.key] = alias
-    return [f'{"changed" if old else "added"} alias {source}:{epg_id} -> {channel}']
-
-
-def remove_alias(db: Database, epg_id: str, source: str) -> list[str]:
-    if db.aliases.pop((source, epg_id), None) is None:
-        raise RequestError(f'no alias `{source}:{epg_id}` in this repository')
-    return [f'removed alias {source}:{epg_id}']
-
-
 def move_logos(db: Database, old: str, new: str, today: str | None = None) -> list[str]:
-    """Move every logo (with its variant and original) and alias of channel `old` to channel `new`: a channel
+    """Move every logo (with its variant and original) of channel `old` to channel `new`: a channel
     registered twice. A rename never needs it: the channel keeps its ID."""
     keys = sorted(k for k in db.logos if k[0] == old)
     if not keys:
@@ -137,8 +116,4 @@ def move_logos(db: Database, old: str, new: str, today: str | None = None) -> li
             src.replace(dst)
         db.logos[moved.key] = moved
         out.append(f'moved {logo.file} to {moved.file}')
-    for key, alias in list(db.aliases.items()):
-        if alias.channel == old:
-            db.aliases[key] = Alias(alias.epg_id, alias.source, new)
-            out.append(f'alias {alias.source}:{alias.epg_id} now points to {new}')
     return out

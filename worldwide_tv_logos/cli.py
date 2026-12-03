@@ -14,7 +14,7 @@ from pathlib import Path
 from PIL import Image
 
 from worldwide_tv_logos import image, iptvorg, issues, net, ops, registry, sources
-from worldwide_tv_logos.db import EPG_ID_RE, VARIANTS, Database
+from worldwide_tv_logos.db import VARIANTS, Database
 
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 
@@ -64,9 +64,6 @@ def validate(db: Database, iptv, warnings: list[str] | None = None) -> list[str]
     for path in sorted((db.root / 'sources').rglob('*')) if (db.root / 'sources').is_dir() else []:
         if path.is_file() and path not in originals:
             errors.append(f'{path.relative_to(db.root).as_posix()}: original of no logo')
-    for alias in db.aliases.values():
-        if db.shown_logo(alias.channel) is None:
-            errors.append(f'data/aliases.csv {alias.source}:{alias.epg_id}: no logo for {alias.channel}')
     for code in db.countries:
         if not re.match(r'^[a-z]{2}$', code):
             errors.append(f'data/countries.csv: `{code}` must be a lowercase two-letter code')
@@ -80,7 +77,7 @@ def cmd_validate(args, db: Database) -> int:
         print(f'warning: {w}')
     for e in errors:
         print(e)
-    print(f'{len(db.logos)} logos, {len(db.aliases)} aliases, {len(db.channels)} channels, {len(errors)} error(s), '
+    print(f'{len(db.logos)} logos, {len(db.channels)} channels, {len(errors)} error(s), '
           f'{len(warnings)} warning(s)')
     return 1 if errors else 0
 
@@ -164,12 +161,12 @@ def cmd_update(args, db: Database) -> int:
     done, notes = [], {}
     for raw in gh.approved_issues():
         labels = [label['name'] for label in raw['labels']]
-        snapshot = (dict(db.logos), dict(db.aliases), copy.deepcopy(db.channels), dict(db.external_ids))
+        snapshot = (dict(db.logos), copy.deepcopy(db.channels), dict(db.external_ids))
         try:
             req = issues.parse(raw['number'], labels, raw.get('body') or '')
             changes = issues.apply(req, db)
         except ops.RequestError as exc:
-            db.logos, db.aliases, db.channels, db.external_ids = snapshot
+            db.logos, db.channels, db.external_ids = snapshot
             print(f'#{raw["number"]}: skipped — {exc}')
             gh.comment(raw['number'], f'This request could not be applied:\n\n- {exc}\n\n'
                                       'Please edit the issue to fix it; it will be checked again.')
@@ -376,7 +373,7 @@ def cmd_set(args, db: Database) -> int:
 
 
 def cmd_move(args, db: Database) -> int:
-    """Move the logos and aliases of a channel to another channel of the registry (a channel registered twice)."""
+    """Move the logos of a channel to another channel of the registry (a channel registered twice)."""
     try:
         changes = ops.move_logos(db, ops.channel_of(db, args.old).id, ops.channel_of(db, args.new).id)
     except ops.RequestError as exc:
@@ -388,7 +385,7 @@ def cmd_move(args, db: Database) -> int:
 
 
 def cmd_remove(args, db: Database) -> int:
-    """Remove a logo (with its variant, original and aliases)."""
+    """Remove a logo (with its variant and original)."""
     try:
         changes = ops.remove_logo(db, ops.channel_of(db, args.id).id)
     except ops.RequestError as exc:
@@ -591,9 +588,6 @@ def cmd_reject(args, db: Database) -> int:
                 target = db.path(rel)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(base.path(rel).read_bytes())
-    for key, alias in list(db.aliases.items()):         # a new logo refused: its guide aliases go with it
-        if db.shown_logo(alias.channel) is None:
-            del db.aliases[key]
     db.save()
     if args.unconfirmed:
         print(f'removed {logo.origin} for `{args.channel}` from this pull request (proposed again next time)')
@@ -656,65 +650,6 @@ def changes_body(warnings: list[str], coming: list[str] = ()) -> str:
         'This issue closes by itself when the list is empty.'])
 
 
-def cmd_guide_aliases(args, db: Database) -> int:
-    """Aliases from the iptv-epg guide of a country: a guide channel found by name for exactly one channel or edition
-    (and that channel finding only it) gets the alias `iptv-epg-<cc>:<guide id>`. Listed in the harvest summary
-    (temp/harvest/<cc>/summary.md) when there is one, for the review."""
-    from worldwide_tv_logos import harvest
-    cc = args.country.lower()
-    epg = harvest.load_epg(db, cc, net.download, print)
-    if epg is None:
-        return 0
-    source = f'iptv-epg-{cc}'
-    known = {a.channel for a in db.aliases.values() if a.source == source}
-    taken = {a.epg_id for a in db.aliases.values() if a.source == source}
-    found: dict[str, list[dict]] = {}
-    for u in registry.units(db, cc):
-        if u['id'] in known:
-            continue
-        epg_id = epg.match(u, harvest.channel_keys(u))
-        if epg_id and epg_id not in taken and EPG_ID_RE.match(epg_id):   # an alias cannot hold a space or a comma
-            found.setdefault(epg_id, []).append(u)
-    added = []
-    for epg_id, us in sorted(found.items()):
-        u = us[0]
-        if len(us) == 1 and db.shown_logo(u['id']):   # unambiguous, and an alias needs a logo (an edition's: its own or its channel's)
-            ops.set_alias(db, epg_id, source, u['id'])
-            added.append((epg_id, u))
-    db.save()
-    print(f'{len(added)} alias(es) added from the iptv-epg guide of `{cc}`')
-    summary = db.root / 'temp' / 'harvest' / cc / 'summary.md'
-    if added and summary.is_file():
-        lines = ['### New guide aliases', '',
-                 f'Guide IDs of the iptv-epg guide matched by name (source `{source}`): check each one.', '']
-        lines += [f'- `{epg_id}` -> `{u["id"]}` ({u["name"]})' for epg_id, u in added]
-        with open(summary, 'a', encoding='utf-8', newline='\n') as fh:
-            fh.write('\n' + '\n'.join(lines) + '\n')
-    return 0
-
-
-def cmd_alias_add(args, db: Database) -> int:
-    """A guide alias proven by hand (same programmes as the channel's other guide, a grabber's channel list...)."""
-    c = _channel(db, args.channel)
-    if c is None:
-        return 1
-    old = db.aliases.get((args.source, args.epg_id))
-    if old and old.channel != c.id and not args.replace:
-        print(f'`{args.source}:{args.epg_id}` is already the alias of {old.channel}; --replace to change it')
-        return 1
-    for change in ops.set_alias(db, args.epg_id, args.source, c.id):
-        print(change)
-    db.save()
-    return 0
-
-
-def cmd_alias_remove(args, db: Database) -> int:
-    for change in ops.remove_alias(db, args.epg_id, args.source):
-        print(change)
-    db.save()
-    return 0
-
-
 def cmd_changes(args, db: Database) -> int:
     """Open, update or close the single "iptv-org changes" issue from the warnings of `validate`."""
     from worldwide_tv_logos import watch
@@ -765,7 +700,7 @@ def _data_root(root: Path, ref: str, dest: Path) -> Path:
     """A folder holding the data/ index files of a git ref (missing files are left out)."""
     import subprocess
     (dest / 'data').mkdir(parents=True)
-    for f in ('logos.csv', 'aliases.csv', 'channels.csv', 'external_ids.csv'):
+    for f in ('logos.csv', 'channels.csv', 'external_ids.csv'):
         out = subprocess.run(['git', 'show', f'{ref}:data/{f}'], cwd=root, capture_output=True, check=False)
         if out.returncode == 0:
             (dest / 'data' / f).write_bytes(out.stdout)
@@ -809,7 +744,7 @@ def apply_files(root: Path, base: str, ours: str) -> None:
 
 
 def cmd_merge_data(args, db: Database) -> int:
-    """data/logos.csv and data/aliases.csv rebuilt from main (`upstream`) and our commit (`ours`), merged row by row
+    """The data/ index files rebuilt from main (`upstream`) and our commit (`ours`), merged row by row
     against their common ancestor (`base`). With --files, the working tree must hold main (`git reset --hard
     origin/main`): our commit's logo files are applied on top of it too, so that no rebase (and no conflict between
     two versions of an image) is needed."""
@@ -848,28 +783,22 @@ def cmd_regress_check(args, db: Database) -> int:
 
 
 def cmd_export(args, db: Database) -> int:
-    """`.api/` for the gh-pages branch (logos.json, aliases.json and, unless offline, the website and its data),
+    """`.api/` for the gh-pages branch (logos.json and, unless offline, the website and its data),
     and `missing/<cc>.md` for the countries of data/countries.csv."""
     api = db.root / '.api'
     api.mkdir(exist_ok=True)
     logos = [logo_record(db, x) for x in sorted(db.logos.values(), key=lambda r: r.key)]
     (api / 'logos.json').write_text(json.dumps(logos, ensure_ascii=False), encoding='utf-8')
-    aliases = [{'epg_id': a.epg_id, 'source': a.source, 'channel': a.channel}
-               for a in sorted(db.aliases.values(), key=lambda r: r.key)]
-    (api / 'aliases.json').write_text(json.dumps(aliases, ensure_ascii=False), encoding='utf-8')
     if (db.root / 'logos').is_dir():                       # the images themselves, served by GitHub Pages
         import shutil
         shutil.rmtree(api / 'logos', ignore_errors=True)
         shutil.copytree(db.root / 'logos', api / 'logos')
-    print(f'.api/: {len(logos)} logos, {len(aliases)} aliases')
+    print(f'.api/: {len(logos)} logos')
     if args.offline:
         return 0
     iptv = iptvorg.load(db.root)
-    from worldwide_tv_logos import guides, site
-    guides_data = guides.build(db, guides.iptv_epg_guides(db) + guides.xmltv_se_guides(db))
-    stats = site.build(db, iptv, iptvorg.load_countries(db.root), api, guides_data)
-    print(f".api/guides.json: {sum(len(m) for m in guides_data['guides'].values())} guide channels matched in "
-          f"{len(guides_data['guides'])} guides")
+    from worldwide_tv_logos import site
+    stats = site.build(db, iptv, iptvorg.load_countries(db.root), api)
     print(f".api/ website data: {stats['countries']} countries, {stats['channels']} channels, "
           f"{stats['with_logo']} with a logo")
     have = {k[0] for k in db.logos}
@@ -905,12 +834,6 @@ def cmd_watch_iptvorg(args, db: Database) -> int:
     print('\n'.join(lines))
     return 0
 
-
-def cmd_migrate_ids(args, db: Database) -> int:
-    from worldwide_tv_logos import migrate
-    stats = migrate.migrate(db)
-    print(', '.join(f'{k} {v}' for k, v in stats.items()))
-    return 1 if stats['unknown'] else 0
 
 
 def cmd_channels_init(args, db: Database) -> int:
@@ -953,17 +876,13 @@ def cmd_channel(args, db: Database) -> int:
 
 
 def cmd_lookup(args, db: Database) -> int:
-    """Channels for an ID or a name a user holds, the way the API answers it (guides.json of the last export)."""
+    """Channels for an ID or a name a user holds (a guide channel ID is looked up in mapping.json of epg)."""
     from worldwide_tv_logos import guides
-    path = db.root / '.api' / 'guides.json'
-    data = json.loads(path.read_text(encoding='utf-8')) if path.exists() else None
-    found = guides.lookup(db, args.text, (args.country or '').lower(), data)
+    found = guides.lookup(db, args.text, (args.country or '').lower())
     for m in found:
         c = db.channels[m['channel']]
         logo = db.shown_logo(c.id)
         print(f"{m['score']:.2f}  {c.id}  {c.name} ({c.country})  {m['how']}  {logo.url if logo else 'no logo'}")
-    if data is None:
-        print('(no .api/guides.json: guide IDs are not looked up; `logos export` makes it)')
     print(f'{len(found)} channel(s) for `{args.text}`' if found else f'`{args.text}`: nothing found')
     return 0 if found else 1
 
@@ -1127,11 +1046,11 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('source', help='https:// URL or local file')
     p.add_argument('--origin', help='origin to record (default: the source)')
     p.set_defaults(func=cmd_set)
-    p = sub.add_parser('move', help='move the logos and aliases of a channel to another one (a channel registered twice)')
+    p = sub.add_parser('move', help='move the logos of a channel to another one (a channel registered twice)')
     p.add_argument('old')
     p.add_argument('new')
     p.set_defaults(func=cmd_move)
-    p = sub.add_parser('remove', help='remove a logo (with its variant, original and aliases)')
+    p = sub.add_parser('remove', help='remove a logo (with its variant and original)')
     p.add_argument('id')
     p.set_defaults(func=cmd_remove)
     p = sub.add_parser('verdict', help='record a review decision for the workflow (temp/verdict.json)')
@@ -1160,19 +1079,6 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--date', default='', help='refused on this day only (YYYY-MM-DD)')
     p.add_argument('--reason-contains', default='', help='whose reason contains this text')
     p.set_defaults(func=cmd_unreject)
-    p = sub.add_parser('guide-aliases', help='add the aliases of the iptv-epg guide of a country found by name')
-    p.add_argument('--country', required=True)
-    p.set_defaults(func=cmd_guide_aliases)
-    p = sub.add_parser('alias-add', help='add a guide alias: a guide channel ID of a source is this channel')
-    p.add_argument('source', help='guide source, e.g. iptv-epg-de or an epg feed ID')
-    p.add_argument('epg_id', help='channel ID in that guide')
-    p.add_argument('channel', help='our ID, slug, iptv-org or Wikidata ID')
-    p.add_argument('--replace', action='store_true', help='change an alias that points to another channel')
-    p.set_defaults(func=cmd_alias_add)
-    p = sub.add_parser('alias-remove', help='remove a guide alias')
-    p.add_argument('source')
-    p.add_argument('epg_id')
-    p.set_defaults(func=cmd_alias_remove)
     p = sub.add_parser('changes', help='open/update/close the "iptv-org changes" issue (GITHUB_TOKEN)')
     p.add_argument('--dry-run', action='store_true', help='print the issue body instead')
     p.set_defaults(func=cmd_changes)
@@ -1191,8 +1097,6 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_export)
     p = sub.add_parser('watch-iptvorg', help='apply iptv-org changes to the registry (renames, closures, names)')
     p.set_defaults(func=cmd_watch_iptvorg)
-    p = sub.add_parser('migrate-ids', help='one-off (roadmap step 2): logos and their files moved to our channel IDs')
-    p.set_defaults(func=cmd_migrate_ids)
     p = sub.add_parser('channels-init', help='register the iptv-org channels we need in our registry (adds only)')
     p.set_defaults(func=cmd_channels_init)
     p = sub.add_parser('channel', help='show a channel of the registry (our ID, slug, iptv-org or Wikidata ID), or find channels by name')

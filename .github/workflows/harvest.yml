@@ -99,9 +99,8 @@ jobs:
           if [ "$rows" -gt 1 ]; then
             uv run logos import "$manifest"
           fi
-          uv run logos guide-aliases --country "$CC"         # after the import: an alias needs a logo
           if [ "$rows" -le 1 ] \
-             && ! grep -qsE '^### (Current logos to check|New guide aliases)' "temp/harvest/$CC/summary.md"; then
+             && ! grep -qs '^### Current logos to check' "temp/harvest/$CC/summary.md"; then
             echo "nothing found"; exit 0
           fi
           git worktree add -q ../base origin/main
@@ -151,14 +150,12 @@ jobs:
             an older branding: compare them; when the brand's logo is the current one for this channel too, apply
             it with `uv run logos set <channel id> <its URL>`; keep the logo found only if it is current (a regional
             version, checked on the web).
-            It may also list "New guide aliases" (guide IDs matched by name): remove a wrong one with
-            `uv run logos alias-remove <source> <guide id>`.
             Finish with exactly one `uv run logos verdict ready "<report>"` (what remains is merged; the report
             lists every rejected or replaced logo and why). Use `hold` only if the change itself is broken.
           claude_args: |
             --permission-mode default
             --max-turns 400
-            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos alias-remove:*),Bash(uv run logos verdict:*),Bash(uv run logos sheet:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos verdict:*),Bash(uv run logos sheet:*)"
       - name: why Claude stopped
         if: steps.review.outcome == 'failure'
         run: |

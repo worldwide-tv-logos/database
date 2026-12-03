@@ -27,12 +27,6 @@ export interface Feed {
   format: string | null
 }
 
-export interface Alias {
-  epg_id: string
-  source: string
-  feed: string | null
-}
-
 export interface Channel {
   id: string
   slug: string
@@ -49,7 +43,6 @@ export interface Channel {
   replaced_by_country: string | null
   feeds: Feed[]
   logos: Logo[]
-  aliases: Alias[]
 }
 
 export interface CountryData {
@@ -158,9 +151,5 @@ export const forms = {
   edit: (c: string, f?: string | null) => form('02_logos_edit.yml', { title: `Edit logo: ${logoId(c, f)}`, ...ids(c, f) }),
   remove: (c: string, f?: string | null) => form('03_logos_remove.yml', { title: `Remove logo: ${logoId(c, f)}`, ...ids(c, f) }),
   request: (c: string, f?: string | null) => form('04_logos_request.yml', { title: `Logo wanted: ${logoId(c, f)}`, ...ids(c, f) }),
-  aliasAdd: (c: string, f?: string | null) => form('05_aliases_add.yml', { title: `Alias: ${logoId(c, f)}`, ...ids(c, f) }),
-  channelAdd: (cc: string) => form('07_channels_add.yml', { title: 'Add channel: ', country: cc }),
-  aliasRemove: (c: string, a: Alias) => form('06_aliases_remove.yml', {
-    title: `Remove alias: ${a.source}:${a.epg_id}`, epg_id: a.epg_id, epg_source: a.source, ...ids(c, a.feed)
-  })
+  channelAdd: (cc: string) => form('07_channels_add.yml', { title: 'Add channel: ', country: cc })
 }

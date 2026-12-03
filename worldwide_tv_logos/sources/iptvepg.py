@@ -1,5 +1,6 @@
 """iptv-epg (iptv-epg.org): the logos of the channels of its TV guide of the country, found for a channel or an
-edition by its guide alias (data/aliases.csv), by the same ID, or by name. One file per country, cached one day."""
+edition by its guide alias (reviewed in worldwide-tv-logos/epg, read from its mapping.json), by the same ID, or by
+name. One file per country, cached one day."""
 from __future__ import annotations
 
 import io
@@ -57,17 +58,17 @@ def load_iptv_epg(root: Path, cc: str, downloader=None) -> list[dict]:
 
 
 class EpgIndex:
-    """iptv-epg logos of a country, found for a channel or an edition by its guide alias (data/aliases.csv), by the
-    same ID, or by name."""
+    """iptv-epg logos of a country, found for a channel or an edition by its guide alias (`aliases`: {our channel:
+    guide ID}, from epg's mapping), by the same ID, or by name."""
 
-    def __init__(self, channels: list[dict], aliases: list, key):
+    def __init__(self, channels: list[dict], aliases: dict[str, str], key):
         self.key = key
         self.by_id = {c['id']: c for c in channels}
         self.by_key: dict[str, list[dict]] = {}
         for c in channels:
             for k in {key(c['id'].rsplit('.', 1)[0]), *(key(n) for n in c['names'])} - {''}:
                 self.by_key.setdefault(k, []).append(c)
-        self.aliases = {a.channel: a.epg_id for a in aliases if a.source.startswith('iptv-epg')}
+        self.aliases = dict(aliases)
 
     def logos(self, unit: dict, keys: set[str]) -> list[str]:
         found = []

@@ -5,7 +5,6 @@ the logos of this repository.
     countries/<cc>.json       {code, name, flag, channels: [...]}     channels of a country, their editions and logos
     search.json               [[id, name, cc, logos, other IDs]]      every channel, for the global search
     channels.json             {version, channels: [...]}              every channel of the registry (public API)
-    guides.json               {version, guides: {...}}                guide channel IDs -> our channels (guides.py)
 
 A channel is listed in its country with its editions (`feeds`: our IDs of its regional or market versions, wherever
 they are broadcast). NSFW channels of iptv-org are left out. The website itself (site/, Nuxt) reads these files; it
@@ -56,15 +55,12 @@ def channels_json(db: Database) -> dict:
     return {'version': 1, 'channels': out}
 
 
-def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path, guides_data: dict | None = None) -> dict[str, int]:
+def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict[str, int]:
     def logos_of(cid: str, feed: str | None) -> list[dict]:
         return [{'feed': feed, 'variant': x.variant or None, 'url': x.url, 'width': x.width, 'height': x.height,
                  'updated': x.updated or x.added}
                 for x in (db.logos.get((cid, v)) for v in ('', 'white')) if x is not None]
 
-    aliases = defaultdict(list)
-    for a in db.aliases.values():
-        aliases[a.channel].append({'epg_id': a.epg_id, 'source': a.source})
     editions = defaultdict(list)
     for c in db.channels.values():
         if c.parent and c.status != 'merged':
@@ -88,7 +84,6 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path, guides_
                   'replaced_by': merged.id if merged else None,
                   'replaced_by_country': merged.country if merged else None,
                   'feeds': [], 'logos': logos_of(c.id, None),
-                  'aliases': [dict(a, feed=None) for a in aliases.get(c.id, [])],
                   'parent': main.id if main else None, 'parent_country': main.country if main else None}
         if main and not record['logos']:
             record['logos'] = logos_of(main.id, None)              # its channel's logo, as in channels.json
@@ -96,17 +91,11 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path, guides_
             record['feeds'].append({'id': e.id, 'slug': e.slug, 'name': e.name, 'is_main': False, 'format': None,
                                     'country': e.country, 'closed': e.status == 'closed'})
             record['logos'] += logos_of(e.id, e.id)
-            record['aliases'] += [dict(a, feed=e.id) for a in aliases.get(e.id, [])]
         by_country[c.country].append(record)
     other_ids: dict[str, set[str]] = defaultdict(set)      # what the global search also finds a channel by
     for x in db.external_ids.values():
         if x.source in ('iptv-org', 'iptv-org-feed', 'wikidata'):
             other_ids[x.channel_id].add(x.external_id)
-    for matches in (guides_data or {}).get('guides', {}).values():
-        for gid, found in matches.items():
-            for m in found:
-                if m['score'] >= 0.9:
-                    other_ids[m['channel']].add(gid)
     for c in db.channels.values():                           # an edition is found under its channel's card
         if c.parent and c.status != 'merged' and c.id in other_ids:
             other_ids[c.parent] |= other_ids[c.id] | {c.id}
@@ -128,7 +117,5 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path, guides_
     _dump(out / 'countries.json', index)
     _dump(out / 'search.json', search)
     _dump(out / 'channels.json', channels_json(db))
-    if guides_data is not None:
-        _dump(out / 'guides.json', guides_data)
     return {'countries': len(index), 'channels': sum(x['channels'] for x in index),
             'with_logo': sum(x['logos'] for x in index)}

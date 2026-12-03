@@ -3,7 +3,7 @@ before `channels-init` registers the new channels.
 
 - renamed (`replaced_by`): the new iptv-org ID is mapped to the SAME channel (`ch_` ID and logo kept); the old one
   stays as `iptv-org-former`, so that it is never registered again. Its editions follow (`X@Alsace` -> `Y@Alsace`).
-  When the new ID was already registered as another channel with nothing of its own (no logo, no alias, never
+  When the new ID was already registered as another channel with nothing of its own (no logo, never
   edited here), that channel is absorbed; otherwise that channel is the current one and ours is merged into it
   (status `merged`, both logos kept).
 - closed: the channel is marked closed (its logo kept); reopened when iptv-org reopens it.
@@ -36,9 +36,9 @@ def _successor(iptv, ident: str) -> str:
 
 
 def _has_own(db: Database, cid: str) -> bool:
-    """A channel with something of its own: a logo, a guide alias, an edit made here, a Wikidata ID."""
+    """A channel with something of its own: a logo, an edit made here, a Wikidata ID."""
     c = db.channels[cid]
-    return ((cid, '') in db.logos or any(a.channel == cid for a in db.aliases.values()) or bool(c.updated)
+    return ((cid, '') in db.logos or bool(c.updated)
             or any(x.channel_id == cid and x.source == 'wikidata' for x in db.external_ids.values()))
 
 

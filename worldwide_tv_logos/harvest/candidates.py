@@ -96,7 +96,9 @@ def same_as_channel(db: Database, u: dict, best: Candidate, kept: list[tuple[dic
 def load_epg(db: Database, cc: str, downloader, log) -> sources.EpgIndex | None:
     """Index of the iptv-epg guide of the country; None (logged) when it cannot be read."""
     try:
-        return sources.EpgIndex(sources.load_iptv_epg(db.root, cc, downloader), list(db.aliases.values()), key)
+        from worldwide_tv_logos import guides
+        return sources.EpgIndex(sources.load_iptv_epg(db.root, cc, downloader), guides.epg_aliases(db.root, cc, log=log),
+                                key)
     except Exception as exc:  # noqa: BLE001 - a guide that cannot be read never stops a harvest
         log(f'iptv-epg guide of `{cc}` unavailable ({exc})')
         return None
