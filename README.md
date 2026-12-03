@@ -82,8 +82,9 @@ prepares the changes following [CLAUDE.md](CLAUDE.md), and maintainers keep the 
 
 Pull requests prepared by Claude contain data only (never code or workflows). Claude decides every logo itself:
 it keeps the right ones, replaces or rejects the others (a doubt is rejected, never published: the channel is
-simply looked for again the next week), and the pull request is merged automatically once the data validates. A
-maintainer is needed only when something is broken (label `needs:maintainer`). A logo
+simply looked for again the next week), and the pull request is merged automatically once the data validates. Nothing
+waits for a maintainer: a review that did not finish is done again, and what breaks is fixed by Claude in a daily
+health check. A logo
 refused in review is recorded in `data/rejected.csv` and never proposed again.
 
 ## Contribute

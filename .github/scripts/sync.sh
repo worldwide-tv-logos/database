@@ -5,7 +5,7 @@
 # rebase: the branch is reset to main, then the index rows are merged row by row (`logos merge-data`: a row this
 # change did not touch keeps main's version) and this change's logo files are applied on top (`--files`). Two versions
 # of an image can therefore never stop it, and a line-by-line merge can never bring back an older row.
-# Returns 0 when done, 1 when the result is not valid (a maintainer is needed), 2 when nothing is left (main already
+# Returns 0 when done, 1 when the result is not valid (done again: review:redo), 2 when nothing is left (main already
 # holds this change).
 
 git_setup() {

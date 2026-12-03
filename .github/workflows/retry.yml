@@ -1,7 +1,9 @@
 name: retry
 # Pull requests of the bot that their review said ready (label review:ready) but that could not be merged when they
 # were published (main moved meanwhile): put on top of main again and merged, every 3 hours. Without this, such a pull
-# request waited for a maintainer and its country was skipped by the next harvests.
+# request waited for a maintainer and its country was skipped by the next harvests. Pull requests labelled
+# review:redo (review not finished, or said hold, or not mergeable on top of main): closed and their work started
+# again (redo.sh). Nobody is waited for.
 on:
   workflow_dispatch:
   schedule:
@@ -39,3 +41,6 @@ jobs:
             echo "::endgroup::"
           done
           exit $failed
+      - name: the pull requests whose review did not finish, done again
+        if: always()
+        run: bash .github/scripts/redo.sh

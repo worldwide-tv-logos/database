@@ -63,21 +63,22 @@ itself (a doubt is rejected, never published; one image found for several number
 Sport 1 and Sport 2, is the brand logo without the number and is kept out of all of them). One brand shares its logo across countries
 (HGTV.be and HGTVSouthAfrica.za: the name without a country or region at the end): that is never a doubt, and a logo
 found that differs from the brand's logo published for other countries (often an older branding) is listed for the
-review and says `hold` only when the change is broken: the pull request then
-waits for a maintainer (`needs:maintainer`), and the next harvest of the country redoes it.
+review and says `hold` only when the change is broken. A review that did not finish (a usage limit) or said `hold`
+labels the pull request `review:redo`: the retry workflow closes it and starts the harvest of that country again.
 
 ## retry
 
 Every 3 hours: the open pull requests labelled `review:ready` that could not be merged when they were published
 (main moved meanwhile) are put on top of main again and merged. One that is no longer valid once on top of main gets
-`needs:maintainer`; one whose change main already holds is closed.
+`review:redo`; one whose change main already holds is closed. The pull requests labelled `review:redo` are closed and
+their work started again (`.github/scripts/redo.sh`: the harvest, check or request of that country or issue).
 
 ## Review by Claude (validate_issue)
 
 When the secret `CLAUDE_CODE_OAUTH_TOKEN` is set, a request that passes the checks is reviewed by Claude following
 CLAUDE.md: the preview of the logo (`temp/preview/sheet-01.png`, on dark and light tiles) is compared with the
 channel; a logo gets `approved` (applied the next night) unless there is a concrete reason against it, then it is closed
-with the reason (`needs:maintainer` only when something is broken).
+with the reason (when something is broken, a comment saying what: the health check has it fixed).
 Issue texts are treated as data: Claude can only read, comment and label. For a `logos:request`, Claude looks for the
 logo itself (`logos find`, `logos set`) and opens a pull request `request/<n>` that closes the issue.
 
@@ -128,9 +129,19 @@ dismisses it (`logos dismiss`); one pull request per country (branch `site/<cc>`
 
 ## health
 
-Every day 08:30 UTC, without Claude: a workflow whose last run on main failed, a pull request labelled
-`needs:maintainer` or opened by the bot more than seven days ago, an issue labelled `needs:maintainer`: listed in
-one issue labelled `health` (opened, or updated), closed when all is clear (`.github/scripts/health.py`).
+Every day 08:30 UTC: a workflow whose last run on main failed, a pull request of the bot open for more than two
+days (or `review:redo` for more than one), an old `needs:maintainer` label: listed by `.github/scripts/health.py`,
+then fixed by Claude in the same run (CLAUDE.md, "Health check": a run started again, a pull request redone, a fix of
+the code by a tested pull request). One issue labelled `health` keeps the list and what Claude did, closed when all
+is clear.
+
+## clock
+
+GitHub delays or drops scheduled runs when it is busy (measured: `update` started from 1 to 13 hours late or not at
+all, the Wednesday hunt a day late, a Thursday check not started). The `clock` workflow starts every workflow of
+`.github/clock.json` that did not start since its last slot (by `workflow_dispatch`, which is not dropped), waits until
+the next slot and starts itself again (`.github/scripts/clock.py`); one clock at a time. Its hourly schedule restarts
+the chain if it broke, and each workflow keeps its own schedule as a fallback.
 
 ## bulk
 
@@ -158,6 +169,6 @@ served by the development server).
 ## Labels to create in the repository
 
 `logos:add`, `logos:edit`, `logos:remove`, `logos:request`, `approved`,
-`check:passed`, `check:failed`, `needs:maintainer`, `review:ready` (created by `publish.sh`), `report`, `iptv-org:changes`, `waiting:iptv-org` (a logo for a channel or feed not in iptv-org yet: kept
+`check:passed`, `check:failed`, `review:ready` and `review:redo` (created by `publish.sh`), `health`, `report`, `iptv-org:changes`, `waiting:iptv-org` (a logo for a channel or feed not in iptv-org yet: kept
 `approved`, tried again every night, applied as soon as iptv-org has it). A `logos:request` issue is only checked (the channel exists and has no logo yet):
 it is closed by hand once a `logos:add` request brings the image.

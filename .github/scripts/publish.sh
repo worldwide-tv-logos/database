@@ -6,7 +6,8 @@
 # Only data/, logos/, sources/ and missing/ are committed (never code, workflows or instructions). The pull request
 # body is the body file followed by the reviewer's report (temp/verdict.json, written by `logos verdict`). The pull
 # request is merged only when the reviewer said `ready` and `logos validate` passes, unless the repository variable
-# AUTO_MERGE is `false`; otherwise it waits for a maintainer (label needs:maintainer when the reviewer said `hold`).
+# AUTO_MERGE is `false`. A review that did not finish, or that said `hold`: label review:redo, and the retry
+# workflow closes the pull request and starts the work again (redo.sh): nobody is waited for.
 set -euo pipefail
 branch=$1 title=$2 body=$3
 
@@ -54,8 +55,9 @@ echo "pull request #$number, review: $state"
 if [ "$state" = ready ]; then
   # review:ready: merged now, or by the retry workflow when main moved meanwhile
   gh label create review:ready --color 0e8a16 --description "reviewed and ready: merged automatically" > /dev/null 2>&1 || true
-  gh pr edit "$number" --remove-label needs:maintainer --add-label review:ready > /dev/null 2>&1 || true
+  gh pr edit "$number" --remove-label review:redo --add-label review:ready > /dev/null 2>&1 || true
   if [ "${AUTO_MERGE:-true}" != false ]; then bash "$(dirname "$0")/merge.sh" "$number" "$branch" || true; fi
 else
-  gh pr edit "$number" --remove-label review:ready --add-label needs:maintainer > /dev/null 2>&1 || true
+  gh label create review:redo --color fbca04 --description "review not finished: closed and done again automatically" > /dev/null 2>&1 || true
+  gh pr edit "$number" --remove-label review:ready --add-label review:redo > /dev/null 2>&1 || true
 fi
