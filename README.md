@@ -5,8 +5,8 @@
 Clean TV channel logos from all over the world, under a channel ID of our own that never changes, with each
 channel's [iptv-org](https://github.com/iptv-org/database) ID when it has one.
 
-**Browse them by country, channel and edition: https://worldwide-tv-logos.github.io/database/** (every page has
-buttons to add, replace or request a logo).
+**Browse them by country, channel and edition: https://website-theta-topaz-e8s557dw3w.vercel.app** (every page has buttons to add, replace or request a
+logo, and each channel page shows its TV guide).
 
 - **Transparent background**, trimmed to the drawing, high resolution (SVG originals rendered at 1200 px, longest
   side 500 to 2000 px, never upscaled).
