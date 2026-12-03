@@ -446,7 +446,7 @@ def cmd_hunt(args, db: Database) -> int:
     out = db.root / 'temp' / 'harvest' / cc
     shutil.rmtree(out, ignore_errors=True)
     stats = harvest.harvest(db, iptv, cc, iptvorg.load_logos(db.root), out, pause=args.pause, deep=True, only=only,
-                            updates=True)
+                            updates=True, minutes=args.minutes)
     print(f"hunt: {stats['kept'] - stats['updates']} logo(s) found for {len(only) - len(small[:args.sharpen])} of the "
           f"{len(missing)} channels without one, {stats['updates']} sharper or newer version(s) among "
           f"{min(len(small), args.sharpen)} of the {len(small)} small logos; {out.as_posix()}/summary.md")
@@ -555,7 +555,7 @@ def cmd_harvest(args, db: Database) -> int:
         only = _slice(missing, week, share) + _slice(present, week, args.max - share)
         print(f'{len(missing)} channels without a logo and {len(present)} with one: slice {week} of {len(only)}')
     stats = harvest.harvest(db, iptv, cc, iptvorg.load_logos(db.root), out, only=only,
-                            pause=args.pause, limit=args.limit, updates=args.updates)
+                            pause=args.pause, limit=args.limit, updates=args.updates, minutes=args.minutes)
     print(f"{stats['kept']} logo(s) to review ({stats['updates']} update(s), {stats['doubts']} doubt(s)) among "
           f"{stats['channels']} channels, {stats['candidates']} candidates; {out.as_posix()}/sheet-*.png, "
           f"then `logos import {out.as_posix()}/manifest.csv`")
@@ -1073,6 +1073,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--updates', action='store_true', help='also propose newer or better versions of current logos')
     p.add_argument('--max', type=int, default=700, help='channels per run at most: a weekly slice beyond (0: all)')
     p.add_argument('--offset', type=int, help='slice number (default: the week of the year)')
+    p.add_argument('--minutes', type=float, default=0, help='time budget of the collection (0: none)')
     p.set_defaults(func=cmd_harvest)
     p = sub.add_parser('epg-check', help='current logos whose iptv-epg guide shows another drawing (newer branding?)')
     p.add_argument('--country', nargs='+', required=True)
@@ -1142,6 +1143,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--recent', type=int, default=None,
                    help='only the channels added in the last N days, without a logo')
     p.add_argument('--pause', type=float, default=2.0)
+    p.add_argument('--minutes', type=float, default=0, help='time budget of the collection (0: none)')
     p.set_defaults(func=cmd_hunt)
     p = sub.add_parser('reject', help='refuse a logo proposed in a harvest pull request')
     p.add_argument('channel')

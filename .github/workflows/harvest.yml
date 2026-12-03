@@ -5,7 +5,7 @@ name: harvest
 # website).
 # On demand, mode `new`: the channels added in the last two days and still without a logo, every source including
 # their website (started by `update` as soon as channels are added).
-# On demand, mode `missing`: a large slice (150) of the channels still without a logo, another slice at each run, three
+# On demand, mode `missing`: a large slice (150) of the channels still without a logo, another slice at each run, five
 # countries at a time (to fill a country quickly, e.g. before it is opened by an application).
 # One pull request per followed country (data/countries.csv), reviewed by Claude, merged automatically when Claude
 # says it is ready and the repository variable AUTO_MERGE is not false.
@@ -28,7 +28,8 @@ permissions:
   contents: write
   pull-requests: write
   id-token: write
-concurrency: harvest-${{ (inputs.mode == 'new' || inputs.mode == 'missing') && inputs.mode || 'weekly' }}    # never wait for the weekly run
+# one run of each mode at a time; the modes never wait for each other
+concurrency: harvest-${{ inputs.mode || (github.event.schedule == '0 4 * * 3' && 'hunt') || 'harvest' }}
 jobs:
   countries:
     runs-on: ubuntu-latest
@@ -62,7 +63,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
-      max-parallel: ${{ needs.countries.outputs.mode == 'missing' && 3 || 1 }}   # one download at a time, three to fill countries
+      # five countries at a time (each runner downloads one file at a time, with a pause; the channel websites differ
+      # by country): a weekly run of 31 countries took 36 hours one country at a time
+      max-parallel: 5
       fail-fast: false
       matrix:
         cc: ${{ fromJSON(needs.countries.outputs.list) }}
@@ -90,10 +93,10 @@ jobs:
         id: collect
         run: |
           case "$MODE" in
-            hunt) uv run logos hunt --country "$CC" ;;
-            new) uv run logos hunt --country "$CC" --recent 2 ;;
-            missing) uv run logos hunt --country "$CC" --limit 150 --sharpen 0 --offset "$GITHUB_RUN_NUMBER" ;;
-            *) uv run logos harvest --country "$CC" --updates ;;
+            hunt) uv run logos hunt --country "$CC" --minutes 150 ;;
+            new) uv run logos hunt --country "$CC" --recent 2 --minutes 150 ;;
+            missing) uv run logos hunt --country "$CC" --limit 150 --sharpen 0 --offset "$GITHUB_RUN_NUMBER" --minutes 150 ;;
+            *) uv run logos harvest --country "$CC" --updates --minutes 150 ;;
           esac
           manifest="temp/harvest/$CC/manifest.csv"           # absent when the country has no channel left to look at
           rows=0; [ -f "$manifest" ] && rows=$(wc -l < "$manifest")

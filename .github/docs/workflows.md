@@ -37,11 +37,13 @@ channel is added within minutes, not at night. `update` then starts `harvest` in
 channels without a logo: `logos hunt --recent 2` looks for their logos in every source, website included, and the pull
 request `new/<cc>` is reviewed and merged like a hunt. Mode `new` has its own queue: it never waits for the weekly runs.
 Mode `missing` (started by hand) fills a country quickly: a slice of 150 channels still without a logo, another
-slice at each run, three countries at a time, each country reviewed and merged like a hunt (`missing/<cc>`).
+slice at each run, five countries at a time, each country reviewed and merged like a hunt (`missing/<cc>`).
 
 ## harvest
 
-One pull request per country of `data/countries.csv` (skipped while the previous one of the same kind is open):
+One pull request per country of `data/countries.csv` (skipped while the previous one of the same kind is open).
+Five countries at a time, each with a time budget of 150 minutes for its collection (the channels not
+reached are left for a later week's slice); one run of each mode at a time, the modes never wait for each other:
 
 - **Sunday 04:00 UTC, harvest**: `logos harvest --country <cc> --updates`: missing logos and newer or better
   versions of current ones, for every channel and edition (a weekly slice of 700 for the largest countries), from

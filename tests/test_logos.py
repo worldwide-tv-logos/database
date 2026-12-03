@@ -1302,3 +1302,20 @@ def test_variants_give_a_logo_readable_on_light_and_a_white_variant_readable_on_
         logo, white = image.variants(_drawing(colour))
         assert image.vanishing(logo) < image.VANISH_ALERT
         assert image.vanishing(white if white is not None else logo, dark=True) < image.VANISH_ALERT
+
+
+def test_a_harvest_stops_at_its_time_budget_and_keeps_what_it_found(db, tmp_path, monkeypatch):
+    from types import SimpleNamespace
+
+    from worldwide_tv_logos.harvest import run
+    looked = []
+    monkeypatch.setattr(run.iptvorg, 'load_countries', lambda root: {})
+    monkeypatch.setattr(run, 'load_epg', lambda *a, **k: None)
+    monkeypatch.setattr(run.sources.Context, 'for_country', lambda *a, **k: SimpleNamespace())
+    monkeypatch.setattr(run.sources.names, 'ambiguous_keys', lambda iptv: set())
+    monkeypatch.setattr(run.sources, 'collect', lambda c, ctx: looked.append(c['id']) or [])
+    times = iter([0, 0, 30, 61, 62, 63])                        # minutes * 60: past the budget at the third channel
+    stats = run.harvest(db, IPTV, 'fr', [], tmp_path / 'out', pause=0, minutes=1, clock=lambda: next(times),
+                        log=lambda s: None)
+    assert (stats['channels'], stats['looked'], len(looked)) == (4, 2, 2)
+    assert (tmp_path / 'out' / 'summary.md').is_file()                  # what was found is still reviewed
