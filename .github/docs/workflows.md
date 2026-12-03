@@ -10,7 +10,7 @@ On every push, and on every pull request that changes more than data (`data/`, `
 
 ## validate_issue
 
-When an issue with a `logos:*`, `aliases:*` or `channels:*` label is opened or edited (an edit withdraws `approved`: the new
+When an issue with a `logos:*` or `channels:*` label is opened or edited (an edit withdraws `approved`: the new
 content must be reviewed again): `logos issue-validate` downloads and
 checks the logo, then labels the issue `check:passed`, or comments the problems and labels it `check:failed`. A
 Wikipedia or Wikimedia Commons file page (`.../wiki/File:X.svg`, `...#/media/Fichier:X.png`) is read as the image
@@ -138,8 +138,8 @@ days without activity.
 ## deploy
 
 On every push to `main` and after every nightly `update` (a push made by a workflow starts no other workflow):
-`logos export` builds the data of the website (every iptv-org country and channel), `logos.json` and
-`aliases.json` in `.api/`; `npx nuxt generate` builds the website (`site/`, Nuxt) and the data is copied next to its
+`logos export` builds the data of the website (every iptv-org country and channel), and `logos.json`
+in `.api/`; `npx nuxt generate` builds the website (`site/`, Nuxt) and the data is copied next to its
 pages, then everything is published to the `gh-pages` branch: https://worldwide-tv-logos.github.io/database/
 
 To work on the website: `uv run logos export`, then in `site/`: `npm install` and `npm run dev` (the data of `.api/` is
@@ -147,7 +147,7 @@ served by the development server).
 
 ## Labels to create in the repository
 
-`logos:add`, `logos:edit`, `logos:remove`, `logos:request`, `aliases:add`, `aliases:remove`, `approved`,
+`logos:add`, `logos:edit`, `logos:remove`, `logos:request`, `approved`,
 `check:passed`, `check:failed`, `needs:maintainer`, `review:ready` (created by `publish.sh`), `report`, `iptv-org:changes`, `waiting:iptv-org` (a logo for a channel or feed not in iptv-org yet: kept
 `approved`, tried again every night, applied as soon as iptv-org has it). A `logos:request` issue is only checked (the channel exists and has no logo yet):
 it is closed by hand once a `logos:add` request brings the image.

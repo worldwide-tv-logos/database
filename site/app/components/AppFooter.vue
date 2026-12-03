@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const { app } = useRuntimeConfig()
-const files = ['channels.json', 'logos.json', 'guides.json']
+const files = ['channels.json', 'logos.json']
 </script>
 
 <template>

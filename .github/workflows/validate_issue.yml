@@ -15,7 +15,6 @@ jobs:
   validate:
     if: |
       contains(join(github.event.issue.labels.*.name, ','), 'logos:') ||
-      contains(join(github.event.issue.labels.*.name, ','), 'aliases:') ||
       contains(join(github.event.issue.labels.*.name, ','), 'channels:')
     runs-on: ubuntu-latest
     env:

@@ -178,9 +178,8 @@ def test_issue_form_is_parsed_validated_and_applied(db):
     changes = issues.apply(req, db, downloader=fake.__getitem__)
     assert changes[0].startswith(f'added logos/{ALS}.png')
     assert db.logos[(ALS, '')].origin == 'issue #12'
-    alias = issues.parse(14, ['aliases:add'], '### EPG ID\n\nFrance3-Alsace.fr\n\n### EPG source\n\niptv-epg-fr\n\n'
-                                               f'### Channel ID\n\n{ALS.upper()}\n')
-    assert issues.apply(alias, db) == [f'added alias iptv-epg-fr:France3-Alsace.fr -> {ALS}']
+    with pytest.raises(ops.RequestError, match='one of the labels'):                # guide aliases moved to epg
+        issues.parse(14, ['aliases:add'], f'### Channel ID\n\n{ALS}\n')
 
 
 class FakeGitHub:
@@ -231,16 +230,6 @@ def test_every_form_action(db):
     assert issues.validate(request, db) == []
     with pytest.raises(ops.RequestError, match='fulfilled by a logos/add'):
         issues.apply(request, db)
-    alias = f'### EPG ID\n\nF3A.fr\n\n### EPG source\n\nx\n\n### Channel ID\n\n{ALS}\n'
-    issues.apply(issues.parse(5, ['aliases:add'], alias), db)
-    ops.set_logo(db, TF1, png(800, 300), 'x')
-    other = issues.parse(8, ['aliases:add'], alias.replace(ALS, TF1))
-    assert 'already the alias of' in issues.validate(other, db)[0]          # a guide ID points to one channel
-    assert 'no alias' in issues.validate(issues.parse(9, ['aliases:remove'], alias.replace(ALS, TF1)), db)[0]
-    remove = issues.parse(6, ['aliases:remove'], alias)
-    assert issues.validate(remove, db) == []
-    assert issues.apply(remove, db) == ['removed alias x:F3A.fr']
-    assert 'no alias' in issues.validate(remove, db)[0]
     gone = issues.parse(7, ['logos:remove'], BODY)
     assert issues.apply(gone, db)[0] == f'removed logos/{ALS}.png'
 
@@ -257,9 +246,8 @@ def test_forms_take_our_channel_id_only(db):
     assert f'is now `{BIS}`' in issues.validate(req, db, downloader=fake.__getitem__)[0]
 
 
-def test_iptv_org_changes_are_warnings_and_aliases_follow_their_logo(db):
+def test_iptv_org_changes_are_warnings(db):
     ops.set_logo(db, TF1, png(800, 300), 'x')
-    ops.set_alias(db, 'TF1-HD.fr', 'iptv-epg-fr', TF1)
     db.save()
     later = IptvOrg({'TF1.fr': {'id': 'TF1.fr', 'country': 'FR', 'replaced_by': 'TF1New.fr'}}, {})
     warnings = []
@@ -269,7 +257,7 @@ def test_iptv_org_changes_are_warnings_and_aliases_follow_their_logo(db):
     warnings = []
     assert cli.validate(Database(db.root).load(), gone, warnings) == []
     assert 'no longer in iptv-org' in warnings[0]
-    assert ops.remove_logo(db, TF1) == [f'removed logos/{TF1}.png', 'removed alias iptv-epg-fr:TF1-HD.fr']
+    assert ops.remove_logo(db, TF1) == [f'removed logos/{TF1}.png']
     db.save()
     assert cli.validate(Database(db.root).load(), IPTV) == []
 
@@ -401,15 +389,13 @@ def test_website_logos_and_old_file_names():
     assert harvest.evaluate(cand, lambda url: b'').error.startswith('old branding')
 
 
-def test_move_logos_to_another_channel_moves_logos_sources_and_aliases(db):
+def test_move_logos_to_another_channel_moves_logos_and_sources(db):
     ops.set_logo(db, TF1, png(800, 300), 'x')
-    ops.set_alias(db, 'TF1-HD.fr', 'iptv-epg-fr', TF1)
     db.save()
     ops.move_logos(db, TF1, BIS)
     db.save()
     again = Database(db.root).load()
     assert (BIS, '') in again.logos and (TF1, '') not in again.logos
-    assert next(iter(again.aliases.values())).channel == BIS
     assert cli.validate(again, IPTV) == []
     with pytest.raises(ops.RequestError):
         ops.move_logos(db, BIS, 'ch_0000000000')
@@ -462,7 +448,6 @@ def test_fingerprint_sees_the_same_drawing_through_resizing():
 
 def test_iptv_epg_guide_logos_by_alias_id_and_name(tmp_path):
     import gzip
-    from types import SimpleNamespace
 
     from worldwide_tv_logos import sources
     xml = (b'<?xml version="1.0"?><tv>'
@@ -479,8 +464,7 @@ def test_iptv_epg_guide_logos_by_alias_id_and_name(tmp_path):
     assert sources.load_iptv_epg(tmp_path, 'es', lambda *a, **k: gzip.compress(xml)) == channels
     assert sources.load_iptv_epg(tmp_path, 'es', lambda *a, **k: b'') == channels  # cached one day
 
-    alias = SimpleNamespace(epg_id='Mega.es', source='iptv-epg.org', channel='ch_mega000000')
-    epg = sources.EpgIndex(channels, [alias], harvest.key)
+    epg = sources.EpgIndex(channels, {'ch_mega000000': 'Mega.es'}, harvest.key)      # alias of epg's mapping
     assert epg.logos({'id': 'La1.es'}, set()) == ['https://e/la1']
     assert epg.logos({'id': 'Telecinco.es'}, {harvest.key('Telecinco')}) == ['https://e/t5']
     assert epg.logos({'id': 'ch_mega000000', 'iptv': 'MegaTV.es'}, set()) == ['https://e/mega']
@@ -601,36 +585,9 @@ def test_seen_on_finds_a_logo_drawn_or_shown_in_a_page():
     assert 'image https://other.example/a.png' in seen.seen_on('https://other.example/', red, get, pause=0)
 
 
-def test_guide_aliases_only_for_channels_with_a_logo(db, monkeypatch):
-    import argparse
-
-    from worldwide_tv_logos import sources
-    ops.set_logo(db, F3, SVG, 'https://example.org/f3.svg')
-    guide = [{'id': 'F3guide', 'names': ['France 3'], 'icon': ''}, {'id': 'TF1guide', 'names': ['TF1'], 'icon': ''}]
-    monkeypatch.setattr(harvest, 'load_epg', lambda db, cc, dl, log: sources.EpgIndex(guide, [], harvest.key))
-    cli.cmd_guide_aliases(argparse.Namespace(country='fr'), db)
-    assert [(a.epg_id, a.channel) for a in db.aliases.values()] == [('F3guide', F3)]   # TF1: no logo
-    assert cli.validate(Database(db.root).load(), IPTV) == []
-
-
-def test_alias_add_by_hand_never_moves_an_alias_silently(db):
-    root = ['--root', str(db.root)]
-    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', 'tf1.fr']) == 0
-    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', F3]) == 1          # points to TF1 already
-    assert Database(db.root).load().aliases[('iptv-epg-de', 'TF1.de')].channel == TF1
-    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'TF1.de', F3, '--replace']) == 0
-    assert Database(db.root).load().aliases[('iptv-epg-de', 'TF1.de')].channel == F3
-    assert cli.main([*root, 'alias-add', 'iptv-epg-de', 'X.de', 'no-such-channel']) == 1
-
-
-def test_an_edition_alias_needs_its_own_logo_or_its_channels(db):
+def test_an_edition_shows_its_own_logo_or_its_channels(db):
     ops.set_logo(db, F3, png(1000, 400), 'https://example.org/f3.png')
     assert db.shown_logo(ALS) is db.logos[(F3, '')] and db.shown_logo(BIS) is None
-    ops.set_alias(db, 'France3Alsace.fr', 'iptv-epg-fr', ALS)       # France 3 Alsace shows the logo of France 3
-    ops.set_alias(db, 'TF1Bis.fr', 'iptv-epg-fr', BIS)              # TF1 Bis: no logo at all
-    db.save()
-    errors = cli.validate(Database(db.root).load(), IPTV)
-    assert [e for e in errors if 'aliases.csv' in e] == [f'data/aliases.csv iptv-epg-fr:TF1Bis.fr: no logo for {BIS}']
 
 
 def test_bulk_adds_the_iptv_org_logos_that_pass_the_rules(db):
@@ -1255,36 +1212,31 @@ def test_a_logo_for_an_unknown_channel_points_to_the_channel_form(db):
     assert 'not a channel ID' in issues.validate(req, db, downloader=lambda u: png(1000, 400))[0]
 
 
-def test_guide_channels_are_matched_by_alias_id_and_name(db):
-    ops.set_alias(db, 'F3-Alsace.fr', 'iptv-epg-fr', ALS)
-    found = guides.match(db, 'iptv-epg-fr', 'fr', [
-        {'id': 'F3-Alsace.fr', 'names': ['France 3 Alsace']},                 # confirmed alias
-        {'id': 'tf1.fr', 'names': ['Something else']},                         # same iptv-org ID, case aside
-        {'id': 'TF1Bis.fr', 'names': ['TF1 BIS HD']},                          # by name, quality mark aside
-        {'id': 'France3+1.fr', 'names': ['France 3 + 1']},                     # timeshift: the channel itself
-        {'id': 'Unknown.fr', 'names': ['Nothing Like It']},
-        {'id': 'TF1Bis2.fr'},                                                  # no name: the ID gives it
-    ])
-    assert {g: [(m['channel'], m['score']) for m in ms] for g, ms in found.items()} == {
-        'F3-Alsace.fr': [(ALS, 1.0)], 'tf1.fr': [(TF1, 0.95)], 'TF1Bis.fr': [(BIS, 0.9)],
-        'France3+1.fr': [(F3, 0.9)]}
+def test_channel_names_are_matched_quality_and_timeshift_aside(db):
+    def found(name):
+        return [(m['channel'], m['score']) for m in guides.match_name(db, name, 'fr')]
+    assert found('TF1 BIS HD') == [(BIS, 0.9)]                                 # quality mark aside
+    assert found('France 3 + 1') == [(F3, 0.9)]                                # timeshift: the channel itself
+    assert found('Nothing Like It') == []
     db.channels[BIS].aliases = 'Télé Une'                                      # another name only: lower score
-    assert guides.match(db, 'g', 'fr', [{'id': 'x', 'names': ['Tele Une']}])['x'][0]['score'] == 0.7
+    assert found('Tele Une') == [(BIS, 0.7)]
     db.channels[F3].aliases = 'Télé Une'                                       # two channels: ambiguous
-    assert [m['score'] for m in guides.match(db, 'g', 'fr', [{'id': 'x', 'names': ['Tele Une']}])['x']] == [0.5, 0.5]
+    assert [s for _, s in found('Tele Une')] == [0.5, 0.5]
 
 
-def test_guides_json_lookup_and_publication(db, tmp_path):
+def test_lookup_and_channels_json(db, tmp_path):
     ops.set_logo(db, F3, png(800, 300), 'x')
-    ops.set_alias(db, 'Old.fr', 'other-guide', TF1)                            # a guide not read: still published
-    data = guides.build(db, [('iptv-epg-fr', 'fr', [{'id': 'France3.fr', 'names': ['France 3']},
-                                                    {'id': 'TF1BIS.fr', 'names': ['TF1 Bis']}])])
-    assert data['guides']['other-guide'] == {'Old.fr': [{'channel': TF1, 'score': 1.0, 'how': 'confirmed'}]}
-    assert guides.lookup(db, 'france3.fr@alsace')[0]['channel'] == ALS                 # an iptv-org ID
-    assert guides.lookup(db, 'TF1BIS.fr', guides_data=data)[0]['channel'] == BIS        # a guide ID
-    assert guides.lookup(db, 'TF1 Bis', 'fr')[0]['channel'] == BIS                      # a name
+    mapping = {'feeds': {'iptv-epg-fr': {'mapped': {'TF1BIS.fr': [BIS, 'alias'], 'Gone.fr': ['ch_0000000000', 'name']}}}}
+    assert guides.lookup(db, 'france3.fr@alsace', mapping={})[0]['channel'] == ALS     # an iptv-org ID
+    assert guides.lookup(db, 'TF1BIS.fr', mapping=mapping) == [                         # a guide ID, from epg
+        {'channel': BIS, 'score': 1.0, 'how': 'alias (iptv-epg-fr)'}]
+    assert guides.lookup(db, 'Gone.fr', mapping=mapping) == []                          # not one of our channels
+    assert guides.lookup(db, 'TF1 Bis', 'fr', mapping={})[0]['channel'] == BIS          # a name
+    db.root.joinpath('.cache', 'epg').mkdir(parents=True)                               # read once a day
+    db.root.joinpath('.cache', 'epg', 'mapping.json').write_text(json.dumps(mapping), encoding='utf-8')
+    assert guides.epg_aliases(db.root, 'fr') == {BIS: 'TF1BIS.fr'}
     db.channels[BIS].aliases = 'La Deux'
-    assert guides.lookup(db, 'la deux') == [{'channel': BIS, 'score': 0.7, 'how': 'other name'}]
+    assert guides.lookup(db, 'la deux', mapping={}) == [{'channel': BIS, 'score': 0.7, 'how': 'other name'}]
     channels = {c['id']: c for c in site.channels_json(db)['channels']}
     assert channels[ALS]['logo'] == channels[F3]['logo'] and channels[ALS]['logo_from'] == F3   # the channel's logo
     assert channels[F3]['iptv'] == 'France3.fr' and channels[BIS]['logo'] is None

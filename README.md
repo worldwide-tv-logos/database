@@ -15,7 +15,7 @@ buttons to add, replace or request a logo).
 - **One stable address per logo**, derived from our channel ID: a channel renamed or moved keeps it.
 - **Current logos only**: old brandings are refused (dated by Wikidata or by the file name), and every logo is
   checked by eye on contact sheets before it is published.
-- **Aliases** for the IDs used by TV guides (EPG).
+- TV guides (EPG) are gathered and matched with our channels by [worldwide-tv-logos/epg](https://github.com/worldwide-tv-logos/epg).
 
 ## Use
 
@@ -42,11 +42,9 @@ heavy use.
 |---|---|
 | [`logos.json`](https://worldwide-tv-logos.github.io/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
 | [`channels.json`](https://worldwide-tv-logos.github.io/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
-| [`guides.json`](https://worldwide-tv-logos.github.io/database/guides.json) | the channels of public TV guides (iptv-epg, xmltv.se) matched with ours every night: guide → guide channel ID → `channel`, `score` (1 confirmed, 0.95 same ID, 0.9 same name, 0.7 another name, 0.5 ambiguous), `how` |
-| [`aliases.json`](https://worldwide-tv-logos.github.io/database/aliases.json) | TV guide IDs confirmed by review: `epg_id`, `source`, `channel` |
 
-Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in `guides.json`, or type it in the search of the
-website. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv-logos.github.io/database/docs/getting-started/api).
+Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
+[`mapping.json`](https://worldwide-tv-logos.github.io/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv-logos.github.io/database/docs/getting-started/api).
 
 ## Where the logos come from
 
@@ -103,7 +101,6 @@ Maintainers: [MAINTAINING.md](MAINTAINING.md). Everyone: [code of conduct](CODE_
 data/channels.csv    our channels: id, slug, name, aliases, country, status, parent, website, added, updated
 data/external_ids.csv their iptv-org and Wikidata IDs: channel_id, source, external_id, method, added
 data/logos.csv       the index: channel, variant, width, height, origin, added, updated
-data/aliases.csv     guide IDs -> our channel IDs: epg_id, source, channel
 data/countries.csv   countries followed (missing/ lists, weekly harvest and hunt)
 data/rejected.csv    logos refused in review, never proposed again
 logos/               the logos (PNG), named after our channel ID

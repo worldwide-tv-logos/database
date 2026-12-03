@@ -1,5 +1,6 @@
-"""The database: data/logos.csv, data/aliases.csv, data/countries.csv, and the files they describe; our channel
-registry, data/channels.csv and data/external_ids.csv (see registry.py).
+"""The database: data/logos.csv, data/countries.csv, and the files they describe; our channel registry,
+data/channels.csv and data/external_ids.csv (see registry.py). The guide aliases (a guide channel ID of a source is
+this channel) belong to worldwide-tv-logos/epg, which maps its guides to our channels (mapping/aliases.csv).
 
 Naming is derived from our channel ID (`ch_` + 10 characters, never changed) and never chosen by hand:
 
@@ -18,7 +19,6 @@ from pathlib import Path
 
 ROOT = Path(os.getenv('LOGOS_ROOT') or Path(__file__).resolve().parent.parent)
 CHANNEL_RE = re.compile(r'^[A-Za-z0-9]+\.[a-z]{2}$')        # iptv-org channel id: Latin letters, digits, `.cc`
-EPG_ID_RE = re.compile(r'^[^,"\s]+$')
 VARIANTS = ('', 'white')                                     # '' : the logo itself; white : for dark backgrounds
 RAW_BASE = 'https://raw.githubusercontent.com/worldwide-tv-logos/database/main/'
 SITE_BASE = 'https://worldwide-tv-logos.github.io/database/'   # GitHub Pages (CDN): the address to use
@@ -57,17 +57,6 @@ class Logo:
     @property
     def raw_url(self) -> str:
         return RAW_BASE + self.file
-
-
-@dataclass
-class Alias:
-    epg_id: str               # id of the channel in an EPG source (e.g. France3-Alsace.fr)
-    source: str               # EPG source (e.g. iptv-epg-fr)
-    channel: str              # our channel ID
-
-    @property
-    def key(self) -> tuple[str, str]:
-        return self.source, self.epg_id
 
 
 @dataclass
@@ -149,7 +138,6 @@ class Database:
     def __init__(self, root: Path = ROOT):
         self.root = Path(root)
         self.logos: dict[tuple[str, str], Logo] = {}
-        self.aliases: dict[tuple[str, str], Alias] = {}
         self.countries: dict[str, str] = {}
         self.channels: dict[str, Channel] = {}
         self.external_ids: dict[tuple[str, str], ExternalId] = {}
@@ -160,7 +148,6 @@ class Database:
 
     def load(self) -> Database:
         self.logos = {r.key: r for r in _read(self.data_dir / 'logos.csv', Logo)}
-        self.aliases = {r.key: r for r in _read(self.data_dir / 'aliases.csv', Alias)}
         self.channels = {r.key: r for r in _read(self.data_dir / 'channels.csv', Channel)}
         self.external_ids = {r.key: r for r in _read(self.data_dir / 'external_ids.csv', ExternalId)}
         path = self.data_dir / 'countries.csv'
@@ -175,13 +162,11 @@ class Database:
         after a line-by-line merge it holds both versions of a row, and the older one may be read last."""
         b, u, o = (Database(p).load() for p in (base, upstream, ours))
         self.logos = merge_rows(b.logos, u.logos, o.logos)
-        self.aliases = merge_rows(b.aliases, u.aliases, o.aliases)
         self.channels = merge_rows(b.channels, u.channels, o.channels)
         self.external_ids = merge_rows(b.external_ids, u.external_ids, o.external_ids)
 
     def save(self) -> None:
         _write(self.data_dir / 'logos.csv', Logo, sorted(self.logos.values(), key=lambda r: tuple(s.lower() for s in r.key)))
-        _write(self.data_dir / 'aliases.csv', Alias, sorted(self.aliases.values(), key=lambda r: r.key))
         if self.channels or (self.data_dir / 'channels.csv').exists():
             _write(self.data_dir / 'channels.csv', Channel, sorted(self.channels.values(), key=lambda r: r.slug))
             _write(self.data_dir / 'external_ids.csv', ExternalId,

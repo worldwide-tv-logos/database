@@ -34,8 +34,6 @@ iptv-org channels and logos (`logos channels-init`); changes go through `logos c
 | logos/add, logos/edit | the image is the logo **currently on air** for this exact channel or edition (compare with the channel's website or a recent screenshot); it is not a festival, event or temporary logo; the source looks official or faithful |
 | logos/remove | the reason is real (wrong channel, outdated branding, poor quality); a closed channel can keep its logo |
 | logos/request | nothing to approve: leave it open until someone answers with logos/add, then close it |
-| aliases/add | the guide really uses this ID for this channel (open the guide's channel list) |
-| aliases/remove | the alias is wrong or the guide dropped it |
 
 The bot has already checked the IDs, the image (format, size, transparency) and duplicates. If a request is edited
 after its approval, the bot withdraws the approval: review it again.

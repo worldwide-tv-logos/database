@@ -267,7 +267,7 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
 
 
 def check(db: Database, warnings: list[str] | None = None) -> list[str]:
-    """Errors of data/channels.csv and data/external_ids.csv, and logos or aliases of no registry channel."""
+    """Errors of data/channels.csv and data/external_ids.csv, and logos of no registry channel."""
     errors = []
     warnings = [] if warnings is None else warnings
     slugs: dict[str, str] = {}
@@ -305,7 +305,4 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
     for lg in db.logos.values():
         if lg.channel not in db.channels:
             errors.append(f'data/logos.csv {lg.stem}: not a channel of the registry (data/channels.csv)')
-    for a in db.aliases.values():
-        if a.channel not in db.channels:
-            errors.append(f'data/aliases.csv {a.source}:{a.epg_id}: not a channel of the registry')
     return errors

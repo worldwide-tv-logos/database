@@ -143,8 +143,6 @@ The bot has already checked the format, the country code, the IDs and duplicates
 
 - `logos:remove`: approve when the reason is checkable and true (wrong channel, outdated branding, poor quality).
   A closed channel can keep its logo: do not approve its removal for that reason alone.
-- `aliases:add` / `aliases:remove`: approve when the guide (`epg_source`) really uses / no longer uses this ID for
-  this channel and you could check it; otherwise refuse it, saying what could not be checked.
 - `logos:request`: nothing to review.
 
 ## How to report

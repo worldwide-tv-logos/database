@@ -20,8 +20,6 @@ longest side; **SVG is preferred**. Use the version currently on air.
 | [logos/edit](../../issues/new?template=02_logos_edit.yml) | replace a logo (new branding, better quality, wrong logo) | yes |
 | [logos/remove](../../issues/new?template=03_logos_remove.yml) | remove a wrong or outdated logo | yes |
 | [logos/request](../../issues/new?template=04_logos_request.yml) | ask for a logo when you do not have the image | no: someone answers with logos/add |
-| [aliases/add](../../issues/new?template=05_aliases_add.yml) | link the ID a TV guide uses to a channel | yes |
-| [aliases/remove](../../issues/new?template=06_aliases_remove.yml) | remove a wrong alias | yes |
 | [channels/add](../../issues/new?template=07_channels_add.yml) | add a channel that is not listed yet (in iptv-org or not) | yes |
 | [channels/edit](../../issues/new?template=08_channels_edit.yml) | correct a channel: new name, website, closed, main channel, iptv-org or Wikidata ID | yes |
 
@@ -34,9 +32,10 @@ it keeps its ID and its logo. You never choose a channel's ID: it is made here.
 
 Channels added to iptv-org are also registered every night (followed countries).
 
-### A channel without a TV guide ID
+### TV guides
 
-Nothing to do: a guide ID is optional. An alias only helps to find a logo from the ID a guide uses.
+TV guides and their link to our channels are kept by the [epg repository](https://github.com/worldwide-tv-logos/epg): a guide linked to the wrong channel
+is corrected there.
 
 ## Many logos at once (pull request)
 
@@ -61,12 +60,5 @@ Commit `data/`, `logos/` and `sources/` together, with a commit message in Engli
 | origin | where the original comes from: URL, or `issue #N` | `issue #12` |
 | added, updated | dates (YYYY-MM-DD) | `2026-11-21` |
 
-### data/aliases.csv
-
-| Field | Description | Example |
-|---|---|---|
-| epg_id | ID of the channel in the guide | `France3-Alsace.fr` |
-| source | short name of the guide | `iptv-epg-fr` |
-| channel | our channel ID | `ch_dhk02zjhwa` |
 
 More: [scripts](.github/docs/scripts.md), [workflows](.github/docs/workflows.md).

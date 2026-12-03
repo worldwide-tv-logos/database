@@ -1,11 +1,11 @@
 <script setup lang="ts">
-// "Try it" box of the docs (used in Markdown as ::guide-lookup): finds channels by a TV guide ID, an iptv-org or
-// Wikidata ID, our ID or a name, with the same index as the search of the website (search.json, loaded on first use).
+// "Try it" box of the docs (used in Markdown as ::guide-lookup): finds channels by an iptv-org or Wikidata ID,
+// our ID or a name, with the same index as the search of the website (search.json, loaded on first use).
 import type { SearchRow } from '~/composables/useCatalog'
 
 const props = withDefaults(defineProps<{ placeholder?: string, examples?: string[] }>(), {
-  placeholder: 'A TV guide ID, an iptv-org ID or a channel name',
-  examples: () => ['TF1+1.fr', 'France3.fr@Alsace', 'France3-Alsace.fr', 'Canal+ Sport']
+  placeholder: 'An iptv-org ID or a channel name',
+  examples: () => ['France3.fr@Alsace', 'TF1 +1', 'Canal+ Sport']
 })
 
 const term = ref('')
@@ -80,8 +80,7 @@ function matched(row: SearchRow): string {
         </li>
       </ul>
       <p v-else-if="term.trim().length >= 2 && status === 'success'" class="text-sm text-muted">
-        Nothing found. A guide channel is found once it is matched with a score of 0.9 or more; for others, use
-        <code>guides.json</code> or ask for an alias.
+        Nothing found. A TV guide ID is looked up in <code>mapping.json</code> of the epg repository.
       </p>
     </div>
   </UCard>
