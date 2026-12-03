@@ -69,7 +69,7 @@ from a harvest. Check the same three points, then:
 | `reject <channel id> --base ../base --reason "..."` | refuse a logo of a harvest: back to the logo of main, URL never proposed again |
 | `move <id> <other id>` / `remove <id>` | a channel registered twice / remove a wrong logo |
 | `channel <ref>` / `channel-add` / `channel-edit` / `channel-map` | our channel registry (`data/channels.csv`): `ch_` IDs that never change, iptv-org and Wikidata IDs mapped; see roadmap/ |
-| `verdict ready\|hold "<report>"` | your decision for the workflow: `ready` is merged automatically, `hold` (something broken) waits for a maintainer |
+| `verdict ready\|hold "<report>"` | your decision for the workflow: `ready` is merged automatically, `hold` (something broken) is closed and done again (`review:redo`) |
 
 Wikidata gives dates: a logo with an end date, or whose file name gives a period already over ("2011-2017"), is an
 old branding and is never proposed. The website of the channel is the best proof of what is on air now.
@@ -164,6 +164,24 @@ edition of a channel here (then `--parent <id>`). Then
 `uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]`
 (`--any-country` for a country not followed). Not a real channel, or not checkable: add nothing, say why (it is no
 longer proposed after a week). Once added, epg maps its guide by name at its next pass.
+
+## Health check (`health.yml`, autonomous)
+
+Every day `temp/health.md` lists what went wrong; you fix each problem, nobody comes after you:
+
+- **A workflow whose last run failed**: read why (`gh run view <id> --log-failed`). A passing cause (network, a
+  site down, a usage limit, a run cancelled by a newer one): `gh run rerun <id> --failed`, or `gh workflow run` it
+  again. A fault of the code or of a workflow file: fix it on a branch (`git switch -c fix/<short name>`), run
+  `uv run pytest -q` and `uv run ruff check .`, push, `gh pr create`, wait for `gh pr checks --watch`, then
+  `gh pr merge --squash --delete-branch`; never change data by hand (`data/` only through `uv run logos`).
+- **A pull request of the bot left open**: `review:redo` that `redo.sh` did not manage: see why in the retry run,
+  then close it and start its workflow again (`.github/scripts/redo.sh` says which); `review:ready` that cannot be
+  merged: same. An old `needs:maintainer` label: treat it as `review:redo`.
+- **An issue labelled needs:maintainer** (old label): do what it asks if it is a request you can settle with the
+  tools above, else close it with the reason.
+
+Comment on the `health` issue what you did, one line per problem. A problem you could not fix stays listed the next
+day: say what is missing.
 
 ## Reviewing other requests
 

@@ -9,6 +9,7 @@ name: harvest
 # countries at a time (to fill a country quickly, e.g. before it is opened by an application).
 # One pull request per followed country (data/countries.csv), reviewed by Claude, merged automatically when Claude
 # says it is ready and the repository variable AUTO_MERGE is not false.
+run-name: "harvest (${{ inputs.mode || (github.event.schedule == '0 4 * * 3' && 'hunt') || 'harvest' }})"
 on:
   workflow_dispatch:
     inputs:
@@ -47,7 +48,7 @@ jobs:
           for cc in $(tail -n +2 data/countries.csv | cut -d, -f1); do
             if [ -n "$ONLY" ] && [[ " ${ONLY//,/ } " != *" $cc "* ]]; then continue; fi
             if [ -n "$(gh pr list -R "$GITHUB_REPOSITORY" --head "$MODE/$cc" --state open --json number,labels \
-                  --jq '.[] | select(all(.labels[]; .name != "needs:maintainer")) | .number')" ]; then
+                  --jq '.[] | select(all(.labels[]; .name != "review:redo")) | .number')" ]; then
               echo "$cc: the previous $MODE waits to be merged"; continue
             fi
             out+=("\"$cc\"")

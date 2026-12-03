@@ -2,7 +2,8 @@ name: changes
 # Every Monday: the "iptv-org changes" issue lists what needs a look after changes at iptv-org (renames and closures
 # are applied every night by `update`): logos of channels renamed in the week (a new branding?), channels no longer
 # in iptv-org, and the requests open at iptv-org for the followed countries (information). Claude checks them in a
-# pull request, merged when it says ready and the repository variable AUTO_MERGE is not false.
+# pull request, merged when it says ready and the repository variable AUTO_MERGE is not false; the issue is then
+# closed (the next Monday lists the new changes).
 on:
   workflow_dispatch:
   schedule:
@@ -58,3 +59,12 @@ jobs:
         run: |
           printf 'Changes on the iptv-org side, applied by Claude (see the issue labelled iptv-org:changes).\n' > temp/changes-pr.md
           bash .github/scripts/publish.sh "iptv-org-changes" "Apply iptv-org changes" temp/changes-pr.md
+      - name: the issue closed once Claude has handled every line (the next Monday lists the new changes)
+        if: env.HAS_CLAUDE == 'true' && steps.issue.outputs.todo == 'yes' && hashFiles('temp/verdict.json') != ''
+        run: |
+          state=$(python3 -c 'import json; print(json.load(open("temp/verdict.json"))["state"])')
+          [ "$state" = ready ] || exit 0
+          python3 -c 'import json; print("Handled by Claude:\n\n" + json.load(open("temp/verdict.json"))["text"])' > temp/changes-done.md
+          for n in $(gh issue list --label iptv-org:changes --state open --json number --jq '.[].number'); do
+            gh issue comment "$n" --body-file temp/changes-done.md && gh issue close "$n" --reason completed
+          done

@@ -1,0 +1,12 @@
+[
+  {"workflow": "update.yml", "daily": "03:00"},
+  {"workflow": "status_check.yml", "daily": "05:30"},
+  {"workflow": "health.yml", "daily": "08:30"},
+  {"workflow": "retry.yml", "every_hours": 3, "at": "00:45"},
+  {"workflow": "harvest.yml", "weekly": "sun 04:00", "title": "(harvest)", "inputs": {"mode": "harvest"}},
+  {"workflow": "harvest.yml", "weekly": "wed 04:00", "title": "(hunt)", "inputs": {"mode": "hunt"}},
+  {"workflow": "changes.yml", "weekly": "mon 06:00"},
+  {"workflow": "site_check.yml", "weekly": "thu 04:00"},
+  {"workflow": "epg_check.yml", "weekly": "fri 04:00"},
+  {"workflow": "report.yml", "monthly": "1 07:00"}
+]

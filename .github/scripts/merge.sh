@@ -5,7 +5,8 @@
 #
 # Waits until GitHub knows whether it can be merged, merges it, and when main moved meanwhile puts it on top of main
 # again (sync.sh) and retries. Still not merged: the label review:ready stays and the retry workflow tries again a few
-# hours later. Invalid once on top of main: label needs:maintainer. Nothing left (main already holds it): closed.
+# hours later. Invalid once on top of main: label review:redo (done again by the retry workflow). Nothing left
+# (main already holds it): closed.
 set -uo pipefail
 number=$1 branch=$2
 source "$(dirname "$0")/sync.sh"
@@ -31,8 +32,8 @@ for attempt in 1 2 3 4 5; do
     exit 0
   fi
   if [ $rc != 0 ]; then
-    gh pr edit "$number" --remove-label review:ready --add-label needs:maintainer > /dev/null
-    gh pr comment "$number" --body "Could not be put on top of main: a maintainer is needed (see the workflow log)."
+    gh pr edit "$number" --remove-label review:ready --add-label review:redo > /dev/null
+    gh pr comment "$number" --body "Could not be put on top of main: it is done again from the current main."
     exit 1
   fi
   git push -q -f origin "HEAD:$branch"

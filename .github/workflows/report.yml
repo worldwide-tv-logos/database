@@ -1,6 +1,6 @@
 name: report
 # On the 1st of every month: Claude writes an activity report as an issue (what was added, rejected, merged, what
-# waits for a maintainer), so that maintainers can check its work without following every pull request.
+# what the health check fixed), so that maintainers can check its work without following every pull request.
 on:
   workflow_dispatch:
   schedule:
@@ -30,8 +30,8 @@ jobs:
             "Monthly report: <month year>" with the label `report` (`gh issue create`). Use `git log`,
             `gh pr list --state all`, `gh issue list --state all` and data/rejected.csv. Include: logos added and
             replaced (count per country), pull requests merged automatically and by maintainers, logos rejected
-            (with reasons), what waits for a maintainer (label needs:maintainer, open pull requests), anything that
-            failed (workflow runs: `gh run list --status failure`). Short, factual, numbers checked; sign
+            (with reasons), what the health check fixed (issue labelled `health` and its comments), open pull
+            requests, anything that failed (workflow runs: `gh run list --status failure`). Short, factual, numbers checked; sign
             "Report by Claude (automated)".
           claude_args: |
             --permission-mode default
