@@ -50,5 +50,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data logos sources
           git commit -q -m "Reject $channel"
-          for i in 1 2 3; do git push -q && break; [ $i = 3 ] && exit 1; echo "push failed, trying again"; sleep $((i * 60)); done
+          for i in 1 2 3; do git -c http.postBuffer=524288000 push -q && break; [ $i = 3 ] && exit 1; echo "push failed, trying again"; sleep $((i * 60)); done
           gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body "Rejected \`$channel\`: removed from this pull request and never proposed again."
