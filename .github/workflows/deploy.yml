@@ -25,22 +25,14 @@ jobs:
           key: export-cache-${{ github.run_id }}
           restore-keys: export-cache-
       - run: uv run logos export
-      # the website (site/, Nuxt): static pages, then the data and logos of .api/ next to them
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 24
-          cache: npm
-          cache-dependency-path: site/package-lock.json
-      - run: npm install --no-audit --no-fund   # not `npm ci`: the lock file made on Windows lacks Linux-only optional packages
-        working-directory: site
-      - run: npx nuxt generate
-        working-directory: site
+      # the data and logos only: the website is the `website` repository (it reads these files); the pages of the
+      # former website here send their visitors to it
+      - run: python3 .github/scripts/redirects.py .api "$WEBSITE"
         env:
-          NUXT_APP_BASE_URL: /database/
-      - run: cp -r .api/. site/.output/public/
+          WEBSITE: https://website-theta-topaz-e8s557dw3w.vercel.app
       - uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ github.token }}
-          publish_dir: ./site/.output/public
+          publish_dir: ./.api
           publish_branch: gh-pages
           commit_message: '[bot] deploy'

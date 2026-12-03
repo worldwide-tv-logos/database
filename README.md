@@ -1,4 +1,4 @@
-<p align="center"><img src="site/public/logo-mark.svg" width="96" alt="Worldwide TV Logos"></p>
+<p align="center"><img src=".github/logo-mark.svg" width="96" alt="Worldwide TV Logos"></p>
 
 <h1 align="center">Worldwide TV Logos</h1>
 
@@ -44,7 +44,7 @@ heavy use.
 | [`channels.json`](https://worldwide-tv-logos.github.io/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
-[`mapping.json`](https://worldwide-tv-logos.github.io/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv-logos.github.io/database/docs/getting-started/api).
+[`mapping.json`](https://worldwide-tv-logos.github.io/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://website-theta-topaz-e8s557dw3w.vercel.app/docs/getting-started/api).
 
 ## Where the logos come from
 
@@ -108,7 +108,6 @@ logos/               the logos (PNG), named after our channel ID
 sources/             the originals they were built from (same name, original extension)
 missing/<cc>.md      channels of the country that still have no logo here
 roadmap/             the plan: our own channel registry
-site/                the website (Nuxt, from the Nuxt UI docs template; its data is built by `logos export`)
 worldwide_tv_logos/  the tools (`uv run logos --help`, see .github/docs/scripts.md)
 tests/               tests of the tools
 ```
