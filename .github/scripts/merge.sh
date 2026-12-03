@@ -36,7 +36,7 @@ for attempt in 1 2 3 4 5; do
     gh pr comment "$number" --body "Could not be put on top of main: it is done again from the current main."
     exit 1
   fi
-  git push -q -f origin "HEAD:$branch"
+  push -q -f origin "HEAD:$branch"
 done
 echo "could not be merged yet: the retry workflow tries again"
 exit 1
