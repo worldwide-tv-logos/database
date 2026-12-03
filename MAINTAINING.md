@@ -15,7 +15,8 @@ something.
 1. Open the [requests that passed the checks](../../issues?q=is%3Aopen+label%3Acheck%3Apassed+-label%3Aapproved).
 2. For each one, review it (below), then add the `approved` label, or comment and close it.
 3. Done: the nightly `update` workflow (03:00 UTC) applies each approved request alone, commits it, closes the
-   issue with a summary, and the `deploy` workflow publishes the site.
+   issue with a summary, and the `deploy` workflow publishes the data
+   and logos, read by the [website](https://website-theta-topaz-e8s557dw3w.vercel.app).
 
 A request labelled `check:failed` waits for its author: the bot has already explained what to fix, and checks it
 again when the issue is edited. Close it after 30 days without an answer.
