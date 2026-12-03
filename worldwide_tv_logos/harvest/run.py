@@ -48,12 +48,13 @@ from worldwide_tv_logos.sources.names import channel_keys
 
 def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: Path, pause: float = 2.0, limit: int = 0, updates: bool = False, downloader=None,
             log=print, wikidata: bool = True, deep: bool = False, only: list[str] | None = None,
-            prove: bool = True) -> dict[str, int]:
+            prove: bool = True, minutes: float = 0, clock=time.time) -> dict[str, int]:
     """Missing logos of the country (and, with `updates`, better or newer versions of its current logos) into
     out/: originals, manifest.csv for `logos import`, report.csv, doubts.csv, summary.md, contact sheets.
     `wikidata`: also Wikidata and Wikipedia; `deep`: every source for every channel, the website included;
     `only`: these channel IDs only (logos hunt); `prove`: look for each logo kept on its channel's website
-    (proofs.check_all), for the review."""
+    (proofs.check_all), for the review. `minutes`: time budget of the collection (0: none); the channels not
+    reached in time are left for a later run (the slices turn every week), what was found is reviewed."""
     downloader = downloader or net.download
     current = {x.logo_id: x for x in db.logos.values() if not x.variant}
     try:
@@ -75,7 +76,14 @@ def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: P
     (out / 'originals').mkdir(parents=True, exist_ok=True)
     report, kept, changes = [], [], {}
     last = 0.0
+    deadline = clock() + minutes * 60 if minutes else None
+    looked = 0
     for c in channels:
+        if deadline is not None and clock() > deadline:
+            log(f'time budget of {minutes:g} min reached: {len(channels) - looked} of {len(channels)} channels left '
+                'for a later run')
+            break
+        looked += 1
         cands = [Candidate(src, url) for src, url in sources.collect(c, ctx) if (c['id'], url) not in rejected]
         for cand in cands:
             wait = last + pause - time.time()
@@ -137,7 +145,7 @@ def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: P
                                     newline='\n')
     sheets = contact_sheets(kept, out)
     return {'channels': len(channels), 'kept': len(kept), 'updates': len(changes), 'doubts': len(doubts),
-            'candidates': len(report), 'sheets': len(sheets)}
+            'candidates': len(report), 'sheets': len(sheets), 'looked': looked}
 
 
 def owners(db: Database) -> dict[str, tuple[str, str]]:
