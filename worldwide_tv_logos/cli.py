@@ -961,6 +961,49 @@ def cmd_channel_map(args, db: Database) -> int:
     return 0
 
 
+STATUS_RECHECK = 90     # days: a channel whose status was set here is not proposed again before
+
+
+def status_cases(db: Database, mapping: dict, today: str) -> list[dict]:
+    """Channels closed here that a TV guide still gives real programmes for (`closed` of epg's mapping.json), except
+    the ones whose status was set here less than STATUS_RECHECK days ago."""
+    import datetime
+    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=STATUS_RECHECK)).isoformat()
+    found: dict[str, list[str]] = {}
+    for feed, m in mapping.get('feeds', {}).items():
+        for gid, cid in (m.get('closed') or {}).items():
+            found.setdefault(cid, []).append(f'{feed}:{gid}')
+    out = []
+    for cid, where in sorted(found.items()):
+        c = db.channels.get(cid)
+        if c is None or c.status != 'closed' or (c.updated and c.updated >= cutoff):
+            continue
+        out.append({'id': c.id, 'name': c.name, 'country': c.country, 'website': c.website,
+                    'iptv': registry.iptv_id(db, c.id) or '', 'guides': where})
+    return out
+
+
+def cmd_status_check(args, db: Database) -> int:
+    """The channels closed here that a TV guide still gives programmes for, for review (status_check.yml):
+    temp/status/summary.md. The reviewer sets their status with channel-edit (kept against iptv-org afterwards)."""
+    from worldwide_tv_logos import guides
+    cases = status_cases(db, guides.epg_mapping(db.root), registry.today())
+    lines = ['# Status of closed channels', '',
+             (f'{len(cases)} channels are closed here (from iptv-org, most often) while a TV guide still gives '
+              'programmes for them (worldwide-tv-logos/epg). Check each one on the web and set its status.'), '',
+             '| Channel | Country | Website | iptv-org ID | Guides with programmes |', '|---|---|---|---|---|']
+    lines += [f'| {c["name"]} `{c["id"]}` | {c["country"]} | {c["website"] or ""} | {c["iptv"]} | '
+              + ', '.join(f'`{g}`' for g in c['guides']) + ' |' for c in cases]
+    out = db.root / 'temp' / 'status'
+    out.mkdir(parents=True, exist_ok=True)
+    (out / 'summary.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+    print(f'cases: {len(cases)}')
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
+            fh.write(f'cases={len(cases)}\n')
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog='logos')
     ap.add_argument('--root', default=None, help='repository root (default: this repository)')
@@ -1124,6 +1167,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--status', choices=registry.STATUSES)
     p.add_argument('--parent', help='main channel, or the channel it merged into ("" for none)')
     p.set_defaults(func=cmd_channel_edit)
+    p = sub.add_parser('status-check', help='closed channels that a TV guide still gives programmes for (review)')
+    p.set_defaults(func=cmd_status_check)
     p = sub.add_parser('channel-map', help='map an iptv-org or Wikidata ID to a channel of the registry')
     p.add_argument('ref')
     p.add_argument('source', choices=sorted(registry.SOURCES))

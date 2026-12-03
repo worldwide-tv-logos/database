@@ -108,6 +108,13 @@ iptv-org (every country in about 8 weeks). Replacements proved by the channel we
 the other cases (`logos set` the guide's logo when it is the current one, `logos dismiss` it otherwise, with the page
 that proved it). One pull request per country (branch `epg/<cc>`), merged when Claude says it is ready.
 
+## status check
+
+Every day at 05:30 UTC: `logos status-check` lists the channels closed here (from iptv-org, most often) that a TV
+guide of worldwide-tv-logos/epg still gives real programmes for. Claude checks each one on the web and sets its
+status with `logos channel-edit` (kept against iptv-org afterwards; a channel confirmed closed is not asked again
+for 90 days). One pull request (branch `status/check`), merged when Claude says it is ready.
+
 ## site-check
 
 Thursday 04:00 UTC: `logos site-check --country <cc>` for every followed country, a weekly slice of 150 current

@@ -1243,6 +1243,18 @@ def test_lookup_and_channels_json(db, tmp_path):
     assert channels[ALS]['iptv_ids'] == ['France3.fr@Alsace'] and channels[F3]['iptv_ids'] == ['France3.fr']
 
 
+def test_closed_channels_with_programmes_are_checked(db):
+    mapping = {'feeds': {'xmltvfr': {'closed': {'TF1.fr': TF1, 'Bis.fr': BIS}},
+                         'iptv-epg-fr': {'closed': {'TF1-X.fr': TF1}}}}
+    db.channels[TF1].status = 'closed'
+    db.channels[BIS].status, db.channels[BIS].updated = 'closed', '2026-11-30'      # set here not long ago
+    cases = cli.status_cases(db, mapping, '2026-12-03')
+    assert [(c['id'], c['guides']) for c in cases] == [(TF1, ['xmltvfr:TF1.fr', 'iptv-epg-fr:TF1-X.fr'])]
+    assert [c['id'] for c in cli.status_cases(db, mapping, '2027-06-01')] == [TF1, BIS]   # asked again later
+    db.channels[TF1].status = 'active'
+    assert cli.status_cases(db, mapping, '2026-12-03') == []                             # active here: nothing
+
+
 def _drawing(fill, box=None, outline=None, size=(400, 160)):
     """A test logo on a transparent background: thick bars standing for letters, optionally inside a box."""
     from PIL import ImageDraw
