@@ -113,7 +113,10 @@ that proved it). One pull request per country (branch `epg/<cc>`), merged when C
 Every day at 05:30 UTC: `logos status-check` lists the channels closed here (from iptv-org, most often) that a TV
 guide of worldwide-tv-logos/epg still gives real programmes for. Claude checks each one on the web and sets its
 status with `logos channel-edit` (kept against iptv-org afterwards; a channel confirmed closed is not asked again
-for 90 days). One pull request (branch `status/check`), merged when Claude says it is ready.
+for 90 days). The same run lists the channels that a guide of epg gives and that are not in the registry
+(`missing.json` of epg, checked by epg's reviewer, proposed for a week): Claude adds the real ones with
+`logos channel-add`, and epg maps their guide by name at its next pass. One pull request (branch `status/check`),
+merged when Claude says it is ready.
 
 ## site-check
 

@@ -1255,6 +1255,15 @@ def test_closed_channels_with_programmes_are_checked(db):
     assert cli.status_cases(db, mapping, '2026-12-03') == []                             # active here: nothing
 
 
+def test_channels_missing_from_the_registry_are_proposed_for_a_week(db):
+    def row(name, cc='fr', day='2026-12-02'):
+        return {'feed': 'xmltvfr', 'guide_id': name, 'name': name, 'country': cc, 'website': '', 'date': day}
+    missing = {'channels': [row('Canal Z'), row('canal z'), row('TF1'), row('Old One', day='2026-11-01'),
+                            row('Canal Z', 'be')]}
+    found = cli.missing_cases(db, missing, '2026-12-03')
+    assert [(r['name'], r['country']) for r in found] == [('Canal Z', 'fr'), ('Canal Z', 'be')]   # TF1 is here
+
+
 def _drawing(fill, box=None, outline=None, size=(400, 160)):
     """A test logo on a transparent background: thick bars standing for letters, optionally inside a box."""
     from PIL import ImageDraw
