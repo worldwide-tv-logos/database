@@ -87,15 +87,22 @@ def match_name(db: Database, name: str, cc: str, index=None) -> list[dict]:
 def epg_mapping(root: Path, downloader=None, log=print) -> dict:
     """mapping.json of worldwide-tv-logos/epg ({feeds: {source: {mapped: {guide ID: [channel, how]}}}}), cached one
     day in .cache/epg/; {} when it cannot be read (never blocking)."""
-    path = Path(root) / '.cache' / 'epg' / 'mapping.json'
+    return epg_file(root, 'mapping.json', downloader, log)
+
+
+def epg_file(root: Path, name: str, downloader=None, log=print) -> dict:
+    """A JSON file published by worldwide-tv-logos/epg (mapping.json, missing.json), cached one day in .cache/epg/;
+    {} when it cannot be read (never blocking)."""
+    path = Path(root) / '.cache' / 'epg' / name
     if not path.is_file() or time.time() - path.stat().st_mtime > EPG_MAPPING_MAX_AGE:
         try:
-            data = (downloader or net.download)(EPG_MAPPING_URL, accept='application/json')
+            data = (downloader or net.download)(EPG_MAPPING_URL.replace('mapping.json', name),
+                                                accept='application/json')
             json.loads(data)
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
         except Exception as exc:  # noqa: BLE001 - the copy of the day before serves, else nothing
-            log(f'mapping.json of epg unavailable ({exc})')
+            log(f'{name} of epg unavailable ({exc})')
             if not path.is_file():
                 return {}
     return json.loads(path.read_text(encoding='utf-8'))

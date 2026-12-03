@@ -139,7 +139,7 @@ The bot has already checked the format, the country code, the IDs and duplicates
 - Approve when these hold, even when you could not open every page (say what you could not check); refuse only for a
   concrete reason, saying it.
 
-## Status of closed channels (`status_check.yml`, autonomous)
+## Status of closed channels and missing channels (`status_check.yml`, autonomous)
 
 The registry takes the status of a channel from iptv-org, which is sometimes wrong. Every day,
 `uv run logos status-check` lists the channels closed here that a TV guide still gives real programmes for
@@ -155,6 +155,15 @@ channel's old schedule). For each channel:
 
 A status set here is kept against iptv-org afterwards. The report gives, for each channel, its status and the page
 that proves it.
+
+The same summary lists the **channels missing from the registry**: a TV guide of epg gives them, and epg's reviewer
+found no channel of ours for them (`missing.json` of epg). For each one, check on the web that it is a TV channel
+broadcast in that country (its website, or another reliable page), not already here under another name
+(`uv run logos channel <name>`, also in the neighbouring countries for a channel of several markets), and not an
+edition of a channel here (then `--parent <id>`). Then
+`uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]`
+(`--any-country` for a country not followed). Not a real channel, or not checkable: add nothing, say why (it is no
+longer proposed after a week). Once added, epg maps its guide by name at its next pass.
 
 ## Reviewing other requests
 

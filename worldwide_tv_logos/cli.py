@@ -983,24 +983,57 @@ def status_cases(db: Database, mapping: dict, today: str) -> list[dict]:
     return out
 
 
+MISSING_DAYS = 7       # days a channel reported missing by epg is proposed (then it is left: refused or added)
+
+
+def missing_cases(db: Database, missing: dict, today: str) -> list[dict]:
+    """Channels a TV guide gives that are not in the registry (`missing.json` of epg, checked by its reviewer),
+    reported in the last MISSING_DAYS days, except those that have a channel of that name in their country now."""
+    import datetime
+    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=MISSING_DAYS)).isoformat()
+    names: dict[str, set[str]] = {}
+    for c in db.channels.values():
+        names.setdefault(c.country, set()).update(registry.slug_base(n) for n in [c.name, *c.alias_list])
+    out, seen = [], set()
+    for r in missing.get('channels', []):
+        key = (r.get('country', ''), registry.slug_base(r.get('name', '')))
+        if r.get('date', '') < cutoff or not key[1] or key[1] in names.get(key[0], set()) or key in seen:
+            continue
+        seen.add(key)
+        out.append(r)
+    return out
+
+
 def cmd_status_check(args, db: Database) -> int:
-    """The channels closed here that a TV guide still gives programmes for, for review (status_check.yml):
-    temp/status/summary.md. The reviewer sets their status with channel-edit (kept against iptv-org afterwards)."""
+    """For review (status_check.yml), in temp/status/summary.md: the channels closed here that a TV guide still gives
+    programmes for (the reviewer sets their status with channel-edit, kept against iptv-org afterwards), and the
+    channels a TV guide gives that are not in the registry (the reviewer adds them with channel-add)."""
     from worldwide_tv_logos import guides
-    cases = status_cases(db, guides.epg_mapping(db.root), registry.today())
-    lines = ['# Status of closed channels', '',
+    today = registry.today()
+    cases = status_cases(db, guides.epg_mapping(db.root), today)
+    missing = missing_cases(db, guides.epg_file(db.root, 'missing.json'), today)
+    lines = ['# Status of channels', '',
              (f'{len(cases)} channels are closed here (from iptv-org, most often) while a TV guide still gives '
-              'programmes for them (worldwide-tv-logos/epg). Check each one on the web and set its status.'), '',
-             '| Channel | Country | Website | iptv-org ID | Guides with programmes |', '|---|---|---|---|---|']
-    lines += [f'| {c["name"]} `{c["id"]}` | {c["country"]} | {c["website"] or ""} | {c["iptv"]} | '
-              + ', '.join(f'`{g}`' for g in c['guides']) + ' |' for c in cases]
+              'programmes for them (worldwide-tv-logos/epg), and '
+              f'{len(missing)} channels given by a TV guide are not in the registry.'), '']
+    if cases:
+        lines += ['## Closed channels with programmes', '',
+                  '| Channel | Country | Website | iptv-org ID | Guides with programmes |', '|---|---|---|---|---|']
+        lines += [f'| {c["name"]} `{c["id"]}` | {c["country"]} | {c["website"] or ""} | {c["iptv"]} | '
+                  + ', '.join(f'`{g}`' for g in c['guides']) + ' |' for c in cases]
+    if missing:
+        lines += ['', '## Channels missing from the registry', '',
+                  '| Name | Country | Website | Guide channel |', '|---|---|---|---|']
+        lines += [f'| {r["name"]} | {r["country"]} | {r.get("website", "")} | `{r["feed"]}:{r["guide_id"]}` |'
+                  for r in missing]
     out = db.root / 'temp' / 'status'
     out.mkdir(parents=True, exist_ok=True)
     (out / 'summary.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
-    print(f'cases: {len(cases)}')
+    n = len(cases) + len(missing)
+    print(f'cases: {n}')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:
-            fh.write(f'cases={len(cases)}\n')
+            fh.write(f'cases={n}\n')
     return 0
 
 

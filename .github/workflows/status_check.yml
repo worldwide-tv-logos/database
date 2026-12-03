@@ -1,7 +1,9 @@
 name: status check
 # Every day: the channels closed here (from iptv-org, most often) that a TV guide still gives real programmes for
-# (`closed` of the mapping.json of worldwide-tv-logos/epg). Claude checks each one on the web and sets its status
-# with `logos channel-edit` (CLAUDE.md, "Status of closed channels"): a status set here is kept against iptv-org.
+# (`closed` of the mapping.json of worldwide-tv-logos/epg), and the channels a TV guide gives that are not in the
+# registry (missing.json of epg). Claude checks each one on the web, sets the status with `logos channel-edit` (kept
+# against iptv-org afterwards) and adds the missing channels with `logos channel-add` (CLAUDE.md, "Status of closed
+# channels and missing channels").
 # Merged automatically when Claude says it is ready and the repository variable AUTO_MERGE is not false.
 on:
   workflow_dispatch:
@@ -27,7 +29,7 @@ jobs:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v10.3.3
       - run: uv sync
-      - name: closed channels with programmes
+      - name: closed channels with programmes, channels missing from the registry
         id: cases
         run: uv run logos status-check
       - name: review by Claude
@@ -38,14 +40,14 @@ jobs:
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
-            You check the status of closed channels of ${{ github.repository }}, following CLAUDE.md ("Status of
-            closed channels"). The list is temp/status/summary.md: decide EVERY channel yourself, nobody reviews
-            after you. Finish with exactly one `uv run logos verdict ready "<report>"`, the report listing every
-            channel, its status and the page that proves it.
+            You check the channels of ${{ github.repository }} listed in temp/status/summary.md, following
+            CLAUDE.md ("Status of closed channels and missing channels"): decide EVERY channel yourself, nobody
+            reviews after you. Finish with exactly one `uv run logos verdict ready "<report>"`, the report listing
+            every channel, the decision and the page that proves it.
           claude_args: |
             --permission-mode default
             --max-turns 200
-            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos channel:*),Bash(uv run logos channel-edit:*),Bash(uv run logos lookup:*),Bash(uv run logos verdict:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos channel:*),Bash(uv run logos channel-edit:*),Bash(uv run logos channel-add:*),Bash(uv run logos lookup:*),Bash(uv run logos verdict:*)"
       - name: why Claude stopped
         if: steps.review.outcome == 'failure'
         run: |
@@ -54,4 +56,4 @@ jobs:
       - name: pull request (merged when Claude says ready unless AUTO_MERGE is false)
         if: steps.cases.outputs.cases != '0' && steps.review.outcome == 'success'
         run: |
-          bash .github/scripts/publish.sh "status/check" "Status of closed channels $(date -u +%F)" temp/status/summary.md
+          bash .github/scripts/publish.sh "status/check" "Status of channels $(date -u +%F)" temp/status/summary.md
