@@ -41,7 +41,7 @@ git commit -q -m "$title"
 rc=0; sync || rc=$?
 if [ $rc = 2 ]; then echo "nothing to publish once on top of main"; exit 0; fi
 [ $rc = 0 ] || state=hold
-git push -q -f origin "$branch"
+push -q -f origin "$branch"
 number=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')
 if [ -z "$number" ]; then
   gh pr create --head "$branch" --base main --title "$title" --body-file temp/pr-body.md > /dev/null
