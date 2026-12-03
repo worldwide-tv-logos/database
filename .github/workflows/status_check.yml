@@ -1,0 +1,57 @@
+name: status check
+# Every day: the channels closed here (from iptv-org, most often) that a TV guide still gives real programmes for
+# (`closed` of the mapping.json of worldwide-tv-logos/epg). Claude checks each one on the web and sets its status
+# with `logos channel-edit` (CLAUDE.md, "Status of closed channels"): a status set here is kept against iptv-org.
+# Merged automatically when Claude says it is ready and the repository variable AUTO_MERGE is not false.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5 * * *'       # after the guides of the night
+permissions:
+  actions: write               # publishes the website right after a merge (merge.sh)
+  contents: write
+  pull-requests: write
+  id-token: write
+concurrency: status-check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      AUTO_MERGE: ${{ vars.AUTO_MERGE }}
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv sync
+      - name: closed channels with programmes
+        id: cases
+        run: uv run logos status-check
+      - name: review by Claude
+        id: review
+        if: steps.cases.outputs.cases != '0' && env.HAS_CLAUDE == 'true'
+        continue-on-error: true      # Claude unavailable (usage limit...): the channels come back tomorrow
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            You check the status of closed channels of ${{ github.repository }}, following CLAUDE.md ("Status of
+            closed channels"). The list is temp/status/summary.md: decide EVERY channel yourself, nobody reviews
+            after you. Finish with exactly one `uv run logos verdict ready "<report>"`, the report listing every
+            channel, its status and the page that proves it.
+          claude_args: |
+            --permission-mode default
+            --max-turns 200
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos channel:*),Bash(uv run logos channel-edit:*),Bash(uv run logos lookup:*),Bash(uv run logos verdict:*)"
+      - name: why Claude stopped
+        if: steps.review.outcome == 'failure'
+        run: |
+          jq -r '.[] | select(.type == "result") | .result // .subtype' "$RUNNER_TEMP/claude-execution-output.json" || true
+          rm -f temp/verdict.json
+      - name: pull request (merged when Claude says ready unless AUTO_MERGE is false)
+        if: steps.cases.outputs.cases != '0' && steps.review.outcome == 'success'
+        run: |
+          bash .github/scripts/publish.sh "status/check" "Status of closed channels $(date -u +%F)" temp/status/summary.md

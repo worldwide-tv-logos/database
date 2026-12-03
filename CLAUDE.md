@@ -139,6 +139,23 @@ The bot has already checked the format, the country code, the IDs and duplicates
 - Approve when these hold, even when you could not open every page (say what you could not check); refuse only for a
   concrete reason, saying it.
 
+## Status of closed channels (`status_check.yml`, autonomous)
+
+The registry takes the status of a channel from iptv-org, which is sometimes wrong. Every day,
+`uv run logos status-check` lists the channels closed here that a TV guide still gives real programmes for
+(worldwide-tv-logos/epg): `temp/status/summary.md`. A guide is a signal, not a proof (some guides keep a closed
+channel's old schedule). For each channel:
+
+- **Still on air** (its website shows today's or this week's programmes, its live stream, recent news of it, or a TV
+  listings site of its country shows its programmes for these days): `uv run logos channel-edit <id> --status active`.
+- **Really closed** (its website or the news says it stopped, or it was replaced by another channel):
+  `uv run logos channel-edit <id> --status closed`, so that it is not asked again for 90 days; a channel replaced
+  by another one of the registry: `--status merged --parent <id of the other>`.
+- Not checkable: change nothing (it is asked again tomorrow) and say what could not be checked.
+
+A status set here is kept against iptv-org afterwards. The report gives, for each channel, its status and the page
+that proves it.
+
 ## Reviewing other requests
 
 - `logos:remove`: approve when the reason is checkable and true (wrong channel, outdated branding, poor quality).
