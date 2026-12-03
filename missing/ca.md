@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-288 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+285 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -83,7 +83,6 @@
 | `ch_5t9bg31hcy` | Declassified | Declassified.ca |
 | `ch_1jc2xtmqfb` | DesheBideshe TV | DesheBidesheTV.ca |
 | `ch_g7dtn0kx5f` | Deshi TV | DeshiTV.ca |
-| `ch_d1qq62pzwm` | Discovery Velocity | DiscoveryVelocity.ca |
 | `ch_3g3yhek734` | EMCI TV America | EMCITVAmerica.ca |
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |

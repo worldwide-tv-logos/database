@@ -1,11 +1,10 @@
 # Poland: channels without a logo
 
-291 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+292 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_wzdy14y72g` | 2x2 | 2x2.pl |
-| `ch_1f4xdk82dv` | ATM Rozrywka | ATMRozrywka.pl |
 | `ch_wx15svdjez` | ATM Rozrywka REWORK | ATMRozrywkaREWORK.pl |
 | `ch_et1072kqey` | Bialogardzka Telewizja Kablowa | BialogardzkaTelewizjaKablowa.pl |
 | `ch_b5jzqtvhqq` | Bigtime | Bigtime.pl |
