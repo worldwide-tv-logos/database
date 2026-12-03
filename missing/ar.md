@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-234 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+235 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -147,7 +147,6 @@
 | `ch_ngwtgjcgr1` | Hogar Shopping Club | HogarShoppingClub.ar |
 | `ch_7tgvemzvzf` | IglgroupTv | IglgroupTv.ar |
 | `ch_p2m4j94k8v` | Ingenio FM | IngenioFM.ar |
-| `ch_j58zyy6a6d` | Itel TV Canal 2 | ItelTVCanal2.ar |
 | `ch_13sa1yc324` | Kpop Mix | KpopMix.ar |
 | `ch_sb4259e21n` | Lapacho TV Canal 11 | LapachoTVCanal11.ar |
 | `ch_54kg0axafb` | Limay TV | LimayTV.ar |

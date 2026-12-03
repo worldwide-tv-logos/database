@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-424 of 591 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+424 of 593 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,6 +18,7 @@
 | `ch_bx2944f83n` | Al Rawda | AlRawda.fr |
 | `ch_wvwmjg73w6` | Al-Faydatou Tidjania TV | AlFaydatouTidjaniaTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
+| `ch_hc32b05qwp` | Auto Plus TV |  |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
 | `ch_8y3jx5nsmz` | BAZIK TV Hot | BAZIKTVHot.fr |
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
@@ -163,6 +164,7 @@
 | `ch_n4ge9kefsx` | TV5Monde Latin America | TV5MondeLatinAmerica.fr |
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
 | `ch_nj7han827y` | TV7 Colmar | TV7Colmar.fr |
+| `ch_kktk307haf` | Télé Kréol |  |
 | `ch_9ak554hwc8` | Ultra Nature | UltraNature.fr |
 | `ch_cy0gfys2z0` | ViaGuadeloupe | ViaGuadeloupe.fr |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
