@@ -18,6 +18,9 @@ beINSportsMax3.qa@MENA,beinsports-mena,ch_6ssa5qx9zt
 beINSportsNews.qa@SD,beinsports-mena,ch_e6q9ckmcj0
 beINSportsXtra1.qa@SD,beinsports-mena,ch_wgzmvxphzx
 beINSportsXtra2.qa@SD,beinsports-mena,ch_f5z7j8hx3c
+AFTER.FOOT.TV.fr,epgshare01-fr,ch_9nxxh6hks4
+BFM.MARSEILLE.PROVENCE.fr,epgshare01-fr,ch_e9rm6c099b
+Le.Figaro.TV.fr,epgshare01-fr,ch_f24q54kfsh
 Canal21.ar,iptv-epg-ar,ch_vvxhp1ghe5
 CanalDeLaCiudad.ar,iptv-epg-ar,ch_9yw78f9sn9
 ELNueve.ar,iptv-epg-ar,ch_fjmk76mp12
@@ -370,6 +373,7 @@ BFMALSACE.fr,iptv-epg-fr,ch_fxz11tzkns
 BFMDICIALPESDUSUD.fr,iptv-epg-fr,ch_qye1qv42gc
 BFMDICIHAUTE-PROVENCE.fr,iptv-epg-fr,ch_g401k2jjzk
 BFMGrandsReportages.fr,iptv-epg-fr,ch_r3qt39ex4g
+BFMMARSEILLEPROVENCE.fr,iptv-epg-fr,ch_e9rm6c099b
 BFMNORMANDIE.fr,iptv-epg-fr,ch_43grxq37fn
 BFMParis.fr,iptv-epg-fr,ch_skt0n7mnbm
 BFMTOULONVAR.fr,iptv-epg-fr,ch_3qgjqkmn04
@@ -418,6 +422,7 @@ Cine+Frisson.fr,iptv-epg-fr,ch_0getekra0s
 Cine+OCS.fr,iptv-epg-fr,ch_jgm7k377wv
 Cine+Premier.fr,iptv-epg-fr,ch_727jjsn2ns
 DREAMWORKS.fr,iptv-epg-fr,ch_z0p82xabs8
+DiscoveryInvestigation.fr,iptv-epg-fr,ch_3dzq5jm448
 DisneyJunior.fr,iptv-epg-fr,ch_2n20bmq408
 E!.fr,iptv-epg-fr,ch_0x7tvwanrw
 ERETV.fr,iptv-epg-fr,ch_76abm6c7pk
@@ -938,4 +943,9 @@ LATELE.uy,iptv-epg-uy,ch_281wfrtnwa
 TCCVIVO.uy,iptv-epg-uy,ch_8ykxqr374q
 TVCIUDAD.uy,iptv-epg-uy,ch_e96n16ed36
 VTVPLUS.uy,iptv-epg-uy,ch_zawfa0y3je
+DiscoveryInvestigation.fr,xmltvfr,ch_3dzq5jm448
+DisneyJunior.fr,xmltvfr,ch_2n20bmq408
+MCM.fr,xmltvfr,ch_2yznntjkcg
+NatGeoWild.fr,xmltvfr,ch_r71nkdckz5
+ProvenceAzur.fr,xmltvfr,ch_e9rm6c099b
 RTS.sn,xmltvfr,ch_x0140g7nbe
