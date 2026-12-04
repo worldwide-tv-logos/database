@@ -22,7 +22,7 @@ from pathlib import Path
 TITLE = 'Health check'
 LABEL = 'health'
 IGNORED = {'pages-build-deployment'}
-PUBLISHED = 'https://worldwide-tv-logos.github.io/database/logos.json'
+PUBLISHED = 'https://cdn.worldwide-tv.dev/database/logos.json'
 
 
 def gh(*args: str) -> str:
