@@ -1,6 +1,7 @@
 """Health check (workflow `health`, every day): what went wrong, for Claude to fix it in the same workflow.
 
 - the last run on main of a workflow failed (in the last eight days);
+- the published logos.json does not answer, or is empty;
 - a pull request of the bot still open after two days, or labelled review:redo for more than a day (redo.sh did not
   manage to do it again), or labelled needs:maintainer (an old label);
 - an issue labelled needs:maintainer (an old label).
@@ -15,11 +16,13 @@ import json
 import os
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 
 TITLE = 'Health check'
 LABEL = 'health'
 IGNORED = {'pages-build-deployment'}
+PUBLISHED = 'https://worldwide-tv-logos.github.io/database/logos.json'
 
 
 def gh(*args: str) -> str:
@@ -30,8 +33,17 @@ def ago(iso: str, now: datetime.datetime) -> float:
     return (now - datetime.datetime.fromisoformat(iso)).total_seconds() / 86400
 
 
+def published() -> list[str]:
+    try:
+        with urllib.request.urlopen(PUBLISHED, timeout=120) as r:
+            logos = json.load(r)
+    except Exception as exc:  # noqa: BLE001
+        return [f'- logos: {PUBLISHED} could not be read ({exc})']
+    return [] if logos else [f'- logos: {PUBLISHED} is empty']
+
+
 def problems(now: datetime.datetime) -> list[str]:
-    out = []
+    out = published()
     runs = json.loads(gh('run', 'list', '--branch', 'main', '--limit', '300', '--json',
                          'workflowName,status,conclusion,url,createdAt,event'))
     latest: dict[str, dict] = {}
