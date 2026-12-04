@@ -20,13 +20,13 @@ logo, and each channel page shows its TV guide).
 ## Use
 
 ```
-https://worldwide-tv-logos.github.io/database/logos/<id>[.white].png
+https://cdn.worldwide-tv.dev/database/logos/<id>[.white].png
 ```
 
 `<id>` is our channel ID (`ch_` and 10 characters, shown on each channel page; `data/channels.csv`): it never
 changes and is never reused.
 
-| Logo | Address (after `https://worldwide-tv-logos.github.io/database/`) |
+| Logo | Address (after `https://cdn.worldwide-tv.dev/database/`) |
 |---|---|
 | TF1 (`ch_rxxkmndvjh`, iptv-org `TF1.fr`) | `logos/ch_rxxkmndvjh.png` |
 | France 3 Alsace (`ch_dhk02zjhwa`, iptv-org `France3.fr@Alsace`) | `logos/ch_dhk02zjhwa.png` |
@@ -40,11 +40,11 @@ heavy use.
 
 | File | Content |
 |---|---|
-| [`logos.json`](https://worldwide-tv-logos.github.io/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
-| [`channels.json`](https://worldwide-tv-logos.github.io/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
+| [`logos.json`](https://cdn.worldwide-tv.dev/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
+| [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
-[`mapping.json`](https://worldwide-tv-logos.github.io/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://website-theta-topaz-e8s557dw3w.vercel.app/docs/getting-started/api).
+[`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://website-theta-topaz-e8s557dw3w.vercel.app/docs/getting-started/api).
 
 ## Where the logos come from
 

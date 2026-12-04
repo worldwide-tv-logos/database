@@ -162,7 +162,9 @@ days without activity.
 
 On every push to `main` and after every nightly `update` (a push made by a workflow starts no other workflow):
 `logos export` builds the published files (every iptv-org country and channel, `search.json`, `channels.json`,
-`logos.json`, the logos) in `.api/`, published to the `gh-pages` branch: https://worldwide-tv-logos.github.io/database/
+`logos.json`, the logos) in `.api/`, published to Cloudflare R2 (`.github/scripts/r2.sh`, bucket `worldwide-tv`, keys
+in the `R2_*` secrets): https://cdn.worldwide-tv.dev/database/ (also still to the `gh-pages` branch, until GitHub
+Pages is retired)
 
 The website is the [website](https://github.com/worldwide-tv-logos/website) repository (https://website-theta-topaz-e8s557dw3w.vercel.app), which reads these files
 at runtime. `.github/scripts/redirects.py` adds `index.html` and `404.html`: a page of the former website here sends

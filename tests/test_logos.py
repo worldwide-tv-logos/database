@@ -316,7 +316,7 @@ def test_logos_json_gives_our_id_its_slug_and_iptv_org_id(db):
     ops.set_logo(db, ALS, png(800, 300), 'x')
     rec = cli.logo_record(db, db.logos[(ALS, '')])
     assert (rec['channel'], rec['slug'], rec['iptv'], rec['parent']) == (ALS, 'france-3-alsace.fr', 'France3.fr@Alsace', F3)
-    assert rec['url'] == f'https://worldwide-tv-logos.github.io/database/logos/{ALS}.png'
+    assert rec['url'] == f'https://cdn.worldwide-tv.dev/database/logos/{ALS}.png'
     assert rec['country'] == 'fr' and rec['format'] == 'PNG' and rec['variant'] is None
 
 

@@ -23,7 +23,7 @@ from worldwide_tv_logos.db import Database
 from worldwide_tv_logos.sources.names import key
 
 SURE = 0.9
-EPG_MAPPING_URL = 'https://worldwide-tv-logos.github.io/epg/mapping.json'
+EPG_MAPPING_URL = 'https://cdn.worldwide-tv.dev/epg/mapping.json'
 EPG_MAPPING_MAX_AGE = 86400
 EPG_SCORES = {'alias': 1.0, 'iptv-org ID': 0.95, 'name': 0.9}
 

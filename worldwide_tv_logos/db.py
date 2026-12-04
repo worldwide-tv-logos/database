@@ -20,7 +20,7 @@ from pathlib import Path
 ROOT = Path(os.getenv('LOGOS_ROOT') or Path(__file__).resolve().parent.parent)
 CHANNEL_RE = re.compile(r'^[A-Za-z0-9]+\.[a-z]{2}$')        # iptv-org channel id: Latin letters, digits, `.cc`
 VARIANTS = ('', 'white')                                     # '' : the logo itself; white : for dark backgrounds
-SITE_BASE = 'https://worldwide-tv-logos.github.io/database/'   # GitHub Pages (CDN): the address to use
+SITE_BASE = 'https://cdn.worldwide-tv.dev/database/'           # Cloudflare R2 (deploy.yml): the address to use
 
 
 @dataclass
