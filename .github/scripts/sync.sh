@@ -10,6 +10,8 @@
 # holds this change).
 
 git_setup() {
+  # a harvest pushes hundreds of images at once: a larger HTTP buffer (GitHub answered such pushes with HTTP 500)
+  git config http.postBuffer 524288000
   git config user.name "github-actions[bot]"
   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
   if [ -n "${GITHUB_ACTIONS:-}" ]; then

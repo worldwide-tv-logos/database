@@ -57,6 +57,7 @@ jobs:
           set -o pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.postBuffer 524288000   # hundreds of images in one push
           uv run logos validate | grep -v '^warning' | tail -20
           git add data logos sources
           if git diff --cached --quiet; then echo "nothing added"; exit 0; fi
