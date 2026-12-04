@@ -1,6 +1,11 @@
 name: deploy
 on:
   workflow_dispatch:
+    inputs:
+      full:
+        description: 'send every file to Cloudflare R2 again (after a change of their headers)'
+        type: boolean
+        default: false
   push:
     branches: [main]
   workflow_run:
@@ -32,8 +37,8 @@ jobs:
           WEBSITE: https://website-theta-topaz-e8s557dw3w.vercel.app
       # The same files on Cloudflare R2 (bucket worldwide-tv), served at https://cdn.worldwide-tv.dev/database/:
       # GitHub Pages refuses a site over 1 GB. Only the files changed are sent (compared by checksum, the dates of a
-      # checkout are always new); a file gone from .api is deleted there. Logos are kept a day in caches, the rest
-      # 5 minutes.
+      # checkout are always new); a file gone from .api is deleted there. Logos are kept an hour in caches, the
+      # rest 5 minutes.
       - name: publish to Cloudflare R2
         env:
           RCLONE_CONFIG_R2_TYPE: s3
@@ -42,6 +47,7 @@ jobs:
           RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           RCLONE_CONFIG_R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
           RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+          R2_FULL: ${{ inputs.full }}
         run: bash .github/scripts/r2.sh .api database 'logos/**'
       - uses: peaceiris/actions-gh-pages@v4
         with:
