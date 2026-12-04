@@ -25,6 +25,7 @@ jobs:
         if: env.HAS_CLAUDE == 'true'
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          allowed_bots: github-actions    # started by the clock (.github/scripts/clock.py)
           prompt: |
             Write the monthly activity report of ${{ github.repository }} for the last month, as one new issue titled
             "Monthly report: <month year>" with the label `report` (`gh issue create`). Use `git log`,

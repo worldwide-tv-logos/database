@@ -80,6 +80,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          allowed_bots: github-actions    # started by the clock (.github/scripts/clock.py)
           prompt: |
             You review the iptv-epg check of the country `${{ matrix.cc }}` of ${{ github.repository }}, following
             CLAUDE.md ("Reviewing a logo" and "Autonomous work"). The list is temp/epg-check/${{ matrix.cc }}/summary.md

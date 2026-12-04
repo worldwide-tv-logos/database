@@ -1,7 +1,7 @@
 # Sourced by publish.sh, merge.sh and bulk.yml.
 #
 # git_setup: commits by github-actions[bot], pushed with the workflow token (GH_TOKEN).
-# push: git push, tried three times (GitHub sometimes answers a push with HTTP 500 for a while).
+# push: git push, tried six times over about 30 minutes (GitHub sometimes answers a push with HTTP 500 for a while).
 # sync: the data change of the current branch (every commit since main) put on top of the current main, without a
 # rebase: the branch is reset to main, then the index rows are merged row by row (`logos merge-data`: a row this
 # change did not touch keeps main's version) and this change's logo files are applied on top (`--files`). Two versions
@@ -22,11 +22,13 @@ git_setup() {
 }
 
 push() {
+  # GitHub answers some pushes of this large repository with HTTP 500 for several minutes: up to about 30 minutes
   local i
-  for i in 1 2 3; do
+  for i in 1 2 3 4 5 6; do
     git push "$@" && return 0
-    echo "push failed (attempt $i), trying again"
-    sleep $((i * 60))
+    [ $i = 6 ] && break
+    echo "push failed (attempt $i), trying again in $((i * 2)) minutes"
+    sleep $((i * 120))
   done
   return 1
 }
