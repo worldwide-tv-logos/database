@@ -17,14 +17,6 @@ class IptvOrg:
     channels: dict[str, dict]                 # id -> channel record
     feeds: dict[tuple[str, str], dict]        # (channel, feed) -> feed record
 
-    def channel_error(self, channel: str, feed: str = '') -> str | None:
-        if channel not in self.channels:
-            return f'channel `{channel}` does not exist in iptv-org yet'
-        if feed and (channel, feed) not in self.feeds:
-            known = sorted(f for c, f in self.feeds if c == channel)
-            return f'feed `{feed}` of `{channel}` does not exist in iptv-org yet (known: {", ".join(known) or "none"})'
-        return None
-
     def status_warning(self, channel: str, feed: str = '') -> str | None:
         """A logo whose channel changed in iptv-org since it was added: removed, closed or replaced."""
         if channel not in self.channels:

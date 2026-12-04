@@ -1,6 +1,6 @@
 # Step 8: lookup API
 
-**Status: to do** (needs step 6)
+**Status: replaced** (2026-12-04) by the API of the website (worldwide-tv-logos/website, `server/api/`: lookup by ID, name or guide channel ID, channels, guides), on Vercel.
 
 ## Goal
 

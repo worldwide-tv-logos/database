@@ -20,7 +20,6 @@ from pathlib import Path
 ROOT = Path(os.getenv('LOGOS_ROOT') or Path(__file__).resolve().parent.parent)
 CHANNEL_RE = re.compile(r'^[A-Za-z0-9]+\.[a-z]{2}$')        # iptv-org channel id: Latin letters, digits, `.cc`
 VARIANTS = ('', 'white')                                     # '' : the logo itself; white : for dark backgrounds
-RAW_BASE = 'https://raw.githubusercontent.com/worldwide-tv-logos/database/main/'
 SITE_BASE = 'https://worldwide-tv-logos.github.io/database/'   # GitHub Pages (CDN): the address to use
 
 
@@ -53,10 +52,6 @@ class Logo:
     @property
     def url(self) -> str:
         return SITE_BASE + self.file
-
-    @property
-    def raw_url(self) -> str:
-        return RAW_BASE + self.file
 
 
 @dataclass

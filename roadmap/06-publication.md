@@ -1,6 +1,6 @@
 # Step 6: publication
 
-**Status: done**
+**Status: done**; `guides.json` was removed since (#487): TV guides are mapped to our channels by worldwide-tv-logos/epg, which publishes `mapping.json`, read by `logos lookup`.
 
 ## Goal
 

@@ -23,7 +23,7 @@ jobs:
       - run: uv sync
       - name: workflow and issue form files are valid YAML (GitHub silently skips an invalid one)
         run: uv run --with pyyaml python -c "import sys, yaml; [yaml.safe_load(open(f, encoding='utf-8')) for f in sys.argv[1:]]" .github/workflows/*.yml .github/ISSUE_TEMPLATE/*.yml
-      - run: uv run ruff check worldwide_tv_logos tests
+      - run: uv run ruff check worldwide_tv_logos tests .github/scripts
       - run: uv run pytest -q
       - run: uv run logos validate
       - name: no older version of a logo comes back (HEAD^1 is main before this pull request or this push)

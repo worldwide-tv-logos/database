@@ -11,7 +11,6 @@ from __future__ import annotations
 
 import atexit
 import re
-import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass
@@ -137,10 +136,3 @@ def screenshot(url: str) -> bytes | None:
         return b.screenshot()
     except Exception:  # noqa: BLE001
         return None
-
-
-def polite_pause(last: dict, host: str, pause: float) -> None:
-    wait = last.get(host, 0.0) + pause - time.time()
-    if wait > 0:
-        time.sleep(wait)
-    last[host] = time.time()

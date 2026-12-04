@@ -1,6 +1,6 @@
 # Step 5: status watch
 
-**Status: to do** (needs step 2)
+**Status: replaced** (2026-12-04) by the daily `status check` workflow (`.github/workflows/status_check.yml`): the channels closed here that a TV guide still gives real programmes for, and the channels a guide gives that the registry lacks (`mapping.json` and `missing.json` of worldwide-tv-logos/epg), each checked on the web by Claude. The plan below is kept as it was written.
 
 ## Goal
 
