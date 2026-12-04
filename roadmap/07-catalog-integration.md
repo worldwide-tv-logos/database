@@ -1,6 +1,6 @@
 # Step 7: canonical-catalog integration
 
-**Status: to do** (needs steps 4 and 6)
+**Status: moved** (2026-12-04) to the roadmap of canonical-catalog (step 13, "aggregators": the catalogue reads logos by our `ch_` IDs).
 
 ## Goal
 

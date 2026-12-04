@@ -27,7 +27,6 @@ class Proof:
     result: str                 # found | not found | unreadable | no website
     site: str = ''              # the page looked at
     confirmed: bool = False     # the website is the channel's (its name in the title or the domain)
-    detail: str = ''
     screenshot: bytes | None = None
 
     def text(self) -> str:
@@ -43,11 +42,10 @@ def check(unit: dict, cand: Candidate, ctx, shots: bool = True) -> Proof:
         return Proof('no website')
     proof = Proof('not found', site.url, site.confirmed)
     try:
-        how = seen.seen_on(site.url, cand.data, log=ctx.log)
-        if how:
-            proof.result, proof.detail = 'found', how
-    except (net.DownloadError, ValueError, OSError) as exc:
-        proof.result, proof.detail = 'unreadable', str(exc)
+        if seen.seen_on(site.url, cand.data, log=ctx.log):
+            proof.result = 'found'
+    except (net.DownloadError, ValueError, OSError):
+        proof.result = 'unreadable'
     if shots and proof.result != 'unreadable':
         proof.screenshot = web.screenshot(site.url)
     return proof

@@ -29,7 +29,7 @@ def api(method: str, path: str, body: dict | None = None) -> dict:
     repo = os.environ.get('GITHUB_REPOSITORY') or 'worldwide-tv-logos/database'
     for attempt in range(1, 6):
         done = subprocess.run(['gh', 'api', '-X', method, f'repos/{repo}/{path}', '--input', '-'],
-                              input=json.dumps(body or {}), capture_output=True, text=True)
+                              input=json.dumps(body or {}), capture_output=True, text=True, check=False)
         if done.returncode == 0:
             return json.loads(done.stdout or '{}')
         if method == 'GET' and 'Not Found' in done.stderr + done.stdout:
