@@ -38,6 +38,7 @@ jobs:
         uses: anthropics/claude-code-action@v1
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          allowed_bots: github-actions    # started by the clock (.github/scripts/clock.py)
           prompt: |
             temp/changes.md lists the logos of ${{ github.repository }} to check after changes at iptv-org (or says
             there is none: then stop). Renames and closures are already applied to our registry every night (a
