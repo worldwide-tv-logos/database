@@ -1,6 +1,6 @@
 # Uruguay: channels without a logo
 
-96 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+97 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -59,4 +59,3 @@
 | `ch_3nqzdn1syv` | TUtv | TUtv.uy |
 | `ch_erdd62b3ev` | TV ABC Palmira | TVABCPalmira.uy |
 | `ch_jsm9ncf9fs` | TV Universal Uruguay | TVUniversalUruguay.uy |
-| `ch_d598arr94m` | Uruguay Natural TV | UruguayNaturalTV.uy |

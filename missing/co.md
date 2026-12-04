@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-296 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+297 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -19,7 +19,6 @@
 | `ch_2bmvc4r7t7` | Cable Nobsa TV | CableNobsaTV.co |
 | `ch_7jj24mvxbh` | Cableba TV Canal 9 | CablebaTVCanal9.co |
 | `ch_2psf0d7mqj` | Campo Television | CampoTelevision.co |
-| `ch_yngp7cjfqf` | Canal 14 Codazzi | Canal14Codazzi.co |
 | `ch_aqedyrap2f` | Canal 14 Regional | Canal14Regional.co |
 | `ch_qjpmhyec76` | Canal 2 Alpavision Ibague | Canal2AlpavisionIbague.co |
 | `ch_td3n1s12vr` | Canal 2 Alpavision Neiva | Canal2AlpavisionNeiva.co |

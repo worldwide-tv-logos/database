@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-140 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+151 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -26,7 +26,6 @@
 | `ch_ah9e5htv1q` | Astros Television | AstrosTelevision.pe |
 | `ch_gzyrbg1as3` | ATL Television | ATLTelevision.pe |
 | `ch_6xgfk5ry89` | Atlantis Radio TV | AtlantisRadioTV.pe |
-| `ch_5v107kkdnd` | ATM Television | ATMTelevision.pe |
 | `ch_00fs9xz1sc` | Aura TV | AuraTV.pe |
 | `ch_tzeh2kk8n6` | Autentica Television | AutenticaTelevision.pe |
 | `ch_b09cb7q1g7` | Belleza Andina | BellezaAndina.pe |
@@ -46,14 +45,12 @@
 | `ch_emx48y5e21` | Cajamarca TV | CajamarcaTV.pe |
 | `ch_e9z7f0qavh` | Callao al Dia | CallaoalDia.pe |
 | `ch_j5na6et1zn` | Canal 20 Pacasmayo | Canal20Pacasmayo.pe |
-| `ch_nqem42bdpg` | Canal 21 Huancayo | Canal21Huancayo.pe |
 | `ch_7x71vfd5w3` | Canal 25 Ayacucho | Canal25Ayacucho.pe |
 | `ch_hf3f26686w` | Canal 33 Chimbote | Canal33Chimbote.pe |
 | `ch_hcbcabmvk9` | Canal 43 Sudamericana | Canal43Sudamericana.pe |
 | `ch_14bzyhdd7m` | Canal 49 Chiclayo | Canal49Chiclayo.pe |
 | `ch_hyv7s1ps53` | Canal 8 Catacaos | Canal8Catacaos.pe |
 | `ch_38mm49d626` | Canal E | CanalE.pe |
-| `ch_y238ets1wc` | Canal J | CanalJ.pe |
 | `ch_a8jenc5wpr` | CANAL M Television | CANALMTelevision.pe |
 | `ch_hrvzt4qm24` | Canal Mas TV | CanalMasTV.pe |
 | `ch_524wexvfcz` | Canal TeleTres | CanalTeleTres.pe |
@@ -72,8 +69,6 @@
 | `ch_1rhmhnwvaa` | Congreso TV | CongresoTV.pe |
 | `ch_37pk034pf3` | Contacto Deportivo | ContactoDeportivo.pe |
 | `ch_9hj06e6xs2` | Continental Television | ContinentalTelevision.pe |
-| `ch_rh4035q8pm` | Cosmos TV Puno | CosmosTVPuno.pe |
-| `ch_c9v3ktchaq` | CR Television | CRTelevision.pe |
 | `ch_75d321rfp3` | CreoTV | CreoTV.pe |
 | `ch_fcsnb8f75y` | CTC | CTC.pe |
 | `ch_dp2937mavj` | CTV | CTV.pe |
@@ -83,7 +78,6 @@
 | `ch_vvtvhszdj4` | Cumo TV | CumoTV.pe |
 | `ch_3svg651a47` | CUTERVO TV | CUTERVOTV.pe |
 | `ch_7xyrnbhg5k` | CVM TV | CVMTV.pe |
-| `ch_nmddwhr7ps` | CVN TV | CVNTV.pe |
 | `ch_r4rw4mrdqc` | DeltaTV | DeltaTV.pe |
 | `ch_q99b3mszhf` | Diario Hechicera | DiarioHechicera.pe |
 | `ch_wbp62t0dr5` | DMJ | DMJ.pe |
@@ -166,7 +160,6 @@
 | `ch_bhsjxnbev3` | ONDA DIGITAL | ONDADIGITAL.pe |
 | `ch_kqm68adn2e` | Onda TV | OndaTV.pe |
 | `ch_amdnkmebkk` | Oriental TV | OrientalTV.pe |
-| `ch_xzb0mjxce7` | Pax TV | PaxTV.pe |
 | `ch_egr3ke51jh` | Peru Magico | PeruMagico.pe |
 | `ch_jm64m1redz` | PeruvianRadio TV | PeruvianRadioTV.pe |
 | `ch_n9855yg46r` | PiuraTV | PiuraTV.pe |
@@ -185,7 +178,6 @@
 | `ch_gjvpq18ey2` | Radio Digital 94.1 TV | RadioDigital941TV.pe |
 | `ch_aygr3152gb` | Radio Inka TV | RadioInkaTV.pe |
 | `ch_k8w8nmg45c` | Radio Milenia | RadioMilenia.pe |
-| `ch_46jpzt3a79` | Radio Onda Digital | RadioOndaDigital.pe |
 | `ch_taeh4f5yaa` | Radio Pachatusan | RadioPachatusan.pe |
 | `ch_0wnnj351ra` | Radio Sistema | RadioSistema.pe |
 | `ch_g4jknzaazf` | Radio TV Binacional | RadioTVBinacional.pe |
@@ -196,8 +188,6 @@
 | `ch_x67z2vcz5a` | Radio Victoria 780 AM | RadioVictoria780AM.pe |
 | `ch_rv809pm2cf` | Radio y Tv Filadelfia | RadioyTvFiladelfia.pe |
 | `ch_mdk2aeamqw` | Radio Z Rock & Pop | RadioZRockPop.pe |
-| `ch_ysqwtzgwry` | RadioTV Oriente | RadioTVOriente.pe |
-| `ch_pbrak25s88` | RCR | RCR.pe |
 | `ch_cazy395567` | Real Television | RealTelevision.pe |
 | `ch_4eqrv0hyxr` | Region TV Callao | RegionTVCallao.pe |
 | `ch_h7s4yqwr9q` | RN Television | RNTelevision.pe |
@@ -237,7 +227,6 @@
 | `ch_87dwv0smvh` | Television Tarapoto | TelevisionTarapoto.pe |
 | `ch_90nx0w8skn` | Teve Empresa | TeveEmpresa.pe |
 | `ch_0dpzcq8y5a` | Tevesur | Tevesur.pe |
-| `ch_5xm7y3eq40` | Top Latino TV | TopLatinoTV.pe |
 | `ch_nwa6ynwwsc` | Top TV | TopTV.pe |
 | `ch_sznka2hvty` | TPTO Channel | TPTOChannel.pe |
 | `ch_w1pm7ts65p` | Tropical TV | TropicalTV.pe |

@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-548 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+550 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_1gzd101r7t` | 17:30 SAT.1 REGIONAL Hamburg & Schleswig-Holstein | 1730SAT1REGIONALHamburgSchleswigHolstein.de |
 | `ch_wnffbcyxjx` | 17:30 SAT.1 REGIONAL Lower Saxony & Bremen | 1730SAT1REGIONALLowerSaxonyBremen.de |
 | `ch_xnd1tgm58p` | Adventure Earth | AdventureEarth.de |
-| `ch_zgvv912g13` | Alex Berlin | AlexBerlin.de |
 | `ch_5zrqfz7pw2` | Altenburg TV | AltenburgTV.de |
 | `ch_srbc7jbrqr` | ANIMAL KINGDOM | ANIMALKINGDOM.de |
 | `ch_rk436ezwj1` | Arti TV | ArtiTV.de |
@@ -19,7 +18,6 @@
 | `ch_y4259naydt` | Cira TV | CiraTV.de |
 | `ch_1jyg4kj1n7` | CroTV HD | CroTVHD.de |
 | `ch_00y2tqw68t` | Da Vinci Asia | DaVinciAsia.de |
-| `ch_2qyzra8fw8` | DAZN FAST | DAZNFAST.de |
 | `ch_2q9jbf70qd` | Deutschlands GayChat | DeutschlandsGayChat.de |
 | `ch_02p0j6c2ja` | Eagle Cinema Aktion | EagleCinemaAktion.de |
 | `ch_zmqp3vq3yb` | Elbe Elster Fernsehen | ElbeElsterFernsehen.de |

@@ -1,6 +1,6 @@
 # Algeria: channels without a logo
 
-20 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+21 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -12,7 +12,6 @@
 | `ch_nzv3882m89` | El-Heddaf TV | ElHeddafTV.dz |
 | `ch_yqx9r19cmm` | Elikhbaria TV | ElikhbariaTV.dz |
 | `ch_m8h093jpjc` | Eliktisadia El Oula TV | EliktisadiaElOulaTV.dz |
-| `ch_ex2f2kgccm` | Ennahar TV | EnnaharTV.dz |
 | `ch_z4bj3xtjkv` | Essalam TV | EssalamTV.dz |
 | `ch_mew4fsn11m` | Fairs TV | FairsTV.dz |
 | `ch_pdav4n2zms` | Jeel DZ TV | JeelDZTV.dz |

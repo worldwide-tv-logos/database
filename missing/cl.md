@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-247 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+246 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -43,6 +43,7 @@
 | `ch_w7xeans72e` | Canal TUTV | CanalTUTV.cl |
 | `ch_z3xmffww5w` | Canal Via Austral | CanalViaAustral.cl |
 | `ch_p7mzdekbbn` | Carnaval TV | CarnavalTV.cl |
+| `ch_48qry2wtvg` | CDF Basico | CDFBasico.cl |
 | `ch_fq1a79z43x` | CDO Basico | CDOBasico.cl |
 | `ch_tjgg1ph0qv` | CDTV | CDTV.cl |
 | `ch_wffaxy4w9e` | CEAC TV | CEACTV.cl |

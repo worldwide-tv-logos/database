@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-325 of 799 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+326 of 799 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -383,7 +383,6 @@
 | `ch_r59pfan3cb` | TV Nova Play | TVNovaPlay.br |
 | `ch_s8mwdz7yxj` | TV Omindare | TVOmindare.br |
 | `ch_hpg36792fa` | TV Padre Cicero | TVPadreCicero.br |
-| `ch_p6c4zg5js7` | TV Pai Eterno | TVPaiEterno.br |
 | `ch_5bnjj573ea` | TV Pantanal MS | TVPantanalMS.br |
 | `ch_mk17deg6zh` | TV Paraense | TVParaense.br |
 | `ch_fp7pk89e3t` | TV Parana Turismo | TVParanaTurismo.br |
