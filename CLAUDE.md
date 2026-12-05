@@ -134,6 +134,11 @@ The bot has already checked the format, the country code, the IDs and duplicates
   name (`uv run logos channel <slug or name>`; compare with the channels of the country on the website).
 - **An edition** (*Main channel* given) is a regional or market version of that channel, with the same programmes
   most of the day; a different channel of the same group is not an edition.
+- **A timeshift** (*Timeshift* given, "TF1 +1") repeats its main channel that many hours later: the channel's
+  website, a TV provider's channel list or a TV listings site shows it, and its programmes are the main channel's
+  shifted by those hours. The main channel is the one it repeats (never another timeshift), in the same market.
+  It never gets a logo of its own: it shows the main channel's. A guide then gives it its parent's programmes,
+  shifted (worldwide-tv-logos/epg).
 - **An edit** is backed by its reason (a renamed or closed channel shown on its website or in the news). A rename is
   an edit of the same channel, never a new one.
 - Approve when these hold, even when you could not open every page (say what you could not check); refuse only for a
@@ -160,8 +165,11 @@ The same summary lists the **channels missing from the registry**: a TV guide of
 found no channel of ours for them (`missing.json` of epg). For each one, check on the web that it is a TV channel
 broadcast in that country (its website, or another reliable page), not already here under another name
 (`uv run logos channel <name>`, also in the neighbouring countries for a channel of several markets), and not an
-edition of a channel here (then `--parent <id>`). Then
-`uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]`
+edition of a channel here (then `--parent <id>`). A **timeshift** ("TF1 +1": the table gives its main channel
+and its hours, checked by epg's reviewer) is added with `--parent <id> --timeshift <hours>` once you have seen it
+exists (a TV provider's channel list, a TV listings site, the channel's website). Then
+`uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]
+[--timeshift <hours>]`
 (`--any-country` for a country not followed). Not a real channel, or not checkable: add nothing, say why (it is no
 longer proposed after a week). Once added, epg maps its guide by name at its next pass.
 

@@ -1029,8 +1029,11 @@ def cmd_status_check(args, db: Database) -> int:
                   + ', '.join(f'`{g}`' for g in c['guides']) + ' |' for c in cases]
     if missing:
         lines += ['', '## Channels missing from the registry', '',
-                  '| Name | Country | Website | Guide channel |', '|---|---|---|---|']
-        lines += [f'| {r["name"]} | {r["country"]} | {r.get("website", "")} | `{r["feed"]}:{r["guide_id"]}` |'
+                  '| Name | Country | Website | Main channel | Timeshift | Guide channel |', '|---|---|---|---|---|---|']
+        lines += [f'| {r["name"]} | {r["country"]} | {r.get("website", "")} | '
+                  + (f'`{r["parent"]}` {db.channels[r["parent"]].name}' if r.get('parent') in db.channels
+                     else r.get('parent', '')) + ' | '
+                  + (f'+{r["timeshift"]} h' if r.get('timeshift') else '') + f' | `{r["feed"]}:{r["guide_id"]}` |'
                   for r in missing]
     out = db.root / 'temp' / 'status'
     out.mkdir(parents=True, exist_ok=True)

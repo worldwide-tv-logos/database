@@ -1355,3 +1355,15 @@ def test_a_timeshift_channel_can_be_added_by_a_request(db):
     edit = f'### Channel ID\n\n{c.id}\n\n### Timeshift (optional)\n\n0\n\n### Reason\n\nnot a timeshift\n'
     issues.apply(issues.parse(32, ['channels:edit'], edit), db)
     assert c.timeshift == ''
+
+
+def test_a_missing_timeshift_shows_its_main_channel_and_hours(db, monkeypatch):
+    from worldwide_tv_logos import guides
+    today = registry.today()
+    missing = {'channels': [{'feed': 'iptv-epg-fr', 'guide_id': 'TF1+1.fr', 'name': 'TF1 +1', 'country': 'fr',
+                             'website': '', 'date': today, 'parent': TF1, 'timeshift': '1'}]}
+    monkeypatch.setattr(guides, 'epg_mapping', lambda root: {'feeds': {}})
+    monkeypatch.setattr(guides, 'epg_file', lambda root, name: missing)
+    assert cli.cmd_status_check(None, db) == 0
+    summary = (db.root / 'temp' / 'status' / 'summary.md').read_text(encoding='utf-8')
+    assert f'| TF1 +1 | fr |  | `{TF1}` TF1 | +1 h | `iptv-epg-fr:TF1+1.fr` |' in summary
