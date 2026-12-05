@@ -64,6 +64,7 @@ class Channel:
     country: str = ''         # two-letter code (iptv-org's: `uk` for the United Kingdom)
     status: str = 'active'    # active | closed | merged
     parent: str = ''          # edition (regional, timeshift): its main channel; merged: the channel it became
+    timeshift: str = ''       # timeshift channel: the hours its parent's programmes are shifted by (1 to 48)
     website: str = ''
     added: str = ''           # YYYY-MM-DD
     updated: str = ''         # YYYY-MM-DD

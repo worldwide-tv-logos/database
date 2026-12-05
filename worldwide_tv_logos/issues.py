@@ -10,7 +10,7 @@ from worldwide_tv_logos.db import Database
 KINDS = ('logos:add', 'logos:edit', 'logos:remove', 'logos:request', 'channels:add', 'channels:edit')
 # form label -> field name (labels of the issue forms, without « (optional) »)
 FIELDS = {'channel id': 'channel', 'feed id': 'feed', 'logo url': 'url', 'reason': 'reason', 'notes': 'notes', 'channel name': 'name', 'country': 'country',
-          'website': 'website', 'other names': 'aliases', 'main channel': 'parent', 'status': 'status',
+          'website': 'website', 'other names': 'aliases', 'main channel': 'parent', 'timeshift': 'timeshift', 'status': 'status',
           'iptv-org id': 'iptv', 'wikidata id': 'wikidata'}
 EMPTY = {'', '_no response_', '~', 'none', '-'}
 
@@ -95,6 +95,11 @@ def _channel_problems(req: Request, db: Database, current=None) -> list[str]:
             out.append('A channel cannot be its own main channel')
         elif parent.status == 'merged':
             out.append(f'Main channel `{parent.id}` ({parent.name}) was merged into `{parent.parent}`: use that one')
+    shift = req.get('timeshift').strip().lower().removeprefix('+').removesuffix('h').strip()
+    if shift and not (shift.isdigit() and 0 <= int(shift) <= registry.TIMESHIFT_MAX):
+        out.append(f'Timeshift must be a whole number of hours, from 1 to {registry.TIMESHIFT_MAX} (0 to remove it)')
+    elif shift and int(shift) and not (req.get('parent') or (current is not None and current.parent)):
+        out.append('A timeshift needs the channel it repeats: give its ID in *Main channel*')
     if req.get('status') and req.get('status') not in ('active', 'closed'):
         out.append('Status must be `active` or `closed`')
     for kind, sources in (('iptv', ('iptv-org', 'iptv-org-feed')), ('wikidata', ('wikidata',))):
@@ -108,8 +113,8 @@ def _channel_problems(req: Request, db: Database, current=None) -> list[str]:
         other = registry.by_external(db, source, value)
         if other is not None and (current is None or other.id != current.id):
             out.append(f'`{value}` is already the channel `{other.id}` ({other.name}) here')
-    if current is not None and not any(req.get(f) for f in ('name', 'website', 'aliases', 'parent', 'status', 'iptv',
-                                                            'wikidata')):
+    if current is not None and not any(req.get(f) for f in ('name', 'website', 'aliases', 'parent', 'timeshift',
+                                                            'status', 'iptv', 'wikidata')):
         out.append('Nothing to change: fill in at least one field')
     return out
 
@@ -121,10 +126,11 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
         raise ops.RequestError(problems[0])
     parent = req.get('parent').strip().lower() if req.get('parent') else None
     aliases = [a.strip() for a in req.get('aliases').split(';') if a.strip()]
+    shift = req.get('timeshift').strip().lower().removeprefix('+').removesuffix('h').strip()
     if current is None:
         c = registry.add_channel(db, req.get('name'), req.get('country'), aliases=aliases,
-                                 website=req.get('website'), parent=parent or '')
-        out = [f'added channel {c.id} ({c.slug})']
+                                 website=req.get('website'), parent=parent or '', timeshift=int(shift or 0) or '')
+        out = [f'added channel {c.id} ({c.slug})' + (f', timeshift +{c.timeshift} h' if c.timeshift else '')]
     else:
         c, out = current, []
         if req.get('name'):
@@ -140,6 +146,9 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
         if parent is not None:
             c.parent = parent
             out.append(f'main channel {parent}')
+        if shift:
+            c.timeshift = str(int(shift) or '')
+            out.append(f'timeshift +{c.timeshift} h' if c.timeshift else 'no timeshift')
         if req.get('status'):
             c.status = req.get('status')
             out.append(f'status {c.status}')
@@ -150,6 +159,8 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
             source = 'wikidata' if kind == 'wikidata' else ('iptv-org-feed' if '@' in value else 'iptv-org')
             registry.map_id(db, c, source, value, 'review')
             out.append(f'{source} ID {value}')
+    if problems := registry.timeshift_problems(db, c):
+        raise ops.RequestError(problems[0])
     return [f'{c.id}: ' + ', '.join(out)]
 
 

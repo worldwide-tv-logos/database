@@ -862,7 +862,8 @@ def cmd_channel(args, db: Database) -> int:
                         if key and any(key in registry.slug_base(n) for n in [x.name, *x.alias_list])),
                        key=lambda x: (x.country, x.name.lower()))
         for x in found[:50]:
-            print(f'{x.id}  {x.slug}  {x.name}  ({x.status}{", edition of " + x.parent if x.parent else ""})')
+            print(f'{x.id}  {x.slug}  {x.name}  ({x.status}{", edition of " + x.parent if x.parent else ""}'
+              f'{", +" + x.timeshift + " h" if x.timeshift else ""})')
         print(f'{len(found)} channel(s) named like `{args.ref}`' if found else f'`{args.ref}`: no such channel')
         return 0 if found else 1
     for k, v in vars(c).items():
@@ -900,7 +901,10 @@ def cmd_channel_add(args, db: Database) -> int:
         print(f'already in the registry: {", ".join(f"{c.id} ({c.name})" for c in same)}; --force to add anyway')
         return 1
     c = registry.add_channel(db, args.name, args.country, aliases=args.alias or (), website=args.website or '',
-                             parent=parent.id if parent else '')
+                             parent=parent.id if parent else '', timeshift=args.timeshift or '')
+    if problems := registry.timeshift_problems(db, c):
+        print('\n'.join(problems))
+        return 1
     db.save()
     print(f'{c.id} {c.slug}')
     return 0
@@ -927,6 +931,8 @@ def cmd_channel_edit(args, db: Database) -> int:
         if args.parent and parent is None:
             return 1
         c.parent = parent.id if parent else ''
+    if args.timeshift is not None:
+        c.timeshift = str(args.timeshift or '')
     c.updated = registry.today()
     errors = registry.check(db)
     if errors:
@@ -1190,6 +1196,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--alias', action='append', help='another name (repeat for several)')
     p.add_argument('--website')
     p.add_argument('--parent', help='main channel of this edition')
+    p.add_argument('--timeshift', type=int, help='timeshift channel: hours its main channel (--parent) is shifted by')
     p.add_argument('--any-country', action='store_true', help='allow a country that is not followed')
     p.add_argument('--force', action='store_true', help='add even if a channel of the country has the same name')
     p.set_defaults(func=cmd_channel_add)
@@ -1201,6 +1208,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--website')
     p.add_argument('--status', choices=registry.STATUSES)
     p.add_argument('--parent', help='main channel, or the channel it merged into ("" for none)')
+    p.add_argument('--timeshift', type=int, help='hours its main channel is shifted by (0 for none)')
     p.set_defaults(func=cmd_channel_edit)
     p = sub.add_parser('status-check', help='closed channels that a TV guide still gives programmes for (review)')
     p.set_defaults(func=cmd_status_check)

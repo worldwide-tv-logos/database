@@ -52,6 +52,13 @@ body:
         - closed
 
   - type: input
+    id: timeshift
+    attributes:
+      label: Timeshift (optional)
+      description: 'For a timeshift channel only ("TF1 +1"), the hours its main channel is shifted by; give that channel in *Main channel*. `0` to remove it'
+      placeholder: '1'
+
+  - type: input
     id: iptv
     attributes:
       label: iptv-org ID (optional)

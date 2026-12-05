@@ -47,7 +47,8 @@ def channels_json(db: Database) -> dict:
         if logo(c.id) is None and c.parent and c.status != 'merged' and logo(c.parent):
             source = c.parent
         out.append({'id': c.id, 'slug': c.slug, 'name': c.name, 'aliases': c.alias_list, 'country': c.country,
-                    'status': c.status, 'parent': c.parent or None, 'website': c.website or None,
+                    'status': c.status, 'parent': c.parent or None,
+                    'timeshift': int(c.timeshift) if c.timeshift.isdigit() else None, 'website': c.website or None,
                     'iptv': ids.get(c.id, {}).get('iptv'), 'iptv_ids': sorted(iptv_ids.get(c.id, ())),
                     'wikidata': ids.get(c.id, {}).get('wikidata'),
                     'logo': logo(source), 'logo_white': logo(source, 'white'),
