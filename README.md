@@ -41,7 +41,7 @@ heavy use.
 | File | Content |
 |---|---|
 | [`logos.json`](https://cdn.worldwide-tv.dev/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
-| [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
+| [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `timeshift` (a timeshift channel: the hours its `parent` is shifted by), `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
 [`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv.dev/docs/getting-started/api).
@@ -99,7 +99,7 @@ Maintainers: [MAINTAINING.md](MAINTAINING.md). Everyone: [code of conduct](CODE_
 ## Layout
 
 ```
-data/channels.csv    our channels: id, slug, name, aliases, country, status, parent, website, added, updated
+data/channels.csv    our channels: id, slug, name, aliases, country, status, parent, timeshift, website, added, updated
 data/external_ids.csv their iptv-org and Wikidata IDs: channel_id, source, external_id, method, added
 data/logos.csv       the index: channel, variant, width, height, origin, added, updated
 data/countries.csv   countries followed (missing/ lists, weekly harvest and hunt)

@@ -47,7 +47,8 @@ def channels_json(db: Database) -> dict:
         if logo(c.id) is None and c.parent and c.status != 'merged' and logo(c.parent):
             source = c.parent
         out.append({'id': c.id, 'slug': c.slug, 'name': c.name, 'aliases': c.alias_list, 'country': c.country,
-                    'status': c.status, 'parent': c.parent or None, 'website': c.website or None,
+                    'status': c.status, 'parent': c.parent or None,
+                    'timeshift': int(c.timeshift) if c.timeshift.isdigit() else None, 'website': c.website or None,
                     'iptv': ids.get(c.id, {}).get('iptv'), 'iptv_ids': sorted(iptv_ids.get(c.id, ())),
                     'wikidata': ids.get(c.id, {}).get('wikidata'),
                     'logo': logo(source), 'logo_white': logo(source, 'white'),
@@ -89,7 +90,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
             record['logos'] = logos_of(main.id, None)              # its channel's logo, as in channels.json
         for e in sorted(editions.get(c.id, []), key=lambda e: e.name.lower()):
             record['feeds'].append({'id': e.id, 'slug': e.slug, 'name': e.name, 'is_main': False, 'format': None,
-                                    'country': e.country, 'closed': e.status == 'closed'})
+                                    'country': e.country, 'closed': e.status == 'closed',
+                                    'timeshift': int(e.timeshift) if e.timeshift.isdigit() else None})
             record['logos'] += logos_of(e.id, e.id)
         by_country[c.country].append(record)
     other_ids: dict[str, set[str]] = defaultdict(set)      # what the global search also finds a channel by

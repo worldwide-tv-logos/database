@@ -52,7 +52,7 @@ def db(bare):
             (ALS, 'france-3-alsace.fr', 'France 3 Alsace', F3, 'iptv-org-feed', 'France3.fr@Alsace'),
             (TF1, 'tf1.fr', 'TF1', '', 'iptv-org', 'TF1.fr'),
             (BIS, 'tf1-bis.fr', 'TF1 Bis', '', '', '')):
-        bare.channels[cid] = Channel(cid, slug, name, '', 'fr', 'active', parent, '', '2026-11-23', '')
+        bare.channels[cid] = Channel(cid, slug, name, '', 'fr', 'active', parent, added='2026-11-23')
         if source:
             bare.external_ids[(source, ext)] = ExternalId(cid, source, ext, 'import', '2026-11-23')
     bare.save()
@@ -290,6 +290,7 @@ def test_site_data(db, tmp_path):
     assert tf1['logos'][0]['url'].endswith(f'logos/{TF1}.png') and tf1['iptv'] == 'TF1.fr'
     f3 = next(c for c in fr['channels'] if c['id'] == F3)
     assert [f['id'] for f in f3['feeds']] == [ALS] and f3['logos'][0]['feed'] == ALS
+    assert f3['feeds'][0]['timeshift'] is None
     assert ALS not in {c['id'] for c in fr['channels']}                      # listed with its channel
     assert json.loads((out / 'countries.json').read_text(encoding='utf-8'))[0]['name'] == 'France'
 
@@ -1319,3 +1320,38 @@ def test_a_harvest_stops_at_its_time_budget_and_keeps_what_it_found(db, tmp_path
                         log=lambda s: None)
     assert (stats['channels'], stats['looked'], len(looked)) == (4, 2, 2)
     assert (tmp_path / 'out' / 'summary.md').is_file()                  # what was found is still reviewed
+
+
+def test_timeshift_channels(db):
+    plus1 = registry.add_channel(db, 'TF1 +1', 'fr', parent=TF1, timeshift=1)
+    assert registry.check(db) == []
+    entry = next(c for c in site.channels_json(db)['channels'] if c['id'] == plus1.id)
+    assert (entry['parent'], entry['timeshift']) == (TF1, 1)
+    assert next(c for c in site.channels_json(db)['channels'] if c['id'] == TF1)['timeshift'] is None
+    for shift, parent, needle in (('0', TF1, 'from 1 to 48'), ('49', TF1, 'from 1 to 48'), ('x', TF1, 'from 1 to 48'),
+                                  ('1', '', 'needs the channel'), ('2', plus1.id, 'timeshift itself')):
+        bad = registry.add_channel(db, f'Bad {shift}{parent}', 'fr', parent=parent, timeshift=shift)
+        assert any(needle in e for e in registry.check(db)), shift
+        del db.channels[bad.id]
+    db.channels[TF1].status = 'closed'
+    assert any('is closed' in e for e in registry.check(db))
+    db.channels[TF1].status = 'active'
+    db.save()
+    assert Database(db.root).load().channels[plus1.id].timeshift == '1'
+
+
+def test_a_timeshift_channel_can_be_added_by_a_request(db):
+    body = ADD_CHANNEL.replace('Alsace 20 Plus', 'TF1 Plus 1').replace('Q42', '_No response_')
+    body = body.replace('### Main channel (optional)\n\n_No response_', f'### Main channel (optional)\n\n{TF1}')
+    body = body.replace('### iptv-org ID (optional)', '### Timeshift (optional)\n\n+1 h\n\n### iptv-org ID (optional)')
+    req = issues.parse(30, ['channels:add', 'approved'], body)
+    assert issues.validate(req, db) == []
+    out = issues.apply(req, db)
+    c = registry.resolve(db, 'tf1-plus-1.fr')
+    assert (c.parent, c.timeshift) == (TF1, '1') and 'timeshift +1 h' in out[0]
+    orphan = body.replace(f'### Main channel (optional)\n\n{TF1}', '### Main channel (optional)\n\n_No response_')
+    orphan = orphan.replace('TF1 Plus 1', 'M6 Plus 1')
+    assert any('Main channel' in x for x in issues.validate(issues.parse(31, ['channels:add'], orphan), db))
+    edit = f'### Channel ID\n\n{c.id}\n\n### Timeshift (optional)\n\n0\n\n### Reason\n\nnot a timeshift\n'
+    issues.apply(issues.parse(32, ['channels:edit'], edit), db)
+    assert c.timeshift == ''

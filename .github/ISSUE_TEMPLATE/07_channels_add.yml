@@ -11,7 +11,7 @@ body:
         do not choose it. Then its logo can be added with the **logos/add** form, or is looked for automatically. Check first that it is not already on the
         [website](https://worldwide-tv.dev/countries) under another name.
         A regional or local version of a channel already listed is an **edition**: give that channel in
-        *Main channel*.
+        *Main channel*. A timeshift ("TF1 +1") is an edition too, with its shift in *Timeshift*.
 
   - type: input
     id: name
@@ -53,6 +53,13 @@ body:
       label: Main channel (optional)
       description: 'For an edition only, the channel it is a version of: its ID here (`ch_...`, shown on its page of the website)'
       placeholder: 'ch_1r840gxdj5'
+
+  - type: input
+    id: timeshift
+    attributes:
+      label: Timeshift (optional)
+      description: 'For a timeshift channel only ("TF1 +1"), the hours its main channel is shifted by; give that channel in *Main channel*'
+      placeholder: '1'
 
   - type: input
     id: iptv

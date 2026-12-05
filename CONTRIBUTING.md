@@ -21,12 +21,13 @@ longest side; **SVG is preferred**. Use the version currently on air.
 | [logos/remove](../../issues/new?template=03_logos_remove.yml) | remove a wrong or outdated logo | yes |
 | [logos/request](../../issues/new?template=04_logos_request.yml) | ask for a logo when you do not have the image | no: someone answers with logos/add |
 | [channels/add](../../issues/new?template=07_channels_add.yml) | add a channel that is not listed yet (in iptv-org or not) | yes |
-| [channels/edit](../../issues/new?template=08_channels_edit.yml) | correct a channel: new name, website, closed, main channel, iptv-org or Wikidata ID | yes |
+| [channels/edit](../../issues/new?template=08_channels_edit.yml) | correct a channel: new name, website, closed, main channel, timeshift, iptv-org or Wikidata ID | yes |
 
 ### A channel that is not on the website
 
 Add it with the [channels/add](../../issues/new?template=07_channels_add.yml) form (name, country, website; for a
-regional version, its main channel): it gets its own ID the night after approval, without waiting for iptv-org. Then
+regional version, its main channel; for a timeshift such as "TF1 +1", its main channel and the hours it is shifted
+by): it gets its own ID the night after approval, without waiting for iptv-org. Then
 add its logo, or let the weekly search find it. A renamed channel is corrected with channels/edit, never added again:
 it keeps its ID and its logo. You never choose a channel's ID: it is made here.
 

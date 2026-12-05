@@ -143,10 +143,11 @@ def units(db: Database, cc: str) -> list[dict]:
 
 
 def add_channel(db: Database, name: str, country: str, *, aliases=(), status: str = 'active', parent: str = '',
-                website: str = '', fallback: str = '') -> Channel:
+                website: str = '', fallback: str = '', timeshift: int | str = '') -> Channel:
     country = country.lower()
     c = Channel(new_id(db.channels), make_slug(name, country, {x.slug for x in db.channels.values()}, fallback),
-                name, ';'.join(a for a in aliases if a and a != name), country, status, parent, website, today(), '')
+                name, ';'.join(a for a in aliases if a and a != name), country, status, parent=parent,
+                timeshift=str(timeshift or ''), website=website, added=today())
     db.channels[c.id] = c
     return c
 
@@ -266,6 +267,28 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
     return stats
 
 
+TIMESHIFT_MAX = 48
+
+
+def timeshift_problems(db: Database, c: Channel) -> list[str]:
+    """A timeshift channel repeats its parent N hours later: N from 1 to 48, a parent that is an active channel
+    and not a timeshift itself."""
+    if not c.timeshift:
+        return []
+    if not c.timeshift.isdigit() or not 1 <= int(c.timeshift) <= TIMESHIFT_MAX:
+        return [f'timeshift `{c.timeshift}` must be a whole number of hours from 1 to {TIMESHIFT_MAX}']
+    if c.status == 'merged':
+        return ['a merged channel has no timeshift']
+    parent = db.channels.get(c.parent)
+    if parent is None or parent.id == c.id:
+        return ['a timeshift needs the channel it repeats (parent)']
+    if parent.status != 'active':
+        return [f'the channel it repeats ({parent.id}) is {parent.status}']
+    if parent.timeshift:
+        return [f'the channel it repeats ({parent.id}) is a timeshift itself: give its parent']
+    return []
+
+
 def check(db: Database, warnings: list[str] | None = None) -> list[str]:
     """Errors of data/channels.csv and data/external_ids.csv, and logos of no registry channel."""
     errors = []
@@ -290,6 +313,7 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
             errors.append(f'{where}: parent `{c.parent}` is not another channel of the registry')
         if c.status == 'merged' and not c.parent:
             errors.append(f'{where}: a merged channel needs the channel it became (parent)')
+        errors += [f'{where}: {e}' for e in timeshift_problems(db, c)]
         if not DATE_RE.match(c.added) or (c.updated and not DATE_RE.match(c.updated)):
             errors.append(f'{where}: dates must be YYYY-MM-DD')
     for x in db.external_ids.values():
