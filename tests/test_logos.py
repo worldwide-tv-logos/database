@@ -1371,3 +1371,19 @@ def test_a_missing_timeshift_shows_its_main_channel_and_hours(db, monkeypatch):
     assert cli.cmd_status_check(None, db) == 0
     summary = (db.root / 'temp' / 'status' / 'summary.md').read_text(encoding='utf-8')
     assert f'| TF1 +1 | fr |  | `{TF1}` TF1 | +1 h | `iptv-epg-fr:TF1+1.fr` |' in summary
+
+
+def test_names_that_say_a_timeshift_are_proposed_until_checked(db):
+    today = registry.today()
+    itv = registry.add_channel(db, 'ITV4', 'fr')
+    plus = registry.add_channel(db, 'ITV4 +1 HD', 'fr')
+    glued = registry.add_channel(db, 'TF1+1hr', 'fr')
+    for name in ('Tennis Channel Plus 2', 'Ligue 1+ 2', 'Canal+'):
+        registry.add_channel(db, name, 'fr')
+    cases = {c['name']: c for c in cli.timeshift_cases(db, today)}
+    assert sorted(cases) == ['ITV4 +1 HD', 'TF1+1hr']
+    assert cases['ITV4 +1 HD']['candidates'] == [(itv.id, 'ITV4')] and cases['ITV4 +1 HD']['hours'] == '1'
+    assert cases['TF1+1hr']['candidates'] == [(TF1, 'TF1')]
+    plus.timeshift, plus.parent = '1', itv.id                       # completed
+    glued.updated = today                                           # checked: not a timeshift (--timeshift 0)
+    assert cli.timeshift_cases(db, today) == []

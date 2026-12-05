@@ -1010,6 +1010,34 @@ def missing_cases(db: Database, missing: dict, today: str) -> list[dict]:
     return out
 
 
+# a name that says a timeshift: "ITV4 +1", "Sky Uno +1 HD", "Be 1+1hr" ("Tennis Channel Plus 2", "Ligue 1+ 2" are not)
+TIMESHIFT_NAME = re.compile(r'^(.*?\S)(?:\s+\+\s?(\d{1,2})\s*(?:h|hr|hrs|hours?)?|\s*\+(\d{1,2})\s*(?:h|hr|hrs|hours?))'
+                            r'(?:\s+(?:hd|sd|fhd|uhd|4k))?\s*$', re.IGNORECASE)
+TIMESHIFT_DAYS = 90      # a channel checked here (edited) is not asked again before this
+
+
+def timeshift_cases(db: Database, today: str) -> list[dict]:
+    """Active channels whose name says a timeshift ("ITV4 +1") without `timeshift`, with the channel of the same
+    country it may repeat (its name without the shift), except those edited in the last TIMESHIFT_DAYS days (checked:
+    `channel-edit --timeshift 0` for a channel that is not a timeshift)."""
+    import datetime
+    cutoff = (datetime.date.fromisoformat(today) - datetime.timedelta(days=TIMESHIFT_DAYS)).isoformat()
+    names: dict[tuple[str, str], set[str]] = {}
+    for c in db.channels.values():
+        if c.status == 'active' and not c.timeshift:
+            for n in [c.name, *c.alias_list]:
+                names.setdefault((c.country, registry.slug_base(n)), set()).add(c.id)
+    out = []
+    for c in sorted(db.channels.values(), key=lambda c: (c.country, c.name)):
+        m = TIMESHIFT_NAME.match(c.name)
+        if c.status != 'active' or c.timeshift or not m or (c.updated and c.updated > cutoff):
+            continue
+        found = sorted(names.get((c.country, registry.slug_base(m.group(1))), set()) - {c.id})
+        out.append({'id': c.id, 'name': c.name, 'country': c.country, 'hours': m.group(2) or m.group(3),
+                    'parent': c.parent, 'candidates': [(x, db.channels[x].name) for x in found]})
+    return out
+
+
 def cmd_status_check(args, db: Database) -> int:
     """For review (status_check.yml), in temp/status/summary.md: the channels closed here that a TV guide still gives
     programmes for (the reviewer sets their status with channel-edit, kept against iptv-org afterwards), and the
@@ -1018,6 +1046,7 @@ def cmd_status_check(args, db: Database) -> int:
     today = registry.today()
     cases = status_cases(db, guides.epg_mapping(db.root), today)
     missing = missing_cases(db, guides.epg_file(db.root, 'missing.json'), today)
+    shifts = timeshift_cases(db, today)
     lines = ['# Status of channels', '',
              (f'{len(cases)} channels are closed here (from iptv-org, most often) while a TV guide still gives '
               'programmes for them (worldwide-tv-logos/epg), and '
@@ -1035,10 +1064,19 @@ def cmd_status_check(args, db: Database) -> int:
                      else r.get('parent', '')) + ' | '
                   + (f'+{r["timeshift"]} h' if r.get('timeshift') else '') + f' | `{r["feed"]}:{r["guide_id"]}` |'
                   for r in missing]
+    if shifts:
+        lines += ['', '## Timeshift channels to complete', '',
+                  'Their name says a timeshift, the registry does not (`timeshift` empty).', '',
+                  '| Channel | Country | Hours in the name | Main channel now | Channels it may repeat |',
+                  '|---|---|---|---|---|']
+        lines += [f'| {s["name"]} `{s["id"]}` | {s["country"]} | {s["hours"]} | '
+                  + (f'`{s["parent"]}`' if s['parent'] else '') + ' | '
+                  + (', '.join(f'`{x}` {n}' for x, n in s['candidates']) or 'none found by name') + ' |'
+                  for s in shifts]
     out = db.root / 'temp' / 'status'
     out.mkdir(parents=True, exist_ok=True)
     (out / 'summary.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
-    n = len(cases) + len(missing)
+    n = len(cases) + len(missing) + len(shifts)
     print(f'cases: {n}')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:

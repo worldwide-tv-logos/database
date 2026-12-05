@@ -173,6 +173,16 @@ exists (a TV provider's channel list, a TV listings site, the channel's website)
 (`--any-country` for a country not followed). Not a real channel, or not checkable: add nothing, say why (it is no
 longer proposed after a week). Once added, epg maps its guide by name at its next pass.
 
+The same summary lists the **timeshift channels to complete**: channels whose name says a timeshift ("ITV4 +1",
+"Sky Uno +1 HD") while `timeshift` is empty (most come from iptv-org, which has no such field). For each one,
+check on the web that it repeats a channel of the registry that many hours later (a TV provider's channel list,
+a TV listings site, the channel's website), and which one: the table proposes the channels of the same name
+without the shift; `uv run logos channel <name>` finds others. Then
+`uv run logos channel-edit <id> --parent <id of the channel it repeats> --timeshift <hours>`. Not a timeshift
+("+" is part of the name, a numbered channel): `uv run logos channel-edit <id> --timeshift 0`, so that it is
+not asked again for 90 days. Not checkable: change nothing (it is asked again tomorrow) and say why. A timeshift
+never gets a logo of its own. epg then gives it its parent's guide, shifted, when no guide lists it.
+
 ## Health check (`health.yml`, autonomous)
 
 Every day `temp/health.md` lists what went wrong; you fix each problem, nobody comes after you:
