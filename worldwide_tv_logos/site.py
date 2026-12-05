@@ -90,7 +90,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
             record['logos'] = logos_of(main.id, None)              # its channel's logo, as in channels.json
         for e in sorted(editions.get(c.id, []), key=lambda e: e.name.lower()):
             record['feeds'].append({'id': e.id, 'slug': e.slug, 'name': e.name, 'is_main': False, 'format': None,
-                                    'country': e.country, 'closed': e.status == 'closed'})
+                                    'country': e.country, 'closed': e.status == 'closed',
+                                    'timeshift': int(e.timeshift) if e.timeshift.isdigit() else None})
             record['logos'] += logos_of(e.id, e.id)
         by_country[c.country].append(record)
     other_ids: dict[str, set[str]] = defaultdict(set)      # what the global search also finds a channel by

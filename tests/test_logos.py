@@ -290,6 +290,7 @@ def test_site_data(db, tmp_path):
     assert tf1['logos'][0]['url'].endswith(f'logos/{TF1}.png') and tf1['iptv'] == 'TF1.fr'
     f3 = next(c for c in fr['channels'] if c['id'] == F3)
     assert [f['id'] for f in f3['feeds']] == [ALS] and f3['logos'][0]['feed'] == ALS
+    assert f3['feeds'][0]['timeshift'] is None
     assert ALS not in {c['id'] for c in fr['channels']}                      # listed with its channel
     assert json.loads((out / 'countries.json').read_text(encoding='utf-8'))[0]['name'] == 'France'
 
