@@ -34,7 +34,7 @@ jobs:
       # former website here send their visitors to it
       - run: python3 .github/scripts/redirects.py .api "$WEBSITE"
         env:
-          WEBSITE: https://website-theta-topaz-e8s557dw3w.vercel.app
+          WEBSITE: https://worldwide-tv.dev
       # The same files on Cloudflare R2 (bucket worldwide-tv), served at https://cdn.worldwide-tv.dev/database/:
       # GitHub Pages refuses a site over 1 GB. Only the files changed are sent (compared by checksum, the dates of a
       # checkout are always new); a file gone from .api is deleted there. Logos are kept an hour in caches, the

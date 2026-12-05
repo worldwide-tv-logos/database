@@ -16,7 +16,7 @@ something.
 2. For each one, review it (below), then add the `approved` label, or comment and close it.
 3. Done: the nightly `update` workflow (03:00 UTC) applies each approved request alone, commits it, closes the
    issue with a summary, and the `deploy` workflow publishes the data
-   and logos, read by the [website](https://website-theta-topaz-e8s557dw3w.vercel.app).
+   and logos, read by the [website](https://worldwide-tv.dev).
 
 A request labelled `check:failed` waits for its author: the bot has already explained what to fix, and checks it
 again when the issue is edited. Close it after 30 days without an answer.

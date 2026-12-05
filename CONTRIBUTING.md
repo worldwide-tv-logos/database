@@ -2,7 +2,7 @@
 
 ## Add or replace a logo
 
-1. Find the channel on the [website](https://website-theta-topaz-e8s557dw3w.vercel.app/countries): its ID, e.g.
+1. Find the channel on the [website](https://worldwide-tv.dev/countries): its ID, e.g.
    `ch_dhk02zjhwa` for France 3 Alsace. The forms take this ID only; the buttons of the channel's page fill it in.
 2. Open the [logo form](../../issues/new?template=01_logos_add.yml) with a direct `https://` link to the image.
 3. A bot checks the request within a minute (`check:passed` or a comment explaining what to fix).
