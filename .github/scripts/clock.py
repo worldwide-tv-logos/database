@@ -107,7 +107,9 @@ def published_age(url: str, now: dt.datetime) -> float:
     """Hours since the `generated` time of a published JSON file (a very large age when it cannot be read)."""
     import urllib.request
     try:
-        with urllib.request.urlopen(url, timeout=60) as r:
+        # Cloudflare refuses the default User-Agent of urllib (Python-urllib) with HTTP 403
+        req = urllib.request.Request(url, headers={'User-Agent': 'worldwide-tv-database-workflows (+https://github.com/worldwide-tv-logos/database)'})
+        with urllib.request.urlopen(req, timeout=60) as r:
             generated = dt.datetime.fromisoformat(json.load(r)['generated'])
     except Exception as exc:  # noqa: BLE001 - unreadable: the workflow is started, it publishes it again
         print(f'{url} unreadable ({exc})')
