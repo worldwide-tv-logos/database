@@ -12,7 +12,7 @@ on:
     workflows: [update, harvest, validate_issue, changes, harvest_reject]
     types: [completed]
 permissions:
-  contents: write
+  contents: read
 concurrency: deploy
 jobs:
   deploy:
@@ -30,15 +30,10 @@ jobs:
           key: export-cache-${{ github.run_id }}
           restore-keys: export-cache-
       - run: uv run logos export
-      # the data and logos only: the website is the `website` repository (it reads these files); the pages of the
-      # former website here send their visitors to it
-      - run: python3 .github/scripts/redirects.py .api "$WEBSITE"
-        env:
-          WEBSITE: https://worldwide-tv.dev
-      # The same files on Cloudflare R2 (bucket worldwide-tv), served at https://cdn.worldwide-tv.dev/database/:
-      # GitHub Pages refuses a site over 1 GB. Only the files changed are sent (compared by checksum, the dates of a
-      # checkout are always new); a file gone from .api is deleted there. Logos are kept an hour in caches, the
-      # rest 5 minutes.
+      # The data and logos only (the website, https://worldwide-tv.dev, is the `website` repository and reads these
+      # files), published to Cloudflare R2 (bucket worldwide-tv), served at https://cdn.worldwide-tv.dev/database/.
+      # Only the files changed are sent (compared by checksum, the dates of a checkout are always new); a file gone
+      # from .api is deleted there. Logos are kept an hour in caches, the rest 5 minutes.
       - name: publish to Cloudflare R2
         env:
           RCLONE_CONFIG_R2_TYPE: s3
@@ -49,9 +44,3 @@ jobs:
           RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
           R2_FULL: ${{ inputs.full }}
         run: bash .github/scripts/r2.sh .api database 'logos/**'
-      - uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ github.token }}
-          publish_dir: ./.api
-          publish_branch: gh-pages
-          commit_message: '[bot] deploy'

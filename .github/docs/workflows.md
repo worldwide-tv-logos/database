@@ -163,12 +163,10 @@ days without activity.
 On every push to `main` and after every nightly `update` (a push made by a workflow starts no other workflow):
 `logos export` builds the published files (every iptv-org country and channel, `search.json`, `channels.json`,
 `logos.json`, the logos) in `.api/`, published to Cloudflare R2 (`.github/scripts/r2.sh`, bucket `worldwide-tv`, keys
-in the `R2_*` secrets): https://cdn.worldwide-tv.dev/database/ (also still to the `gh-pages` branch, until GitHub
-Pages is retired)
+in the `R2_*` secrets): https://cdn.worldwide-tv.dev/database/
 
 The website is the [website](https://github.com/worldwide-tv-logos/website) repository (https://worldwide-tv.dev), which reads these files
-at runtime. `.github/scripts/redirects.py` adds `index.html` and `404.html`: a page of the former website here sends
-its visitor to the same page there.
+at runtime.
 
 ## Labels to create in the repository
 

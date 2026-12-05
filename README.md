@@ -32,7 +32,7 @@ changes and is never reused.
 | France 3 Alsace (`ch_dhk02zjhwa`, iptv-org `France3.fr@Alsace`) | `logos/ch_dhk02zjhwa.png` |
 | its version for dark backgrounds | `logos/ch_dhk02zjhwa.white.png` |
 
-An edition without its own logo uses the logo of its channel (`parent` in `logos.json`). Images are served by GitHub Pages (a CDN); the same
+An edition without its own logo uses the logo of its channel (`parent` in `logos.json`). Images are served by Cloudflare R2 (a CDN); the same
 paths also work under `https://raw.githubusercontent.com/worldwide-tv-logos/database/main/`, which is not meant for
 heavy use.
 

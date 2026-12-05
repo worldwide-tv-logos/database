@@ -783,13 +783,13 @@ def cmd_regress_check(args, db: Database) -> int:
 
 
 def cmd_export(args, db: Database) -> int:
-    """`.api/` for the gh-pages branch (logos.json and, unless offline, the website and its data),
+    """`.api/`, published to Cloudflare R2 by deploy.yml (logos.json and, unless offline, the website and its data),
     and `missing/<cc>.md` for the countries of data/countries.csv."""
     api = db.root / '.api'
     api.mkdir(exist_ok=True)
     logos = [logo_record(db, x) for x in sorted(db.logos.values(), key=lambda r: r.key)]
     (api / 'logos.json').write_text(json.dumps(logos, ensure_ascii=False), encoding='utf-8')
-    if (db.root / 'logos').is_dir():                       # the images themselves, served by GitHub Pages
+    if (db.root / 'logos').is_dir():                       # the images themselves, served by Cloudflare R2
         import shutil
         shutil.rmtree(api / 'logos', ignore_errors=True)
         shutil.copytree(db.root / 'logos', api / 'logos')
