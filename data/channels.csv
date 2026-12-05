@@ -5635,7 +5635,7 @@ ch_3z3yyjmbh7,channel-33.nz,Channel 33,,nz,active,,,https://www.nzcmg.co.nz/,202
 ch_fxg669nxmv,channel-4-ireland-hd.ie,Channel 4 Ireland HD,,ie,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
 ch_6vsz3eyy0j,channel-4-ireland-plus-1.ie,Channel 4 Ireland +1,,ie,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
 ch_a3972n2bks,channel-4-uk-hd.uk,Channel 4 UK HD,,uk,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
-ch_cn7r9fyjs3,channel-4-uk-plus-1.uk,Channel 4 UK +1,,uk,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
+ch_cn7r9fyjs3,channel-4-uk-plus-1.uk,Channel 4 UK +1,,uk,active,ch_55nhqjje3p,1,https://www.channel4.com/,2026-11-23,2026-12-05
 ch_dtvt930wzr,channel-4.ru,Channel 4,Четвёртый канал,ru,active,,,https://www.channel4.ru/,2026-11-23,
 ch_55nhqjje3p,channel-4.uk,Channel 4,,uk,active,,,https://www.channel4.com/,2026-11-23,
 ch_p2e5q89tyw,channel-44.au,Channel 44,,au,active,,,https://c44.com.au/,2026-11-23,
@@ -13434,7 +13434,7 @@ ch_0qkeh5qers,itv1.uk,ITV1,ITV,uk,active,,,https://www.itv.com/hub/itv,2026-11-2
 ch_g9w2y9fma6,itv2.uk,ITV2,,uk,active,,,https://www.itv.com/hub/itv2,2026-11-23,
 ch_gttenwv0vb,itv3-plus-1-freeview.uk,ITV3 +1 Freeview,,uk,active,ch_b9g218nayx,,https://www.itv.com/hub/itv3,2026-11-23,
 ch_b9g218nayx,itv3.uk,ITV3,,uk,active,,,https://www.itv.com/hub/itv3,2026-11-23,
-ch_ae45skt9qt,itv4-plus-1.uk,ITV4 +1,,uk,active,ch_91x5bjqbe6,,,2026-11-24,
+ch_ae45skt9qt,itv4-plus-1.uk,ITV4 +1,,uk,active,ch_91x5bjqbe6,1,,2026-11-24,2026-12-05
 ch_91x5bjqbe6,itv4.uk,ITV4,,uk,active,,,https://www.itv.com/hub/itv4,2026-11-23,
 ch_43f7n8fsst,itvn-europe.pl,ITVN Europe,,pl,active,,,http://www.itvn.pl/,2026-11-23,
 ch_d4g8g406xe,itvn-extra.pl,ITVN Extra,,pl,active,,,http://itvnextra.pl/,2026-11-23,
@@ -24204,9 +24204,9 @@ ch_ebmp49xgcj,sky-cinema-comedy.it,Sky Cinema Comedy,,it,active,,,https://tg24.s
 ch_08zsbed032,sky-cinema-comedy.uk,Sky Cinema Comedy,,uk,active,,,https://www.sky.com/tv/cinema,2026-11-23,
 ch_tgts0dazan,sky-cinema-drama.it,Sky Cinema Drama,,it,active,,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
 ch_rd9x9zqwd9,sky-cinema-drama.uk,Sky Cinema Drama,Sky Cinema Christmas,uk,active,,,https://www.sky.com/tv/cinema,2026-11-23,
-ch_f96qmx4707,sky-cinema-due-plus-24-hd.it,Sky Cinema Due +24 HD,,it,active,ch_e0zzm0pany,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
+ch_f96qmx4707,sky-cinema-due-plus-24-hd.it,Sky Cinema Due +24 HD,,it,active,ch_e0zzm0pany,24,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,2026-12-05
 ch_e0zzm0pany,sky-cinema-due.it,Sky Cinema Due,Sky Cinema Cult;Cult;Cult Network Italia,it,active,,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
-ch_m1ega8hp0c,sky-cinema-family-plus-1-hd.it,Sky Cinema Family +1 HD,,it,active,ch_m729bvfzfk,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
+ch_m1ega8hp0c,sky-cinema-family-plus-1-hd.it,Sky Cinema Family +1 HD,,it,active,ch_m729bvfzfk,1,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,2026-12-05
 ch_m729bvfzfk,sky-cinema-family.it,Sky Cinema Family,,it,active,,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
 ch_y1qqpqm0fj,sky-cinema-family.uk,Sky Cinema Family,,uk,active,,,https://www.sky.com/tv/cinema,2026-11-23,
 ch_samndca1mz,sky-cinema-feelgood.de,Sky Cinema Feelgood,Sky Cinema Family,de,active,,,https://www.sky.de/,2026-11-23,2026-11-26
@@ -24224,14 +24224,14 @@ ch_s4q6f2s913,sky-cinema-special.de,Sky Cinema Special,Sky Cinema Mittelerde,de,
 ch_tbnx4mqd8g,sky-cinema-suspense.it,Sky Cinema Suspense,,it,active,,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
 ch_06xke7swcc,sky-cinema-thriller.de,Sky Cinema Thriller,,de,active,,,https://www.sky.de/,2026-11-23,
 ch_6tx3ep20bd,sky-cinema-thriller.uk,Sky Cinema Thriller,,uk,active,,,https://www.sky.com/tv/cinema,2026-11-23,
-ch_hahyva09jf,sky-cinema-uno-plus-1-hd.it,Sky Cinema Uno +1 HD,,it,active,ch_rsevtgx3nn,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
-ch_wysc2t0xq5,sky-cinema-uno-plus-24-hd.it,Sky Cinema Uno +24 HD,,it,active,ch_rsevtgx3nn,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
+ch_hahyva09jf,sky-cinema-uno-plus-1-hd.it,Sky Cinema Uno +1 HD,,it,active,ch_rsevtgx3nn,1,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,2026-12-05
+ch_wysc2t0xq5,sky-cinema-uno-plus-24-hd.it,Sky Cinema Uno +24 HD,,it,active,ch_rsevtgx3nn,24,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,2026-12-05
 ch_rsevtgx3nn,sky-cinema-uno.it,Sky Cinema Uno,Sky Cinema 1,it,active,,,https://tg24.sky.it/spettacolo/skycinema/home.html,2026-11-23,
 ch_rp7wbtpbpx,sky-classica.it,Sky Classica,Classica HD,it,active,,,https://skymedia.it/canali/classica/,2026-11-23,
 ch_6ghzrhr5z6,sky-comedy.de,Sky Comedy,,de,active,,,https://www.sky.de/sky-comedy,2026-11-23,
 ch_25e4ay9rc9,sky-comedy.ie,Sky Comedy,,ie,active,,,,2026-11-23,
 ch_343q4ke6sv,sky-comedy.uk,Sky Comedy,,uk,active,,,https://www.sky.com/,2026-11-23,
-ch_am8hb999p3,sky-crime-plus-1-hd.it,Sky Crime +1 HD,,it,active,ch_pnh1tnagd8,,https://www.sky.com/tv/cinema,2026-11-23,
+ch_am8hb999p3,sky-crime-plus-1-hd.it,Sky Crime +1 HD,,it,active,ch_pnh1tnagd8,1,https://www.sky.com/tv/cinema,2026-11-23,2026-12-05
 ch_10rh47kfkn,sky-crime.de,Sky Crime,,de,active,,,https://www.sky.de/,2026-11-23,
 ch_h1wasf4jn8,sky-crime.ie,Sky Crime,,ie,active,,,,2026-11-23,
 ch_pnh1tnagd8,sky-crime.it,Sky Crime,,it,active,,,https://www.sky.com/tv/cinema,2026-11-23,
@@ -24462,7 +24462,7 @@ ch_bzg147m050,sky-tg24.it,Sky TG24,Sky TG 24,it,active,,,https://tg24.sky.it/,20
 ch_kp3cx8aqds,sky-thoroughbred-central.au,Sky Thoroughbred Central,,au,active,,,https://www.skyracing.com.au/,2026-11-23,
 ch_2abjjrzcet,sky-tv-new-york.us,Sky TV New York,,us,active,,,https://guyanatvnetwork.com/,2026-11-23,
 ch_pbj6nf7gde,sky-tv.lr,Sky TV,,lr,active,,,,2026-11-23,
-ch_feh6z3h3jw,sky-uno-plus-1-hd.it,Sky Uno +1 HD,,it,active,ch_skq1gdspgy,,http://skyuno.sky.it/skyuno/,2026-11-23,
+ch_feh6z3h3jw,sky-uno-plus-1-hd.it,Sky Uno +1 HD,,it,active,ch_skq1gdspgy,1,http://skyuno.sky.it/skyuno/,2026-11-23,2026-12-05
 ch_skq1gdspgy,sky-uno.it,Sky Uno,,it,active,,,http://skyuno.sky.it/skyuno/,2026-11-23,
 ch_x8na10r917,sky-view.mx,Sky View,,mx,active,,,http://www.sky.com.mx/,2026-11-24,
 ch_erjdhdtqwq,sky-voices.it,Sky Voices,,it,active,,,,2026-11-23,
