@@ -46,9 +46,10 @@ jobs:
             gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body "Could not reject \`$channel\`: $(tail -n 1 ../out.txt)"
             exit 1
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # pushed by sync.sh of main: git push, else through the GitHub API (push_api.py)
+          source ../base/.github/scripts/sync.sh
+          git_setup
           git add -A data logos sources
           git commit -q -m "Reject $channel"
-          for i in 1 2 3; do git -c http.postBuffer=524288000 push -q && break; [ $i = 3 ] && exit 1; echo "push failed, trying again"; sleep $((i * 60)); done
+          push -q origin "HEAD:$HEAD_REF"
           gh pr comment "$PR" -R "$GITHUB_REPOSITORY" --body "Rejected \`$channel\`: removed from this pull request and never proposed again."

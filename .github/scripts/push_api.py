@@ -3,7 +3,7 @@
     python3 push_api.py [-f] <refspec>      refspec: a branch, or src:dst (HEAD:main)
 
 GitHub answers `git push` to this repository with HTTP 500 or no answer for long periods (a push of a few objects
-included), while its REST API keeps working. Every commit of the change since origin/main is made again on GitHub
+included), while its REST API keeps working. Every commit of the change since origin/<branch> (else origin/main) is made again on GitHub
 (Git Data API: its files as blobs, its tree, the commit with the same author, date and message), then the branch is
 moved to it (forced with -f). Every blob and tree made on GitHub must have the hash of the local one: the content
 pushed is exactly the local content. The local branch is then reset to the commit made on GitHub (same files).
@@ -73,13 +73,29 @@ def commit(local: str, parent: str) -> str:
     return sha
 
 
+def base(head: str, dst: str) -> str:
+    """The commit GitHub already has that the change starts from: the branch pushed to when the change is on top of it
+    (a pull request branch checked out alone), else main."""
+    for ref in (f'origin/{dst}', 'origin/main'):
+        known = subprocess.run(['git', 'rev-parse', '--verify', '-q', ref], capture_output=True, text=True, check=False)
+        if known.returncode == 0 and subprocess.run(['git', 'merge-base', '--is-ancestor', ref, head],
+                                                    check=False).returncode == 0:
+            return ref
+    raise RuntimeError(f'neither origin/{dst} nor origin/main is under {head[:9]}')
+
+
 def main(argv: list[str]) -> int:
     force = '-f' in argv
     spec = [a for a in argv if a != '-f'][-1]
     src, _, dst = spec.partition(':')
     dst = (dst or src).removeprefix('refs/heads/')
     head = git('rev-parse', src)
-    local = git('rev-list', '--reverse', '--topo-order', f'origin/main..{head}').split()
+    try:
+        start = base(head, dst)
+    except RuntimeError as exc:
+        print(f'push through the API failed: {exc}')
+        return 1
+    local = git('rev-list', '--reverse', '--topo-order', f'{start}..{head}').split()
     if not local:
         print('nothing to push')
         return 0
