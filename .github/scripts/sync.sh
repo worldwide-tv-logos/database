@@ -1,4 +1,4 @@
-# Sourced by publish.sh, merge.sh and bulk.yml.
+# Sourced by publish.sh, merge.sh, bulk.yml, update.yml, harvest_reject.yml and retry.yml.
 #
 # git_setup: commits by github-actions[bot], pushed with the workflow token (GH_TOKEN).
 # push: git push, else the same change through the GitHub API (push_api.py), else git push again over about 30
