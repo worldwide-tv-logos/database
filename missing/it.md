@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-331 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+332 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -290,7 +290,6 @@
 | `ch_sqh7xnt57w` | Video Rola | VideoRola.it |
 | `ch_1az4dv6za7` | Videostar Canale 193 | VideostarCanale193.it |
 | `ch_dge52jev2c` | Visual Radio | VisualRadio.it |
-| `ch_pp6812pfma` | Wedding TV | WeddingTV.it |
 | `ch_8q7gt85bpy` | Yvii TV Sicilia | YviiTVSicilia.it |
 | `ch_k0egwz1st8` | Zelig | Zelig.it |
 | `ch_wh9xprwed5` | Zerouno TV Music | ZerounoTVMusic.it |
