@@ -29,14 +29,24 @@ def gh(*args: str) -> str:
     return subprocess.run(['gh', *args], capture_output=True, text=True, check=True).stdout
 
 
+# Cloudflare (worldwide-tv.dev, cdn.worldwide-tv.dev) refuses the default User-Agent of urllib (Python-urllib) with
+# HTTP 403: every request names itself
+USER_AGENT = 'worldwide-tv-database-workflows (+https://github.com/worldwide-tv-logos/database)'
+
+
+def read_json(url: str, timeout: int):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': USER_AGENT}),
+                                timeout=timeout) as r:
+        return json.load(r)
+
+
 def ago(iso: str, now: datetime.datetime) -> float:
     return (now - datetime.datetime.fromisoformat(iso)).total_seconds() / 86400
 
 
 def published() -> list[str]:
     try:
-        with urllib.request.urlopen(PUBLISHED, timeout=120) as r:
-            logos = json.load(r)
+        logos = read_json(PUBLISHED, 120)
     except Exception as exc:  # noqa: BLE001
         return [f'- logos: {PUBLISHED} could not be read ({exc})']
     return [] if logos else [f'- logos: {PUBLISHED} is empty']
