@@ -280,6 +280,7 @@ def test_site_data(db, tmp_path):
     from worldwide_tv_logos import site
     ops.set_logo(db, TF1, png(800, 300), 'x')
     ops.set_logo(db, ALS, png(800, 300), 'y')
+    plus = registry.add_channel(db, 'TF1 +1', 'fr', parent=TF1, timeshift=1)   # no other ID
     db.save()
     out = tmp_path / 'api'
     stats = site.build(db, IPTV, [{'code': 'FR', 'name': 'France', 'flag': ''}], out)
@@ -291,6 +292,9 @@ def test_site_data(db, tmp_path):
     f3 = next(c for c in fr['channels'] if c['id'] == F3)
     assert [f['id'] for f in f3['feeds']] == [ALS] and f3['logos'][0]['feed'] == ALS
     assert f3['feeds'][0]['timeshift'] is None
+    search = json.loads((out / 'search.json').read_text(encoding='utf-8'))
+    assert ALS in next(r for r in search if r[0] == F3)[4].split()               # found by its ID
+    assert plus.id in next(r for r in search if r[0] == TF1)[4].split()
     assert ALS not in {c['id'] for c in fr['channels']}                      # listed with its channel
     assert json.loads((out / 'countries.json').read_text(encoding='utf-8'))[0]['name'] == 'France'
 

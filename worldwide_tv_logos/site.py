@@ -99,8 +99,9 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
         if x.source in ('iptv-org', 'iptv-org-feed', 'wikidata'):
             other_ids[x.channel_id].add(x.external_id)
     for c in db.channels.values():                           # an edition is found under its channel's card
-        if c.parent and c.status != 'merged' and c.id in other_ids:
-            other_ids[c.parent] |= other_ids[c.id] | {c.id}
+        main = db.channels.get(c.parent) if c.parent and c.status != 'merged' else None
+        if main and (c.id in other_ids or main.country == c.country):   # its ID too, even without others
+            other_ids[c.parent] |= other_ids.get(c.id, set()) | {c.id}
     names = {x['code'].lower(): x for x in countries}
     index, search = [], []
     for cc, channels in sorted(by_country.items()):
