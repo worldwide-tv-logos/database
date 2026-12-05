@@ -1,4 +1,4 @@
-"""Data of the website (GitHub Pages): the channels of our registry (data/channels.csv), with their editions and
+"""Data of the website (published to Cloudflare R2, read by worldwide-tv-logos/website): the channels of our registry (data/channels.csv), with their editions and
 the logos of this repository.
 
     countries.json            [{code, name, flag, channels, logos}]   countries with at least one channel
