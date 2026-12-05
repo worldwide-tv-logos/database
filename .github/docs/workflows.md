@@ -166,7 +166,7 @@ On every push to `main` and after every nightly `update` (a push made by a workf
 in the `R2_*` secrets): https://cdn.worldwide-tv.dev/database/ (also still to the `gh-pages` branch, until GitHub
 Pages is retired)
 
-The website is the [website](https://github.com/worldwide-tv-logos/website) repository (https://website-theta-topaz-e8s557dw3w.vercel.app), which reads these files
+The website is the [website](https://github.com/worldwide-tv-logos/website) repository (https://worldwide-tv.dev), which reads these files
 at runtime. `.github/scripts/redirects.py` adds `index.html` and `404.html`: a page of the former website here sends
 its visitor to the same page there.
 

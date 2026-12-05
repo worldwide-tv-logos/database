@@ -14,7 +14,7 @@ body:
     id: channel_id
     attributes:
       label: Channel ID
-      description: our channel ID (`ch_` and 10 characters), shown on the channel's page of the [website](https://website-theta-topaz-e8s557dw3w.vercel.app/countries); its buttons open this form with it filled in
+      description: our channel ID (`ch_` and 10 characters), shown on the channel's page of the [website](https://worldwide-tv.dev/countries); its buttons open this form with it filled in
       placeholder: 'ch_1r840gxdj5'
     validations:
       required: true

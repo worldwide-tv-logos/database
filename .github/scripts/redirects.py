@@ -1,6 +1,6 @@
 """Pages of the former website (worldwide-tv-logos.github.io/database/...) sent to the website of the organisation.
 
-The website moved to the `website` repository (Vercel). GitHub Pages still serves the data files of this repository
+The website moved to the `website` repository (https://worldwide-tv.dev). GitHub Pages still serves the data files of this repository
 (.api/: JSON, logos); a page that no longer exists there gets 404.html, which sends the visitor to the same path on the
 new website, with its query and hash (`/database/countries/fr?channel=ch_x` -> `<website>/countries/fr?channel=ch_x`;
 the old hash links `#/fr/<id>` are handled by the website). The home page does the same.

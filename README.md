@@ -5,7 +5,7 @@
 Clean TV channel logos from all over the world, under a channel ID of our own that never changes, with each
 channel's [iptv-org](https://github.com/iptv-org/database) ID when it has one.
 
-**Browse them by country, channel and edition: https://website-theta-topaz-e8s557dw3w.vercel.app** (every page has buttons to add, replace or request a
+**Browse them by country, channel and edition: https://worldwide-tv.dev** (every page has buttons to add, replace or request a
 logo, and each channel page shows its TV guide).
 
 - **Transparent background**, trimmed to the drawing, high resolution (SVG originals rendered at 1200 px, longest
@@ -44,7 +44,7 @@ heavy use.
 | [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
-[`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://website-theta-topaz-e8s557dw3w.vercel.app/docs/getting-started/api).
+[`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv.dev/docs/getting-started/api).
 
 ## Where the logos come from
 

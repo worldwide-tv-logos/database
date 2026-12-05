@@ -1,6 +1,6 @@
 # Step 8: lookup API
 
-**Status: replaced** (2026-12-04) by the API of the website (worldwide-tv-logos/website, `server/api/`: lookup by ID, name or guide channel ID, channels, guides), on Vercel.
+**Status: replaced** (2026-12-04) by the API of the website (worldwide-tv-logos/website, `server/api/`: lookup by ID, name or guide channel ID, channels, guides), on Cloudflare Workers (https://worldwide-tv.dev).
 
 ## Goal
 
