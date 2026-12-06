@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-476 of 597 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+478 of 597 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -17,7 +17,6 @@
 | `ch_rwq4jmbady` | Ahwazna | Ahwazna.uk |
 | `ch_hktdeswj4q` | Al Mustakillah | AlMustakillah.uk |
 | `ch_5hja87vx75` | Anand TV | AnandTV.uk |
-| `ch_xfvz5tfgh8` | Animal Planet Nordic | AnimalPlanetNordic.uk |
 | `ch_1bgr34ra6m` | Asena TV | AsenaTV.uk |
 | `ch_v3wkqteh32` | AstraMarket | AstraMarket.uk |
 | `ch_y0nbe1xg3f` | ATN Bangla UK | ATNBanglaUK.uk |
@@ -34,7 +33,6 @@
 | `ch_nscerkp12y` | Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk |
 | `ch_brwq3s8p03` | Cartoonito MENA | CartoonitoMENA.uk |
 | `ch_as4zbaqwgt` | Cartoonito Nordic | CartoonitoNordic.uk |
-| `ch_pg84y86bwt` | CBeebies Africa | CBeebiesAfrica.uk |
 | `ch_wk8tns7d38` | CBeebies Middle East | CBeebiesMiddleEast.uk |
 | `ch_f27ejbpxnc` | CBS Reality Africa | CBSRealityAfrica.uk |
 | `ch_cxdy09tj17` | Channel 7 TV | Channel7TV.uk |

@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1712 of 5026 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1715 of 5026 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -177,7 +177,6 @@
 | `ch_2pj3s9kt7e` | AVI Action | AVIAction.us |
 | `ch_6z63bxs7vr` | AWCM Public Channel | AWCMPublicChannel.us |
 | `ch_g135264rka` | AWE International | AWEInternational.us |
-| `ch_q3ha6av4t5` | AXN Latin America | AXNLatinAmerica.us |
 | `ch_bvjzss2pf9` | Axumawian Media Network | AxumawianMediaNetwork.us |
 | `ch_90mpx9h9v5` | Ayeneh TV | AyenehTV.us |
 | `ch_t1rtvbteek` | Azadi TV | AzadiTV.us |
@@ -244,7 +243,6 @@
 | `ch_w9t05ec7ss` | BNN News & Information | BNNNewsInformation.us |
 | `ch_gyyr618xk5` | Bob Esponja Pantalones Cuadrados | BobEsponjaPantalonesCuadrados.us |
 | `ch_7d2n8sgx1c` | Bob l'eponge+ | BoblepongePlus.us |
-| `ch_rz0yhpmv8n` | BogBlag TV | BogBlagTV.us |
 | `ch_apjppe8130` | Boise State Television | BoiseStateTelevision.us |
 | `ch_wnd28t0091` | Bonpounou Gospel TV | BonpounouGospelTV.us |
 | `ch_kswx6kerrw` | Boomerang | Boomerang.us |
@@ -252,7 +250,6 @@
 | `ch_nktehganfc` | Botflix News Network | BotflixNewsNetwork.us |
 | `ch_nbw5yjk8rm` | Botflix Radioo | BotflixRadioo.us |
 | `ch_z3r7yc10pw` | Botflix TV | BotflixTV.us |
-| `ch_kqqahbcz5v` | Bounce XL | BounceXL.us |
 | `ch_jacewfrp9e` | Bowie State University TV | BowieStateUniversityTV.us |
 | `ch_fpxafam68v` | Boxing Spotlight | BoxingSpotlight.us |
 | `ch_2krbgtvynv` | BPTV | BPTV.us |

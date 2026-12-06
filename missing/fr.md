@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-424 of 593 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+426 of 593 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -92,7 +92,6 @@
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
-| `ch_ggz3myd4pm` | Littoral FM TV | LittoralFMTV.fr |
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
 | `ch_9qabywb8bw` | Lyon Capitale TV | LyonCapitaleTV.fr |
@@ -163,7 +162,6 @@
 | `ch_7x06np5nem` | TV Tarn | TVTarn.fr |
 | `ch_n4ge9kefsx` | TV5Monde Latin America | TV5MondeLatinAmerica.fr |
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
-| `ch_nj7han827y` | TV7 Colmar | TV7Colmar.fr |
 | `ch_kktk307haf` | Télé Kréol |  |
 | `ch_9ak554hwc8` | Ultra Nature | UltraNature.fr |
 | `ch_cy0gfys2z0` | ViaGuadeloupe | ViaGuadeloupe.fr |

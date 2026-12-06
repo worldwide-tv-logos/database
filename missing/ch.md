@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-101 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+104 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -24,7 +24,6 @@
 | `ch_qbjxh6t4k8` | HitExpress TV | HitExpressTV.ch |
 | `ch_8q1emj45xy` | Immaculata TV | ImmaculataTV.ch |
 | `ch_6n3cmnv8gt` | JLM TV | JLMTV.ch |
-| `ch_8xjm1jjqmx` | kabel eins Schweiz | kabeleinsSchweiz.ch |
 | `ch_b8825skm67` | Kabelio Infokanal | KabelioInfokanal.ch |
 | `ch_b8vex11k3a` | Label TV 1 | LabelTV1.ch |
 | `ch_k6eysx00q9` | Label TV 2 | LabelTV2.ch |
@@ -68,7 +67,5 @@
 | `ch_fg4srghdgf` | wedotv amor: Piel Salvaje | wedotvamorPielSalvaje.ch |
 | `ch_30pbnhdsr0` | wedotv Auta | wedotvAuta.ch |
 | `ch_b9g90qbd32` | wedotv Cars | wedotvCars.ch |
-| `ch_dncc1cnxc7` | wedotv Movies | wedotvMovies.ch |
-| `ch_s3x85gbnqq` | wedotv Sports | wedotvSports.ch |
 | `ch_wap03x41h8` | wedotv True Stories | wedotvTrueStories.ch |
 | `ch_z73vt3pcqk` | wedotv: Legacy | wedotvLegacy.ch |

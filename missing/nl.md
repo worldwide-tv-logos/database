@@ -1,6 +1,6 @@
 # Netherlands: channels without a logo
 
-269 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+271 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,7 +18,6 @@
 | `ch_d4s1w9vj8p` | GL8 | GL8.nl |
 | `ch_824rbtfhn8` | GO-RTV | GORTV.nl |
 | `ch_72gft8dmjh` | GO-TV | GOTV.nl |
-| `ch_z6b8asphm0` | Groningen1 | Groningen1.nl |
 | `ch_jpdd2xzsga` | Haaglanden TV |  |
 | `ch_0fc8ynbhd5` | HalloGilzeRijen TV |  |
 | `ch_0xcz7p2kvb` | HTR TV | HTRTV.nl |
@@ -54,7 +53,6 @@
 | `ch_hgs4y1j1g4` | RTV Scheldemond | RTVScheldemond.nl |
 | `ch_ypjj29z2h2` | RTV Seaport | RTVSeaport.nl |
 | `ch_7pm8pgmhhv` | RTV Veluwezoom TV | RTVVeluwezoomTV.nl |
-| `ch_e5t2r3xk6t` | Salland1 |  |
 | `ch_fes4r663dc` | Salto ADE | SaltoADE.nl |
 | `ch_dg6whzpcrh` | Salto Brasa Music | SaltoBrasaMusic.nl |
 | `ch_87kw4x4jp1` | Schagen TV | SchagenTV.nl |

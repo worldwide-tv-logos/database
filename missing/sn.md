@@ -1,6 +1,6 @@
 # Senegal: channels without a logo
 
-21 of 101 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+22 of 101 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -46,7 +46,6 @@
 | `ch_vgem10v5p6` | Layene TV | LayeneTV.sn |
 | `ch_7sm87g9bwd` | Lou'Bess TV | LouBessTV.sn |
 | `ch_ncq2p2q8xg` | Louga TV | LougaTV.sn |
-| `ch_stxraq2m18` | Lutte TV | LutteTV.sn |
 | `ch_2bynjkqq0p` | MADER TV | MADERTV.sn |
 | `ch_x50ffmp5fb` | Malikia TV | MalikiaTV.sn |
 | `ch_4bwe7zkgd6` | Media Infos TV | MediaInfosTV.sn |

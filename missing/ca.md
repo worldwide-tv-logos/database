@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-285 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+294 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -80,7 +80,6 @@
 | `ch_jx662w4vpg` | Classique TV | ClassiqueTV.ca |
 | `ch_0z0df2j0xe` | CTB TV | CTBTV.ca |
 | `ch_2x3c8nyb8e` | CTV 2 Alberta | CTV2Alberta.ca |
-| `ch_5t9bg31hcy` | Declassified | Declassified.ca |
 | `ch_1jc2xtmqfb` | DesheBideshe TV | DesheBidesheTV.ca |
 | `ch_g7dtn0kx5f` | Deshi TV | DeshiTV.ca |
 | `ch_3g3yhek734` | EMCI TV America | EMCITVAmerica.ca |
@@ -112,7 +111,6 @@
 | `ch_1ygv1xv2cc` | Just For Laughs Stand-Up | JustForLaughsStandUp.ca |
 | `ch_c7jhdmj0pq` | Kidoodle.TV | KidoodleTV.ca |
 | `ch_5pmg39td2j` | KOTV | KOTV.ca |
-| `ch_t22evtpgsx` | Leafs Nation Network | LeafsNationNetwork.ca |
 | `ch_wrgk5ytt6z` | Legislative Assembly of British Columbia | LegislativeAssemblyofBritishColumbia.ca |
 | `ch_pee99mz8nd` | Legislative Assembly of British Columbia Committee A | LegislativeAssemblyofBritishColumbiaCommitteeA.ca |
 | `ch_3f2sbbh7wa` | Legislative Assembly of Ontario | LegislativeAssemblyofOntario.ca |
@@ -125,7 +123,6 @@
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
 | `ch_t843e984e5` | Nandan TV | NandanTV.ca |
-| `ch_893hfj02rs` | NBA TV Canada | NBATVCanada.ca |
 | `ch_cxb7vrkgtx` | Neepawa Access TV | NeepawaAccessTV.ca |
 | `ch_qm34bqgp0m` | NETV Toronto | NETVToronto.ca |
 | `ch_rntf2v1hrq` | Newfoundland TV | NewfoundlandTV.ca |
@@ -143,10 +140,8 @@
 | `ch_ze9w70hey4` | NHL Centre Ice Extra Info Channel | NHLCentreIceExtraInfoChannel.ca |
 | `ch_x0h3bx6hm2` | Nicktoons | Nicktoons.ca |
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
-| `ch_55e96gmnsq` | One | One.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
-| `ch_aqya5s4wr0` | Pamir TV | PamirTV.ca |
 | `ch_f3fy0n6mdh` | Planete+ Canada | PlanetePlusCanada.ca |
 | `ch_vr85mv7mgt` | Players TV | PlayersTV.ca |
 | `ch_68s9tshcmc` | Plymouth Rock TV | PlymouthRockTV.ca |
@@ -157,10 +152,8 @@
 | `ch_0wxt794hdy` | Radio Tele Evangile Sans Limite | RadioTeleEvangileSansLimite.ca |
 | `ch_9tead323p3` | Ramgarhi ABC | RamgarhiABC.ca |
 | `ch_31eqa4tctb` | Rawal TV | RawalTV.ca |
-| `ch_vrmpymsgwx` | REV TV Canada | REVTVCanada.ca |
 | `ch_gghz3s4bn8` | RFD-TV Canada | RFDTVCanada.ca |
 | `ch_p1076pt9ex` | Saisons Canada | SaisonsCanada.ca |
-| `ch_bsxpnba6pv` | Salt + Light Television | SaltPlusLightTelevision.ca |
 | `ch_17k698te4z` | Sanjha Punjab | SanjhaPunjab.ca |
 | `ch_vvbqn1p8pt` | Sardari TV | SardariTV.ca |
 | `ch_43kz9m8wp2` | Saskatchewan Legislative Network | SaskatchewanLegislativeNetwork.ca |
@@ -186,7 +179,6 @@
 | `ch_pwve7v0nw3` | Sikh Spiritual Centre Rexdale | SikhSpiritualCentreRexdale.ca |
 | `ch_27eq0pt43z` | Sohail TV | SohailTV.ca |
 | `ch_w32ed09akh` | Sooriyan TV | SooriyanTV.ca |
-| `ch_r5kkgjbgpa` | Sportsman Channel Canada | SportsmanChannelCanada.ca |
 | `ch_tstnwzjrvk` | Stingray All Day Party! | StingrayAllDayParty.ca |
 | `ch_eytshwevzw` | Stingray Alt Country Americana | StingrayAltCountryAmericana.ca |
 | `ch_6mzkkpv29d` | Stingray Alt Rock Classics | StingrayAltRockClassics.ca |
@@ -277,7 +269,6 @@
 | `ch_8agz1s3nzz` | TQ5 TV | TQ5TV.ca |
 | `ch_ns6722fzm4` | TV 16 Toronto | TV16Toronto.ca |
 | `ch_j5vy4knt8t` | TV Punjab | TVPunjab.ca |
-| `ch_dh0a4xcpqt` | TV Temis | TVTemis.ca |
 | `ch_sbmdjwvaba` | TVA Abitibi-Temiscamingue | TVAAbitibiTemiscamingue.ca |
 | `ch_a29a0n5ej7` | TVA Est-du-Quebec | TVAEstduQuebec.ca |
 | `ch_j2t8ywyqcq` | TVA Montreal +3 | TVAMontrealPlus3.ca |

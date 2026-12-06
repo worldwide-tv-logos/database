@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-142 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+143 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -43,4 +43,3 @@
 | `ch_8f9nhcg1be` | TVSN Beauty | TVSNBeauty.au |
 | `ch_p050rv6g57` | TVSN Jewellery | TVSNJewellery.au |
 | `ch_tprnww34ma` | TVSN Style | TVSNStyle.au |
-| `ch_dt1r8zp54t` | You.tv | Youtv.au |

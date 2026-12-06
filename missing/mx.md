@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-229 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+236 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -77,8 +77,6 @@
 | `ch_ndcnpdk9c6` | CV Directo | CVDirecto.mx |
 | `ch_ephdz2hb4z` | D99 TV | D99TV.mx |
 | `ch_crmqez8yr2` | De Pelicula Clasico | DePeliculaClasico.mx |
-| `ch_rafs5tqcmx` | De Pelicula Latin America | DePeliculaLatinAmerica.mx |
-| `ch_kbdqzzp9vm` | Eclipse TV | EclipseTV.mx |
 | `ch_ptq61cjed2` | Efekto TV | EfektoTV.mx |
 | `ch_4q1bdnpc29` | El Chavo TV | ElChavoTV.mx |
 | `ch_4q4mfjghw6` | Encadena TV | EncadenaTV.mx |
@@ -89,7 +87,6 @@
 | `ch_yzs2kh43sb` | FOX Central | FOXCentral.mx |
 | `ch_c4zk2ewx0s` | Frontera TV | FronteraTV.mx |
 | `ch_nk663f2wxx` | Genesis Television | GenesisTelevision.mx |
-| `ch_b9st2g3jnd` | Global Media TV | GlobalMediaTV.mx |
 | `ch_15jhqqhdfs` | Gobierno de la Republica | GobiernodelaRepublica.mx |
 | `ch_c9nv2fxh3n` | Hi! Sports TV | HiSportsTV.mx |
 | `ch_s5mc10638w` | Hidalgo TV | HidalgoTV.mx |
@@ -110,11 +107,8 @@
 | `ch_z8fxyybbjd` | La Mexicana TV | LaMexicanaTV.mx |
 | `ch_jz1fn0cy8s` | La Ranchera de Cuauhtemoc | LaRancheradeCuauhtemoc.mx |
 | `ch_gtnv906pw5` | La Voz Grupera TV | LaVozGruperaTV.mx |
-| `ch_1x2b1twzwm` | Las Estrellas Latin America | LasEstrellasLatinAmerica.mx |
 | `ch_emk6m9eyv2` | Liga Mexicana de Beisbol | LigaMexicanadeBeisbol.mx |
 | `ch_172zqhz9ey` | Lobo+ | LoboPlus.mx |
-| `ch_aky0jtv5wf` | Maria Vision | MariaVision.mx |
-| `ch_a6j0hmn6qd` | Maussan Television | MaussanTelevision.mx |
 | `ch_x9qq16vvpd` | Mayavision | Mayavision.mx |
 | `ch_kzan3hvg4w` | Megacanal | Megacanal.mx |
 | `ch_3tt2yh0zkg` | Meganoticias MX | MeganoticiasMX.mx |
@@ -133,7 +127,6 @@
 | `ch_k185m1q656` | Multimedios Saltillo | MultimediosSaltillo.mx |
 | `ch_5sazv2hs5t` | MVM Noticias | MVMNoticias.mx |
 | `ch_kht38qx227` | MyTime Movie Network | MyTimeMovieNetwork.mx |
-| `ch_q72yyy1z7e` | N+ Bajio | NPlusBajio.mx |
 | `ch_z9h069dr30` | National Geographic | NationalGeographic.mx |
 | `ch_rktxdjmdw8` | Nayarit Comunica | NayaritComunica.mx |
 | `ch_5c5xgcxqwh` | No Name TV | NoNameTV.mx |

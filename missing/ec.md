@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-125 of 216 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+128 of 216 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,13 +18,11 @@
 | `ch_qs32j20wtv` | Brisa TV | BrisaTV.ec |
 | `ch_yj5n8bqkeg` | C6 Television | C6Television.ec |
 | `ch_nsqc5a7ypb` | Caluma TV Canal 9 | CalumaTVCanal9.ec |
-| `ch_js8gtx45wx` | Canal Armonia TV | CanalArmoniaTV.ec |
 | `ch_bsad6ax54d` | Canela TV | CanelaTV.ec |
 | `ch_8f35ysbp5m` | Capricho TV | CaprichoTV.ec |
 | `ch_1hjanzvb2a` | Cariamanga TV | CariamangaTV.ec |
 | `ch_f24r2d1y2b` | Chone Vision | ChoneVision.ec |
 | `ch_mxcqsjvewg` | CineCable TV | CineCableTV.ec |
-| `ch_t0n0q5b8w5` | Ciracu TV | CiracuTV.ec |
 | `ch_v9hrhph99e` | CONTV Guala | CONTVGuala.ec |
 | `ch_bvh007ne2g` | Digital TV | DigitalTV.ec |
 | `ch_5txp8xfbyv` | Duran TV | DuranTV.ec |
@@ -64,7 +62,6 @@
 | `ch_q3c58w56me` | RecTV | RecTV.ec |
 | `ch_9s7wqqfmdk` | Red TVE Ventanas | RedTVEVentanas.ec |
 | `ch_bqv539fhmd` | RTRTV | RTRTV.ec |
-| `ch_m3h791y89t` | RTS | RTS.ec |
 | `ch_xpnmktsyxk` | RTV Naranjal | RTVNaranjal.ec |
 | `ch_emxqafxe6p` | Sacha TV Canal 3 | SachaTVCanal3.ec |
 | `ch_rwbynneskq` | Saeta TV | SaetaTV.ec |

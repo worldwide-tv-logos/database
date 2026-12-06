@@ -1,6 +1,6 @@
 # Paraguay: channels without a logo
 
-95 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+96 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -61,7 +61,6 @@
 | `ch_m59bk73n2c` | Satelital TV | SatelitalTV.py |
 | `ch_03n5wzw0ab` | Senado TV | SenadoTV.py |
 | `ch_52wh00z96n` | Somos del Este | SomosdelEste.py |
-| `ch_tr1bw57vg3` | Suceso TV | SucesoTV.py |
 | `ch_8wgvj58v5e` | TeleCanal 50 | TeleCanal50.py |
 | `ch_d22kssk9qp` | TelePortal Canal 53.1 | TelePortalCanal531.py |
 | `ch_d2f12d89aj` | TV Aire | TVAire.py |

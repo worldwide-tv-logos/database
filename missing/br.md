@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-326 of 799 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+349 of 799 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -111,7 +111,6 @@
 | `ch_vf78j79ywd` | Gospel Movie TV | GospelMovieTV.br |
 | `ch_p5zj1j9h3y` | Guia de Canais | GuiadeCanais.br |
 | `ch_4hj5sa3b9s` | Hello! TV | HelloTV.br |
-| `ch_y9000z000r` | History | History.br |
 | `ch_tkxn3mbykj` | Igreja Internacional da Graca de Deus | IgrejaInternacionaldaGracadeDeus.br |
 | `ch_4bamhzcd6v` | IMPD TV Africa | IMPDTVAfrica.br |
 | `ch_d755kg587n` | IMPD TV Worldwide | IMPDTVWorldwide.br |
@@ -125,19 +124,16 @@
 | `ch_gq30rvtnp7` | ISTV | ISTV.br |
 | `ch_3x7v8chk31` | Jeannie e um Genio | JeannieeumGenio.br |
 | `ch_1j5xmxpgax` | Joias VIP | JoiasVIP.br |
-| `ch_93gvaxqstn` | JP News | JPNews.br |
 | `ch_9h49ex0044` | L!ke | Lke.br |
 | `ch_4hnvdnmngt` | Laboral TV | LaboralTV.br |
 | `ch_5x3k2rzx0q` | Lamore Rock Show WebTV | LamoreRockShowWebTV.br |
 | `ch_0sk593xkfc` | Lavras CE TV | LavrasCETV.br |
-| `ch_abpj8x589k` | Lider TV | LiderTV.br |
 | `ch_5rrpxe2nc6` | Loupe | Loupe.br |
 | `ch_cny3z22qnq` | Mais na Tela | MaisnaTela.br |
 | `ch_npfyxeddec` | Malhacao Fast | MalhacaoFast.br |
 | `ch_ab8mx49rts` | Master Show TV | MasterShowTV.br |
 | `ch_app4vgsqkm` | Mirante News | MiranteNews.br |
 | `ch_jh2x4mtmvg` | Modo Viagem | ModoViagem.br |
-| `ch_mrm4jc139v` | Music Box Brazil | MusicBoxBrazil.br |
 | `ch_tqecsesshk` | MyTime Movie Network | MyTimeMovieNetwork.br |
 | `ch_qz5gw5gbxw` | Nature TV | NatureTV.br |
 | `ch_b6hrcybm56` | NickOnline | NickOnline.br |
@@ -145,7 +141,6 @@
 | `ch_dtzshhg7pv` | NickToons Brasil | NickToonsBrasil.br |
 | `ch_wt9818cyc0` | Nova Era TV | NovaEraTV.br |
 | `ch_5p277zyvyw` | Nova TV Agrotour | NovaTVAgrotour.br |
-| `ch_rha1ka83qj` | Novo Tempo | NovoTempo.br |
 | `ch_kcw2yaees6` | NSC TV | NSCTV.br |
 | `ch_48ms46wdd4` | NSC TV Blumenau | NSCTVBlumenau.br |
 | `ch_xn8anrmepc` | NSC TV Centro-Oeste | NSCTVCentroOeste.br |
@@ -154,17 +149,13 @@
 | `ch_yq4d68bpex` | NSC TV Florianopolis | NSCTVFlorianopolis.br |
 | `ch_rn4s375z33` | NSC TV Joinville | NSCTVJoinville.br |
 | `ch_xxh5f1xg3b` | O Caminho Antigo | OCaminhoAntigo.br |
-| `ch_3azcm30mvb` | O Dia TV | ODiaTV.br |
 | `ch_yz97mexnzd` | Oi Filmes | OiFilmes.br |
 | `ch_ccatr8571s` | Opiniao Play TV | OpiniaoPlayTV.br |
 | `ch_z9jjs099r2` | Paramount+ Apresenta | ParamountPlusApresenta.br |
 | `ch_82ny0g78mm` | Peru Channel | PeruChannel.br |
-| `ch_qyj4pdcch4` | Petlovers TV | PetloversTV.br |
 | `ch_x8k8ccwfs0` | PFC | PFC.br |
 | `ch_ds74ezz9e7` | PFC Internacional | PFCInternacional.br |
-| `ch_ffsn10852c` | Play TV | PlayTV.br |
 | `ch_4s02y9q5ka` | Plena TV | PlenaTV.br |
-| `ch_asjnyjf5dz` | Polishop | Polishop.br |
 | `ch_jwrs206jyg` | Polishop 2 | Polishop2.br |
 | `ch_kds5pem4s2` | Premiere Clubes | PremiereClubes.br |
 | `ch_qpvb0d187m` | Premiere FC 1 | PremiereFC1.br |
@@ -182,7 +173,6 @@
 | `ch_p6qm75zmxs` | RBI TV | RBITV.br |
 | `ch_0hgvw590qx` | RBS TV Caxias do Sul | RBSTVCaxiasdoSul.br |
 | `ch_xaxw6jjjew` | RBS TV Pelotas | RBSTVPelotas.br |
-| `ch_d398q19he8` | RBS TV Porto Alegre | RBSTVPortoAlegre.br |
 | `ch_f51gdwp0e1` | RBS TV RS | RBSTVRS.br |
 | `ch_c4m1d4w38g` | RBS TV Santa Maria | RBSTVSantaMaria.br |
 | `ch_5n73b5gs7p` | RCTV Brasil | RCTVBrasil.br |
@@ -198,7 +188,6 @@
 | `ch_d9eym9ekbj` | Rede America | RedeAmerica.br |
 | `ch_f7yc85tq2v` | Rede Brasil de Comunicacao | RedeBrasildeComunicacao.br |
 | `ch_q4bghfc63a` | Rede Caxias | RedeCaxias.br |
-| `ch_ptaqezqgcn` | Rede Clube | RedeClube.br |
 | `ch_mpfkh68xyf` | Rede CNT Belem | RedeCNTBelem.br |
 | `ch_04fay95nhk` | Rede CNT Cuiaba | RedeCNTCuiaba.br |
 | `ch_6pqv8gfnac` | Rede CNT Curitiba | RedeCNTCuritiba.br |
@@ -248,7 +237,6 @@
 | `ch_n38hacdfvb` | Series Classic | SeriesClassic.br |
 | `ch_3affe4cqw2` | SESC TV | SESCTV.br |
 | `ch_48h8agr68t` | Show da Fe | ShowdaFe.br |
-| `ch_0a7qr8s0rn` | Show do Milhao | ShowdoMilhao.br |
 | `ch_zqw5pecc32` | SIC TV | SICTV.br |
 | `ch_ery04g926p` | SOS Espiritual | SOSEspiritual.br |
 | `ch_vqc1sfpqeh` | SporTV 2 Alternativo | SporTV2Alternativo.br |
@@ -276,7 +264,6 @@
 | `ch_1qrjrst0sk` | TV Alterosa Zona da Mata | TVAlterosaZonadaMata.br |
 | `ch_rqw7k927fk` | TV Altiora | TVAltiora.br |
 | `ch_ab401avfga` | TV Amapa | TVAmapa.br |
-| `ch_n1yvm40d8w` | TV Aracati | TVAracati.br |
 | `ch_xdvwm4t11g` | TV Arapuan | TVArapuan.br |
 | `ch_gm3w2pw6je` | TV Aratu | TVAratu.br |
 | `ch_8fm80sv6h1` | TV Assembleia Mato Grosso | TVAssembleiaMatoGrosso.br |
@@ -286,7 +273,6 @@
 | `ch_vt5v1ybz8v` | TV Assembleia Piaui | TVAssembleiaPiaui.br |
 | `ch_zyxfbz5rkv` | TV Assembleia RN | TVAssembleiaRN.br |
 | `ch_565pbsfdn2` | TV Birigui | TVBirigui.br |
-| `ch_6enjvn0jpx` | TV BNO | TVBNO.br |
 | `ch_wmsfgq53ry` | TV Boqueirao | TVBoqueirao.br |
 | `ch_40r15dcsgz` | TV BRICS Portuguese | TVBRICSPortuguese.br |
 | `ch_a63ckd2tmn` | TV Brusque | TVBrusque.br |
@@ -310,7 +296,6 @@
 | `ch_f5jb30ytaa` | TV Cidade Londrina | TVCidadeLondrina.br |
 | `ch_4cpc0r72xf` | TV Cidade Oeste | TVCidadeOeste.br |
 | `ch_zpvfe0g9de` | TV Cidade Sao Luiz | TVCidadeSaoLuiz.br |
-| `ch_5dy1kxhypz` | TV Cidade Verde Cuiaba | TVCidadeVerdeCuiaba.br |
 | `ch_bpykg3sgg0` | TV Cidade Verde Piaui | TVCidadeVerdePiaui.br |
 | `ch_8rrg38tn2k` | TV Cinec | TVCinec.br |
 | `ch_2xqm058ax0` | TV Clube | TVClube.br |
@@ -320,10 +305,8 @@
 | `ch_dxdy95c0ys` | TV Cultura Paulista | TVCulturaPaulista.br |
 | `ch_9xq57aqysw` | TV das Artes | TVdasArtes.br |
 | `ch_bp24pt39q9` | TV Diario do Sertao | TVDiariodoSertao.br |
-| `ch_fjh0s8skwz` | TV Diario Mogi das Cruzes | TVDiarioMogidasCruzes.br |
 | `ch_f5y5g7jv44` | TV Difusao | TVDifusao.br |
 | `ch_tkb4v1c3sx` | TV Difusora Sao Luis | TVDifusoraSaoLuis.br |
-| `ch_xj04sh2wzq` | TV Digital Birigui | TVDigitalBirigui.br |
 | `ch_j8b6n2jh6v` | TV Diversa | TVDiversa.br |
 | `ch_k07891xwjr` | TV do Povo | TVdoPovo.br |
 | `ch_8fd6v78bet` | TV Educacao | TVEducacao.br |
@@ -363,21 +346,17 @@
 | `ch_9ttvtr035t` | TV Jornal do Nordeste | TVJornaldoNordeste.br |
 | `ch_mwx3sx7tja` | TV La Verdad | TVLaVerdad.br |
 | `ch_t1d2f8yha6` | TV Latinasat Brasil | TVLatinasatBrasil.br |
-| `ch_j1z7tk19m9` | TV Liberal | TVLiberal.br |
-| `ch_t4d5kab74v` | TV Life America | TVLifeAmerica.br |
 | `ch_hs0x5xx9ch` | TV Maanaim | TVMaanaim.br |
 | `ch_3j21qnaad3` | TV Mais Familia | TVMaisFamilia.br |
 | `ch_7cvkc0tmha` | TV Mais Marica | TVMaisMarica.br |
 | `ch_5vnpw7kgvx` | TV Mega Brejo | TVMegaBrejo.br |
 | `ch_41c2sb80at` | TV Metropolitana Rio | TVMetropolitanaRio.br |
 | `ch_g5cn5cnbcv` | TV Milagro | TVMilagro.br |
-| `ch_cmyesxp5rn` | TV Mirante | TVMirante.br |
 | `ch_n51hf4argq` | TV Mirante Cocais | TVMiranteCocais.br |
 | `ch_zk3mx35kap` | TV Mirante Imperatriz | TVMiranteImperatriz.br |
 | `ch_7nddz2ja7x` | TV Mon | TVMon.br |
 | `ch_wv7955rqm8` | TV Morena Campo Grande | TVMorenaCampoGrande.br |
 | `ch_akesmybyz0` | TV Mundo Maior | TVMundoMaior.br |
-| `ch_q1qwrsvn2x` | TV Naipi | TVNaipi.br |
 | `ch_0cceb4a4z8` | TV Nazare | TVNazare.br |
 | `ch_mr93xb020x` | TV Nova Onda | TVNovaOnda.br |
 | `ch_r59pfan3cb` | TV Nova Play | TVNovaPlay.br |
@@ -403,7 +382,6 @@
 | `ch_82d3kxvm9v` | TV Sagres | TVSagres.br |
 | `ch_acw5cn5sje` | TV Sandegi | TVSandegi.br |
 | `ch_80516tdanr` | TV Sao Raimundo | TVSaoRaimundo.br |
-| `ch_7ws1bj3x4h` | TV Sete Lagoas | TVSeteLagoas.br |
 | `ch_jd2q8bk46j` | TV Shoptime | TVShoptime.br |
 | `ch_m1apcg5ypd` | TV Sim Cachoeiro | TVSimCachoeiro.br |
 | `ch_qve427834j` | TV Sim Colatina | TVSimColatina.br |
@@ -427,7 +405,6 @@
 | `ch_0ab6b85gha` | TV Verdade | TVVerdade.br |
 | `ch_wea9vwg7r1` | TV Verdes Campos | TVVerdesCampos.br |
 | `ch_jyr9hc1cdc` | TV Verdes Campos Sat | TVVerdesCamposSat.br |
-| `ch_x9dspqy1b7` | TV Verdes Mares | TVVerdesMares.br |
 | `ch_j3btk3cg6r` | TV Verdes Mares Cariri | TVVerdesMaresCariri.br |
 | `ch_tp1s34sp8e` | TV Walter Abrahao | TVWalterAbrahao.br |
 | `ch_p3174pge21` | TV Web Camocim | TVWebCamocim.br |

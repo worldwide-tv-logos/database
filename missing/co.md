@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-297 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+302 of 503 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -47,7 +47,6 @@
 | `ch_9hcjy9qrxn` | Canal Telefamilia | CanalTelefamilia.co |
 | `ch_27hv9myxtg` | Canal Telemontes de Maria | CanalTelemontesdeMaria.co |
 | `ch_ynajtxegx2` | Canal TeleNorte | CanalTeleNorte.co |
-| `ch_rfazb25jgk` | Canal TRO | CanalTRO.co |
 | `ch_ymyzr6mmmy` | Canal Tronc TV | CanalTroncTV.co |
 | `ch_3dmcgpcsg3` | Canal TV3 | CanalTV3.co |
 | `ch_jjqbjetpwd` | Canal UTV | CanalUTV.co |
@@ -108,7 +107,6 @@
 | `ch_0bwq409jgj` | LCD Television | LCDTelevision.co |
 | `ch_r13cq2rnwm` | Lo Nuestro Digital Radio TV | LoNuestroDigitalRadioTV.co |
 | `ch_bs0myp9bbk` | Luna Estereo 106.4 FM | LunaEstereo1064FM.co |
-| `ch_a1ktgva44v` | Magazin 7:40 | Magazin740.co |
 | `ch_3frk1qvxsp` | Marina Stereo | MarinaStereo.co |
 | `ch_beq7fvmc6s` | Mas Norte TV | MasNorteTV.co |
 | `ch_fg4cnj46rn` | MasMusica FM | MasMusicaFM.co |
@@ -131,7 +129,6 @@
 | `ch_5w73q2he4g` | Neo TV | NeoTV.co |
 | `ch_x65rqmnbzt` | Nosotros TV | NosotrosTV.co |
 | `ch_tncnjeb4dk` | Noticias Caracol En Vivo | NoticiasCaracolEnVivo.co |
-| `ch_ksxsnd9pxs` | Noticias RCN | NoticiasRCN.co |
 | `ch_n3fvmkftn3` | Notivision | Notivision.co |
 | `ch_3b9sc8ddhp` | NSTV | NSTV.co |
 | `ch_4n9fj6nd7y` | Oasis TV | OasisTV.co |
@@ -148,7 +145,6 @@
 | `ch_z070shs64j` | RCN HD2 | RCNHD2.co |
 | `ch_hzt429azfy` | RCN Movil | RCNMovil.co |
 | `ch_wzghjy90se` | RCN Xtra | RCNXtra.co |
-| `ch_hhnwd3xa10` | Red Oriente TV | RedOrienteTV.co |
 | `ch_ymnsdrx1g0` | Reyali | Reyali.co |
 | `ch_k31bwr4r18` | Rio Television | RioTelevision.co |
 | `ch_5k3ygkhhg4` | RTP Television | RTPTelevision.co |
@@ -204,7 +200,6 @@
 | `ch_6bcchpd2qf` | TVC Popular | TVCPopular.co |
 | `ch_88eek7zs6d` | TVC Regueton | TVCRegueton.co |
 | `ch_zc5en7nwj7` | TVC Vallenato | TVCVallenato.co |
-| `ch_0pgavdmqkn` | TVGracia | TVGracia.co |
 | `ch_sra8v09cyn` | UAO Play | UAOPlay.co |
 | `ch_e7xhzekmq9` | UNAB TV | UNABTV.co |
 | `ch_dkwv9yxg42` | Une Manizales | UneManizales.co |

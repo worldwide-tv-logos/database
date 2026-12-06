@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-101 of 194 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+104 of 195 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -16,7 +16,6 @@
 | `ch_qb3fqd2xfv` | Caminos Media | CaminosMedia.ve |
 | `ch_kkptnkq87k` | Canal 21 Tachira | Canal21Tachira.ve |
 | `ch_sd375fgcyp` | Canal Cultura Venezuela | CanalCulturaVenezuela.ve |
-| `ch_dsaczmxgx5` | Canal I | CanalI.ve |
 | `ch_4yjzwvqh9v` | Canal Nubeh TV | CanalNubehTV.ve |
 | `ch_ncawcqn4ka` | Canal NVH | CanalNVH.ve |
 | `ch_f7t430ffkr` | Cantina TV | CantinaTV.ve |
@@ -47,8 +46,8 @@
 | `ch_5y5na3b6kj` | Italianissimo | Italianissimo.ve |
 | `ch_jf1vc61v1a` | IVC Internacional | IVCInternacional.ve |
 | `ch_n9y4rms60q` | Kaina TV | KainaTV.ve |
-| `ch_fv0vnsdmzv` | La Tele Tuya | LaTeleTuya.ve |
 | `ch_5r4f75ag43` | Luz TV Internacional | LuzTVInternacional.ve |
+| `ch_0pn4chqesb` | Mas Network Television | MasNetworkTelevision.ve |
 | `ch_jm2br54qmp` | Mas Talk | MasTalk.ve |
 | `ch_s7p75m5kn2` | Maxima TV | MaximaTV.ve |
 | `ch_38bgwsmt9n` | MDA Television | MDATelevision.ve |
@@ -82,7 +81,6 @@
 | `ch_7g3mpg7e8k` | TV Milenium | TVMilenium.ve |
 | `ch_vrgvfabs2z` | TV Rio | TVRio.ve |
 | `ch_ttsvj1n2qt` | TVC Canal 11 | TVCCanal11.ve |
-| `ch_tsct2c9nzz` | TVCaricuao | TVCaricuao.ve |
 | `ch_zxynakrghz` | TVGuayana | TVGuayana.ve |
 | `ch_348w0k32r4` | TVM para ti | TVMparati.ve |
 | `ch_w01ef15tp3` | TVS | TVS.ve |

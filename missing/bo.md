@@ -1,6 +1,6 @@
 # Bolivia: channels without a logo
 
-106 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+111 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -50,7 +50,6 @@
 | `ch_xjwbyrtd5a` | Dmoda Channel | DmodaChannel.bo |
 | `ch_w7bny757t2` | DT Play | DTPlay.bo |
 | `ch_gbe65cmevs` | En Vivo TV | EnVivoTV.bo |
-| `ch_61bzpwbe3n` | Entel Gol | EntelGol.bo |
 | `ch_warzshf7db` | Entel Gol+ | EntelGolPlus.bo |
 | `ch_k4zdhz2bsk` | Erbol | Erbol.bo |
 | `ch_97fff16912` | FAP TV | FAPTV.bo |
@@ -58,7 +57,6 @@
 | `ch_gz2b4h1zm4` | Fides TV | FidesTV.bo |
 | `ch_jabzk5yzmf` | FutbolCanal | FutbolCanal.bo |
 | `ch_zc9kxhhx8g` | Gigavision | Gigavision.bo |
-| `ch_w0hpbzggmx` | GoGoPlayTV | GoGoPlayTV.bo |
 | `ch_ra4h7d6mr1` | GoLochTel TV | GoLochTelTV.bo |
 | `ch_ntgfc8d1cb` | GTV | GTV.bo |
 | `ch_eq4t9w59vx` | Imagen TV | ImagenTV.bo |
@@ -71,7 +69,6 @@
 | `ch_wwpsftwv6a` | MegaTV Yacuiba | MegaTVYacuiba.bo |
 | `ch_9kexxj8x6q` | ONCE TV | ONCETV.bo |
 | `ch_zcath1bp0k` | Palenque TV | PalenqueTV.bo |
-| `ch_r8q8ex3g1z` | PAT | PAT.bo |
 | `ch_393ctbjrry` | Posdata TV | PosdataTV.bo |
 | `ch_aj390f15sd` | Potosi TV Satelital | PotosiTVSatelital.bo |
 | `ch_88bjwpvb2g` | Provinciana TV | ProvincianaTV.bo |
@@ -81,7 +78,6 @@
 | `ch_e3sy18n25e` | Radio Centro | RadioCentro.bo |
 | `ch_f90e8d51mg` | Radio Clasica TV | RadioClasicaTV.bo |
 | `ch_yx2qrsprwc` | Radio Gente | RadioGente.bo |
-| `ch_q84ek71hkk` | Radio Mega TV Amazonia | RadioMegaTVAmazonia.bo |
 | `ch_n7trrmrc1n` | Radio San Gabriel | RadioSanGabriel.bo |
 | `ch_nbjn08rec7` | Radio TV Mega | RadioTVMega.bo |
 | `ch_7nwcmgtr1y` | Red America TV | RedAmericaTV.bo |
@@ -101,7 +97,6 @@
 | `ch_y2tg2d8y4z` | SNTV HD | SNTVHD.bo |
 | `ch_rn70bbshhs` | Sol TV | SolTV.bo |
 | `ch_sre3av5bvg` | SURTV | SURTV.bo |
-| `ch_k5xpy5pmzw` | TDT Multimedia | TDTMultimedia.bo |
 | `ch_7ehd53ybgm` | TELE 6 | TELE6.bo |
 | `ch_j2gapbax43` | Tele Chaco | TeleChaco.bo |
 | `ch_cw3ye47etg` | Tele Fe Bolivia | TeleFeBolivia.bo |

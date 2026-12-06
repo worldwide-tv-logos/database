@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-151 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+164 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,7 +11,6 @@
 | `ch_v9assccr5j` | Albricias TV | AlbriciasTV.pe |
 | `ch_w8zdrydqrs` | Alto Nivel Radio | AltoNivelRadio.pe |
 | `ch_qbs6rh1mqc` | Altura TV | AlturaTV.pe |
-| `ch_vvx3sg1ewh` | Amazonica TV | AmazonicaTV.pe |
 | `ch_ep2jns70zw` | Anas Television | AnasTelevision.pe |
 | `ch_gq2xs0v43d` | Andes Television | AndesTelevision.pe |
 | `ch_pjtp15x5kf` | Andina RTV | AndinaRTV.pe |
@@ -22,7 +21,6 @@
 | `ch_3s1d67k0q0` | Antena Regional TV | AntenaRegionalTV.pe |
 | `ch_2wdaj19jdk` | Antena SUR | AntenaSUR.pe |
 | `ch_7ca9vwzte3` | Antena Television | AntenaTelevision.pe |
-| `ch_5zasqhyfmp` | AsiriTV | AsiriTV.pe |
 | `ch_ah9e5htv1q` | Astros Television | AstrosTelevision.pe |
 | `ch_gzyrbg1as3` | ATL Television | ATLTelevision.pe |
 | `ch_6xgfk5ry89` | Atlantis Radio TV | AtlantisRadioTV.pe |
@@ -37,9 +35,7 @@
 | `ch_e6hb7rgfgk` | Bethel Plus | BethelPlus.pe |
 | `ch_vg3vwyjvpm` | Bethel TV | BethelTV.pe |
 | `ch_x09z7g9fcd` | BHTV | BHTV.pe |
-| `ch_88sk7d2qq1` | Bicolor+ | BicolorPlus.pe |
 | `ch_xhrb4mn67a` | Bicolor+ Premium 3 | BicolorPlusPremium3.pe |
-| `ch_0a4xfpgfjq` | Bitt Channel | BittChannel.pe |
 | `ch_mxpmmkpmgx` | BNB Digital | BNBDigital.pe |
 | `ch_88bpy3fwac` | Cadena TV | CadenaTV.pe |
 | `ch_emx48y5e21` | Cajamarca TV | CajamarcaTV.pe |
@@ -50,7 +46,6 @@
 | `ch_hcbcabmvk9` | Canal 43 Sudamericana | Canal43Sudamericana.pe |
 | `ch_14bzyhdd7m` | Canal 49 Chiclayo | Canal49Chiclayo.pe |
 | `ch_hyv7s1ps53` | Canal 8 Catacaos | Canal8Catacaos.pe |
-| `ch_38mm49d626` | Canal E | CanalE.pe |
 | `ch_a8jenc5wpr` | CANAL M Television | CANALMTelevision.pe |
 | `ch_hrvzt4qm24` | Canal Mas TV | CanalMasTV.pe |
 | `ch_524wexvfcz` | Canal TeleTres | CanalTeleTres.pe |
@@ -73,7 +68,6 @@
 | `ch_fcsnb8f75y` | CTC | CTC.pe |
 | `ch_dp2937mavj` | CTV | CTV.pe |
 | `ch_32rpwx8gdv` | CTV Qollasuyo | CTVQollasuyo.pe |
-| `ch_j1a6wbh8t2` | Cultura 24 | Cultura24.pe |
 | `ch_csxnhkg6zk` | Cumbia TV | CumbiaTV.pe |
 | `ch_vvtvhszdj4` | Cumo TV | CumoTV.pe |
 | `ch_3svg651a47` | CUTERVO TV | CUTERVOTV.pe |
@@ -90,7 +84,6 @@
 | `ch_p9pxhvs8pd` | Evolucion TV | EvolucionTV.pe |
 | `ch_csb7eq6a59` | Expresion | Expresion.pe |
 | `ch_hszv3qmts0` | Fama TV | FamaTV.pe |
-| `ch_0wg53pavzf` | Fillka TV | FillkaTV.pe |
 | `ch_skj8g9wrw3` | Foro TV | ForoTV.pe |
 | `ch_zmezcatjdb` | FullTV | FullTV.pe |
 | `ch_jn86s85ebr` | Genios TV | GeniosTV.pe |
@@ -107,11 +100,8 @@
 | `ch_qe1cx3gcxm` | Huacho Peru TV | HuachoPeruTV.pe |
 | `ch_pc2c1ag1j7` | Huanta TV | HuantaTV.pe |
 | `ch_0t77c304jd` | Huanuco en Vivo | HuanucoenVivo.pe |
-| `ch_1589n01mzy` | Huaralenlinea TV | HuaralenlineaTV.pe |
-| `ch_qqx305f9dr` | Identidad TV | IdentidadTV.pe |
 | `ch_8hrwbp5mgn` | Imagen Television Rioja | ImagenTelevisionRioja.pe |
 | `ch_qnabmeb19b` | Impacto Television | ImpactoTelevision.pe |
-| `ch_9z3qwxga5s` | Imperial Television | ImperialTelevision.pe |
 | `ch_ythqae0121` | JN 19 | JN19.pe |
 | `ch_5yjktbswfe` | JN 19.2 | JN192.pe |
 | `ch_q2n6qy9eed` | JNE TV | JNETV.pe |
@@ -144,7 +134,6 @@
 | `ch_dygqr9hzvw` | Mi Musica Peru | MiMusicaPeru.pe |
 | `ch_eznr1q51hw` | Miel TV | MielTV.pe |
 | `ch_f33jq8hfxv` | Milenia TV | MileniaTV.pe |
-| `ch_7p38kz1qq4` | Milenial TV | MilenialTV.pe |
 | `ch_4hdhpp2spd` | MitosTV | MitosTV.pe |
 | `ch_0nxabqxxzy` | Moda Huancayo TV | ModaHuancayoTV.pe |
 | `ch_nmshm76xex` | Movistar Eventos | MovistarEventos.pe |
@@ -171,9 +160,9 @@
 | `ch_60adq20sd1` | Pucallpa Television | PucallpaTelevision.pe |
 | `ch_z7z9k2p04g` | PymeTV | PymeTV.pe |
 | `ch_g07g28fa9v` | Qollasuyo TV | QollasuyoTV.pe |
+| `ch_ccbpgpbh80` | QT Television | QTTelevision.pe |
 | `ch_w0z7r3mh5e` | Quatro TV | QuatroTV.pe |
 | `ch_5ynx7bwfbb` | Quillavision | Quillavision.pe |
-| `ch_61rj907jww` | Radio Calor | RadioCalor.pe |
 | `ch_drybnv1ny4` | Radio Corporacion TV | RadioCorporacionTV.pe |
 | `ch_gjvpq18ey2` | Radio Digital 94.1 TV | RadioDigital941TV.pe |
 | `ch_aygr3152gb` | Radio Inka TV | RadioInkaTV.pe |
@@ -241,8 +230,6 @@
 | `ch_644pajh5qd` | TV MAX | TVMAX.pe |
 | `ch_y3355pwh12` | TV Norte Chiclayo | TVNorteChiclayo.pe |
 | `ch_pk1htj509g` | TV Palmeras | TVPalmeras.pe |
-| `ch_psxjk3qpap` | TV Peruanisima | TVPeruanisima.pe |
-| `ch_r9cazc51ma` | TV Sensacion | TVSensacion.pe |
 | `ch_6yv33e62gs` | TV Sistemas Cuzco | TVSistemasCuzco.pe |
 | `ch_yjywddbzqd` | TV UNSA | TVUNSA.pe |
 | `ch_j04q6ebrac` | TV+ Chincha | TVPlusChincha.pe |
