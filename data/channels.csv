@@ -5633,7 +5633,7 @@ ch_ae5gxcf4sf,channel-24.it,Channel 24,,it,active,,,,2026-11-23,
 ch_faezrcgc4y,channel-24.ua,Channel 24,24 канал,ua,active,,,https://24tv.ua/,2026-11-23,
 ch_3z3yyjmbh7,channel-33.nz,Channel 33,,nz,active,,,https://www.nzcmg.co.nz/,2026-11-24,
 ch_fxg669nxmv,channel-4-ireland-hd.ie,Channel 4 Ireland HD,,ie,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
-ch_6vsz3eyy0j,channel-4-ireland-plus-1.ie,Channel 4 Ireland +1,,ie,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
+ch_6vsz3eyy0j,channel-4-ireland-plus-1.ie,Channel 4 Ireland +1,,ie,active,ch_55nhqjje3p,1,https://www.channel4.com/,2026-11-23,2026-12-06
 ch_a3972n2bks,channel-4-uk-hd.uk,Channel 4 UK HD,,uk,active,ch_55nhqjje3p,,https://www.channel4.com/,2026-11-23,
 ch_cn7r9fyjs3,channel-4-uk-plus-1.uk,Channel 4 UK +1,,uk,active,ch_55nhqjje3p,1,https://www.channel4.com/,2026-11-23,2026-12-05
 ch_dtvt930wzr,channel-4.ru,Channel 4,Четвёртый канал,ru,active,,,https://www.channel4.ru/,2026-11-23,
@@ -8389,7 +8389,7 @@ ch_jghez12xds,discovery-science-europe-slovenia-hd.si,Discovery Science Europe S
 ch_my9xqn6azv,discovery-science-europe-sweden.se,Discovery Science Europe Sweden,,se,active,ch_4fmncmn4t4,,http://www.discoveryuk.com/,2026-11-23,
 ch_dkqm2hadmq,discovery-science-europe-turkiye.tr,Discovery Science Europe Turkiye,,tr,active,ch_4fmncmn4t4,,http://www.discoveryuk.com/,2026-11-23,
 ch_2akbtd17pv,discovery-science-europe-uk-hd.uk,Discovery Science Europe UK HD,,uk,active,ch_4fmncmn4t4,,http://www.discoveryuk.com/,2026-11-23,
-ch_tsm5sa15dp,discovery-science-europe-uk-plus-1.uk,Discovery Science Europe UK +1,,uk,active,ch_4fmncmn4t4,,http://www.discoveryuk.com/,2026-11-23,
+ch_tsm5sa15dp,discovery-science-europe-uk-plus-1.uk,Discovery Science Europe UK +1,,uk,active,ch_cydrnpdrbx,1,http://www.discoveryuk.com/,2026-11-23,2026-12-06
 ch_cydrnpdrbx,discovery-science-europe-uk.uk,Discovery Science Europe UK,,uk,active,ch_4fmncmn4t4,,http://www.discoveryuk.com/,2026-11-23,
 ch_4fmncmn4t4,discovery-science-europe.uk,Discovery Science Europe,,uk,active,,,http://www.discoveryuk.com/,2026-11-23,
 ch_y9fsw8gv6f,discovery-science-latin-america-brazil.br,Discovery Science Latin America Brazil,,br,active,ch_g5svsa1vep,,https://www.latamwbd.com/index/pt,2026-11-23,
@@ -8515,7 +8515,7 @@ ch_e3wce6mrdc,dm-sat.rs,DM Sat,ДМ Сат,rs,active,,,https://www.dmsat.tv/,202
 ch_8fnbqmawds,dma-community-access.us,DMA Community Access,,us,active,,,https://dakotamediaaccess.org/community,2026-11-23,
 ch_rjmm1422d1,dma-government-access.us,DMA Government Access,,us,active,,,https://dakotamediaaccess.org/government,2026-11-23,
 ch_tthqg3mr57,dmax-ireland.ie,DMAX Ireland,,ie,active,ch_y3k8r0nex2,,https://www.discoveryplus.co.uk/channel/dmax,2026-11-23,
-ch_vr8234gpt0,dmax-uk-plus-1.uk,DMAX UK +1,,uk,active,ch_y3k8r0nex2,,https://www.discoveryplus.co.uk/channel/dmax,2026-11-23,
+ch_vr8234gpt0,dmax-uk-plus-1.uk,DMAX UK +1,,uk,active,ch_y3k8r0nex2,1,https://www.discoveryplus.co.uk/channel/dmax,2026-11-23,2026-12-06
 ch_hdeft99765,dmax.de,DMAX,,de,active,,,http://www.dmax.de/,2026-11-23,
 ch_7abn94vfee,dmax.es,DMAX,,es,active,,,http://dmax.marca.com/,2026-11-23,
 ch_v5m2sqzq6w,dmax.it,DMAX,,it,active,,,https://dmax.it/,2026-11-23,
