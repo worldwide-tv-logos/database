@@ -57,16 +57,39 @@ def load_rejected(root: Path) -> set[tuple[str, str]]:
         return {(r['channel'], r['url']) for r in csv.DictReader(fh)}
 
 
+# sources that only collect logos by name (rank 1): their drawing is often an older branding
+COLLECTIONS = {s.name for s in sources.SOURCES if s.rank <= 1 and s.name != 'website'}
+_STRONG_HOSTS = ('upload.wikimedia.org', 'commons.wikimedia.org', 'wikipedia.org', 'wikidata.org')
+
+
+def strong_origin(origin: str, year: int | None = None) -> bool:
+    """A current logo whose origin says it is the official, dated one: a Wikimedia file (Wikidata, Wikipedia,
+    Commons), or a file name that gives this year or the last one ("Play_Crime_Logo_2025.png")."""
+    import re
+    from datetime import date
+    from urllib.parse import unquote, urlparse
+    host = urlparse(origin).netloc.lower()
+    if any(host == h or host.endswith('.' + h) for h in _STRONG_HOSTS):
+        return True
+    year = year or date.today().year
+    name = unquote(urlparse(origin).path.rsplit('/', 1)[-1])
+    return any(int(y) >= year - 1 for y in re.findall(r'(?<!\d)(20\d\d)(?!\d)', name))
+
+
 def update_reason(logo, source: Path, best: Candidate, iptv_urls: set[str], current_fps: list[int] = ()) -> str | None:
     """Why the best candidate should replace the current logo, or None (no clear improvement). A sharper version
     says whether it is the same drawing as the current logo (`current_fps`: fingerprints of the logo and its white
-    variant) or another one, to be checked as the current branding."""
+    variant) or another one, to be checked as the current branding. Another drawing found only in a collection
+    (COLLECTIONS) never replaces a logo of a strong origin (`strong_origin`): such updates replaced a Commons logo
+    and a 2025 one with older brandings (harvest of Belgium, 2026-12-06)."""
     current = source.read_bytes()
     if best.data == current:
         return None
     if best.url == logo.origin:
         return 'the original changed at its source'
     same = any(image.same_drawing(fp, best.fp) for fp in current_fps) if best.fp else False
+    if not same and best.source in COLLECTIONS and strong_origin(logo.origin):
+        return None
     drawing = 'same drawing' if same else 'DIFFERENT drawing: check that it is the current branding'
     if best.svg and not image.is_svg(current):
         return f'vector (SVG) version found, {drawing}'

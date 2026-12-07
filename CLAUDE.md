@@ -91,7 +91,15 @@ is retried, never cached.
   name, image hosts such as imgur or ibb, app stores, other sites): open the channel's website (iptv-org field
   `website`, or found with a web search) or search for its current logo, and compare. A logo you could not confirm
   as the current one is not published: set it aside (`logos reject --unconfirmed`), it is proposed again next time.
-  A clear sheet is not a proof: a logo can be clean and outdated.
+  A clear sheet is not a proof: a logo can be clean and outdated. **"A current brand as I know it" is not a proof
+  either**: the harvest of Belgium of 2026-12-06 kept 12 logos that way (websites blocked or behind a cookie wall),
+  among them updates that replaced a Wikimedia Commons logo and a logo dated 2025 with older drawings from
+  collections. A website you could not read means `--unconfirmed`, never kept.
+- **An update with a DIFFERENT drawing** replaces a logo already checked: keep it only with a proof that the new
+  drawing is the one on air now (FOUND by `seen-on` on the channel's website, the website capture, a dated Wikidata
+  logo). Without it, `logos reject --unconfirmed`: the current logo stays. The harvest no longer proposes another
+  drawing from a collection over a Wikimedia logo or one whose file name gives a recent year
+  (`harvest/candidates.py`, `strong_origin`).
 - **The best proof** is `uv run logos seen-on <page> <logo>` (`<logo>`: the request's URL or `data:image/...`, a
   candidate's URL, or a logo ID of this repository): it reads the page like a browser (many channel websites refuse
   WebFetch) and says whether the same drawing is on it (the SVG written in the page, or one of its images). FOUND on

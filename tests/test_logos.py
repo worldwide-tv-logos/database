@@ -563,6 +563,16 @@ def test_sharper_version_says_whether_it_is_the_same_drawing(tmp_path):
     assert 'DIFFERENT drawing' in harvest.update_reason(logo, src, other, set(), [current])
     small = harvest.Candidate('iptv-epg', 'https://e.org/x.png', data=b'x', size=(600, 240), fp=current)
     assert harvest.update_reason(logo, src, small, set(), [current]) is None        # not clearly larger
+    # another drawing from a collection never replaces a Wikimedia logo or one whose file name gives a recent year
+    from worldwide_tv_logos.harvest.candidates import strong_origin
+    commons = Logo('ch_x000000000', '', 512, 200, 'https://upload.wikimedia.org/wikipedia/commons/8/84/RobTV_logo.svg')
+    assert harvest.update_reason(commons, src, other, set(), [current]) is None
+    iptv = harvest.Candidate('iptv-org', 'https://i.imgur.com/H.png', data=b'x', size=(500, 200), fp=other.fp)
+    assert harvest.update_reason(commons, src, iptv, {'https://i.imgur.com/H.png'}, [current]) is None
+    dated = 'https://i.logos-download.com/1/2/Play_Crime_Logo_2025-s1280.png'
+    assert strong_origin(dated, 2026) and not strong_origin(dated, 2028)
+    assert not strong_origin('https://iptv-epg.org/images/abc', 2026)
+    assert 'same drawing' in harvest.update_reason(commons, src, same, set(), [current])   # a sharper same drawing
     assert cli._slice(['a', 'b', 'c'], 1, 2) == ['c', 'a'] and cli._slice([], 1, 2) == []
 
 
