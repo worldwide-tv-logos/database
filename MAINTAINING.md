@@ -63,7 +63,9 @@ one search per channel; Google Images through DataForSEO when the repository sec
 `DATAFORSEO_PASSWORD` are set, about 0.002 USD a search, else DuckDuckGo, free, spaced by 8 seconds) finds many logos the other sources miss, but most of its
 results are photos, posters, older brandings or namesakes: check its candidates with extra care, ideally against the
 channel's own website. With the same secrets, every harvest also asks Google's search by image (about 0.0006 USD a
-logo) for the logos the channel's website did not show us: a page of that website showing the logo proves it.
+logo) for the logos the channel's website did not show us: a page of that website showing the logo proves it. The secrets are the API login and password of https://app.dataforseo.com/api-access (not the account's), and its
+IP whitelist must be off: GitHub's runners change IP at every run (DataForSEO answers `40207 Access denied. Your IP
+is not whitelisted`, and the harvest then goes on with DuckDuckGo).
 
 1. Open the *Files changed* tab: every new logo is shown, and an update is shown before and after.
 2. Check each one like a logos/add request: the logo currently on air for this exact channel.

@@ -956,6 +956,19 @@ def test_dataforseo_refused_credentials_are_said_once_in_one_line_then_the_sourc
     assert len(logs) == 1 and chr(10) not in logs[0] and 'api-access' in logs[0]
 
 
+def test_dataforseo_ip_not_whitelisted_turns_the_source_off_for_the_run(tmp_path, monkeypatch):
+    from worldwide_tv_logos import sources
+    from worldwide_tv_logos.sources import dataforseo
+    monkeypatch.setattr(dataforseo, '_refused', [False])
+    calls = _dataforseo(monkeypatch, {'google_images_live_advanced': _images_answer(status=40207)})
+    logs = []
+    ctx = _ctx(tmp_path, {}, deep=True)
+    ctx.log = logs.append
+    for cid in ('ch_a', 'ch_b'):
+        sources.collect({'id': cid, 'name': f'Channel {cid}'}, ctx, only={'dataforseo'})
+    assert len(calls) == 1 and len(logs) == 1 and '40207' in logs[0] and not dataforseo.enabled()
+
+
 def test_search_by_image_proves_a_logo_shown_on_a_page_of_the_channel_site(tmp_path, monkeypatch):
     from worldwide_tv_logos.harvest import proofs
     from worldwide_tv_logos.harvest.candidates import Candidate
