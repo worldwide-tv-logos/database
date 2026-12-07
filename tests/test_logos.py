@@ -1467,6 +1467,18 @@ def test_with_a_gate_open_each_decision_names_its_case_and_needs_a_proof_when_it
     assert ledger.pending(ledger.read_cases(cases), ledger.read(path)) == []
 
 
+def test_a_logo_refused_or_set_aside_settles_its_other_cases():
+    from worldwide_tv_logos import ledger
+    cases = {k: {'key': k, 'kind': k[0], 'channel': k.split(':')[1]} for k in
+             (f'u:{TF1}', f'b:{TF1}', f'n:{F3}', f'b:{F3}', f'k:{TF1}:{F3}')}
+    assert ledger.pending(cases, [{'case': f'u:{TF1}', 'action': 'unconfirmed', 'channel': TF1},
+                                  {'case': f'n:{F3}', 'action': 'keep', 'channel': F3}]) == [f'b:{F3}', f'k:{TF1}:{F3}']
+    # set again after a refusal: the new logo's other cases are open again
+    assert ledger.pending(cases, [{'case': f'u:{TF1}', 'action': 'reject', 'channel': TF1},
+                                  {'case': f'u:{TF1}', 'action': 'set', 'channel': TF1}]) == [
+        f'b:{TF1}', f'n:{F3}', f'b:{F3}', f'k:{TF1}:{F3}']
+
+
 def test_the_gate_keeps_proven_logos_and_puts_back_the_rest(db, tmp_path_factory):
     from worldwide_tv_logos import gate, ledger
     base = _harvest_case(db, tmp_path_factory, CASES)

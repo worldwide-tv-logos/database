@@ -87,9 +87,23 @@ def read(path: Path) -> list[dict]:
     return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
 
 
+SETTLES_CHANNEL = ('reject', 'unconfirmed')
+OF_THE_LOGO = ('n', 'u', 'b')
+
+
 def pending(cases: dict[str, dict], decisions: list[dict]) -> list[str]:
+    """Cases without a decision. Once the harvest's logo of a channel is refused or set aside (its last decision),
+    its other cases about that logo (`n:`, `u:`, `b:`) have nothing left to decide: the logo is gone from the change
+    and the commands refuse it (hunt of Ireland, 2026-12-07: 17 `b:` cases stayed open that way and the run ended
+    without an answer)."""
     done = {d['case'] for d in decisions}
-    return [k for k in cases if k not in done]
+    last: dict[str, str] = {}
+    for d in decisions:
+        if d.get('channel'):
+            last[d['channel']] = d['action']
+    gone = {ch for ch, action in last.items() if action in SETTLES_CHANNEL}
+    return [k for k, c in cases.items() if k not in done
+            and not (c.get('kind') in OF_THE_LOGO and c.get('channel') in gone)]
 
 
 def proof_needed(case: dict, action: str) -> tuple[str, bool]:
