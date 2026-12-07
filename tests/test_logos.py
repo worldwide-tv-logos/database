@@ -355,6 +355,24 @@ def test_reject_restores_the_logo_of_main_and_records_the_url(db, tmp_path_facto
     assert cli.validate(again, IPTV) == []
 
 
+def test_reject_of_a_merged_logo_dates_the_restored_one_today(db, tmp_path_factory):
+    import dataclasses
+    import shutil
+    from datetime import date
+    ops.set_logo(db, TF1, png(800, 300), 'https://example.org/old.png')
+    db.logos[(TF1, '')] = dataclasses.replace(db.logos[(TF1, '')], added='2026-01-01', updated='')
+    db.save()
+    base = tmp_path_factory.mktemp('base')
+    shutil.copytree(db.root, base, dirs_exist_ok=True)
+    ops.set_logo(db, TF1, png(1000, 300), 'https://example.org/new.png')   # merged update
+    db.logos[(TF1, '')] = dataclasses.replace(db.logos[(TF1, '')], updated='2026-06-01')
+    db.save()
+    assert cli.main(['--root', str(db.root), 'reject', 'tf1.fr', '--unconfirmed', '--base', str(base)]) == 0
+    again = Database(db.root).load()
+    assert again.logos[(TF1, '')].origin == 'https://example.org/old.png'
+    assert again.logos[(TF1, '')].updated == date.today().isoformat()
+
+
 def test_black_drawing_inside_a_white_disc_is_not_darkened():
     from PIL import Image as PILImage
     from PIL import ImageDraw as PILDraw

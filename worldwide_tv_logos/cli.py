@@ -579,10 +579,18 @@ def cmd_reject(args, db: Database) -> int:
     if base.logos.get((channel, '')) and base.logos[(channel, '')].origin == logo.origin:
         print(f'`{args.channel}` is not changed by this pull request')
         return 1
+    import dataclasses
+    current = {}
     for key in [k for k in db.logos if k[0] == channel]:
-        ops.remove_files(db, db.logos.pop(key))
+        current[key] = db.logos.pop(key)
+        ops.remove_files(db, current[key])
     for key, old in base.logos.items():
         if key[0] == channel:
+            # the image served changes again today: an older date would read as an older version coming back
+            # (`regress-check`) when the proposed logo was already merged and `--base` is a commit before it
+            mine = current.get(key)
+            if mine and (mine.updated or mine.added) > (old.updated or old.added):
+                old = dataclasses.replace(old, updated=date.today().isoformat())
             db.logos[key] = old
             for rel in [old.file] + [p.relative_to(base.root).as_posix() for p in base.source_files(old)]:
                 target = db.path(rel)
