@@ -919,6 +919,31 @@ def test_dataforseo_asks_again_in_english_and_falls_back_to_duckduckgo(tmp_path,
     assert calls[1][1][0][0].location_name == dataforseo.FALLBACK_LOCATION
 
 
+def test_dataforseo_refused_credentials_are_said_once_in_one_line_then_the_source_is_off(tmp_path, monkeypatch):
+    from dataforseo_client.exceptions import UnauthorizedException
+
+    from worldwide_tv_logos import sources
+    from worldwide_tv_logos.sources import dataforseo
+    monkeypatch.setenv('DATAFORSEO_LOGIN', 'l')
+    monkeypatch.setenv('DATAFORSEO_PASSWORD', 'p')
+    monkeypatch.setattr(dataforseo, '_refused', [False])
+    calls = []
+
+    class Serp:
+        def google_images_live_advanced(self, *a, **k):
+            calls.append(a)
+            raise UnauthorizedException(status=401, reason='Unauthorized',
+                                        body='{"status_code": 40100, "status_message": "not authorized"}')
+    monkeypatch.setattr(dataforseo, 'serp', Serp)
+    logs = []
+    ctx = _ctx(tmp_path, {}, deep=True)
+    ctx.log = logs.append
+    for cid in ('ch_a', 'ch_b'):
+        sources.collect({'id': cid, 'name': f'Channel {cid}'}, ctx, only={'dataforseo'})
+    assert len(calls) == 1 and not dataforseo.enabled()
+    assert len(logs) == 1 and chr(10) not in logs[0] and 'api-access' in logs[0]
+
+
 def test_search_by_image_proves_a_logo_shown_on_a_page_of_the_channel_site(tmp_path, monkeypatch):
     from worldwide_tv_logos.harvest import proofs
     from worldwide_tv_logos.harvest.candidates import Candidate
