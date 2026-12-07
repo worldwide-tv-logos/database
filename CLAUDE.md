@@ -76,7 +76,7 @@ from a harvest. Check the same three points, then:
 Wikidata gives dates: a logo with an end date, or whose file name gives a period already over ("2011-2017"), is an
 old branding and is never proposed. The website of the channel is the best proof of what is on air now.
 
-**Looking for a missing logo: start with `logos find`**, whose first source is an image search ("<name> logo"):
+**Looking for a missing logo: start with `logos find`**, whose first source is an image search (`"<brand>" channel logo`):
 Google Images through DataForSEO when its credentials are set (`DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD`; the
 channel's own website first), otherwise DuckDuckGo (images of 300 px or more, social networks and stock-image sites
 left out; free, no key, through the `ddgs` package, which falls back to Bing). It finds the most logos that the other sources miss (about a quarter of the

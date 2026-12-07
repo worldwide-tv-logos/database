@@ -909,12 +909,21 @@ def test_dataforseo_gives_google_images_the_channel_site_first_and_duckduckgo_is
         {'type': 'images_search', 'source_url': 'https://static.wikia.nocookie.net/logopedia/images/old.svg',
          'url': 'https://logos.fandom.com/wiki/Levante_TV'},
         {'type': 'images_search', 'source_url': 'https://levante-tv.es/img/logo.svg', 'url': 'https://levante-tv.es/'},
-        {'type': 'images_search', 'source_url': 'http://old.example/logo.png', 'url': 'http://old.example/'})})
+        {'type': 'images_search', 'source_url': 'http://old.example/logo.png', 'url': 'http://old.example/'},
+        {'type': 'images_search', 'source_url': 'https://ichef.example.com/1200x675/p0ntdhvn.jpg', 'url': 'https://b/'},
+        {'type': 'images_search', 'url': 'https://w/',
+         'source_url': 'https://upload.wikimedia.org/wikipedia/en/archive/9/92/2023%21Levante_logo.svg'},
+        {'type': 'images_search', 'url': 'https://w/',
+         'source_url': 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Levante_TV.svg?utm_source=en.wikipedia.org'},
+        {'type': 'images_search', 'source_url': 'https://cdn.example.com/levante-logo.jpg', 'url': 'https://c/'})})
     asked = []
     monkeypatch.setattr(duckduckgo, 'search_images', lambda q, n: asked.append(q) or [])
+    # the channel's website first, then the files that say they are a logo; photos (JPEG) and old Wikimedia versions out
     assert sources.collect(unit, ctx, only={'dataforseo', 'duckduckgo'}) == [
-        ('dataforseo', 'https://levante-tv.es/img/logo.svg'), ('dataforseo', 'https://cdn.example.com/levante.png')]
-    assert asked == [] and calls[0][1][0][0].keyword == 'Levante TV logo'
+        ('dataforseo', 'https://levante-tv.es/img/logo.svg'),
+        ('dataforseo', 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Levante_TV.svg'),
+        ('dataforseo', 'https://cdn.example.com/levante-logo.jpg'), ('dataforseo', 'https://cdn.example.com/levante.png')]
+    assert asked == [] and calls[0][1][0][0].keyword == '"Levante TV" channel logo'
     assert dataforseo.find(unit, ctx) and len(calls) == 1                       # the second time from the cache
 
 
@@ -931,6 +940,20 @@ def test_dataforseo_asks_again_in_english_and_falls_back_to_duckduckgo(tmp_path,
         ('duckduckgo', 'https://www.example-tv.es/logo.png')]                   # no result: DuckDuckGo asked
     assert [c[1][0][0].language_code for c in calls] == ['es', 'en']
     assert calls[1][1][0][0].location_name == dataforseo.FALLBACK_LOCATION
+
+
+def test_dataforseo_searches_the_brand_and_asks_again_after_a_passing_error(tmp_path, monkeypatch):
+    from worldwide_tv_logos.sources import dataforseo
+    assert dataforseo.brand('BBC Four Ireland HD', 'Ireland') == 'BBC Four'
+    assert dataforseo.brand('Channel 4 Ireland +1', 'Ireland') == 'Channel 4'
+    assert dataforseo.brand('W Ireland', 'Ireland') == 'W Ireland'                  # "W" alone: too short
+    assert dataforseo.brand('Oireachtas TV Committee Room 4', 'Ireland') == 'Oireachtas TV Committee Room 4'
+    assert dataforseo.query_of({'name': 'Nick Jr. Ireland'}, 'Ireland', True) == '"Nick Jr." Ireland channel logo'
+    monkeypatch.setattr(dataforseo, 'pause', lambda s: None)
+    calls = _dataforseo(monkeypatch, {'google_images_live_advanced': [
+        _images_answer(status=40101), _images_answer({'type': 'images_search', 'source_url': 'https://a/logo.png'})]})
+    assert [h['image'] for h in dataforseo.images('"X" channel logo', 'Ireland', 'en')] == ['https://a/logo.png']
+    assert len(calls) == 2
 
 
 def test_dataforseo_refused_credentials_are_said_once_in_one_line_then_the_source_is_off(tmp_path, monkeypatch):
@@ -975,7 +998,7 @@ def test_search_by_image_proves_a_logo_shown_on_a_page_of_the_channel_site(tmp_p
     from worldwide_tv_logos.harvest import proofs
     from worldwide_tv_logos.harvest.candidates import Candidate
     from worldwide_tv_logos.sources import dataforseo
-    logo, other = 'https://cdn.example.com/levante.png', 'https://cdn.example.com/other.png'
+    logo, other = 'https://cdn.example.com/levante-logo.png', 'https://cdn.example.com/other-logo.png'
     _dataforseo(monkeypatch, {
         'google_search_by_image_task_post': {'status_code': 20000, 'tasks': [
             {'id': 't0', 'status_code': 20100, 'data': {'tag': '0'}},
@@ -992,10 +1015,15 @@ def test_search_by_image_proves_a_logo_shown_on_a_page_of_the_channel_site(tmp_p
     assert dataforseo.on_site(pages[logo], 'https://levante-tv.es/') == 'https://www.levante-tv.es/quienes-somos'
     assert dataforseo.on_site(pages[other], 'https://levante-tv.es/') == ''
     kept = [({'id': 'ch_a'}, Candidate('duckduckgo', logo)), ({'id': 'ch_b'}, Candidate('duckduckgo', other)),
-            ({'id': 'ch_c'}, Candidate('wikidata', 'https://upload.wikimedia.org/c.svg'))]
+            ({'id': 'ch_c'}, Candidate('wikidata', 'https://upload.wikimedia.org/c.svg')),
+            ({'id': 'ch_d'}, Candidate('dataforseo', 'https://www.levante-tv.es/uploads/About.png'))]
     found = {'ch_a': proofs.Proof('unreadable', 'https://levante-tv.es/', True),
-             'ch_b': proofs.Proof('not found', 'https://levante-tv.es/', True)}
-    proofs.reverse_check(kept, found, _ctx(tmp_path, {}), log=lambda s: None, search=lambda urls, *a, **k: pages)
+             'ch_b': proofs.Proof('not found', 'https://levante-tv.es/', True),
+             'ch_d': proofs.Proof('not found', 'https://levante-tv.es/', True)}
+    asked = []
+    proofs.reverse_check(kept, found, _ctx(tmp_path, {}), log=lambda s: None,
+                         search=lambda urls, *a, **k: asked.extend(urls) or pages)
+    assert 'https://www.levante-tv.es/uploads/About.png' not in asked     # not said to be a logo (a collage, a photo)
     assert found['ch_a'].text() == 'FOUND on www.levante-tv.es (Google search by image)'
     assert found['ch_a'].site == 'https://www.levante-tv.es/quienes-somos' and found['ch_b'].result == 'not found'
 

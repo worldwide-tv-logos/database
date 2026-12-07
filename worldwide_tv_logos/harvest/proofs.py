@@ -82,10 +82,12 @@ def check_all(kept: list[tuple[dict, Candidate]], ctx, out: Path, log=print) -> 
 def reverse_check(kept: list[tuple[dict, Candidate]], proofs: dict[str, Proof], ctx, log=print,
                   search=None) -> None:
     """Google's search by image for the logos whose website is known but did not show them: a page of that website
-    among the pages that show the logo makes it FOUND there."""
+    among the pages that show the logo makes it FOUND there. Only for images that say they are a logo (an SVG file,
+    "logo" in their address): on the hunt of Ireland of 2026-12-07, a collage (dctv.ie/.../About.png) and a product
+    picture of Virgin Media were "found" on the channel's website, which proved only that they came from it."""
     todo = {cand.url: c['id'] for c, cand in kept
             if c['id'] in proofs and proofs[c['id']].site and proofs[c['id']].result in ('not found', 'unreadable')
-            and cand.url.startswith('https://')}
+            and cand.url.startswith('https://') and (cand.svg or dataforseo.says_logo(cand.url))}
     if not todo or not (search or dataforseo.enabled()):
         return
     pages = (search or dataforseo.reverse)(list(todo), duckduckgo.country_name(ctx.root, ctx.cc),

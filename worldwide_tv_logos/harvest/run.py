@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import csv
 import time
+import urllib.parse
 from pathlib import Path
 
 from PIL import Image
@@ -75,7 +76,7 @@ def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: P
                                       have=set(current), ambiguous=sources.names.ambiguous_keys(iptv))
     (out / 'originals').mkdir(parents=True, exist_ok=True)
     report, kept, changes = [], [], {}
-    last = 0.0
+    last: dict[str, float] = {}                 # the pause is between two downloads from the same site
     deadline = clock() + minutes * 60 if minutes else None
     looked = 0
     for c in channels:
@@ -86,11 +87,12 @@ def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: P
         looked += 1
         cands = [Candidate(src, url) for src, url in sources.collect(c, ctx) if (c['id'], url) not in rejected]
         for cand in cands:
-            wait = last + pause - time.time()
+            host = urllib.parse.urlsplit(cand.url).hostname or ''
+            wait = last.get(host, 0.0) + pause - time.time()
             if wait > 0:
                 time.sleep(wait)
             evaluate(cand, downloader)
-            last = time.time()
+            last[host] = time.time()
             report.append({'channel': c['id'], 'name': c['name'], 'source': cand.source, 'url': cand.url,
                            'size': f'{cand.size[0]}x{cand.size[1]}' if not cand.error else '',
                            'svg': 'yes' if cand.svg else '', 'error': cand.error})

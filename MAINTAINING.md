@@ -62,8 +62,8 @@ The image search (first source of `logos find` and of the weekly hunts of missin
 one search per channel; Google Images through DataForSEO when the repository secrets `DATAFORSEO_LOGIN` and
 `DATAFORSEO_PASSWORD` are set, about 0.002 USD a search, else DuckDuckGo, free, spaced by 8 seconds) finds many logos the other sources miss, but most of its
 results are photos, posters, older brandings or namesakes: check its candidates with extra care, ideally against the
-channel's own website. With the same secrets, every harvest also asks Google's search by image (about 0.0006 USD a
-logo) for the logos the channel's website did not show us: a page of that website showing the logo proves it. The secrets are the API login and password of https://app.dataforseo.com/api-access (not the account's), and its
+channel's own website. With the same secrets, every harvest also asks Google's search by image (high priority, about 0.0012 USD a
+logo said to be one: an SVG file or "logo" in its address) for the logos the channel's website did not show us: a page of that website showing the logo proves it. The secrets are the API login and password of https://app.dataforseo.com/api-access (not the account's), and its
 IP whitelist must be off: GitHub's runners change IP at every run (DataForSEO answers `40207 Access denied. Your IP
 is not whitelisted`, and the harvest then goes on with DuckDuckGo).
 
