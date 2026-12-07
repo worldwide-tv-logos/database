@@ -20,6 +20,10 @@ on:
         description: 'harvest, hunt, new (channels added in the last two days, without a logo), or missing (150 channels without a logo)'
         required: false
         default: harvest
+      dry_run:
+        description: 'Report only: the review and the gate run, nothing is pushed nor merged (job summary, artifact)'
+        type: boolean
+        default: false
   schedule:
     - cron: '0 4 * * 0'
     - cron: '0 4 * * 3'
@@ -181,8 +185,24 @@ jobs:
         if: steps.collect.outputs.found == 'yes'
         env:
           REVIEW_OUTPUT: ${{ steps.review.outputs.structured_output }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
           name=$(grep "^$CC," data/countries.csv | cut -d, -f2)
           case "$MODE" in hunt) kind="Weekly hunt" ;; new) kind="New channels" ;; missing) kind="Missing logos" ;; *) kind="Weekly harvest" ;; esac
           title="$kind: $name"
           bash .github/scripts/publish.sh "$MODE/$CC" "$title" "temp/harvest/$CC/summary.md"
+      - name: the review's cases, decisions and gate report (30 days)
+        if: always() && steps.collect.outputs.found == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-${{ needs.countries.outputs.mode }}-${{ matrix.cc }}
+          path: |
+            temp/harvest/${{ matrix.cc }}/cases.json
+            temp/harvest/${{ matrix.cc }}/summary.md
+            temp/decisions.jsonl
+            temp/gate-report.md
+            temp/gate.json
+            temp/gate/hooks.log
+            temp/changes.diff
+          retention-days: 30
+          if-no-files-found: ignore

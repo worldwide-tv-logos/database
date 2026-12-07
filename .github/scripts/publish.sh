@@ -53,6 +53,13 @@ if len(text) > limit:
     p.write_text((head[:keep] + cut + sep + review)[:limit], encoding='utf-8')
 EOF
 
+if [ "${DRY_RUN:-false}" = true ]; then
+  { echo "## Dry run: nothing pushed nor merged"; echo; git diff --cached --stat | tail -1; echo; echo "Review: $state."
+    echo; cat temp/pr-body.md; } >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
+  git diff --cached --stat > temp/changes.diff
+  exit 0
+fi
+
 # On top of the current main (sync.sh: no rebase, rows merged row by row, our logo files applied on top).
 git switch -q -C "$branch"
 git commit -q -m "$title"
