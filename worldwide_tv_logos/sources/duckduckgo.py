@@ -23,7 +23,10 @@ RETRY_AFTER = 30.0                   # one more try after a failed search
 SKIP = ('facebook.', 'fbcdn.', 'instagram.', 'lookaside.', 'x.com', 'twimg.', 'twitter.', 'tiktok.', 'youtube.',
         'ytimg.', 'pinimg.', 'pinterest.', 'redbubble.', 'etsy', 'shutterstock.', 'alamy.', 'istockphoto.',
         'gettyimages.', 'dreamstime.', 'freepik.', 'vecteezy.', 'behance.', 'dribbble.', 'creativemarket.',
-        'creativefabrica.', 'photo-tmdb.', 'stalker')
+        'creativefabrica.', 'photo-tmdb.', 'stalker',
+        # archives of logos (Logopedia on Fandom, the Audiovisual Identity Database): mostly past brandings, which
+        # Google ranks high for "<name> logo" (RTÉ One, 2026-12-07: its 1988, 1995 and 1998-2003 logos)
+        'fandom.com', 'nocookie.net', 'avid.wiki', 'wikitide.')
 _last = [0.0]
 
 

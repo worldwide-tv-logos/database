@@ -906,6 +906,8 @@ def test_dataforseo_gives_google_images_the_channel_site_first_and_duckduckgo_is
         {'type': 'images_search', 'source_url': 'https://cdn.example.com/levante.png', 'url': 'https://news.example/a'},
         {'type': 'carousel'},
         {'type': 'images_search', 'source_url': 'https://img.freepik.com/x.jpg', 'url': 'https://freepik.com/x'},
+        {'type': 'images_search', 'source_url': 'https://static.wikia.nocookie.net/logopedia/images/old.svg',
+         'url': 'https://logos.fandom.com/wiki/Levante_TV'},
         {'type': 'images_search', 'source_url': 'https://levante-tv.es/img/logo.svg', 'url': 'https://levante-tv.es/'},
         {'type': 'images_search', 'source_url': 'http://old.example/logo.png', 'url': 'http://old.example/'})})
     asked = []
