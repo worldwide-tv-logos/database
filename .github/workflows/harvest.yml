@@ -20,6 +20,10 @@ on:
         description: 'harvest, hunt, new (channels added in the last two days, without a logo), or missing (150 channels without a logo)'
         required: false
         default: harvest
+      dry_run:
+        description: 'Report only: the review and the gate run, nothing is pushed nor merged (job summary, artifact)'
+        type: boolean
+        default: false
   schedule:
     - cron: '0 4 * * 0'
     - cron: '0 4 * * 3'
@@ -108,6 +112,8 @@ jobs:
             echo "nothing found"; exit 0
           fi
           git worktree add -q ../base origin/main
+          # the gate of the review (.claude/hooks/gate.py, worldwide_tv_logos/ledger.py, logos gate in publish.sh)
+          mkdir -p temp/gate && echo harvest > temp/gate/kind && echo "temp/harvest/$CC/cases.json" > temp/gate/cases
           echo "found=yes" >> "$GITHUB_OUTPUT"
       - name: review by Claude
         id: review
@@ -124,7 +130,13 @@ jobs:
             The logos found are already imported in the working tree. The list is
             temp/harvest/${{ matrix.cc }}/summary.md; look at EVERY logo on the contact sheets
             temp/harvest/${{ matrix.cc }}/sheet-*.png (numbered; each logo on a dark and a light tile).
-            You decide every logo yourself, nobody reviews after you. The Source column of the summary says where
+            You decide every logo yourself, nobody reviews after you. Each logo is a case of
+            temp/harvest/${{ matrix.cc }}/cases.json (key `n:<id>` new, `u:<id>` update, `b:<id>`, `k:<id>:<other>`):
+            every command that decides names it with `--case <key>` and says why with `--reason "..."`; keeping a
+            logo is a decision too (`uv run logos keep <id> --case <key> --reason "..." [--proof <page>]`), and
+            `uv run logos pending` lists the cases left. Your final answer is refused while a case has no decision;
+            a case left without one is set aside. A page given as `--proof` is read again by the workflow before
+            merging: the logo must be seen on it (`seen-on`), else the logo is set aside. The Source column of the summary says where
             each logo comes from: wikidata and wikipedia (the channel's own record) need no other proof unless they
             look old; every other logo (iptv-org, iptv-epg, picons, xmltv-se, commons, website) needs one. The
             harvest already looked for each of them on the channel's website (Website column):
@@ -154,22 +166,43 @@ jobs:
             an older branding: compare them; when the brand's logo is the current one for this channel too, apply
             it with `uv run logos set <channel id> <its URL>`; keep the logo found only if it is current (a regional
             version, checked on the web).
-            Finish with exactly one `uv run logos verdict ready "<report>"` (what remains is merged; the report
-            lists every rejected or replaced logo and why). Use `hold` only if the change itself is broken.
+            Finish with the structured output: state `ready` (what stands is merged; the report of the pull
+            request is made from your decisions, `--reason` and `--proof`), or `hold` only if the change itself is
+            broken, and short notes.
           claude_args: |
+            --model claude-opus-5-5
             --permission-mode default
             --max-turns 400
-            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos verdict:*),Bash(uv run logos sheet:*)"
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(uv run logos reject:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos remove:*),Bash(uv run logos keep:*),Bash(uv run logos pending:*),Bash(uv run logos sheet:*)"
+            --json-schema '{"type":"object","properties":{"state":{"type":"string","enum":["ready","hold"]},"notes":{"type":"string"}},"required":["state","notes"]}'
       - name: why Claude stopped
         if: steps.review.outcome == 'failure'
         run: |
           jq -r '.[] | select(.type == "result") | .result // .subtype' "$RUNNER_TEMP/claude-execution-output.json" || true
           echo "Claude did not finish: the pull request stays on hold and is redone at the next run." >> temp/harvest/$CC/summary.md
           rm -f temp/verdict.json
-      - name: pull request (merged when Claude says ready unless AUTO_MERGE is false)
+      - name: pull request (merged when Claude says ready and the gate lets it, unless AUTO_MERGE is false)
         if: steps.collect.outputs.found == 'yes'
+        env:
+          REVIEW_OUTPUT: ${{ steps.review.outputs.structured_output }}
+          DRY_RUN: ${{ inputs.dry_run || false }}
         run: |
           name=$(grep "^$CC," data/countries.csv | cut -d, -f2)
           case "$MODE" in hunt) kind="Weekly hunt" ;; new) kind="New channels" ;; missing) kind="Missing logos" ;; *) kind="Weekly harvest" ;; esac
           title="$kind: $name"
           bash .github/scripts/publish.sh "$MODE/$CC" "$title" "temp/harvest/$CC/summary.md"
+      - name: the review's cases, decisions and gate report (30 days)
+        if: always() && steps.collect.outputs.found == 'yes'
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-${{ needs.countries.outputs.mode }}-${{ matrix.cc }}
+          path: |
+            temp/harvest/${{ matrix.cc }}/cases.json
+            temp/harvest/${{ matrix.cc }}/summary.md
+            temp/decisions.jsonl
+            temp/gate-report.md
+            temp/gate.json
+            temp/gate/hooks.log
+            temp/changes.diff
+          retention-days: 30
+          if-no-files-found: ignore

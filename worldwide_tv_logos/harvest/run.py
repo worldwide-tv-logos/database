@@ -143,6 +143,8 @@ def harvest(db: Database, iptv: IptvOrg, cc: str, iptv_logos: list[dict], out: P
         w.writerows([(c['id'], f'same image as {other}') for c, other in doubts])
     (out / 'summary.md').write_text(summary(cc, kept, changes, doubts, len(channels), shared, differs, proofs), encoding='utf-8',
                                     newline='\n')
+    from worldwide_tv_logos import ledger
+    ledger.write_cases(ledger.catalogue(kept, changes, differs, shared, proofs), out / 'cases.json')
     sheets = contact_sheets(kept, out)
     return {'channels': len(channels), 'kept': len(kept), 'updates': len(changes), 'doubts': len(doubts),
             'candidates': len(report), 'sheets': len(sheets), 'looked': looked}

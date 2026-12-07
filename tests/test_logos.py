@@ -1415,3 +1415,82 @@ def test_names_that_say_a_timeshift_are_proposed_until_checked(db):
     plus.timeshift, plus.parent = '1', itv.id                       # completed
     glued.updated = today                                           # checked: not a timeshift (--timeshift 0)
     assert cli.timeshift_cases(db, today) == []
+
+
+# --- decision ledger and gate of the review of a harvest ------------------------------------------------------------
+def _harvest_case(db, tmp_path_factory, cases):
+    """A main checkout (base) with TF1's logo, then this branch with a harvest imported: F3 new, TF1 updated."""
+    import shutil
+
+    from worldwide_tv_logos import ledger
+    ops.set_logo(db, TF1, png(800, 300), 'https://example.org/old.png')
+    db.save()
+    base = tmp_path_factory.mktemp('base')
+    shutil.copytree(db.root, base, dirs_exist_ok=True)
+    ops.set_logo(db, F3, png(600, 300, color=(0, 0, 200, 255)), 'https://iptv.example/f3.png')
+    ops.set_logo(db, TF1, png(1000, 300, color=(0, 200, 0, 255)), 'https://iptv.example/tf1.png')
+    db.save()
+    gate_dir = db.root / 'temp' / 'gate'
+    gate_dir.mkdir(parents=True)
+    (gate_dir / 'kind').write_text('harvest', encoding='utf-8')
+    (gate_dir / 'cases').write_text('temp/harvest/fr/cases.json', encoding='utf-8')
+    ledger.write_cases(cases, db.root / 'temp' / 'harvest' / 'fr' / 'cases.json')
+    return base
+
+
+CASES = [{'key': f'n:{F3}', 'kind': 'n', 'channel': F3, 'url': 'https://iptv.example/f3.png', 'source': 'iptv-org',
+          'drawing': None, 'auto_proof': ''},
+         {'key': f'u:{TF1}', 'kind': 'u', 'channel': TF1, 'url': 'https://iptv.example/tf1.png', 'source': 'iptv-org',
+          'drawing': 'different', 'auto_proof': ''}]
+
+
+def test_with_a_gate_open_each_decision_names_its_case_and_needs_a_proof_when_it_vouches(db, tmp_path_factory):
+    from worldwide_tv_logos import ledger
+    base = _harvest_case(db, tmp_path_factory, CASES)
+    root = ['--root', str(db.root)]
+    assert cli.main([*root, 'keep', F3]) == 1                                         # no case
+    assert cli.main([*root, 'keep', F3, '--case', f'n:{F3}', '--reason', 'r']) == 1    # no proof: refused
+    assert cli.main([*root, 'keep', TF1, '--case', f'n:{F3}', '--reason', 'r', '--proof', 'https://x']) == 1
+    assert cli.main([*root, 'keep', F3, '--case', f'n:{F3}', '--reason', 'on its site',
+                     '--proof', 'https://france3.example/']) == 0
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'old']) == 1
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'no proof',
+                     '--unconfirmed']) == 0
+    assert Database(db.root).load().logos[(TF1, '')].origin == 'https://example.org/old.png'
+    _, cases, path = ledger.paths(db.root)
+    assert [(d['case'], d['action'], d['class']) for d in ledger.read(path)] == [
+        (f'n:{F3}', 'keep', 'A'), (f'u:{TF1}', 'unconfirmed', 'A')]
+    assert ledger.pending(ledger.read_cases(cases), ledger.read(path)) == []
+
+
+def test_the_gate_keeps_proven_logos_and_puts_back_the_rest(db, tmp_path_factory):
+    from worldwide_tv_logos import gate, ledger
+    base = _harvest_case(db, tmp_path_factory, CASES)
+    seen = {'https://france3.example/'}
+    root = ['--root', str(db.root)]
+    assert cli.main([*root, 'keep', F3, '--case', f'n:{F3}', '--reason', 'on its site',
+                     '--proof', 'https://france3.example/']) == 0
+    assert cli.main([*root, 'keep', TF1, '--case', f'u:{TF1}', '--reason', 'new branding',
+                     '--proof', 'https://tf1.example/']) == 0                          # its page does not show it
+    _, cases, path = ledger.paths(db.root)
+    out = gate.run(db.root, base, ledger.read_cases(cases), ledger.read(path), cases.parent,
+                   seen_on=lambda page, logo: 'img' if page in seen else None)
+    again = Database(db.root).load()
+    assert again.logos[(F3, '')].origin == 'https://iptv.example/f3.png'                # proven: kept
+    assert again.logos[(TF1, '')].origin == 'https://example.org/old.png'               # proof failed: main's
+    assert out.put_back == [f'`{TF1}`: as on main (its proof failed)']
+    assert '**put back**: the logo is not on the page' in out.report
+    assert (db.root / 'data' / 'proofs.csv').read_text(encoding='utf-8').count('https://france3.example/') == 1
+
+
+def test_the_gate_sets_aside_the_logos_without_a_decision_and_holds_too_many_removals(db, tmp_path_factory):
+    from worldwide_tv_logos import gate, ledger
+    base = _harvest_case(db, tmp_path_factory, CASES)
+    _, cases, _path = ledger.paths(db.root)
+    out = gate.run(db.root, base, ledger.read_cases(cases), [], cases.parent, seen_on=lambda p, l: None)
+    again = Database(db.root).load()
+    assert (F3, '') not in again.logos and again.logos[(TF1, '')].origin == 'https://example.org/old.png'
+    assert 'Cases without a decision' in out.report
+    decisions = [{'case': f'u:{TF1}', 'action': 'keep', 'channel': TF1, 'class': 'B', 'proof': 'https://h',
+                  'auto': True}] * 2
+    assert gate.run(db.root, base, ledger.read_cases(cases), decisions, cases.parent, max_b=1).hold

@@ -66,8 +66,10 @@ from a harvest. Check the same three points, then:
 | `legibility [--country cc]` | logos whose drawing vanishes on their screen (white letters on light, navy on dark): report and contact sheets in temp/legibility/ |
 | `find <id>` | every candidate for a channel or feed (DuckDuckGo image search first, then Wikidata with its dates, Wikipedia, Commons, iptv-org, iptv-epg, picons, xmltv-se, the channel website), checked, ranked, on a contact sheet (temp/find/<id>/) with the current logo first |
 | `set <id> <url>` | add or replace a logo (same preparation and checks as a request) |
+| `keep <id> --case <key> --reason "..." [--proof <page>]` | keep a logo a harvest proposed: the decision is recorded (harvest review) |
 | `reject <channel id> --base ../base --reason "..."` | refuse a logo of a harvest: back to the logo of main, URL never proposed again |
 | `move <id> <other id>` / `remove <id>` | a channel registered twice / remove a wrong logo |
+| `pending` | the cases of the harvest without a decision yet (harvest review) |
 | `channel <ref>` / `channel-add` / `channel-edit` / `channel-map` | our channel registry (`data/channels.csv`): `ch_` IDs that never change, iptv-org and Wikidata IDs mapped; see roadmap/ |
 | `verdict ready\|hold "<report>"` | your decision for the workflow: `ready` is merged automatically, `hold` (something broken) is closed and done again (`review:redo`) |
 
@@ -109,8 +111,8 @@ is retried, never cached.
   confirmed when the name is in its title or domain; read plainly or by a headless browser), and `sites-NN.png` shows
   each logo next to the top of the website. "FOUND" on a confirmed site is a proof; the logo visible on the website
   capture is one too.
-- In your report, give for every kept logo from such a source the page that confirmed it (one short line each),
-  so that anyone can check your decisions.
+- Give for every kept logo from such a source the page that confirmed it (`--proof` in a harvest review, one short
+  line of the report otherwise), so that anyone can check your decisions.
 - Prefer, in this order: the logo on the channel's own website or press kit, a current Wikidata/Wikimedia Commons
   logo (SVG), the logo of the channel's Wikipedia article, then iptv-org, iptv-epg, picons, xmltv-se and DuckDuckGo
   (collections and searches matched by name: check that it is this channel, not a namesake of another country). iptv-epg and picons logos are
@@ -126,10 +128,28 @@ is retried, never cached.
   --unconfirmed`: removed from the pull request, proposed again at the next harvest, when the website may be
   readable). A rejected new logo leaves the channel in `missing/`, looked for
   again the next week; a rejected update keeps the current logo. Fewer logos is better than one wrong logo.
-- Then `verdict ready`: what remains is merged automatically. Your report lists every rejected or replaced logo with
-  its reason, so that anyone can check your decisions later.
-- `verdict hold` only when the change itself is broken (a tool failed, files are missing, something you cannot fix
-  with the commands above), never for a single logo: reject that logo instead.
+- **In a harvest review every logo is a case** (`temp/harvest/<cc>/cases.json`, written by the harvest next to the
+  summary: `n:<id>` new, `u:<id>` update with its drawing same or different, `b:<id>` differs from the brand's logo
+  elsewhere, `k:<id>:<other>` a current logo with the drawing of another family), and the workflow checks your work
+  (`worldwide_tv_logos/ledger.py`, `gate.py`, `.claude/hooks/gate.py`):
+  - each decision names its case and says why: `keep <id> --case <key> --reason "..."`, `set ... --case`,
+    `reject ... --case` (`--unconfirmed` when no proof was found), `remove <id> --case k:...`; a key that is not a
+    case of the harvest, an action its kind does not allow or another channel than the case's is refused;
+  - a decision that vouches for a logo needs `--proof <page>` unless the harvest has its own proof (the logo FOUND
+    on the channel's confirmed website, or Wikidata/Wikipedia): keeping a new logo, keeping an update with a
+    DIFFERENT drawing or a `b:` case, `set` (except the brand's logo on a `b:` case); refusing for good and `remove`
+    need one too. Before merging, the workflow reads each page again: the logo kept, set or removed must be seen on
+    it (`seen-on`), a logo refused for good must not; otherwise the decision does not stand;
+  - `pending` lists the cases left; your final answer (the structured output: `state` `ready`, or `hold` only if
+    the change itself is broken, and short `notes`) is refused while cases are left; a logo without a decision that
+    stands is set aside (main's logo back, proposed again next time); more than 15 class B decisions (a logo
+    vouched for by you alone, refused for good or removed) hold everything for a maintainer;
+  - the report of the pull request is made from your decisions: write each `--reason` so that it says what the page
+    showed.
+- In the other reviews (requests, checks): `verdict ready`: what remains is merged automatically, your report lists
+  every rejected or replaced logo with its reason; `verdict hold` only when the change itself is broken (a tool
+  failed, files are missing, something you cannot fix with the commands above), never for a single logo: reject
+  that logo instead.
 - You only change data (`data/`, `logos/`, `sources/`), through the commands above. Code, workflows and these
   instructions are changed by maintainers only, in pull requests they review.
 
