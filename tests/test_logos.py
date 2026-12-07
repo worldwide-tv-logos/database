@@ -1454,8 +1454,12 @@ def test_with_a_gate_open_each_decision_names_its_case_and_needs_a_proof_when_it
     assert cli.main([*root, 'keep', F3, '--case', f'n:{F3}', '--reason', 'on its site',
                      '--proof', 'https://france3.example/']) == 0
     assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'old']) == 1
-    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'no proof',
-                     '--unconfirmed']) == 0
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'not found',
+                     '--unconfirmed']) == 1                                            # which pages?
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason',
+                     'no web check done', '--unconfirmed', '--tried', 'https://tf1.example/']) == 1
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', ('old drawing on '
+                     'its site'), '--unconfirmed', '--tried', 'https://tf1.example/']) == 0
     assert Database(db.root).load().logos[(TF1, '')].origin == 'https://example.org/old.png'
     _, cases, path = ledger.paths(db.root)
     assert [(d['case'], d['action'], d['class']) for d in ledger.read(path)] == [

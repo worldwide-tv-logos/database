@@ -29,6 +29,9 @@ ACTIONS = {
 }
 TRUSTED = {'wikidata', 'wikipedia'}
 _URL = re.compile(r'^https?://\S+$')
+# a logo is set aside for what the pages showed, never because nothing was looked at (worldwide-tv-logos/epg, December
+# 2026: a review dismissed its 100 cases "no web check done")
+_NOT_LOOKED = re.compile(r'\b(no|without|not)\b.{0,20}\b(web ?checks?|checks?|checked|search(ed)?|lookup|looked)\b', re.IGNORECASE)
 
 
 class Refused(Exception):
@@ -108,7 +111,8 @@ def proof_needed(case: dict, action: str) -> tuple[str, bool]:
     return cls, not auto
 
 
-def check(root: Path, case: str, action: str, channel: str, *, reason: str = '', proof: str = '') -> tuple[str, dict]:
+def check(root: Path, case: str, action: str, channel: str, *, reason: str = '', proof: str = '',
+          tried: list[str] = ()) -> tuple[str, dict]:
     """(class, the case) of a decision; raise Refused when the gate is open and it is not allowed."""
     if proof and not _URL.match(proof):
         raise Refused('--proof: the address of the page that proves it (https://...)')
@@ -126,6 +130,15 @@ def check(root: Path, case: str, action: str, channel: str, *, reason: str = '',
         raise Refused(f'{case}: a case of kind `{c["kind"]}` is settled with {", ".join(sorted(ACTIONS[c["kind"]]))}')
     if channel != c['channel']:
         raise Refused(f'{case}: the case is about `{c["channel"]}`, not `{channel}`')
+    if _NOT_LOOKED.search(reason):
+        raise Refused('a logo is decided on what the pages showed, never because it was not checked: open the '
+                      "channel's website or search for its current logo first")
+    bad = [t for t in tried if not _URL.match(t)]
+    if bad:
+        raise Refused(f'--tried: addresses of the pages you opened (https://...), not {bad[0]!r}')
+    if action == 'unconfirmed' and not tried and not c.get('auto_proof'):
+        raise Refused(f'{case}: setting a logo aside names the pages you opened that did not confirm it: '
+                      '--tried <url> (repeat it for each page)')
     cls, needed = proof_needed(c, action)
     if needed and not proof:
         raise Refused(f'{case}: {action} needs --proof <url>, a page that shows the logo (the channel\'s website, '
@@ -134,13 +147,13 @@ def check(root: Path, case: str, action: str, channel: str, *, reason: str = '',
 
 
 def record(root: Path, case: str, action: str, channel: str, *, value: str = '', reason: str = '', proof: str = '',
-           cls: str = 'A', auto: str = '') -> None:
+           cls: str = 'A', auto: str = '', tried: list[str] = ()) -> None:
     if not case:
         return
     path = paths(root)[2]
     path.parent.mkdir(parents=True, exist_ok=True)
     row = {'case': case, 'action': action, 'channel': channel, 'value': value, 'reason': reason.strip(),
-           'proof': proof or auto, 'auto': bool(auto and not proof), 'class': cls,
+           'proof': proof or auto, 'auto': bool(auto and not proof), 'tried': list(tried), 'class': cls,
            'at': datetime.now(UTC).isoformat(timespec='seconds')}
     with path.open('a', encoding='utf-8') as fh:
         fh.write(json.dumps(row, ensure_ascii=False) + '\n')
