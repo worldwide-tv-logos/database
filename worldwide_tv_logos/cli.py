@@ -23,6 +23,22 @@ def _iptv(db: Database, offline: bool):
     return None if offline else iptvorg.load(db.root)
 
 
+def one_line(text: str | None) -> str:
+    """A reason on one line: data/rejected.csv is merged by record, but a record over several lines is easy to break
+    (three refusals of the harvest of Argentina of 2026-11-29 lost their end in a line-by-line merge)."""
+    return ' '.join((text or '').split())
+
+
+REJECTED_FIELDS = ['channel', 'url', 'reason', 'date']
+
+
+def read_rejected(path: Path) -> list[list[str]]:
+    """The records of a data/rejected.csv (header first)."""
+    import io
+    text = path.read_text(encoding='utf-8') if isinstance(path, Path) else path
+    return [r for r in csv.reader(io.StringIO(text)) if r]
+
+
 def validate(db: Database, iptv, warnings: list[str] | None = None) -> list[str]:
     """Errors (blocking). Changes on the iptv-org side (channel removed, closed, replaced) go to `warnings`: they
     must never block the nightly update. Logos are named after our channel IDs (data/channels.csv)."""
@@ -64,6 +80,15 @@ def validate(db: Database, iptv, warnings: list[str] | None = None) -> list[str]
     for path in sorted((db.root / 'sources').rglob('*')) if (db.root / 'sources').is_dir() else []:
         if path.is_file() and path not in originals:
             errors.append(f'{path.relative_to(db.root).as_posix()}: original of no logo')
+    rejected = db.root / 'data' / 'rejected.csv'
+    if rejected.is_file():
+        rows = read_rejected(rejected)
+        if rows and rows[0] != REJECTED_FIELDS:
+            errors.append(f'data/rejected.csv: header must be {",".join(REJECTED_FIELDS)}')
+        for i, r in enumerate(rows[1:], 2):
+            if len(r) != len(REJECTED_FIELDS) or any('\n' in f for f in r) or not DATE_RE.match(r[-1]):
+                errors.append(f'data/rejected.csv record {i}: 4 fields on one line expected, date last '
+                              f'({",".join(r)[:120]!r})')
     for code in db.countries:
         if not re.match(r'^[a-z]{2}$', code):
             errors.append(f'data/countries.csv: `{code}` must be a lowercase two-letter code')
@@ -553,7 +578,7 @@ def cmd_dismiss(args, db: Database) -> int:
         w = csv.writer(fh, lineterminator='\n')
         if new:
             w.writerow(['channel', 'url', 'reason', 'date'])
-        w.writerow([c.id, args.url, args.reason or '', date.today().isoformat()])
+        w.writerow([c.id, args.url, one_line(args.reason), date.today().isoformat()])
     print(f'{args.url} will not be proposed again for `{c.id}` ({c.name})')
     return 0
 
@@ -648,7 +673,7 @@ def cmd_reject(args, db: Database) -> int:
         w = csv.writer(fh, lineterminator='\n')
         if new:
             w.writerow(['channel', 'url', 'reason', 'date'])
-        w.writerow([channel, logo.origin, args.reason or '', date.today().isoformat()])
+        w.writerow([channel, logo.origin, one_line(args.reason), date.today().isoformat()])
     print(f'rejected {logo.origin} for `{args.channel}`')
     return 0
 
@@ -782,15 +807,19 @@ def apply_files(root: Path, base: str, ours: str) -> None:
                 if other != target and other.name.rsplit('.', 1)[0] == stem:
                     other.unlink()
     rejected = root / 'data' / 'rejected.csv'
+    import io
     import subprocess
     try:
-        theirs = _git(root, 'show', f'{ours}:data/rejected.csv').decode('utf-8').splitlines()
+        theirs = read_rejected(_git(root, 'show', f'{ours}:data/rejected.csv').decode('utf-8'))
     except subprocess.CalledProcessError:                  # no rejected.csv in our commit
         return
-    lines = rejected.read_text(encoding='utf-8').splitlines() if rejected.exists() else theirs[:1]
-    known = set(lines)
-    lines += [line for line in theirs[1:] if line not in known]
-    rejected.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+    # by record, never by line: a reason over several lines lost its end in a line-by-line merge
+    rows = read_rejected(rejected) if rejected.exists() else theirs[:1]
+    known = {tuple(r) for r in rows}
+    rows += [r for r in theirs[1:] if tuple(r) not in known]
+    out = io.StringIO()
+    csv.writer(out, lineterminator='\n').writerows(rows)
+    rejected.write_text(out.getvalue(), encoding='utf-8', newline='\n')
 
 
 def cmd_merge_data(args, db: Database) -> int:
