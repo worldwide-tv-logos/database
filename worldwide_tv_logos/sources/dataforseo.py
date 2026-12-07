@@ -1,0 +1,178 @@
+"""DataForSEO (https://dataforseo.com, paid, pay as you go): Google's results, read through its API.
+
+- `find`: Google Images for "<channel name> logo" (live mode, one SERP of up to 100 images per channel, about
+  0.002 USD), in the country's location and language. Asked before DuckDuckGo, which is then asked only when this
+  source gives nothing (no key, an error, no result): Google's images are better ranked than DuckDuckGo's, which on
+  the hunt of Ireland of 2026-12-07 gave photos, memes and posters for 12 of its 16 candidates. Results without
+  their size (the API gives none): the harvest checks it when it downloads them.
+- `reverse`: Google's search by image (standard queue only: tasks posted, then read when ready, about 0.0006 USD
+  each) gives the pages that show an image. A candidate shown on a page of the channel's own website is a proof that
+  it is on air there, even when the website cannot be read by us (harvest/proofs.py).
+
+Credentials: DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD (the API's login and password, not the account's); without
+them the source answers nothing and DuckDuckGo is asked as before. Answers cached thirty days (.cache/dataforseo).
+Field names: the API's reference (docs.dataforseo.com/v3/serp/google/images/live/advanced,
+.../google/search_by_image/task_post), as in DataForSEO's own client (github.com/dataforseo/PythonClient).
+"""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+
+from worldwide_tv_logos import net
+from worldwide_tv_logos.sources import duckduckgo, names
+
+API = 'https://api.dataforseo.com/v3/'
+MAX_AGE = 30 * 86400
+KEEP = 6                        # candidates returned
+OK, NO_RESULT = 20000, 40102    # status codes of the API: done, "No Search Results"
+TASK_DONE = 20000
+FALLBACK_LOCATION = 'United States'
+REVERSE_WAIT = 600.0            # seconds to wait for the searches by image of one harvest
+REVERSE_POLL = 20.0
+BATCH = 100                     # tasks per request (the API's limit)
+
+
+def credentials() -> tuple[str, str] | None:
+    login, password = os.environ.get('DATAFORSEO_LOGIN', ''), os.environ.get('DATAFORSEO_PASSWORD', '')
+    return (login, password) if login and password else None
+
+
+def enabled() -> bool:
+    return credentials() is not None
+
+
+def _call(path: str, body=None, opener=urllib.request.urlopen) -> dict:
+    creds = credentials()
+    if creds is None:
+        raise net.DownloadError('DataForSEO: no credentials (DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD)')
+    req = urllib.request.Request(API + path, data=None if body is None else json.dumps(body).encode(),
+                                 method='GET' if body is None else 'POST')
+    req.add_header('Authorization', 'Basic ' + base64.b64encode(':'.join(creds).encode()).decode())
+    req.add_header('Content-Type', 'application/json')
+    try:
+        with opener(req, timeout=120) as resp:
+            data = json.loads(resp.read())
+    except (urllib.error.URLError, OSError, ValueError) as exc:
+        raise net.DownloadError(f'DataForSEO: {type(exc).__name__}: {exc}') from exc
+    if data.get('status_code') != OK:
+        raise net.DownloadError(f'DataForSEO: {data.get("status_code")} {data.get("status_message")}')
+    return data
+
+
+call = _call                    # replaced in tests
+
+
+def images(query: str, location: str, language: str) -> list[dict]:
+    """[{image, page, title}] of Google Images, best first; a location or language the API refuses is asked again
+    in the United States, in English."""
+    for loc, lang in ((location or FALLBACK_LOCATION, language or 'en'), (FALLBACK_LOCATION, 'en')):
+        task = call('serp/google/images/live/advanced',
+                    [{'keyword': query, 'location_name': loc, 'language_code': lang}])['tasks'][0]
+        if task.get('status_code') == NO_RESULT:
+            return []
+        if task.get('status_code') == TASK_DONE:
+            items = ((task.get('result') or [{}])[0] or {}).get('items') or []
+            return [{'image': i.get('source_url') or '', 'page': i.get('url') or '',
+                     'title': i.get('title') or i.get('alt') or ''}
+                    for i in items if i and i.get('type') == 'images_search']
+        if (loc, lang) == (FALLBACK_LOCATION, 'en'):
+            break
+    raise net.DownloadError(f'DataForSEO: {task.get("status_code")} {task.get("status_message")}')
+
+
+def _host(url: str) -> str:
+    host = (urllib.parse.urlsplit(url).hostname or '').lower()
+    return host.removeprefix('www.')
+
+
+def usable(hit: dict) -> bool:
+    url = (hit.get('image') or '').lower()
+    return url.startswith('https://') and not any(s in url for s in duckduckgo.SKIP) \
+        and not any(s in (hit.get('page') or '').lower() for s in duckduckgo.SKIP)
+
+
+def find(unit: dict, ctx) -> list[str]:
+    if not enabled():
+        return []
+    name = unit.get('name') or ''
+    if len(names.key(name)) < 3:
+        return []
+    query = f'{name} logo'
+    country = duckduckgo.country_name(ctx.root, ctx.cc)
+    if names.channel_keys(unit) & ctx.ambiguous:
+        query = f'{name} {country} TV logo'.replace('  ', ' ')
+    language = (ctx.languages or ['en'])[0]
+    hits = ctx.cached('dataforseo', f'{query}|{country}|{language}', lambda: images(query, country, language),
+                      MAX_AGE)
+    # the images of the channel's own website first, then Google's order
+    own = _host(unit.get('website') or '')
+    hits = [h for h in hits if usable(h)]
+    hits.sort(key=lambda h: not (own and (_host(h['page']) == own or _host(h['image']) == own)))
+    out: list[str] = []
+    for h in hits:
+        if h['image'] not in out:
+            out.append(h['image'])
+    return out[:KEEP]
+
+
+def reverse(image_urls: list[str], location: str = '', language: str = 'en', *, wait: float = REVERSE_WAIT,
+            poll: float = REVERSE_POLL, sleep=time.sleep, now=time.time, log=print) -> dict[str, list[dict]]:
+    """For each image URL, the pages Google shows it on: [{url, domain, title}]. Searches posted together, read when
+    ready; those not ready within `wait` seconds, or failed, are left out (no proof, never an error)."""
+    if not enabled() or not image_urls:
+        return {}
+    ids: dict[str, str] = {}
+    for start in range(0, len(image_urls), BATCH):
+        part = image_urls[start:start + BATCH]
+        tasks = [{'image_url': u, 'location_name': location or FALLBACK_LOCATION, 'language_code': language or 'en',
+                  'tag': str(start + i)} for i, u in enumerate(part)]
+        try:
+            posted = call('serp/google/search_by_image/task_post', tasks)['tasks']
+        except net.DownloadError as exc:
+            log(f'search by image unavailable ({exc})')
+            return {}
+        for t in posted:
+            tag = ((t.get('data') or {}).get('tag'))
+            if t.get('id') and tag is not None and t.get('status_code', 0) < 40000:
+                ids[t['id']] = image_urls[int(tag)]
+    out: dict[str, list[dict]] = {}
+    deadline = now() + wait
+    while ids and now() < deadline:
+        sleep(poll)
+        try:
+            ready = [r.get('id') for t in call('serp/google/search_by_image/tasks_ready')['tasks']
+                     for r in (t.get('result') or []) if r]
+        except net.DownloadError as exc:
+            log(f'search by image: {exc}')
+            continue
+        for tid in [t for t in ready if t in ids]:
+            url = ids.pop(tid)
+            try:
+                task = call(f'serp/google/search_by_image/task_get/advanced/{tid}')['tasks'][0]
+            except net.DownloadError as exc:
+                log(f'search by image of {url}: {exc}')
+                continue
+            items = ((task.get('result') or [{}])[0] or {}).get('items') or []
+            out[url] = [{'url': i.get('url') or '', 'domain': (i.get('domain') or '').lower(),
+                         'title': i.get('title') or ''} for i in items if i and i.get('type') == 'organic']
+    if ids:
+        log(f'search by image: {len(ids)} search(es) not ready after {wait:.0f} s, left out')
+    return out
+
+
+def on_site(pages: list[dict], site_url: str) -> str:
+    """The first page of `pages` on the website `site_url` (its domain or a subdomain), or ''."""
+    own = _host(site_url)
+    if not own:
+        return ''
+    for p in pages:
+        host = _host(p.get('url') or '') or p.get('domain', '').removeprefix('www.')
+        if host == own or host.endswith('.' + own):
+            return p['url']
+    return ''

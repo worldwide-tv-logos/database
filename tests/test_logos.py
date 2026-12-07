@@ -34,6 +34,8 @@ def no_image_search(monkeypatch):
     monkeypatch.setattr(duckduckgo, 'search_images', lambda query, n: [])
     monkeypatch.setattr(duckduckgo, 'PAUSE', 0)
     monkeypatch.setattr(duckduckgo, 'RETRY_AFTER', 0)
+    monkeypatch.delenv('DATAFORSEO_LOGIN', raising=False)       # no paid search in tests
+    monkeypatch.delenv('DATAFORSEO_PASSWORD', raising=False)
 
 
 @pytest.fixture
@@ -855,6 +857,91 @@ def test_duckduckgo_without_result_is_retried_never_cached(tmp_path, monkeypatch
         duckduckgo.find(unit, ctx)
     assert len(calls) == 2 and not (tmp_path / '.cache' / 'duckduckgo').exists()   # a throttled search: one retry
     assert sources.collect(unit, ctx, only={'duckduckgo'}) == []                    # logged and skipped
+
+
+def _dataforseo(monkeypatch, answers):
+    """DataForSEO with credentials and answers by path (a list: one answer per call)."""
+    from worldwide_tv_logos.sources import dataforseo
+    monkeypatch.setenv('DATAFORSEO_LOGIN', 'l')
+    monkeypatch.setenv('DATAFORSEO_PASSWORD', 'p')
+    calls = []
+
+    def call(path, body=None):
+        calls.append((path, body))
+        key = next(k for k in answers if path.startswith(k))
+        value = answers[key]
+        return value.pop(0) if isinstance(value, list) else value
+    monkeypatch.setattr(dataforseo, 'call', call)
+    return calls
+
+
+def _images_answer(*items, status=20000):
+    return {'status_code': 20000, 'tasks': [{'status_code': status, 'status_message': 'x',
+                                             'result': [{'items': list(items)}]}]}
+
+
+def test_dataforseo_gives_google_images_the_channel_site_first_and_duckduckgo_is_then_not_asked(tmp_path, monkeypatch):
+    from worldwide_tv_logos import sources
+    from worldwide_tv_logos.sources import dataforseo, duckduckgo
+    unit = {'id': 'ch_levante0000', 'name': 'Levante TV', 'website': 'https://www.levante-tv.es/'}
+    ctx = _ctx(tmp_path, {}, deep=True)
+    assert dataforseo.find(unit, ctx) == []                                     # no credentials: nothing asked
+    calls = _dataforseo(monkeypatch, {'serp/google/images/live/advanced': _images_answer(
+        {'type': 'images_search', 'source_url': 'https://cdn.example.com/levante.png', 'url': 'https://news.example/a'},
+        {'type': 'carousel'},
+        {'type': 'images_search', 'source_url': 'https://img.freepik.com/x.jpg', 'url': 'https://freepik.com/x'},
+        {'type': 'images_search', 'source_url': 'https://levante-tv.es/img/logo.svg', 'url': 'https://levante-tv.es/'},
+        {'type': 'images_search', 'source_url': 'http://old.example/logo.png', 'url': 'http://old.example/'})})
+    asked = []
+    monkeypatch.setattr(duckduckgo, 'search_images', lambda q, n: asked.append(q) or [])
+    assert sources.collect(unit, ctx, only={'dataforseo', 'duckduckgo'}) == [
+        ('dataforseo', 'https://levante-tv.es/img/logo.svg'), ('dataforseo', 'https://cdn.example.com/levante.png')]
+    assert asked == [] and calls[0][1][0]['keyword'] == 'Levante TV logo'
+    assert dataforseo.find(unit, ctx) and len(calls) == 1                       # the second time from the cache
+
+
+def test_dataforseo_asks_again_in_english_and_falls_back_to_duckduckgo(tmp_path, monkeypatch):
+    from worldwide_tv_logos import sources
+    from worldwide_tv_logos.sources import dataforseo, duckduckgo
+    calls = _dataforseo(monkeypatch, {'serp/google/images/live/advanced': [
+        _images_answer(status=40501), _images_answer(status=40102)]})
+    monkeypatch.setattr(duckduckgo, 'search_images', lambda q, n: [
+        {'image': 'https://www.example-tv.es/logo.png', 'width': 1200, 'height': 400}])
+    ctx = _ctx(tmp_path, {}, deep=True, cc='es', languages=['es', 'en'])
+    unit = {'id': 'ch_levante0000', 'name': 'Levante TV'}
+    assert sources.collect(unit, ctx, only={'dataforseo', 'duckduckgo'}) == [
+        ('duckduckgo', 'https://www.example-tv.es/logo.png')]                   # no result: DuckDuckGo asked
+    assert [c[1][0]['language_code'] for c in calls] == ['es', 'en']
+    assert calls[1][1][0]['location_name'] == dataforseo.FALLBACK_LOCATION
+
+
+def test_search_by_image_proves_a_logo_shown_on_a_page_of_the_channel_site(tmp_path, monkeypatch):
+    from worldwide_tv_logos.harvest import proofs
+    from worldwide_tv_logos.harvest.candidates import Candidate
+    from worldwide_tv_logos.sources import dataforseo
+    logo, other = 'https://cdn.example.com/levante.png', 'https://cdn.example.com/other.png'
+    _dataforseo(monkeypatch, {
+        'serp/google/search_by_image/task_post': {'status_code': 20000, 'tasks': [
+            {'id': 't0', 'status_code': 20100, 'data': {'tag': '0'}},
+            {'id': 't1', 'status_code': 20100, 'data': {'tag': '1'}}]},
+        'serp/google/search_by_image/tasks_ready': [
+            {'status_code': 20000, 'tasks': [{'result': [{'id': 't0'}]}]},
+            {'status_code': 20000, 'tasks': [{'result': [{'id': 't1'}]}]}],
+        'serp/google/search_by_image/task_get/advanced/t0': {'status_code': 20000, 'tasks': [{'result': [{'items': [
+            {'type': 'organic', 'url': 'https://blog.example/levante', 'domain': 'blog.example'},
+            {'type': 'organic', 'url': 'https://www.levante-tv.es/quienes-somos', 'domain': 'www.levante-tv.es'}]}]}]},
+        'serp/google/search_by_image/task_get/advanced/t1': {'status_code': 20000, 'tasks': [{'result': [{'items': [
+            {'type': 'organic', 'url': 'https://other.example/', 'domain': 'other.example'}]}]}]}})
+    pages = dataforseo.reverse([logo, other], 'Spain', 'es', sleep=lambda s: None, log=lambda s: None)
+    assert dataforseo.on_site(pages[logo], 'https://levante-tv.es/') == 'https://www.levante-tv.es/quienes-somos'
+    assert dataforseo.on_site(pages[other], 'https://levante-tv.es/') == ''
+    kept = [({'id': 'ch_a'}, Candidate('duckduckgo', logo)), ({'id': 'ch_b'}, Candidate('duckduckgo', other)),
+            ({'id': 'ch_c'}, Candidate('wikidata', 'https://upload.wikimedia.org/c.svg'))]
+    found = {'ch_a': proofs.Proof('unreadable', 'https://levante-tv.es/', True),
+             'ch_b': proofs.Proof('not found', 'https://levante-tv.es/', True)}
+    proofs.reverse_check(kept, found, _ctx(tmp_path, {}), log=lambda s: None, search=lambda urls, *a, **k: pages)
+    assert found['ch_a'].text() == 'FOUND on www.levante-tv.es (Google search by image)'
+    assert found['ch_a'].site == 'https://www.levante-tv.es/quienes-somos' and found['ch_b'].result == 'not found'
 
 
 def test_wikipedia_gives_the_logo_of_the_article_of_the_item_or_of_the_name(tmp_path):

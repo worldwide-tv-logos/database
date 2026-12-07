@@ -58,10 +58,12 @@ Every Sunday the `harvest` workflow looks for the logos of each country of `data
 much larger, logo replaced in iptv-org). It opens one pull request per country, `Weekly harvest: <country>`, unless
 the previous one is still open.
 
-The DuckDuckGo image search (first source of `logos find` and of the weekly hunts of missing logos, not of the full
-harvests: one search per channel, spaced by 8 seconds) finds many logos the other sources miss, but most of its
+The image search (first source of `logos find` and of the weekly hunts of missing logos, not of the full harvests:
+one search per channel; Google Images through DataForSEO when the repository secrets `DATAFORSEO_LOGIN` and
+`DATAFORSEO_PASSWORD` are set, about 0.002 USD a search, else DuckDuckGo, free, spaced by 8 seconds) finds many logos the other sources miss, but most of its
 results are photos, posters, older brandings or namesakes: check its candidates with extra care, ideally against the
-channel's own website.
+channel's own website. With the same secrets, every harvest also asks Google's search by image (about 0.0006 USD a
+logo) for the logos the channel's website did not show us: a page of that website showing the logo proves it.
 
 1. Open the *Files changed* tab: every new logo is shown, and an update is shown before and after.
 2. Check each one like a logos/add request: the logo currently on air for this exact channel.
