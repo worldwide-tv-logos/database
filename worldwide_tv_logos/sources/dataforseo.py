@@ -11,23 +11,18 @@
 
 Credentials: DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD (the API's login and password, not the account's); without
 them the source answers nothing and DuckDuckGo is asked as before. Answers cached thirty days (.cache/dataforseo).
-Field names: the API's reference (docs.dataforseo.com/v3/serp/google/images/live/advanced,
-.../google/search_by_image/task_post), as in DataForSEO's own client (github.com/dataforseo/PythonClient).
+Requests go through DataForSEO's official client (`dataforseo-client`, github.com/dataforseo/PythonClient, generated
+from the API's specification); its answers are read as dictionaries (`to_dict()`).
 """
 from __future__ import annotations
 
-import base64
-import json
 import os
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
 
 from worldwide_tv_logos import net
 from worldwide_tv_logos.sources import duckduckgo, names
 
-API = 'https://api.dataforseo.com/v3/'
 MAX_AGE = 30 * 86400
 KEEP = 6                        # candidates returned
 OK, NO_RESULT = 20000, 40102    # status codes of the API: done, "No Search Results"
@@ -36,6 +31,7 @@ FALLBACK_LOCATION = 'United States'
 REVERSE_WAIT = 600.0            # seconds to wait for the searches by image of one harvest
 REVERSE_POLL = 20.0
 BATCH = 100                     # tasks per request (the API's limit)
+TIMEOUT = 120.0
 
 
 def credentials() -> tuple[str, str] | None:
@@ -47,33 +43,40 @@ def enabled() -> bool:
     return credentials() is not None
 
 
-def _call(path: str, body=None, opener=urllib.request.urlopen) -> dict:
+def _serp():
+    """The client's SERP API, logged in."""
+    from dataforseo_client import api_client, configuration
+    from dataforseo_client.api.serp_api import SerpApi
     creds = credentials()
     if creds is None:
         raise net.DownloadError('DataForSEO: no credentials (DATAFORSEO_LOGIN, DATAFORSEO_PASSWORD)')
-    req = urllib.request.Request(API + path, data=None if body is None else json.dumps(body).encode(),
-                                 method='GET' if body is None else 'POST')
-    req.add_header('Authorization', 'Basic ' + base64.b64encode(':'.join(creds).encode()).decode())
-    req.add_header('Content-Type', 'application/json')
+    return SerpApi(api_client.ApiClient(configuration.Configuration(username=creds[0], password=creds[1])))
+
+
+serp = _serp                    # replaced in tests
+
+
+def _answer(method: str, *args) -> dict:
+    """One call of the client (a method of SerpApi), its answer as a dictionary; any failure is a DownloadError."""
+    from dataforseo_client.exceptions import OpenApiException
     try:
-        with opener(req, timeout=120) as resp:
-            data = json.loads(resp.read())
-    except (urllib.error.URLError, OSError, ValueError) as exc:
+        data = getattr(serp(), method)(*args, _request_timeout=TIMEOUT).to_dict()
+    except (OpenApiException, OSError, ValueError) as exc:
         raise net.DownloadError(f'DataForSEO: {type(exc).__name__}: {exc}') from exc
     if data.get('status_code') != OK:
         raise net.DownloadError(f'DataForSEO: {data.get("status_code")} {data.get("status_message")}')
     return data
 
 
-call = _call                    # replaced in tests
-
-
 def images(query: str, location: str, language: str) -> list[dict]:
     """[{image, page, title}] of Google Images, best first; a location or language the API refuses is asked again
     in the United States, in English."""
     for loc, lang in ((location or FALLBACK_LOCATION, language or 'en'), (FALLBACK_LOCATION, 'en')):
-        task = call('serp/google/images/live/advanced',
-                    [{'keyword': query, 'location_name': loc, 'language_code': lang}])['tasks'][0]
+        from dataforseo_client.models.serp_google_images_live_advanced_request_info import (
+            SerpGoogleImagesLiveAdvancedRequestInfo,
+        )
+        task = _answer('google_images_live_advanced', [SerpGoogleImagesLiveAdvancedRequestInfo(
+            keyword=query, location_name=loc, language_code=lang)])['tasks'][0]
         if task.get('status_code') == NO_RESULT:
             return []
         if task.get('status_code') == TASK_DONE:
@@ -127,13 +130,17 @@ def reverse(image_urls: list[str], location: str = '', language: str = 'en', *, 
     ready; those not ready within `wait` seconds, or failed, are left out (no proof, never an error)."""
     if not enabled() or not image_urls:
         return {}
+    from dataforseo_client.models.serp_google_search_by_image_task_post_request_info import (
+        SerpGoogleSearchByImageTaskPostRequestInfo,
+    )
     ids: dict[str, str] = {}
     for start in range(0, len(image_urls), BATCH):
         part = image_urls[start:start + BATCH]
-        tasks = [{'image_url': u, 'location_name': location or FALLBACK_LOCATION, 'language_code': language or 'en',
-                  'tag': str(start + i)} for i, u in enumerate(part)]
+        tasks = [SerpGoogleSearchByImageTaskPostRequestInfo(
+            image_url=u, location_name=location or FALLBACK_LOCATION, language_code=language or 'en',
+            tag=str(start + i)) for i, u in enumerate(part)]
         try:
-            posted = call('serp/google/search_by_image/task_post', tasks)['tasks']
+            posted = _answer('google_search_by_image_task_post', tasks)['tasks']
         except net.DownloadError as exc:
             log(f'search by image unavailable ({exc})')
             return {}
@@ -146,7 +153,7 @@ def reverse(image_urls: list[str], location: str = '', language: str = 'en', *, 
     while ids and now() < deadline:
         sleep(poll)
         try:
-            ready = [r.get('id') for t in call('serp/google/search_by_image/tasks_ready')['tasks']
+            ready = [r.get('id') for t in _answer('google_search_by_image_tasks_ready')['tasks']
                      for r in (t.get('result') or []) if r]
         except net.DownloadError as exc:
             log(f'search by image: {exc}')
@@ -154,7 +161,7 @@ def reverse(image_urls: list[str], location: str = '', language: str = 'en', *, 
         for tid in [t for t in ready if t in ids]:
             url = ids.pop(tid)
             try:
-                task = call(f'serp/google/search_by_image/task_get/advanced/{tid}')['tasks'][0]
+                task = _answer('google_search_by_image_task_get_advanced', tid)['tasks'][0]
             except net.DownloadError as exc:
                 log(f'search by image of {url}: {exc}')
                 continue
