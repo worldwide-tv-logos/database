@@ -27,6 +27,10 @@ MAX_AGE = 30 * 86400
 KEEP = 6                        # candidates returned
 OK, NO_RESULT = 20000, 40102    # status codes of the API: done, "No Search Results"
 TASK_DONE = 20000
+# refusals of the account itself, given per task with HTTP 200: every call would get them, so the source is off for
+# the run. 40207: "Access denied. Your IP is not whitelisted" (an IP whitelist set in the account's API access
+# panel: GitHub's runners change IP at every run, the whitelist must be off); 40200: payment required.
+ACCOUNT_REFUSED = {40200, 40207}
 FALLBACK_LOCATION = 'United States'
 REVERSE_WAIT = 600.0            # seconds to wait for the searches by image of one harvest
 REVERSE_POLL = 20.0
@@ -86,6 +90,11 @@ def _answer(method: str, *args) -> dict:
         raise net.DownloadError(f'DataForSEO: {type(exc).__name__}: {str(exc).splitlines()[0]}') from exc
     if data.get('status_code') != OK:
         raise net.DownloadError(f'DataForSEO: {data.get("status_code")} {data.get("status_message")}')
+    task = (data.get('tasks') or [{}])[0] or {}
+    if task.get('status_code') in ACCOUNT_REFUSED:
+        _refused[0] = True
+        raise net.DownloadError(f'DataForSEO refused the account: {task.get("status_code")} '
+                                f'{task.get("status_message")}; DataForSEO is not asked again in this run')
     return data
 
 
