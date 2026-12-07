@@ -743,7 +743,9 @@ def test_merge_data_files_applies_our_logo_files_on_top_of_main_without_a_rebase
     _write(tmp_path, 'data/logos.csv', HEADER + f'{TS},,10,10,ours,2026-02-02,\n{TF1},,10,10,a,2026-01-01,\n')
     _write(tmp_path, f'logos/{TS}.png', b'ours')
     _write(tmp_path, f'sources/{TS}.jpg', b'ours source')
-    _write(tmp_path, 'data/rejected.csv', 'channel,url,reason,date\nB.fr,u2,r,2026-02-02\n')
+    # a reason over two lines whose second line looks like a line of main: merged by record, nothing lost
+    _write(tmp_path, 'data/rejected.csv', 'channel,url,reason,date\nB.fr,u2,r,2026-02-02\n'
+                                          'C.fr,u3,"old\nA.fr,u1,r,2026-02-01",2026-02-02\n')
     git('add', '-A')
     git('commit', '-qm', 'ours')
     ours = git('rev-parse', 'HEAD')
@@ -752,8 +754,18 @@ def test_merge_data_files_applies_our_logo_files_on_top_of_main_without_a_rebase
     assert (tmp_path / f'logos/{TS}.png').read_bytes() == b'ours'
     assert sorted(p.name for p in (tmp_path / 'sources').iterdir()) == [f'{TS}.jpg']   # one source
     assert f'{TS},,10,10,ours,' in (tmp_path / 'data/logos.csv').read_text()
-    assert (tmp_path / 'data/rejected.csv').read_text().splitlines()[1:] == ['A.fr,u1,r,2026-02-01',
-                                                                               'B.fr,u2,r,2026-02-02']
+    assert cli.read_rejected(tmp_path / 'data/rejected.csv')[1:] == [
+        ['A.fr', 'u1', 'r', '2026-02-01'], ['B.fr', 'u2', 'r', '2026-02-02'],
+        ['C.fr', 'u3', 'old\nA.fr,u1,r,2026-02-01', '2026-02-02']]
+
+
+def test_rejected_csv_records_are_checked_and_reasons_written_on_one_line(db):
+    path = db.root / 'data' / 'rejected.csv'
+    path.write_text('channel,url,reason,date\nA.fr,u1,"cut\nB.fr,u2,r,2026-02-02\n', encoding='utf-8')
+    assert any(e.startswith('data/rejected.csv record 2') for e in cli.validate(db, None))
+    path.write_text('channel,url,reason,date\n', encoding='utf-8')
+    assert cli.one_line('two\n lines ') == 'two lines'
+    assert not [e for e in cli.validate(db, None) if 'rejected' in e]
 
 
 def test_regress_check_fails_when_an_older_version_of_a_logo_comes_back(tmp_path):
