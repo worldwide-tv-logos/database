@@ -82,6 +82,29 @@ def remove_files(db: Database, logo: Logo) -> None:
         path.unlink()
 
 
+def restore(db: Database, base: Database, channel: str, today: str | None = None) -> None:
+    """The logos of `channel` as in `base` (a checkout of main): this branch's are removed, main's copied back. A
+    logo whose version here is newer than main's gets today's date: the image served changes again today, and an
+    older date would read as an older version coming back (`regress-check`) when `base` is before a merge."""
+    import dataclasses
+    today = today or date.today().isoformat()
+    current = {}
+    for key in [k for k in db.logos if k[0] == channel]:
+        current[key] = db.logos.pop(key)
+        remove_files(db, current[key])
+    for key, old in base.logos.items():
+        if key[0] != channel:
+            continue
+        mine = current.get(key)
+        if mine and (mine.updated or mine.added) > (old.updated or old.added):
+            old = dataclasses.replace(old, updated=today)
+        db.logos[key] = old
+        for rel in [old.file] + [p.relative_to(base.root).as_posix() for p in base.source_files(old)]:
+            target = db.path(rel)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(base.path(rel).read_bytes())
+
+
 def remove_logo(db: Database, channel: str) -> list[str]:
     keys = [k for k in db.logos if k[0] == channel]
     if not keys:

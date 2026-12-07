@@ -28,6 +28,7 @@ class Proof:
     site: str = ''              # the page looked at
     confirmed: bool = False     # the website is the channel's (its name in the title or the domain)
     screenshot: bytes | None = None
+    detail: str = ''            # why it could not be read
 
     def text(self) -> str:
         host = urllib.parse.urlsplit(self.site).hostname or self.site

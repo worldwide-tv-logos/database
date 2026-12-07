@@ -55,7 +55,12 @@ reached are left for a later week's slice); one run of each mode at a time, the 
   "DIFFERENT drawing" (branch `hunt/<cc>`).
 
 The logos found are imported, then Claude looks at every one of them on the contact sheets, rejects the wrong ones
-(`logos reject`), looks for better ones (`logos find`, `logos set`) and records its decision (`logos verdict`).
+(`logos reject`), looks for better ones (`logos find`, `logos set`) and keeps the right ones (`logos keep`): every
+logo is a case of `temp/harvest/<cc>/cases.json`, every decision names its case (`--case`) and goes to
+`temp/decisions.jsonl` (`ledger.py`); a hook refuses Claude's final answer (a structured output) while a case has no
+decision. Then `logos gate` (`gate.py`, run by `publish.sh`) decides what is merged: the proof pages are read again
+(the logo must be seen on them), a logo without a decision that stands gets main's back (proposed again next time),
+more than 15 class B decisions hold everything (label `needs-human`), and the report is made from the decisions.
 `.github/scripts/publish.sh` commits the data only, puts it on top of the current main without a rebase
 (`.github/scripts/sync.sh`: rows merged row by row, the change's logo files applied on top, validated, no older logo
 back), opens the pull request with Claude's report, and when Claude said `ready` labels it `review:ready` and merges

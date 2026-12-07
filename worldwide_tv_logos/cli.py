@@ -13,7 +13,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from worldwide_tv_logos import image, iptvorg, issues, net, ops, registry, sources
+from worldwide_tv_logos import image, iptvorg, issues, ledger, net, ops, registry, sources
 from worldwide_tv_logos.db import VARIANTS, Database
 
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
@@ -362,14 +362,58 @@ def cmd_set(args, db: Database) -> int:
     """Add or replace a logo from a URL or a local file (same preparation and checks as a request)."""
     try:
         channel = ops.channel_of(db, args.id).id
+        cls, _ = ledger.check(db.root, args.case, 'set', channel, reason=args.reason, proof=args.proof)
         data = net.download(args.source) if args.source.startswith('https://') else Path(args.source).read_bytes()
         for change in ops.set_logo(db, channel, data, args.origin or args.source):
             print(change)
-    except (ops.RequestError, net.DownloadError, OSError) as exc:
+    except (ops.RequestError, net.DownloadError, OSError, ledger.Refused) as exc:
         print(f'refused: {exc}')
         return 1
     db.save()
+    ledger.record(db.root, args.case, 'set', channel, value=args.origin or args.source, reason=args.reason,
+                  proof=args.proof, cls=cls)
     return 0
+
+
+def cmd_keep(args, db: Database) -> int:
+    """Keep a logo a harvest proposed (or both logos of a `k:` case): nothing changes, the decision is recorded."""
+    try:
+        channel = ops.channel_of(db, args.id).id
+        cls, case = ledger.check(db.root, args.case, 'keep', channel, reason=args.reason, proof=args.proof)
+    except (ops.RequestError, ledger.Refused) as exc:
+        print(f'refused: {exc}')
+        return 1
+    logo = db.logos.get((channel, ''))
+    ledger.record(db.root, args.case, 'keep', channel, value=logo.origin if logo else '', reason=args.reason,
+                  proof=args.proof, cls=cls, auto=case.get('auto_proof', ''))
+    print(f'kept `{channel}`' + (f' ({args.case})' if args.case else ''))
+    return 0
+
+
+def cmd_gate(args, db: Database) -> int:
+    """What of the review of a harvest is merged (gate.py): proofs read, logos nobody vouched for put back."""
+    from worldwide_tv_logos import gate
+    _, cases_path, ledger_path = ledger.paths(db.root)
+    out = gate.run(db.root, Path(args.base), ledger.read_cases(cases_path), ledger.read(ledger_path), cases_path.parent)
+    Path(args.report).parent.mkdir(parents=True, exist_ok=True)
+    Path(args.report).write_text(out.report, encoding='utf-8')
+    Path(args.result).write_text(json.dumps({'hold': out.hold, 'why': out.why, 'put_back': out.put_back,
+                                             'checks': {str(i): {'ok': c.ok, 'why': c.why}
+                                                        for i, c in out.checks.items()}},
+                                            ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f'gate: {"hold" if out.hold else "go"}, {len(out.put_back)} put back')
+    return 0
+
+
+def cmd_pending(args, db: Database) -> int:
+    """The cases of the harvest without a decision yet (fails when there are some)."""
+    _, cases_path, ledger_path = ledger.paths(db.root)
+    cases = ledger.read_cases(Path(args.cases) if args.cases else cases_path)
+    left = ledger.pending(cases, ledger.read(ledger_path))
+    for key in left:
+        print(key)
+    print(f'{len(left)} of {len(cases)} cases without a decision', file=sys.stderr)
+    return 1 if left else 0
 
 
 def cmd_move(args, db: Database) -> int:
@@ -387,11 +431,16 @@ def cmd_move(args, db: Database) -> int:
 def cmd_remove(args, db: Database) -> int:
     """Remove a logo (with its variant and original)."""
     try:
-        changes = ops.remove_logo(db, ops.channel_of(db, args.id).id)
-    except ops.RequestError as exc:
+        channel = ops.channel_of(db, args.id).id
+        cls, _ = ledger.check(db.root, args.case, 'remove', channel, reason=args.reason, proof=args.proof)
+        logo = db.logos.get((channel, ''))
+        changes = ops.remove_logo(db, channel)
+    except (ops.RequestError, ledger.Refused) as exc:
         print(f'refused: {exc}')
         return 1
     db.save()
+    ledger.record(db.root, args.case, 'remove', channel, value=logo.origin if logo else '', reason=args.reason,
+                  proof=args.proof, cls=cls)
     print('\n'.join(changes))
     return 0
 
@@ -579,24 +628,16 @@ def cmd_reject(args, db: Database) -> int:
     if base.logos.get((channel, '')) and base.logos[(channel, '')].origin == logo.origin:
         print(f'`{args.channel}` is not changed by this pull request')
         return 1
-    import dataclasses
-    current = {}
-    for key in [k for k in db.logos if k[0] == channel]:
-        current[key] = db.logos.pop(key)
-        ops.remove_files(db, current[key])
-    for key, old in base.logos.items():
-        if key[0] == channel:
-            # the image served changes again today: an older date would read as an older version coming back
-            # (`regress-check`) when the proposed logo was already merged and `--base` is a commit before it
-            mine = current.get(key)
-            if mine and (mine.updated or mine.added) > (old.updated or old.added):
-                old = dataclasses.replace(old, updated=date.today().isoformat())
-            db.logos[key] = old
-            for rel in [old.file] + [p.relative_to(base.root).as_posix() for p in base.source_files(old)]:
-                target = db.path(rel)
-                target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_bytes(base.path(rel).read_bytes())
+    action = 'unconfirmed' if args.unconfirmed else 'reject'
+    try:
+        cls, _ = ledger.check(db.root, args.case, action, channel, reason=args.reason, proof=args.proof)
+    except ledger.Refused as exc:
+        print(f'refused: {exc}')
+        return 1
+    ops.restore(db, base, channel)
     db.save()
+    ledger.record(db.root, args.case, action, channel, value=logo.origin, reason=args.reason, proof=args.proof,
+                  cls=cls)
     if args.unconfirmed:
         print(f'removed {logo.origin} for `{args.channel}` from this pull request (proposed again next time)')
         return 0
@@ -1177,13 +1218,34 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('id')
     p.add_argument('source', help='https:// URL or local file')
     p.add_argument('--origin', help='origin to record (default: the source)')
+    p.add_argument('--reason', default='')
+    p.add_argument('--proof', default='', help='a page that shows the logo (the channel website...)')
+    p.add_argument('--case', default='', help='key of the harvest case this settles (required with a gate open)')
     p.set_defaults(func=cmd_set)
+    p = sub.add_parser('keep', help='keep a logo a harvest proposed (the decision is recorded, nothing changes)')
+    p.add_argument('id')
+    p.add_argument('--reason', default='')
+    p.add_argument('--proof', default='', help='a page that shows the logo (the channel website...)')
+    p.add_argument('--case', default='', help='key of the harvest case this settles (required with a gate open)')
+    p.set_defaults(func=cmd_keep)
+    p = sub.add_parser('pending', help='the cases of the harvest without a decision yet (fails when there are some)')
+    p.add_argument('--cases', default='', help='cases.json (default: the one the gate names)')
+    p.set_defaults(func=cmd_pending)
+    p = sub.add_parser('gate', help='what of the review of a harvest is merged (publish.sh): proofs read, the rest '
+                                    'put back as on main')
+    p.add_argument('--base', required=True, help='checkout of the main branch')
+    p.add_argument('--report', default='temp/gate-report.md')
+    p.add_argument('--result', default='temp/gate.json')
+    p.set_defaults(func=cmd_gate)
     p = sub.add_parser('move', help='move the logos of a channel to another one (a channel registered twice)')
     p.add_argument('old')
     p.add_argument('new')
     p.set_defaults(func=cmd_move)
     p = sub.add_parser('remove', help='remove a logo (with its variant and original)')
     p.add_argument('id')
+    p.add_argument('--reason', default='')
+    p.add_argument('--proof', default='', help='a page that shows the logo (the channel website...)')
+    p.add_argument('--case', default='', help='key of the harvest case this settles (required with a gate open)')
     p.set_defaults(func=cmd_remove)
     p = sub.add_parser('verdict', help='record a review decision for the workflow (temp/verdict.json)')
     p.add_argument('state', choices=('ready', 'hold'))
@@ -1206,6 +1268,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--base', required=True, help='checkout of the main branch')
     p.add_argument('--unconfirmed', action='store_true',
                    help='no proof found (not wrong): removed from this pull request, proposed again next time')
+    p.add_argument('--proof', default='', help='a page that shows it is wrong (required to refuse for good)')
+    p.add_argument('--case', default='', help='key of the harvest case this settles (required with a gate open)')
     p.set_defaults(func=cmd_reject)
     p = sub.add_parser('unreject', help='propose again logos refused before (rows of data/rejected.csv)')
     p.add_argument('--channel', default='', help='this channel or feed only')
