@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-426 of 593 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+435 of 589 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -9,8 +9,6 @@
 | `ch_tfz6bdrtrt` | 4 Turk | 4Turk.fr |
 | `ch_b2kh7k2a28` | 4Kurd | 4Kurd.fr |
 | `ch_mexx26be11` | A la une | Alaune.fr |
-| `ch_7qjrgdevkc` | A+ | APlus.fr |
-| `ch_2tdkaz3bkd` | A+ International | APlusInternational.fr |
 | `ch_nancn2wnph` | AFP TV | AFPTV.fr |
 | `ch_cm7thd6sxf` | Africa Sports TV | AfricaSportsTV.fr |
 | `ch_4d39wqse5j` | Africanews English | AfricanewsEnglish.fr |
@@ -18,32 +16,24 @@
 | `ch_bx2944f83n` | Al Rawda | AlRawda.fr |
 | `ch_wvwmjg73w6` | Al-Faydatou Tidjania TV | AlFaydatouTidjaniaTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
-| `ch_hc32b05qwp` | Auto Plus TV |  |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
 | `ch_8y3jx5nsmz` | BAZIK TV Hot | BAZIKTVHot.fr |
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
-| `ch_ht3vxdfb5k` | Bblack! Caribbean | BblackCaribbean.fr |
 | `ch_hy2x375g79` | Berbere Jeunesse | BerbereJeunesse.fr |
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
-| `ch_mzy2ja2p4r` | Beur TV | BeurTV.fr |
-| `ch_bsxnpxd1z1` | BFM TV Vertical | BFMTVVertical.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
 | `ch_7rd0qds1vj` | Canal+ Action Ouest | CanalPlusActionOuest.fr |
 | `ch_7vbnv08b3e` | Canal+ Caraibes | CanalPlusCaraibes.fr |
-| `ch_pp11a9t3a2` | Canal+ Cinema Centre | CanalPlusCinemaCentre.fr |
 | `ch_8ffg9617ex` | Canal+ Cinema Ouest | CanalPlusCinemaOuest.fr |
 | `ch_0d0p7s4xgb` | Canal+ Cinema Reunion | CanalPlusCinemaReunion.fr |
 | `ch_nttrfn1xmp` | Canal+ Elles Centre | CanalPlusEllesCentre.fr |
 | `ch_h9tghmqcp5` | Canal+ Elles Ouest | CanalPlusEllesOuest.fr |
-| `ch_v8vg11aez1` | Canal+ Family | CanalPlusFamily.fr |
 | `ch_nbsyjq7t1c` | Canal+ Family Centre | CanalPlusFamilyCentre.fr |
 | `ch_bb3z1b000c` | Canal+ Family Ouest | CanalPlusFamilyOuest.fr |
-| `ch_ghx02s0454` | Canal+ Ha Ha! | CanalPlusHaHa.fr |
 | `ch_yx4hcqgs66` | Canal+ Pop Centre | CanalPlusPopCentre.fr |
 | `ch_gbzp49qy3w` | Canal+ Pop Ouest | CanalPlusPopOuest.fr |
-| `ch_z7ghjw3twt` | Canal+ Premiere Centre | CanalPlusPremiereCentre.fr |
 | `ch_xxv8ragfha` | Canal+ Premiere Ouest | CanalPlusPremiereOuest.fr |
 | `ch_cxmjvy4h04` | Canal+ Series Reunion | CanalPlusSeriesReunion.fr |
 | `ch_q439fx69cd` | Canal+ Sport Reunion | CanalPlusSportReunion.fr |
@@ -58,10 +48,8 @@
 | `ch_0d97a870mh` | D5tv | D5tv.fr |
 | `ch_empw9t49a1` | Demain TV | DemainTV.fr |
 | `ch_hmbqx6eyhd` | EDAN | EDAN.fr |
-| `ch_z5027f3t0e` | EMCI TV Europe | EMCITVEurope.fr |
 | `ch_ggt6ea4jhr` | Equidia Pro 1 | EquidiaPro1.fr |
 | `ch_ksmsxxfwbw` | Equidia Pro 2 | EquidiaPro2.fr |
-| `ch_3fy6st473a` | ESJ TV | ESJTV.fr |
 | `ch_r68bwym6qd` | Euronews Hungarian | EuronewsHungarian.fr |
 | `ch_93b7bwmc5a` | Euronews Russian | EuronewsRussian.fr |
 | `ch_8kxmf9s8rj` | Evandis Gospel TV | EvandisGospelTV.fr |
@@ -164,7 +152,6 @@
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
 | `ch_kktk307haf` | Télé Kréol |  |
 | `ch_9ak554hwc8` | Ultra Nature | UltraNature.fr |
-| `ch_cy0gfys2z0` | ViaGuadeloupe | ViaGuadeloupe.fr |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
 | `ch_ddyg0yss08` | ViaOccitanie Toulouse | ViaOccitanieToulouse.fr |
 | `ch_zg4acsyj3a` | VOIE TV | VOIETV.fr |

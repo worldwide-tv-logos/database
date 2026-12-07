@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-143 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+142 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -24,6 +24,7 @@
 | `ch_5d2nrpm2jn` | M4TV Malayalam | M4TVMalayalam.au |
 | `ch_d6pc1891fg` | Main Event | MainEvent.au |
 | `ch_8s4b2cba77` | MIS Televizija | MISTelevizija.au |
+| `ch_dyc8258f33` | MTV Retro | MTVRetro.au |
 | `ch_vjgp5awz6t` | Muntazar TV | MuntazarTV.au |
 | `ch_ng7m62as7n` | My Nepal TV | MyNepalTV.au |
 | `ch_hshhst2eaj` | Nick Jr Club | NickJrClub.au |

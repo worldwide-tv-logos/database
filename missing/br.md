@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-349 of 799 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+360 of 800 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -29,7 +29,6 @@
 | `ch_pby24bg96w` | Band Sao Paulo | BandSaoPaulo.br |
 | `ch_3vvf51prd0` | Band SP Interior | BandSPInterior.br |
 | `ch_979t6gj71c` | Band Triangulo | BandTriangulo.br |
-| `ch_skbmek67h3` | BDC TV | BDCTV.br |
 | `ch_s8bhfh381z` | Bem Mais TV | BemMaisTV.br |
 | `ch_ynd4sb79ex` | Bem TV | BemTV.br |
 | `ch_swyjmbs9eq` | Best Brasil | BestBrasil.br |
@@ -66,7 +65,6 @@
 | `ch_9gzpgtzxe4` | Classique TV 2 | ClassiqueTV2.br |
 | `ch_c87v1ddbj5` | Classique TV Western | ClassiqueTVWestern.br |
 | `ch_b6e218d27q` | Clubinho Fun | ClubinhoFun.br |
-| `ch_kkde1dhz9j` | COM Brasil | COMBrasil.br |
 | `ch_zqdbxxm283` | ConecTV Brasil | ConecTVBrasil.br |
 | `ch_6yd7gz64xh` | Cultura Fast | CulturaFast.br |
 | `ch_mkghmjqcev` | Cultura Para | CulturaPara.br |
@@ -108,7 +106,6 @@
 | `ch_5fep9ngj5e` | Globoplay Novelas | GloboplayNovelas.br |
 | `ch_5qsv6yzjrz` | Gloob Web | GloobWeb.br |
 | `ch_cbp5m5g2x0` | Gospel Cartoon | GospelCartoon.br |
-| `ch_vf78j79ywd` | Gospel Movie TV | GospelMovieTV.br |
 | `ch_p5zj1j9h3y` | Guia de Canais | GuiadeCanais.br |
 | `ch_4hj5sa3b9s` | Hello! TV | HelloTV.br |
 | `ch_tkxn3mbykj` | Igreja Internacional da Graca de Deus | IgrejaInternacionaldaGracadeDeus.br |
@@ -138,7 +135,6 @@
 | `ch_qz5gw5gbxw` | Nature TV | NatureTV.br |
 | `ch_b6hrcybm56` | NickOnline | NickOnline.br |
 | `ch_ntvvkr9dtj` | NickOnline Bob Esponja | NickOnlineBobEsponja.br |
-| `ch_dtzshhg7pv` | NickToons Brasil | NickToonsBrasil.br |
 | `ch_wt9818cyc0` | Nova Era TV | NovaEraTV.br |
 | `ch_5p277zyvyw` | Nova TV Agrotour | NovaTVAgrotour.br |
 | `ch_kcw2yaees6` | NSC TV | NSCTV.br |
@@ -170,7 +166,6 @@
 | `ch_cgvswsjder` | Premiere FC 9 | PremiereFC9.br |
 | `ch_nqe7aebh5r` | Primer TV | PrimerTV.br |
 | `ch_ywjzfbzq07` | PUC TV Goias | PUCTVGoias.br |
-| `ch_p6qm75zmxs` | RBI TV | RBITV.br |
 | `ch_0hgvw590qx` | RBS TV Caxias do Sul | RBSTVCaxiasdoSul.br |
 | `ch_xaxw6jjjew` | RBS TV Pelotas | RBSTVPelotas.br |
 | `ch_f51gdwp0e1` | RBS TV RS | RBSTVRS.br |
@@ -229,11 +224,9 @@
 | `ch_0fenr0a91e` | RPC TV Ponta Grossa | RPCTVPontaGrossa.br |
 | `ch_vyf1dd23n0` | Santa Cecilia TV | SantaCeciliaTV.br |
 | `ch_w8na51nrvr` | SBT Internacional America | SBTInternacionalAmerica.br |
-| `ch_8esvqx1g2d` | SBT Kids | SBTKids.br |
 | `ch_xm0q1f8zz4` | SBT MS | SBTMS.br |
 | `ch_tw1dhe1m0k` | SBT Nacional | SBTNacional.br |
 | `ch_dmcgb01zpn` | SBT Rio Grande | SBTRioGrande.br |
-| `ch_gs41xyn0ww` | SBT Rondonopolis | SBTRondonopolis.br |
 | `ch_n38hacdfvb` | Series Classic | SeriesClassic.br |
 | `ch_3affe4cqw2` | SESC TV | SESCTV.br |
 | `ch_48h8agr68t` | Show da Fe | ShowdaFe.br |
@@ -248,8 +241,8 @@
 | `ch_megxctpwwx` | Tabela Conmebol TV | TabelaConmebolTV.br |
 | `ch_k52yq3b4sz` | Tela Brasil TV | TelaBrasilTV.br |
 | `ch_f8n0fvmf6z` | Telecine Action | TelecineAction.br |
-| `ch_4j5m7qmmy2` | Telecine Touch | TelecineTouch.br |
 | `ch_xkhv4nn2d3` | TNT Sports 3 | TNTSports3.br |
+| `ch_pyh03907qv` | Tooncast Brasil | TooncastBrasil.br |
 | `ch_m5xftx29xx` | Trip Brasil Channel | TripBrasilChannel.br |
 | `ch_zs74z2t55r` | TV A Folha | TVAFolha.br |
 | `ch_fetddmb4xd` | TV A Plateia | TVAPlateia.br |
@@ -289,7 +282,6 @@
 | `ch_wb2r3fzmaw` | TV Capixaba | TVCapixaba.br |
 | `ch_p6sm7mnjyx` | TV Carioca | TVCarioca.br |
 | `ch_7kyffdzmmq` | TV Centro America Cuiaba | TVCentroAmericaCuiaba.br |
-| `ch_2rgpjzaws5` | TV Centro America Rondonopolis | TVCentroAmericaRondonopolis.br |
 | `ch_2jpyr00fzw` | TV Centro America Sinop | TVCentroAmericaSinop.br |
 | `ch_a2cjzrv8kj` | TV Cidade Canal 9 | TVCidadeCanal9.br |
 | `ch_zgpzpz46x3` | TV Cidade de Petropolis | TVCidadedePetropolis.br |
@@ -350,7 +342,6 @@
 | `ch_3j21qnaad3` | TV Mais Familia | TVMaisFamilia.br |
 | `ch_7cvkc0tmha` | TV Mais Marica | TVMaisMarica.br |
 | `ch_5vnpw7kgvx` | TV Mega Brejo | TVMegaBrejo.br |
-| `ch_41c2sb80at` | TV Metropolitana Rio | TVMetropolitanaRio.br |
 | `ch_g5cn5cnbcv` | TV Milagro | TVMilagro.br |
 | `ch_n51hf4argq` | TV Mirante Cocais | TVMiranteCocais.br |
 | `ch_zk3mx35kap` | TV Mirante Imperatriz | TVMiranteImperatriz.br |
@@ -400,7 +391,6 @@
 | `ch_5gsvd7x18p` | TV UFOP | TVUFOP.br |
 | `ch_vqb57sgs7x` | TV Uniao Natal | TVUniaoNatal.br |
 | `ch_eay4qc8twq` | TV UniSantos | TVUniSantos.br |
-| `ch_zyyfwney2e` | TV Universitaria | TVUniversitaria.br |
 | `ch_xj1pb0b14p` | TV Vale do Uruara | TVValedoUruara.br |
 | `ch_0ab6b85gha` | TV Verdade | TVVerdade.br |
 | `ch_wea9vwg7r1` | TV Verdes Campos | TVVerdesCampos.br |

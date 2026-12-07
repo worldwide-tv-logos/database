@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-246 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+248 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -181,7 +181,6 @@
 | `ch_axrcd8zvvn` | Red Vision Television | RedVisionTelevision.cl |
 | `ch_vgse0jyes8` | RedConectados Medios | RedConectadosMedios.cl |
 | `ch_d2btq9pcr6` | Restaurando Vidas Internacional | RestaurandoVidasInternacional.cl |
-| `ch_5natb04gzz` | Retro Plus 2 | RetroPlus2.cl |
 | `ch_1wejqn0x39` | Retromusica Television | RetromusicaTelevision.cl |
 | `ch_k8r5g92hew` | Rewind TV | RewindTV.cl |
 | `ch_my4vvtjfv5` | Riovision | Riovision.cl |
@@ -197,7 +196,6 @@
 | `ch_jkf7mtmp9n` | Soberania TV | SoberaniaTV.cl |
 | `ch_m8k25j6hxn` | Solo Bailalo | SoloBailalo.cl |
 | `ch_4q8a8hnpvq` | SoloStandUp | SoloStandUp.cl |
-| `ch_tm0ts134jh` | Star Channel | StarChannel.cl |
 | `ch_ytwj45nans` | Surena TV | SurenaTV.cl |
 | `ch_ysd2e1rv6r` | T-Vinet | TVinet.cl |
 | `ch_dqhdewbrjc` | Tamarugal TV | TamarugalTV.cl |

@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-236 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+240 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -95,7 +95,6 @@
 | `ch_fcdxmxs6n8` | ILCE Canal 13 Innova Conocimiento | ILCECanal13InnovaConocimiento.mx |
 | `ch_zqtxtmqqwc` | ILCE Canal 15 Summa Saberes | ILCECanal15SummaSaberes.mx |
 | `ch_zbd5xae12q` | Imagen Multicast | ImagenMulticast.mx |
-| `ch_a2nbt8rk6t` | Imagen Radio | ImagenRadio.mx |
 | `ch_xv9vnycqr9` | IMRyT | IMRyT.mx |
 | `ch_617mj5tt99` | Ingenio TV | IngenioTV.mx |
 | `ch_p9nb70daq2` | ITV Deportes | ITVDeportes.mx |
@@ -188,7 +187,6 @@
 | `ch_0y36hfq2yz` | Suma TV | SumaTV.mx |
 | `ch_p17p57cx56` | TDN Mexico | TDNMexico.mx |
 | `ch_p5jhbw7hjc` | Tele 10 | Tele10.mx |
-| `ch_mx9tmvvb62` | Tele Cienega | TeleCienega.mx |
 | `ch_r2qdedt51b` | Tele Saltillo | TeleSaltillo.mx |
 | `ch_vs742gvs9v` | Tele UV | TeleUV.mx |
 | `ch_y2bjc28yab` | Tele Yucatan | TeleYucatan.mx |
@@ -246,7 +244,6 @@
 | `ch_na2r9nd0gw` | TVP Mazatlan | TVPMazatlan.mx |
 | `ch_1j8e5kfshs` | TvQ Tabasco | TvQTabasco.mx |
 | `ch_9c2mj3rtz7` | TVX Canal 18 | TVXCanal18.mx |
-| `ch_tjtzh4bsqj` | UMTV | UMTV.mx |
 | `ch_4cxtk117ny` | Unison TV | UnisonTV.mx |
 | `ch_g27trk3cnt` | Veracidad Channel | VeracidadChannel.mx |
 | `ch_5ay6br0mtv` | Veracruz Multimedios TV | VeracruzMultimediosTV.mx |
@@ -276,7 +273,6 @@
 | `ch_stgj258d44` | XHS-TV | XHSTV.mx |
 | `ch_40bmn2tmde` | XHST-TDT | XHSTTDT.mx |
 | `ch_bacqvzqp59` | XHTRES-TDT | XHTRESTDT.mx |
-| `ch_85b7tmv16f` | XHUNES-TDT | XHUNESTDT.mx |
 | `ch_4pjg8s8spy` | XHZHZ-TDT | XHZHZTDT.mx |
 | `ch_6f8y0kt7m8` | Xti Network | XtiNetwork.mx |
 | `ch_kmwt9cs05w` | ZAZ | ZAZ.mx |

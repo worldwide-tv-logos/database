@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-550 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+555 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -55,8 +55,6 @@
 | `ch_b220dh8xbb` | MV1 | MV1.de |
 | `ch_wavktedywc` | n-tv Event | ntvEvent.de |
 | `ch_cxm7ff63w2` | Nash Kinomir | NashKinomir.de |
-| `ch_3ya5hjw551` | National Geographic Wild Europe | NationalGeographicWildEurope.de |
-| `ch_etmyazrdh1` | NDR Fernsehen International | NDRFernsehenInternational.de |
 | `ch_crq49xe53f` | neueins | neueins.de |
 | `ch_fzrjw56vzj` | New Jerusalem | NewJerusalem.de |
 | `ch_yy2zy0n9e0` | New Jerusalem Broadcasts | NewJerusalemBroadcasts.de |
@@ -88,7 +86,6 @@
 | `ch_v5n5qj0mn1` | Punkteins Oberlausitz | PunkteinsOberlausitz.de |
 | `ch_1k1ygfaaya` | Radio 21 TV | Radio21TV.de |
 | `ch_6v63qne83d` | Radio Weser TV Bremen | RadioWeserTVBremen.de |
-| `ch_9j9v6evrdf` | RBW | RBW.de |
 | `ch_hvydafdm9h` | Regio TV Bodensee | RegioTVBodensee.de |
 | `ch_k2581yq7az` | Regio TV Rostock | RegioTVRostock.de |
 | `ch_e7a14r08nh` | Regio TV Stuttgart | RegioTVStuttgart.de |
@@ -99,8 +96,6 @@
 | `ch_j31t6dek4d` | RON TV | RONTV.de |
 | `ch_03r4psnw9r` | RTL Bayern | RTLBayern.de |
 | `ch_9wqqxnbntm` | RTL Nord Hamburg & Schleswig-Holstein | RTLNordHamburgSchleswigHolstein.de |
-| `ch_spj3jwdzyz` | RTL Nord Niedersachsen & Bremen | RTLNordNiedersachsenBremen.de |
-| `ch_0tf8a47cgm` | RTL West | RTLWest.de |
 | `ch_ck0wpwnxsa` | RWE Erfurt | RWEErfurt.de |
 | `ch_264ftr1gw2` | Saarland Fernsehen 1 | SaarlandFernsehen1.de |
 | `ch_dxrgdjtca1` | Saarland Fernsehen 2 | SaarlandFernsehen2.de |

@@ -1,10 +1,12 @@
 # Spain: channels without a logo
 
-405 of 655 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+400 of 655 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
+| `ch_dnnm8qbdcw` | 101tv Antequera | 101tvAntequera.es |
 | `ch_vcz4t7mz5r` | 101tv Axarquia | 101tvAxarquia.es |
+| `ch_xv05g58seq` | 101tv Malaga | 101tvMalaga.es |
 | `ch_9rmbf316z1` | 101tv Ronda | 101tvRonda.es |
 | `ch_br5npx11rm` | 101tv Sevilla | 101tvSevilla.es |
 | `ch_t7yjbcfcsz` | 11 TV | 11TV.es |
@@ -71,6 +73,7 @@
 | `ch_t2syk5tp8d` | Corts Valencianes | CortsValencianes.es |
 | `ch_g9rjjjnzan` | Costa del Sol TV | CostadelSolTV.es |
 | `ch_dswy1vvh75` | Cristiana TV | CristianaTV.es |
+| `ch_med0ghyr9j` | DAZN MotoGP |  |
 | `ch_rem4fd66cq` | EiTB 2 | EiTB2.es |
 | `ch_rqrvxp12ca` | El 33/SX3 | El33SX3.es |
 | `ch_5xbh02edbx` | El Camino de Santiago TV | ElCaminodeSantiagoTV.es |
@@ -148,17 +151,18 @@
 | `ch_x990m9ph0n` | Mataro Televisio | MataroTelevisio.es |
 | `ch_7yqwk1wfbp` | Molahits TV | MolahitsTV.es |
 | `ch_1shjddr3e8` | Moto ADV |  |
+| `ch_3p304wy2wn` | Multideporte | Multideporte.es |
 | `ch_x86sz9chsd` | Mundo Nautica TV | MundoNauticaTV.es |
 | `ch_vjgsvajeeb` | MyTime Movie Network | MyTimeMovieNetwork.es |
-| `ch_b89jbkfsw7` | Navarra TV 2 | NavarraTV2.es |
 | `ch_y000xzbnqp` | Noroeste TV | NoroesteTV.es |
 | `ch_fthxqdxkkt` | OcioNews TV | OcioNewsTV.es |
 | `ch_qcn0sevcr6` | Oizmendi Telebista | OizmendiTelebista.es |
 | `ch_gm1fkpx6kq` | Olot TV | OlotTV.es |
+| `ch_zqvs87hgf3` | Olympic Channel | OlympicChannel.es |
 | `ch_xr6h55qync` | Onda 15 TV | Onda15TV.es |
 | `ch_28jmefxfwy` | Onda Gran Canaria | OndaGranCanaria.es |
 | `ch_vtzcq086fc` | Onda Madrid | OndaMadrid.es |
-| `ch_ncmzwzvqrq` | Onda Valencia TV | OndaValenciaTV.es |
+| `ch_bhbz063b0k` | Oscars por Movistar+ | OscarsporMovistarPlus.es |
 | `ch_28bqwsjy30` | Parlamento de Navarra | ParlamentodeNavarra.es |
 | `ch_y9xwway18a` | Pequeradio | Pequeradio.es |
 | `ch_zrvpv2ysmj` | Piera TV | PieraTV.es |
@@ -181,6 +185,7 @@
 | `ch_2mzr65taw5` | Rakuten TV Family Movies | RakutenTVFamilyMovies.es |
 | `ch_erekgm1rdt` | Rakuten TV Nordic Films | RakutenTVNordicFilms.es |
 | `ch_700jx7pfkn` | Rakuten TV Rakuten Stories | RakutenTVRakutenStories.es |
+| `ch_ssrfs3t54f` | Rakuten TV Spotlight | RakutenTVSpotlight.es |
 | `ch_zg5az007mw` | Rakuten TV Top Movies | RakutenTVTopMovies.es |
 | `ch_h2m2512r9v` | Real Madrid TV English | RealMadridTVEnglish.es |
 | `ch_z5w5sd6pyf` | Ribera TV | RiberaTV.es |

@@ -1,13 +1,12 @@
 # Canada: channels without a logo
 
-294 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+300 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_sbpmpqx9mj` | 5AAB TV | 5AABTV.ca |
 | `ch_368zc6bzhc` | Afghan Nobel Movies | AfghanNobelMovies.ca |
 | `ch_ta9eakfnvy` | Afghan Nobel TV | AfghanNobelTV.ca |
-| `ch_n6etqxjf6z` | Amazing Discoveries TV | AmazingDiscoveriesTV.ca |
 | `ch_w9m6d3zg7q` | AMG TV | AMGTV.ca |
 | `ch_etrfpyqyxg` | Apna Punjab TV | ApnaPunjabTV.ca |
 | `ch_1h5f2ddvya` | APTN Languages | APTNLanguages.ca |
@@ -122,11 +121,9 @@
 | `ch_p8m1ep3n2e` | Miracle Channel | MiracleChannel.ca |
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
-| `ch_t843e984e5` | Nandan TV | NandanTV.ca |
 | `ch_cxb7vrkgtx` | Neepawa Access TV | NeepawaAccessTV.ca |
 | `ch_qm34bqgp0m` | NETV Toronto | NETVToronto.ca |
 | `ch_rntf2v1hrq` | Newfoundland TV | NewfoundlandTV.ca |
-| `ch_p6g0xjqwvp` | News 99 | News99.ca |
 | `ch_9cvcdcp6kk` | NHL Centre Ice 10 | NHLCentreIce10.ca |
 | `ch_x8vb0ndfqe` | NHL Centre Ice 11 | NHLCentreIce11.ca |
 | `ch_3bt5yjqbcy` | NHL Centre Ice 2 | NHLCentreIce2.ca |
@@ -138,7 +135,6 @@
 | `ch_p0mhxwypg0` | NHL Centre Ice 8 | NHLCentreIce8.ca |
 | `ch_sx14xpgr29` | NHL Centre Ice 9 | NHLCentreIce9.ca |
 | `ch_ze9w70hey4` | NHL Centre Ice Extra Info Channel | NHLCentreIceExtraInfoChannel.ca |
-| `ch_x0h3bx6hm2` | Nicktoons | Nicktoons.ca |
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
@@ -178,7 +174,6 @@
 | `ch_5gvz0gv0ec` | Shaw Pay Per View 8 | ShawPayPerView8.ca |
 | `ch_pwve7v0nw3` | Sikh Spiritual Centre Rexdale | SikhSpiritualCentreRexdale.ca |
 | `ch_27eq0pt43z` | Sohail TV | SohailTV.ca |
-| `ch_w32ed09akh` | Sooriyan TV | SooriyanTV.ca |
 | `ch_tstnwzjrvk` | Stingray All Day Party! | StingrayAllDayParty.ca |
 | `ch_eytshwevzw` | Stingray Alt Country Americana | StingrayAltCountryAmericana.ca |
 | `ch_6mzkkpv29d` | Stingray Alt Rock Classics | StingrayAltRockClassics.ca |
@@ -249,7 +244,6 @@
 | `ch_fm8883m2cg` | Super Channel Quest |  |
 | `ch_qsh0gb1gq8` | TAG TV | TAGTV.ca |
 | `ch_78dyehsvt1` | Tamazgha Monde TV | TamazghaMondeTV.ca |
-| `ch_rnw9wj7g3g` | Tamil Entertainment Television | TamilEntertainmentTelevision.ca |
 | `ch_j78ev1p8jy` | TamilVision-TV | TamilVisionTV.ca |
 | `ch_pxhqxaxbgs` | Tele a la carte 1 | Telealacarte1.ca |
 | `ch_1dw4hyyygh` | Tele a la carte 2 | Telealacarte2.ca |

@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-164 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+168 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -35,7 +35,6 @@
 | `ch_e6hb7rgfgk` | Bethel Plus | BethelPlus.pe |
 | `ch_vg3vwyjvpm` | Bethel TV | BethelTV.pe |
 | `ch_x09z7g9fcd` | BHTV | BHTV.pe |
-| `ch_xhrb4mn67a` | Bicolor+ Premium 3 | BicolorPlusPremium3.pe |
 | `ch_mxpmmkpmgx` | BNB Digital | BNBDigital.pe |
 | `ch_88bpy3fwac` | Cadena TV | CadenaTV.pe |
 | `ch_emx48y5e21` | Cajamarca TV | CajamarcaTV.pe |
@@ -105,7 +104,6 @@
 | `ch_ythqae0121` | JN 19 | JN19.pe |
 | `ch_5yjktbswfe` | JN 19.2 | JN192.pe |
 | `ch_q2n6qy9eed` | JNE TV | JNETV.pe |
-| `ch_jsmz42c2dp` | Juntos TV | JuntosTV.pe |
 | `ch_f1sjdn0t3g` | Justicia TV | JusticiaTV.pe |
 | `ch_knkq32bdhd` | Kairos TV | KairosTV.pe |
 | `ch_zx7s4m0w3n` | Kallpa TV | KallpaTV.pe |
@@ -176,7 +174,6 @@
 | `ch_t1bbjfz25d` | Radio Uno TV Ayabaca | RadioUnoTVAyabaca.pe |
 | `ch_x67z2vcz5a` | Radio Victoria 780 AM | RadioVictoria780AM.pe |
 | `ch_rv809pm2cf` | Radio y Tv Filadelfia | RadioyTvFiladelfia.pe |
-| `ch_mdk2aeamqw` | Radio Z Rock & Pop | RadioZRockPop.pe |
 | `ch_cazy395567` | Real Television | RealTelevision.pe |
 | `ch_4eqrv0hyxr` | Region TV Callao | RegionTVCallao.pe |
 | `ch_h7s4yqwr9q` | RN Television | RNTelevision.pe |
@@ -221,7 +218,6 @@
 | `ch_w1pm7ts65p` | Tropical TV | TropicalTV.pe |
 | `ch_mv71xjt66f` | Tumpis TV | TumpisTV.pe |
 | `ch_6s896j19eq` | Turbo Mix Radio TV | TurboMixRadioTV.pe |
-| `ch_h78txrd4ns` | TuSami by Bitel | TuSamibyBitel.pe |
 | `ch_rzhtvv3ma0` | TV Andahuaylas | TVAndahuaylas.pe |
 | `ch_0bpgetyyqq` | TV Cosmos 15.2 | TVCosmos152.pe |
 | `ch_n0w8reqrm6` | TV Huarmey | TVHuarmey.pe |

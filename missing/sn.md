@@ -1,6 +1,6 @@
 # Senegal: channels without a logo
 
-22 of 101 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+22 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,6 +11,7 @@
 | `ch_ma0r7jrnc6` | A2i Religion | A2iReligion.sn |
 | `ch_7c4c8nsqw8` | Afrika Poulaar TV | AfrikaPoulaarTV.sn |
 | `ch_57vnmnn0c5` | Ahlou Mouride TV | AhlouMourideTV.sn |
+| `ch_yx5zb9sf9v` | Ahlou Sunnah TV | AhlouSunnahTV.sn |
 | `ch_kh1f0zyvt5` | Al Fayda TV | AlFaydaTV.sn |
 | `ch_bm65ycxhhk` | Al Khadimiyyah TV | AlKhadimiyyahTV.sn |
 | `ch_048jwxzde7` | Al Mouridiyyah TV | AlMouridiyyahTV.sn |

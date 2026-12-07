@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-128 of 216 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+130 of 216 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -39,8 +39,6 @@
 | `ch_zn4n29qwgv` | Jipitv | Jipitv.ec |
 | `ch_cnnwef3r1w` | La Mana TV | LaManaTV.ec |
 | `ch_zf8jaddy02` | La Nueva Radio TV 97.7 | LaNuevaRadioTV977.ec |
-| `ch_5700d59qzt` | La Redonda TV | LaRedondaTV.ec |
-| `ch_gewze62h6g` | Loreto TV | LoretoTV.ec |
 | `ch_482vy0bdk4` | Luz de America TV | LuzdeAmericaTV.ec |
 | `ch_q91wy0x0b4` | Manglar TV | ManglarTV.ec |
 | `ch_8mqwtmvzt8` | Maxivision Canal 8 | MaxivisionCanal8.ec |

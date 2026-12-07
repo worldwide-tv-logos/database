@@ -1,13 +1,12 @@
 # Paraguay: channels without a logo
 
-96 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+98 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_2whmycved8` | AGR FM TV | AGRFMTV.py |
 | `ch_3pz0jdntep` | AlberdiNET TV | AlberdiNETTV.py |
 | `ch_wj9cceafmv` | Alto Parana TV | AltoParanaTV.py |
-| `ch_09yxtm37mt` | Caaguazu TV | CaaguazuTV.py |
 | `ch_jjtfxsfvqj` | Cambyreta TV | CambyretaTV.py |
 | `ch_az96fqcp8j` | Canal 15 San Joaquin | Canal15SanJoaquin.py |
 | `ch_2pybgczdxz` | Canal 16 de Fernando de la Mora | Canal16deFernandodelaMora.py |
@@ -50,7 +49,6 @@
 | `ch_s3zwpkvmeq` | Radio Aregua TV | RadioAreguaTV.py |
 | `ch_a8mp8b500q` | Radio Ciudad 98.9 FM TV | RadioCiudad989FMTV.py |
 | `ch_3kz6yyttg3` | Radio Nacional del Paraguay | RadioNacionaldelParaguay.py |
-| `ch_xxgrhe7d59` | Radio Pykasu TV | RadioPykasuTV.py |
 | `ch_qmp932pcb4` | Radio TV El Arca del Pacto | RadioTVElArcadelPacto.py |
 | `ch_dntmsktdqv` | RCSC TV | RCSCTV.py |
 | `ch_gp6avzt0yg` | Red Informativa TV | RedInformativaTV.py |

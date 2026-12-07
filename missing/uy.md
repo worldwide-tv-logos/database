@@ -1,6 +1,6 @@
 # Uruguay: channels without a logo
 
-97 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+98 of 152 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -43,7 +43,6 @@
 | `ch_g932c130m2` | MAS BUS | MASBUS.uy |
 | `ch_depcj2ejr7` | Mi Movil TV | MiMovilTV.uy |
 | `ch_nh9617qa0j` | MIEM | MIEM.uy |
-| `ch_echsccrqa6` | Mision Vida TV | MisionVidaTV.uy |
 | `ch_fndn1zx3fe` | MS Eventos | MSEventos.uy |
 | `ch_zh1qshasbc` | MS Sports | MSSports.uy |
 | `ch_hsxzftvh2w` | MS Sports 2 | MSSports2.uy |

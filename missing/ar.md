@@ -1,11 +1,10 @@
 # Argentina: channels without a logo
 
-235 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+261 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_dd6p0j47xp` | 13Max Television | 13MaxTelevision.ar |
-| `ch_40yny2y6z6` | 24/7 Canal de Noticias | 247CanaldeNoticias.ar |
 | `ch_bkbj3d0wts` | 5 TV Olavarria | 5TVOlavarria.ar |
 | `ch_syry4dn495` | Abra TV | AbraTV.ar |
 | `ch_azpybsrmpc` | Acequia TV | AcequiaTV.ar |
@@ -21,7 +20,6 @@
 | `ch_dc35h270h2` | Beats Radio | BeatsRadio.ar |
 | `ch_q71371a8qe` | Bolivar TV | BolivarTV.ar |
 | `ch_js9n9htydh` | Bravo TV | BravoTV.ar |
-| `ch_ftgm0mbdsp` | Cable Imagen Armstrong | CableImagenArmstrong.ar |
 | `ch_0hektmsavn` | Cabletel Zarate Canal 4 | CabletelZarateCanal4.ar |
 | `ch_xme99zx4za` | Cadena Cover's Clasicos | CadenaCoversClasicos.ar |
 | `ch_38m7hfkhst` | Calchaqui TV | CalchaquiTV.ar |
@@ -31,27 +29,21 @@
 | `ch_r7a4n7aq4w` | Canal 10 San Rafael | Canal10SanRafael.ar |
 | `ch_v84kdvb41f` | Canal 11 La Rioja | Canal11LaRioja.ar |
 | `ch_4pxx1kavyy` | Canal 13 La Rioja | Canal13LaRioja.ar |
-| `ch_kbb2bm5gxb` | Canal 13 San Juan | Canal13SanJuan.ar |
 | `ch_a8a7bcxbvn` | Canal 16 Pacifico TV | Canal16PacificoTV.ar |
 | `ch_54152qmsmg` | Canal 2 Canada Rosquin | Canal2CanadaRosquin.ar |
 | `ch_r08afyaz1f` | Canal 2 Ceres | Canal2Ceres.ar |
-| `ch_ccmnnvxny8` | Canal 2 CPTV | Canal2CPTV.ar |
 | `ch_7h7pswxzs9` | Canal 2 de TV Fuego | Canal2deTVFuego.ar |
 | `ch_4wg3611q10` | Canal 2 de Ushuaia | Canal2deUshuaia.ar |
-| `ch_wmesffa873` | Canal 2 Dean Funes | Canal2DeanFunes.ar |
 | `ch_ywh9c5901a` | Canal 2 Jesus Maria | Canal2JesusMaria.ar |
 | `ch_6s4k2943jv` | Canal 2 Jujuy | Canal2Jujuy.ar |
 | `ch_a087fcsw22` | Canal 2 Misiones | Canal2Misiones.ar |
-| `ch_3exghfv0hx` | Canal 2 Perico | Canal2Perico.ar |
 | `ch_5bgkp3yhw0` | Canal 2 Salta | Canal2Salta.ar |
-| `ch_9xkpn8jz5m` | Canal 2 San Cayetano | Canal2SanCayetano.ar |
 | `ch_208v7n8q31` | Canal 2 Tevecon | Canal2Tevecon.ar |
 | `ch_n9km8jj45b` | Canal 2 Tostado Cable TV | Canal2TostadoCableTV.ar |
 | `ch_csq1bbrr45` | Canal 20 Ceres | Canal20Ceres.ar |
 | `ch_zhm8jx5hv8` | Canal 20 Villa Maria | Canal20VillaMaria.ar |
 | `ch_5sk4mr5s58` | Canal 21 TV | Canal21TV.ar |
 | `ch_m1x8eywrwv` | Canal 29 Ensenada | Canal29Ensenada.ar |
-| `ch_xwxj3h5daq` | Canal 3 Arroyito | Canal3Arroyito.ar |
 | `ch_0690q0m2db` | Canal 3 de TV Fuego | Canal3deTVFuego.ar |
 | `ch_nhyts4ejq4` | Canal 3 Mendoza | Canal3Mendoza.ar |
 | `ch_4b2n8agzrt` | Canal 3 Puerto Rico | Canal3PuertoRico.ar |
@@ -62,18 +54,14 @@
 | `ch_4j3jbapdyn` | Canal 4 Carlos Pellegrini | Canal4CarlosPellegrini.ar |
 | `ch_2z5szdc263` | Canal 4 Castelli | Canal4Castelli.ar |
 | `ch_n7sctw15sh` | Canal 4 Chajari | Canal4Chajari.ar |
-| `ch_x52vcp94x6` | Canal 4 Eldorado | Canal4Eldorado.ar |
 | `ch_caewf12phw` | Canal 4 Esquel | Canal4Esquel.ar |
 | `ch_kd1wf57rfw` | Canal 4 Jujuy | Canal4Jujuy.ar |
 | `ch_1fwk7bs4qc` | Canal 4 Lobos | Canal4Lobos.ar |
 | `ch_qgg8j0sr2p` | Canal 4 Pergamino | Canal4Pergamino.ar |
 | `ch_1r4emw38pz` | Canal 4 Tartagal | Canal4Tartagal.ar |
-| `ch_xcceb75dd1` | Canal 4 Villa Dolores | Canal4VillaDolores.ar |
 | `ch_qwq14zkda8` | Canal 40 Caucete | Canal40Caucete.ar |
 | `ch_vhcbz0r36y` | Canal 5 Airevision | Canal5Airevision.ar |
-| `ch_nmj86phrq9` | Canal 5 Canuelas | Canal5Canuelas.ar |
 | `ch_g6jpng7tbd` | Canal 5 Colon | Canal5Colon.ar |
-| `ch_j2dpqwaw6g` | Canal 5 General Alvear | Canal5GeneralAlvear.ar |
 | `ch_s63cdhve0p` | Canal 5 Monte Caseros | Canal5MonteCaseros.ar |
 | `ch_geej4t94zz` | Canal 5 Quilmes | Canal5Quilmes.ar |
 | `ch_ymwhaafp58` | Canal 5 San Jose | Canal5SanJose.ar |
@@ -94,7 +82,6 @@
 | `ch_fv6dg2rh77` | Canal 79 Villa Maza | Canal79VillaMaza.ar |
 | `ch_jnp7n5dds4` | Canal 8 Catamarca | Canal8Catamarca.ar |
 | `ch_ewtkfbrsw1` | Canal 8 Rufino | Canal8Rufino.ar |
-| `ch_4pvphph5zd` | Canal 8 Salta | Canal8Salta.ar |
 | `ch_1pzqa22ht0` | Canal 9 La Costa | Canal9LaCosta.ar |
 | `ch_d9typtcn7c` | Canal 9 Proa Centro | Canal9ProaCentro.ar |
 | `ch_9bpe5vecag` | Canal 9 Rio Cuarto | Canal9RioCuarto.ar |
@@ -107,11 +94,8 @@
 | `ch_jx6jvhefe0` | Canal CNR | CanalCNR.ar |
 | `ch_803j5vp5z3` | Canal Coop | CanalCoop.ar |
 | `ch_2fgzy0acqs` | Canal Luz | CanalLuz.ar |
-| `ch_dez9491cst` | Canal Santa Maria | CanalSantaMaria.ar |
-| `ch_1jm4jgwdv2` | Canal Showsport | CanalShowsport.ar |
 | `ch_2tk9jxn46a` | Canal Siete Colon | CanalSieteColon.ar |
 | `ch_xhdm0r2x0b` | Canal TDC | CanalTDC.ar |
-| `ch_v0rr364tbr` | Canal VEO | CanalVEO.ar |
 | `ch_r97rk6kxa6` | Canal XFN | CanalXFN.ar |
 | `ch_aypmxn23p6` | Canal10 Entre Rios | Canal10EntreRios.ar |
 | `ch_rtbm6a2y0p` | Canal10 Nortevision | Canal10Nortevision.ar |
@@ -165,16 +149,13 @@
 | `ch_md7wd0b6xn` | Milenium TV | MileniumTV.ar |
 | `ch_a4rkab8aph` | Monte TV | MonteTV.ar |
 | `ch_jysyxnrgxv` | Much | Much.ar |
-| `ch_96bycnn127` | Multivision Federal | MultivisionFederal.ar |
 | `ch_j6xzjdqfqf` | Neo TV | NeoTV.ar |
 | `ch_ezcqnqwtqt` | Neox TV | NeoxTV.ar |
 | `ch_j9vas2yr4j` | NG Federal | NGFederal.ar |
-| `ch_hymad4f1mx` | Norte TV | NorteTV.ar |
 | `ch_xz00xwzgnq` | OneRadio TV | OneRadioTV.ar |
 | `ch_fzvj3dcxdr` | Patagonia TV | PatagoniaTV.ar |
 | `ch_3qpssyabpx` | Pinamar TV | PinamarTV.ar |
 | `ch_myast9jdme` | Play Television | PlayTelevision.ar |
-| `ch_he3m619y0w` | Plim Plim | PlimPlim.ar |
 | `ch_cc53f9tpfw` | PowerHD | PowerHD.ar |
 | `ch_c62tthmtfy` | Quantica TV | QuanticaTV.ar |
 | `ch_2pm43r4nwk` | Quatro TV | QuatroTV.ar |
@@ -185,7 +166,6 @@
 | `ch_ccdyzt2h26` | Radio Rivadavia AM 630 | RadioRivadaviaAM630.ar |
 | `ch_t5fs7hj2a2` | Radio Sublime Gracia TV | RadioSublimeGraciaTV.ar |
 | `ch_2fkyb5hpm2` | Radio Yguazu TV | RadioYguazuTV.ar |
-| `ch_m935frp1df` | RBD Radio Multimedia | RBDRadioMultimedia.ar |
 | `ch_kz9k8j2f5p` | Retro Magico | RetroMagico.ar |
 | `ch_z2093jj2vx` | Rock & Pop | RockPop.ar |
 | `ch_3sn26294j6` | RTN | RTN.ar |
@@ -199,7 +179,6 @@
 | `ch_6f6rwx500v` | Somos Rosario | SomosRosario.ar |
 | `ch_r3de5nthmc` | Super Kaos TV | SuperKaosTV.ar |
 | `ch_wz89qgsydm` | Tango TV | TangoTV.ar |
-| `ch_3rt4nepw5f` | TDC Online | TDCOnline.ar |
 | `ch_h31ffq3zwk` | Te lo Cuento y Que | TeloCuentoyQue.ar |
 | `ch_t10z3jq5jc` | TEC TV | TECTV.ar |
 | `ch_sx0hega4qn` | TechScience 365 | TechScience365.ar |
@@ -216,20 +195,15 @@
 | `ch_w9rrc2fzb2` | TRU | TRU.ar |
 | `ch_00h9hcbbbw` | TV Mana Argentina | TVManaArgentina.ar |
 | `ch_4key8vcmas` | TV Solidaria | TVSolidaria.ar |
-| `ch_7qc5g30mf0` | TV Universidad | TVUniversidad.ar |
 | `ch_v1tdjbtgph` | TV40 | TV40.ar |
 | `ch_wqg5zjam0f` | Tveo Mendoza | TveoMendoza.ar |
 | `ch_r0pq20095w` | TVMAXCBA | TVMAXCBA.ar |
 | `ch_jd8sd7d6ht` | TyC Sports 3 | TyCSports3.ar |
-| `ch_dfkffm4zc3` | TyC Sports 4 | TyCSports4.ar |
 | `ch_ywjbq13y0k` | Unife TV | UnifeTV.ar |
 | `ch_yn6afecwrz` | Unirio TV | UnirioTV.ar |
 | `ch_25wf9prdxa` | Uniteve | Uniteve.ar |
 | `ch_dfg594br45` | Urban Mix | UrbanMix.ar |
-| `ch_0k4jzc762x` | Urbana TeVe | UrbanaTeVe.ar |
 | `ch_zh2aapr5ga` | Video Club | VideoClub.ar |
-| `ch_qtqetrj720` | Villa Mantero TV | VillaManteroTV.ar |
-| `ch_vmv5krzp2w` | VIVE TV | VIVETV.ar |
 | `ch_h3p0w3zfnf` | VTV Mendoza | VTVMendoza.ar |
 | `ch_0p4wpwqmex` | X24 | X24.ar |
 | `ch_b0crsmny4x` | Xtrema Accion | XtremaAccion.ar |

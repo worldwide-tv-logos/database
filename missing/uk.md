@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-478 of 597 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+479 of 599 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -33,7 +33,6 @@
 | `ch_nscerkp12y` | Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk |
 | `ch_brwq3s8p03` | Cartoonito MENA | CartoonitoMENA.uk |
 | `ch_as4zbaqwgt` | Cartoonito Nordic | CartoonitoNordic.uk |
-| `ch_wk8tns7d38` | CBeebies Middle East | CBeebiesMiddleEast.uk |
 | `ch_f27ejbpxnc` | CBS Reality Africa | CBSRealityAfrica.uk |
 | `ch_cxdy09tj17` | Channel 7 TV | Channel7TV.uk |
 | `ch_445smffgma` | Channel Europe | ChannelEurope.uk |
@@ -57,6 +56,7 @@
 | `ch_1g69ybhzq1` | Dunya News UK | DunyaNewsUK.uk |
 | `ch_krje8ncxja` | English Club Global | EnglishClubGlobal.uk |
 | `ch_brtwz87xgj` | Euro Genc | EuroGenc.uk |
+| `ch_r7p0bx77y4` | European Racing Channel | EuropeanRacingChannel.uk |
 | `ch_5eb08hvzz6` | Fadak TV | FadakTV.uk |
 | `ch_xbdpht4trz` | Fight Factor | FightFactor.uk |
 | `ch_3g77q02qkg` | Five Somali TV | FiveSomaliTV.uk |
@@ -74,6 +74,7 @@
 | `ch_ydjknfcdwj` | IBC Music | IBCMusic.uk |
 | `ch_phx3nb97kr` | IBC Siluvai | IBCSiluvai.uk |
 | `ch_6w82dzt462` | IBC Tamil Canada | IBCTamilCanada.uk |
+| `ch_xwc9bbpmwd` | iHypnosis TV | iHypnosisTV.uk |
 | `ch_5kvy76zag5` | Intense | Intense.uk |
 | `ch_4e0ncpyc9k` | Ion TV | IonTV.uk |
 | `ch_gk1n6we25t` | Islam TV | IslamTV.uk |

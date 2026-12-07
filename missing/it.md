@@ -1,12 +1,11 @@
 # Italy: channels without a logo
 
-332 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+342 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_a61qpjd1k5` | 111 TV | 111TV.it |
 | `ch_d5cbdzm47z` | 12 TV Parma | 12TVParma.it |
-| `ch_ds96w70mxj` | 51 Radio TV | 51RadioTV.it |
 | `ch_26rs1hs6vw` | 7 Gold Marche | 7GoldMarche.it |
 | `ch_w0gbvhmj1a` | 7 RadioVisione | 7RadioVisione.it |
 | `ch_vsc73zss4e` | 7 STORIA | 7STORIA.it |
@@ -15,7 +14,6 @@
 | `ch_ttzynb3c65` | ABC TV | ABCTV.it |
 | `ch_a4tr8sh5jb` | Agrigento TV | AgrigentoTV.it |
 | `ch_j4y31nf51w` | Air Italia | AirItalia.it |
-| `ch_ptcdxgckrm` | Alma TV | AlmaTV.it |
 | `ch_x9038y30rd` | Antenna 2 TV | Antenna2TV.it |
 | `ch_qwvnq63y1x` | Antenna Sud Extra | AntennaSudExtra.it |
 | `ch_dxxga1057h` | Antenna Tre | AntennaTre.it |
@@ -44,20 +42,16 @@
 | `ch_mr7n828ewt` | Canale 58 | Canale58.it |
 | `ch_w4kmhm7z6n` | Canale 88 | Canale88.it |
 | `ch_535ckca7a2` | Canale Europa TV | CanaleEuropaTV.it |
-| `ch_ptetx1hv1b` | Canale Italia 83 | CanaleItalia83.it |
-| `ch_wc7mgx8ddr` | Canale Italia 84 | CanaleItalia84.it |
 | `ch_g8tm9vb243` | Capri Casino | CapriCasino.it |
 | `ch_h2d8p7vedy` | Capri Fashion | CapriFashion.it |
 | `ch_z9e01z4ar0` | CarinaTV | CarinaTV.it |
 | `ch_c506vbe7qn` | CG Entertainment | CGEntertainment.it |
 | `ch_ae5gxcf4sf` | Channel 24 | Channel24.it |
 | `ch_ps4mc5vbpd` | Cinema Segreto | CinemaSegreto.it |
-| `ch_m9zr8ayr2t` | Company TV | CompanyTV.it |
 | `ch_2157015qm1` | Corallo Sat | CoralloSat.it |
 | `ch_8ckyh78nkf` | Cusano Italia TV | CusanoItaliaTV.it |
 | `ch_55zczr1r53` | DellaTV | DellaTV.it |
 | `ch_yb8v47s0eb` | Deluxe 139 | Deluxe139.it |
-| `ch_1gwbn1atth` | DI.TV 80 | DITV80.it |
 | `ch_w2qw96nfkq` | Di.TV 92 | DiTV92.it |
 | `ch_y5s0p2awpv` | Donna Shopping | DonnaShopping.it |
 | `ch_mn1a6z6x3h` | Epiqa | Epiqa.it |
@@ -73,7 +67,6 @@
 | `ch_p5ebnq6kmy` | GoldBet League | GoldBetLeague.it |
 | `ch_ygjrdszrc0` | GoldBet Racing | GoldBetRacing.it |
 | `ch_dn1kqptnym` | Granducato TV | GranducatoTV.it |
-| `ch_8fak1c4p4n` | GRP VERATV | GRPVERATV.it |
 | `ch_2f87qt6zgk` | History Lab | HistoryLab.it |
 | `ch_k66gbyrc9w` | Il13 | Il13.it |
 | `ch_07wzdz4mdj` | Info Media News | InfoMediaNews.it |
@@ -84,7 +77,6 @@
 | `ch_ggmcqd73qm` | Kiss Kiss TV | KissKissTV.it |
 | `ch_b0at9dd5h6` | La 9 | La9.it |
 | `ch_b72dptkcgh` | La Grande Italia | LaGrandeItalia.it |
-| `ch_80qf23w72n` | La Nuova TV | LaNuovaTV.it |
 | `ch_3q6a7t7b5d` | La TR3 Marsala | LaTR3Marsala.it |
 | `ch_e4syyx3m12` | Life 120 Channel | Life120Channel.it |
 | `ch_9h592s5zfc` | Lira TV | LiraTV.it |
@@ -105,7 +97,6 @@
 | `ch_cb7v28gy8n` | NTN | NTN.it |
 | `ch_8wvqwqd5nt` | Nuova TV 1 | NuovaTV1.it |
 | `ch_a0ekqjfrq1` | Nuova TV 2 | NuovaTV2.it |
-| `ch_qs5cd6dev5` | Onda Novara TV | OndaNovaraTV.it |
 | `ch_53r3nspba1` | Onda TV | OndaTV.it |
 | `ch_9zgq5w24k7` | ORF 1 Sudtirol | ORF1Sudtirol.it |
 | `ch_gf88n6ehvg` | Orler TV | OrlerTV.it |
@@ -127,7 +118,6 @@
 | `ch_tag9jagz50` | Radio Capital TiVu | RadioCapitalTiVu.it |
 | `ch_18khxfrq7s` | Radio Ibiza TV | RadioIbizaTV.it |
 | `ch_w7gfs1e5nm` | Radio Iglesias Sardegna | RadioIglesiasSardegna.it |
-| `ch_yb6krv16x7` | Radio Marte TV | RadioMarteTV.it |
 | `ch_kgm49a51kq` | Radio Millenium TV | RadioMilleniumTV.it |
 | `ch_d4a3fxa42n` | Radio Parsifal Radio Visione | RadioParsifalRadioVisione.it |
 | `ch_yzyvm66m53` | Radio Piter Pan TV | RadioPiterPanTV.it |

@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-104 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+106 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -44,13 +44,11 @@
 | `ch_ee7bfnmy12` | Rock-Label.TV | RockLabelTV.ch |
 | `ch_qytarh0h4d` | Royal TV | RoyalTV.ch |
 | `ch_g3cerrzdpg` | rrotv | rrotv.ch |
-| `ch_wxnzef27f2` | Schaffhauser Fernsehen | SchaffhauserFernsehen.ch |
 | `ch_2gy92w3trd` | Sivan TV | SivanTV.ch |
 | `ch_z83tk42tyd` | SKI TV | SKITV.ch |
 | `ch_ay9xs3dp4z` | Sofy TV | SofyTV.ch |
 | `ch_x760ry7k11` | Swiss Sport TV | SwissSportTV.ch |
 | `ch_nr7gf0ptjw` | SwissRock.TV | SwissRockTV.ch |
-| `ch_m85ytatg23` | Syri TV | SyriTV.ch |
 | `ch_s83kb5w339` | Tele D | TeleD.ch |
 | `ch_wq5f29nbbn` | Tele Zentralschweiz | TeleZentralschweiz.ch |
 | `ch_a5ga164ksp` | Televista | Televista.ch |

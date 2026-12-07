@@ -1,6 +1,6 @@
 # Netherlands: channels without a logo
 
-271 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+275 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -91,9 +91,5 @@
 | `ch_8f25ctfwra` | Twente TV | TwenteTV.nl |
 | `ch_pdz7vcq4jp` | Viaplay TV+ | ViaplayTVPlus.nl |
 | `ch_mwyakznssw` | VOS TV | VOSTV.nl |
-| `ch_b5g49a04s3` | XITE 80s Flashback | XITE80sFlashback.nl |
-| `ch_4x5fntbjnp` | XITE Christian Hits | XITEChristianHits.nl |
-| `ch_dd3a1e4hrf` | XITE Country Today | XITECountryToday.nl |
 | `ch_72n6xds8tt` | XITE Gospel | XITEGospel.nl |
-| `ch_gvrvk8vgmm` | XITE R&B Classic Jams | XITERBClassicJams.nl |
 | `ch_hx3m7kd1jp` | XITE Reggae Vibes | XITEReggaeVibes.nl |

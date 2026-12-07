@@ -1,6 +1,6 @@
 # Austria: channels without a logo
 
-94 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+95 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_nn475mbye9` | ATV Aichfeld | ATVAichfeld.at |
 | `ch_e5meq7e8fr` | GipsyTv Wien | GipsyTvWien.at |
 | `ch_636a2w6pap` | HiWay TV | HiWayTV.at |
-| `ch_pdnt6tbq34` | Jugoton TV | JugotonTV.at |
 | `ch_qza0bwf3t9` | K19 | K19.at |
 | `ch_yw2s2wwcv4` | KBTV | KBTV.at |
 | `ch_kbecp97f35` | KIT-TV | KITTV.at |
