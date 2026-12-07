@@ -2322,7 +2322,7 @@ ch_yjhqa5t68j,auto-motor-und-sport-channel.de,auto motor und sport channel,auto 
 ch_hc32b05qwp,auto-plus-tv.fr,Auto Plus TV,,fr,active,,,,2026-12-03,
 ch_1nayye3smm,auto-plus.ru,Auto Plus,Авто Плюс,ru,active,,,https://www.autoplustv.ru/,2026-11-23,
 ch_5n7b3bwmt4,auto-tv.br,Auto TV,,br,active,,,,2026-11-23,
-ch_63ndnhwq1w,automoto-la-chaine.fr,Automoto la chaine,Automoto la chaîne,fr,active,,,https://www.automoto-lachaine.fr/,2026-11-23,
+ch_63ndnhwq1w,automoto-la-chaine.fr,Automoto la chaine,Automoto la chaîne;Automoto,fr,active,,,https://www.automoto-lachaine.fr/,2026-11-23,2026-12-07
 ch_czpc70j1yd,autonoma-tv.cl,Autonoma TV,Autónoma TV,cl,active,,,https://autonomatv.cl/,2026-11-23,
 ch_gg5z6yghc5,autonoma-tv.uy,Autonoma TV,Autónoma TV,uy,active,,,https://www.autonoma.uy/,2026-11-23,
 ch_ryhm8a4yjk,ava-entertainment.iq,Ava Entertainment,طریف مصیف القدیم,iq,active,,,http://www.avaentertainment.net/,2026-11-23,
@@ -2454,7 +2454,7 @@ ch_qf1h512s9q,azteca-internacional.mx,Azteca Internacional,,mx,active,,,,2026-11
 ch_17qe3set49,azteca-uno.mx,Azteca Uno,,mx,active,,,https://www.tvazteca.com/aztecauno,2026-11-24,
 ch_54d89favdn,azufral-canal-regional.co,Azufral Canal Regional,Canal Azufral Túquerres,co,active,,,,2026-11-24,
 ch_91ammf9m8f,azzurra-tv.it,Azzurra TV,,it,active,,,,2026-11-23,
-ch_0bc31cd9tg,b-smart-tv.fr,B Smart TV,,fr,active,,,https://www.bsmart.fr/,2026-11-23,
+ch_0bc31cd9tg,b-smart-tv.fr,B Smart TV,BSmart,fr,active,,,https://www.bsmart.fr/,2026-11-23,2026-12-07
 ch_brmf1v22jw,b1.ro,B1,,ro,active,,,https://b1.ro/,2026-11-23,
 ch_0hgetd29kc,b1.rs,B1,,rs,active,,,,2026-11-23,
 ch_dyxjsf7p9j,b15-fresnillo.mx,B15 Fresnillo,Canal 15 Fresnillo,mx,active,,,https://b15.com.mx/,2026-11-24,
@@ -3008,12 +3008,12 @@ ch_h8x5gtpg0w,bfm-grand-lille.fr,BFM Grand Lille,,fr,active,,,https://www.bfmtv.
 ch_1qmz1b3mw6,bfm-grand-littoral.fr,BFM Grand Littoral,,fr,active,,,https://www.bfmtv.com/grand-littoral/,2026-11-23,
 ch_r3qt39ex4g,bfm-grands-reportages.fr,BFM Grands Reportages,,fr,active,,,,2026-11-24,
 ch_nrmsb0fpkc,bfm-lyon.fr,BFM Lyon,,fr,active,,,https://www.bfmtv.com/lyon/,2026-11-23,
-ch_e9rm6c099b,bfm-marseille.fr,BFM Marseille,,fr,active,,,https://www.bfmtv.com/marseille/,2026-11-23,
+ch_e9rm6c099b,bfm-marseille.fr,BFM Marseille,BFM Marseille Provence,fr,active,,,https://www.bfmtv.com/marseille/,2026-11-23,2026-12-07
 ch_43grxq37fn,bfm-normandie.fr,BFM Normandie,,fr,active,,,https://www.bfmtv.com/normandie/,2026-11-23,
 ch_skt0n7mnbm,bfm-paris-ile-de-france.fr,BFM Paris Ile-de-France,BFM Paris Île-de-France;BFM Paris,fr,active,,,https://www.bfmtv.com/paris/,2026-11-23,
 ch_21vebdwk2y,bfm-tech-and-co.fr,BFM Tech & Co,,fr,active,,,https://www.bfmtv.com/tech/,2026-11-23,
 ch_bsxnpxd1z1,bfm-tv-vertical.fr,BFM TV Vertical,,fr,active,,,https://www.bfmtv.com/,2026-11-23,
-ch_1yg4sn8yq1,bfm-tv.fr,BFM TV,,fr,active,,,https://www.bfmtv.com/,2026-11-23,
+ch_1yg4sn8yq1,bfm-tv.fr,BFM TV,BFM,fr,active,,,https://www.bfmtv.com/,2026-11-23,2026-12-07
 ch_3qgjqkmn04,bfm-var.fr,BFM Var,BFM Toulon Var,fr,active,,,https://www.bfmtv.com/var/,2026-11-23,
 ch_6bpx256std,bfm2.fr,BFM2,,fr,active,,,https://www.bfmtv.com/en-direct/bfm2/,2026-11-23,
 ch_khkp6mmr0k,bg-music-channel.bg,BG Music Channel,,bg,active,,,https://bgmusic.tv/,2026-11-23,
@@ -4664,7 +4664,7 @@ ch_v8vg11aez1,canal-plus-family.fr,Canal+ Family,,fr,active,,,https://www.canalp
 ch_de4z1rzm46,canal-plus-film.pl,Canal+ Film,,pl,active,,,https://tv.pl.canalplus.com/film/oferta-filmowa,2026-11-23,
 ch_rpgdr0sfyp,canal-plus-first.at,Canal+ First,,at,active,,,,2026-11-23,
 ch_deyd0gw15r,canal-plus-foot.fr,Canal+ Foot,,fr,active,,,https://www.canalplus.com/sport/,2026-11-23,
-ch_174rtjz017,canal-plus-formula-1.fr,Canal+ Formula 1,,fr,active,,,https://www.canalplus.com/,2026-11-23,
+ch_174rtjz017,canal-plus-formula-1.fr,Canal+ Formula 1,Canal+ F1,fr,active,,,https://www.canalplus.com/,2026-11-23,2026-12-07
 ch_wz49k41285,canal-plus-golf.at,Canal+ Golf,,at,active,,,,2026-11-23,
 ch_x809z6nr9m,canal-plus-grand-ecran.fr,Canal+ Grand Ecran,,fr,active,,,https://www.canalplus.com/,2026-11-23,
 ch_ghx02s0454,canal-plus-ha-ha.fr,Canal+ Ha Ha!,,fr,active,,,,2026-11-23,
@@ -5951,7 +5951,7 @@ ch_2jwmketzf9,cine-plus-kids.ua,Cine+ Kids,,ua,active,,,,2026-11-23,
 ch_sfp31e239n,cine-plus-legend.ua,Cine+ Legend,,ua,active,,,https://cineplus.volia.com/,2026-11-23,
 ch_jgm7k377wv,cine-plus-ocs.fr,Cine+ OCS,Ciné+ OCS;Ciné+;Ciné +;CinéCinéma;CinéCinémas,fr,active,,,https://www.ocs.fr/,2026-11-23,
 ch_727jjsn2ns,cine-plus-premier.be,Cine+ Premier,Ciné+ Premier Belgique,be,active,,,https://www.canalplus.com/chaines/cineplus,2026-11-23,
-ch_ghmn7fq5kk,cine-plus-premier.fr,Cine+ Premier,Ciné+ Premier,fr,active,,,,2026-11-26,
+ch_ghmn7fq5kk,cine-plus-premier.fr,Cine+ Premier,Ciné+ Premier;Ciné+ Première;Ciné Premier,fr,active,,,,2026-11-26,2026-12-07
 ch_988ycz5aqc,cine-plus.ua,Cine+,,ua,active,,,https://cineplus.volia.com/,2026-11-23,
 ch_amm1ezbt2e,cine-por-movistar-plus-plus.es,Cine por Movistar Plus+,Estrenos por Movistar Plus+;Movistar Estrenos;Canal+ Estrenos,es,active,,,https://www.movistar.es/particulares/movistarplus/estrenos-cine,2026-11-23,
 ch_b42hkqjp98,cine-premiere.us,Cine Premiere,,us,active,,,https://pluto.tv/en/live-tv/cine-premiere,2026-11-23,
@@ -6423,7 +6423,7 @@ ch_v1aa19mtrn,combate.br,Combate,,br,active,,,http://combate.globo.com/,2026-11-
 ch_d4n0f5w8te,comedia-a-lo-bestia-de-pluto-tv.de,Comedia a lo bestia de Pluto TV,,de,active,,,https://pluto.tv/live-tv/comedia-a-lo-bestia-de-pluto-tv-es/details,2026-11-23,
 ch_p7gfmywkmm,comedia-made-in-spain.us,Comedia Made in Spain,,us,active,,,https://pluto.tv/en/live-tv/comedia-made-in-spain-es,2026-11-23,
 ch_eq2c2k5mq7,comedia-por-movistar-plus-plus.es,Comedia por Movistar Plus+,Movistar Comedia;Canal+ Comedia;Canal+ Cine 2,es,active,,,https://www.movistar.es/particulares/movistarplus/estrenos-cine,2026-11-23,
-ch_6chtjc5ptz,comedie-plus.fr,Comedie+,Comédie+,fr,active,,,http://www.comedieplus.fr/,2026-11-23,
+ch_6chtjc5ptz,comedie-plus.fr,Comedie+,Comédie+;Comédie,fr,active,,,http://www.comedieplus.fr/,2026-11-23,2026-12-07
 ch_k6h8fgy9gh,comedy-central-africa.us,Comedy Central Africa,,us,active,,,http://www.comedycentralafrica.com/,2026-11-23,
 ch_vabydd7hy0,comedy-central-animation.us,Comedy Central Animation,,us,active,,,https://pluto.tv/it/live-tv/comedy-central-animation,2026-11-23,
 ch_5v7j2944vs,comedy-central-brasil.br,Comedy Central Brasil,C.C; Comedy Central WebTV,br,active,,,,2026-11-23,
@@ -9001,7 +9001,7 @@ ch_m5yapyf1gg,emcali-tv.co,EMCALI TV,Canal 102,co,active,,,https://www.emcali.co
 ch_drnqe57kym,emci-tv-afrique.cd,EMCI TV Afrique,,cd,active,,,https://emcitv.com/direct/kinshasa/,2026-11-23,
 ch_3g3yhek734,emci-tv-america.ca,EMCI TV America,EMCI TV Amérique,ca,active,,,https://emcitv.com/direct/montreal/,2026-11-23,
 ch_z5027f3t0e,emci-tv-europe.fr,EMCI TV Europe,,fr,active,,,https://emcitv.com/direct/paris/,2026-11-23,
-ch_7xfs9em0k2,emci-tv.fr,EMCI TV,,fr,active,,,https://emcitv.com/direct/,2026-11-23,
+ch_7xfs9em0k2,emci-tv.fr,EMCI TV,EMCI,fr,active,,,https://emcitv.com/direct/,2026-11-23,2026-12-07
 ch_xmzs124kzq,emergencia-911.us,Emergencia 911,,us,active,,,https://pluto.tv/en/live-tv/emergencia-911,2026-11-23,
 ch_s4w3zjx3n4,emilia-romagna-24.it,Emilia-Romagna 24,,it,active,,,https://www.modenaindiretta.it/,2026-11-23,
 ch_eh4yfqzfcm,emisora-comunitaria-104-1-fm.co,Emisora Comunitaria 104.1 FM,Emisora Comunitaria de Florencia,co,active,,,https://104florencia.co/,2026-11-24,
@@ -9477,15 +9477,15 @@ ch_r0njytp2y4,eurosport-360-29.fr,Eurosport 360 29,,fr,active,ch_3wbtwbzmn2,,,20
 ch_rn70g8d6kv,eurosport-360-30.fr,Eurosport 360 30,,fr,active,ch_3wbtwbzmn2,,,2026-11-24,2026-11-24
 ch_0z623qqj1q,eurosport-360-31.fr,Eurosport 360 31,,fr,active,ch_3wbtwbzmn2,,,2026-11-24,2026-11-24
 ch_ffrjf3qmjq,eurosport-360-32.fr,Eurosport 360 32,,fr,active,ch_3wbtwbzmn2,,,2026-11-24,2026-11-24
-ch_p6f8pfy44n,eurosport-360-hd-1.fr,Eurosport 360 HD 1,Eurosport 360 1,fr,active,,,https://eurosport.com/,2026-11-23,2026-11-24
-ch_tfgr8wk115,eurosport-360-hd-2.fr,Eurosport 360 HD 2,,fr,active,,,https://eurosport.com/,2026-11-23,
-ch_91qwf9ztk7,eurosport-360-hd-3.fr,Eurosport 360 HD 3,,fr,active,,,https://eurosport.com/,2026-11-23,
-ch_3yp16efs0r,eurosport-360-hd-4.fr,Eurosport 360 HD 4,,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-11-24
-ch_wtqm0ckf1j,eurosport-360-hd-5.fr,Eurosport 360 HD 5,,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-11-24
-ch_m36zazxhvm,eurosport-360-hd-6.fr,Eurosport 360 HD 6,,fr,active,,,https://eurosport.com/,2026-11-23,
-ch_kxb44jk17p,eurosport-360-hd-7.fr,Eurosport 360 HD 7,,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-11-24
-ch_49eya2amxj,eurosport-360-hd-8.fr,Eurosport 360 HD 8,,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-11-24
-ch_hr3cb9xx6x,eurosport-360-hd-9.fr,Eurosport 360 HD 9,,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-11-24
+ch_p6f8pfy44n,eurosport-360-hd-1.fr,Eurosport 360 HD 1,Eurosport 360 1,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_tfgr8wk115,eurosport-360-hd-2.fr,Eurosport 360 HD 2,Eurosport 360 2,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_91qwf9ztk7,eurosport-360-hd-3.fr,Eurosport 360 HD 3,Eurosport 360 3,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_3yp16efs0r,eurosport-360-hd-4.fr,Eurosport 360 HD 4,Eurosport 360 4,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_wtqm0ckf1j,eurosport-360-hd-5.fr,Eurosport 360 HD 5,Eurosport 360 5,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_m36zazxhvm,eurosport-360-hd-6.fr,Eurosport 360 HD 6,Eurosport 360 6,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_kxb44jk17p,eurosport-360-hd-7.fr,Eurosport 360 HD 7,Eurosport 360 7,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_49eya2amxj,eurosport-360-hd-8.fr,Eurosport 360 HD 8,Eurosport 360 8,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
+ch_hr3cb9xx6x,eurosport-360-hd-9.fr,Eurosport 360 HD 9,Eurosport 360 9,fr,active,ch_3wbtwbzmn2,,https://eurosport.com/,2026-11-23,2026-12-07
 ch_3wbtwbzmn2,eurosport-360.fr,Eurosport 360,,fr,active,,,,2026-11-24,
 ch_5hp9jq0d1v,eurosport-4-polska.pl,Eurosport 4 Polska,,pl,active,,,,2026-11-23,
 ch_2t7jk226dt,eurosport-4.fr,Eurosport 4,,fr,active,,,https://eurosport.com/,2026-11-23,
@@ -10500,13 +10500,13 @@ ch_bjpcnwe725,france-24-wppt.fr,France 24 WPPT,,fr,active,ch_g10p50m1mx,,https:/
 ch_hxrd5qhv5k,france-24-wtbs-ld.fr,France 24 WTBS-LD,,fr,active,ch_g10p50m1mx,,https://www.france24.com/,2026-11-23,
 ch_g10p50m1mx,france-24.fr,France 24,,fr,active,,,https://www.france24.com/,2026-11-23,
 ch_8tdwnqe2sj,france-3-alpes.fr,France 3 Alpes,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
-ch_dhk02zjhwa,france-3-alsace.fr,France 3 Alsace,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
+ch_dhk02zjhwa,france-3-alsace.fr,France 3 Alsace,F3 Alsace,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,2026-12-07
 ch_6k27gzypbp,france-3-aquitaine.fr,France 3 Aquitaine,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_txmheennap,france-3-auvergne.fr,France 3 Auvergne,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_xc5ksazm17,france-3-basse-normandie.fr,France 3 Basse-Normandie,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_txc5ds7w6g,france-3-bourgogne.fr,France 3 Bourgogne,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_qx33j6bqag,france-3-bretagne.fr,France 3 Bretagne,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
-ch_rt7amf1rea,france-3-centre-val-de-loire.fr,France 3 Centre-Val de Loire,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
+ch_rt7amf1rea,france-3-centre-val-de-loire.fr,France 3 Centre-Val de Loire,France 3 Centre,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,2026-12-07
 ch_hxa8d1gcy1,france-3-champagne-ardenne.fr,France 3 Champagne-Ardenne,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_0806pggh2p,france-3-corse-via-stella.fr,France 3 Corse Via Stella,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_3h9xssfmqj,france-3-cote-d-azur.fr,France 3 Cote d'Azur,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
@@ -10516,9 +10516,9 @@ ch_2fxz2crt9y,france-3-languedoc-roussillon.fr,France 3 Languedoc-Roussillon,,fr
 ch_demebf4dxq,france-3-limousin.fr,France 3 Limousin,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_rpkg6ph0hb,france-3-lorraine.fr,France 3 Lorraine,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_x7jrpweap3,france-3-midi-pyrenees.fr,France 3 Midi-Pyrenees,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
-ch_dvf5k61k5t,france-3-nord-pas-de-calais.fr,France 3 Nord Pas-de-Calais,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
+ch_dvf5k61k5t,france-3-nord-pas-de-calais.fr,France 3 Nord Pas-de-Calais,France 3 Nord PDC,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,2026-12-07
 ch_frct59pzyv,france-3-nouvelle-aquitaine-et-noa.fr,France 3 Nouvelle-Aquitaine et NoA,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
-ch_x74jm782ey,france-3-paris-ile-de-france.fr,France 3 Paris Ile-de-France,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
+ch_x74jm782ey,france-3-paris-ile-de-france.fr,France 3 Paris Ile-de-France,France 3 Paris IDF,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,2026-12-07
 ch_xjb7q0wnrt,france-3-pays-de-la-loire.fr,France 3 Pays de la Loire,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_p64ftqqf43,france-3-picardie.fr,France 3 Picardie,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
 ch_8r0r5a925y,france-3-poitou-charentes.fr,France 3 Poitou-Charentes,,fr,active,ch_1r840gxdj5,,https://www.france.tv/france-3/,2026-11-23,
@@ -12754,7 +12754,7 @@ ch_867x9xebm8,info7.mx,INFO7,,mx,active,,,https://www.info7.mx/tv-en-vivo,2026-1
 ch_k9dkt839z3,informacion-tv.es,Informacion TV,Información TV,es,active,,,https://www.informacion.es/,2026-11-23,
 ch_dwr2yjtgwp,informe-tv.do,Informe TV,,do,active,,,https://dominicanchannels.com/informe-tv/,2026-11-23,
 ch_rdpc2pe1as,informer-tv.rs,Informer TV,Информер ТВ,rs,active,,,https://www.informer.rs/,2026-11-23,
-ch_jymnrzm7sk,infosport-plus.fr,Infosport+,,fr,active,,,https://www.canalplus.com/chaines/infosportplus,2026-11-23,
+ch_jymnrzm7sk,infosport-plus.fr,Infosport+,Infosport,fr,active,,,https://www.canalplus.com/chaines/infosportplus,2026-11-23,2026-12-07
 ch_p2m4j94k8v,ingenio-fm.ar,Ingenio FM,,ar,active,,,https://www.ingeniofm.com/,2026-11-24,
 ch_617mj5tt99,ingenio-tv.mx,Ingenio TV,,mx,active,,,https://aprende.gob.mx/,2026-11-24,
 ch_5q0g98cb5d,ingoma-tv.zm,Ingoma TV,,zm,active,,,,2026-11-23,
@@ -17054,7 +17054,7 @@ ch_56zmsbhe2s,muscel-tv.ro,Muscel TV,,ro,active,,,http://musceltv.ro/site/,2026-
 ch_kn4ec5ps6v,museum-tv-english.fr,Museum TV English,,fr,active,,,https://www.museumtv.art/,2026-11-23,
 ch_hm741afx7m,museum-tv-fast.us,Museum TV Fast,,us,active,,,,2026-11-23,
 ch_rd39w9z97e,museum-tv-french.fr,Museum TV French,,fr,active,,,https://www.museumtv.art/,2026-11-23,
-ch_4zjxanm4n9,museum-tv.fr,Museum TV,,fr,active,,,,2026-11-24,
+ch_4zjxanm4n9,museum-tv.fr,Museum TV,Museum,fr,active,,,,2026-11-24,2026-12-07
 ch_fnxpbqfzar,music-air.jp,Music Air,ミュージック・エア,jp,active,,,https://www.musicair.co.jp/,2026-11-23,
 ch_yx8f5jx13s,music-and-memories.uk,Music & Memories,Spotlight TV;Keep It Country,uk,active,,,https://musicandmemories.uk/,2026-11-23,
 ch_mrm4jc139v,music-box-brazil.br,Music Box Brazil,,br,active,,,https://boxbrazil.tv.br/prime-box-brazil/,2026-11-24,
@@ -18186,7 +18186,7 @@ ch_cjabbd1222,nickelodeon-east-hd.us,Nickelodeon East HD,,us,active,ch_4mbptcc25
 ch_eeczj5a0md,nickelodeon-en-espanol.us,Nickelodeon en espanol,Nickelodeon en español,us,active,,,https://pluto.tv/live-tv/nick-en-espanol/details,2026-11-23,
 ch_a094ap86rc,nickelodeon-flanders.be,Nickelodeon Flanders,,be,active,,,http://www.nickelodeon.be/,2026-11-23,
 ch_c28j3je49y,nickelodeon-global.uk,Nickelodeon Global,Nickelodeon CEE;Nickelodeon Europe,uk,active,,,https://www.nick.com/global,2026-11-23,
-ch_teza9k3w9j,nickelodeon-junior.fr,Nickelodeon Junior,Nickelodéon Junior,fr,active,,,https://www.nickelodeonjunior.fr/,2026-11-23,
+ch_teza9k3w9j,nickelodeon-junior.fr,Nickelodeon Junior,Nickelodéon Junior;Nickelodeon Jr,fr,active,,,https://www.nickelodeonjunior.fr/,2026-11-23,2026-12-07
 ch_wma2rgwnrw,nickelodeon-latin-america-north.mx,Nickelodeon Latin America North,,mx,active,ch_yfzkwk69da,,http://nickelodeon.la/,2026-11-23,
 ch_yfzkwk69da,nickelodeon-latin-america.us,Nickelodeon Latin America,,us,active,,,http://nickelodeon.la/,2026-11-23,
 ch_mnsp1d6918,nickelodeon-plus-1.fr,Nickelodeon +1,,fr,active,ch_cbj19tf6kj,1,http://www.nickelodeon.fr/,2026-12-05,
@@ -18462,7 +18462,7 @@ ch_y35gvgtq2y,novelas-caracol.co,Novelas Caracol,,co,active,,,http://caracolinte
 ch_gh3ns714se,novelas-con-la-abuela.us,Novelas con la abuela,,us,active,,,https://pluto.tv/en/live-tv/novelas-con-la-abuela,2026-11-23,
 ch_n3ms9kqycb,novelas-plus-1.pl,Novelas+ 1,,pl,active,ch_26enb6ee9g,,,2026-11-23,
 ch_26enb6ee9g,novelas-plus.pl,Novelas+,,pl,active,,,,2026-11-23,
-ch_whk4cp3tfh,novelas-tv.fr,Novelas TV,,fr,active,,,https://www.novelas.tv/,2026-11-23,
+ch_whk4cp3tfh,novelas-tv.fr,Novelas TV,Novelas,fr,active,,,https://www.novelas.tv/,2026-11-23,2026-12-07
 ch_df6jsc396d,novelisima-kaap-ld.us,Novelisima KAAP-LD,,us,active,ch_9rvzxrkfjm,,https://www.novelisima.com/live-broadcast,2026-11-23,
 ch_gngjn25d21,novelisima-kmce-ld.us,Novelisima KMCE-LD,,us,active,ch_9rvzxrkfjm,,https://www.novelisima.com/live-broadcast,2026-11-23,
 ch_74gtz057n5,novelisima-ktas.us,Novelisima KTAS,,us,active,ch_9rvzxrkfjm,,https://www.novelisima.com/live-broadcast,2026-11-23,
@@ -19344,7 +19344,7 @@ ch_dg71btrq1g,paragliding-tv.at,Paragliding TV,,at,active,,,https://www.paraglid
 ch_14wegkgav7,paraguari-tv.py,Paraguari TV,Paraguarí TV,py,active,,,,2026-11-24,
 ch_efr6wk5272,paraguay-tv.py,Paraguay TV,,py,active,,,https://www.paraguaytv.gov.py/,2026-11-23,
 ch_5jc76twfrm,paralelo-20-650-am.mx,Paralelo 20 650 AM,,mx,active,,,https://paraleloveinte.com/,2026-11-24,
-ch_wq9v3by7ph,paramount-channel-offset.fr,Paramount Channel Offset,Paramount Channel Décalé,fr,active,,,http://www.paramountchannel.fr/,2026-11-23,
+ch_wq9v3by7ph,paramount-channel-offset.fr,Paramount Channel Offset,Paramount Channel Décalé;Paramount Décalé,fr,active,,,http://www.paramountchannel.fr/,2026-11-23,2026-12-07
 ch_44wna7rr5w,paramount-movie-channel.us,Paramount Movie Channel,,us,active,,,https://pluto.tv/en/live-tv/paramount-movie-channel,2026-11-23,
 ch_4bkkefgsx9,paramount-network-asia.us,Paramount Network Asia,,us,active,,,https://www.paramountnetwork.com/,2026-11-23,
 ch_k7zhsmws8q,paramount-network-de-pluto.us,Paramount Network de Pluto,,us,active,,,,2026-11-23,
@@ -20464,7 +20464,7 @@ ch_zc131p3d96,pittsburgh-faith-and-family-channel-wkbs-tv.us,Pittsburgh Faith & 
 ch_7fbbx01cjd,pittsburgh-faith-and-family-channel.us,Pittsburgh Faith & Family Channel,PFFC,us,active,,,https://ctvn.org/pittsburgh-faith-family-channel/,2026-11-23,
 ch_g9jx46tvqn,pitufo-tv.us,Pitufo TV,,us,active,,,,2026-11-23,
 ch_n9855yg46r,piuratv.pe,PiuraTV,,pe,active,,,,2026-11-24,
-ch_2x5et5zgnb,piwi-plus.fr,Piwi+,,fr,active,,,http://www.piwi.tv/,2026-11-23,
+ch_2x5et5zgnb,piwi-plus.fr,Piwi+,Piwi,fr,active,,,http://www.piwi.tv/,2026-11-23,2026-12-07
 ch_bk875bgk1r,pixel-tv.pl,Pixel TV,,pl,active,,,,2026-11-23,
 ch_dt3zyk240j,pixel-tv.ua,Pixel TV,Піксель TV,ua,active,,,http://pixelua.tv/,2026-11-23,
 ch_7f94r6rk3n,pixl-tv.us,PixL TV,,us,active,,,http://pixltv.com/,2026-11-23,
@@ -20492,7 +20492,7 @@ ch_20mbz5cygf,planetatv-movie.cl,PlanetaTV Movie,,cl,active,,,https://planetatv.
 ch_c5x0rr6gck,planetatv-music.cl,PlanetaTV Music,,cl,active,,,https://planetatv.online/,2026-11-24,
 ch_x2p42n5rt6,planete-plus-aventure.fr,Planete+ Aventure,Planète+ Aventure;Planète+ A&E;Planète+ Action & Expérience;Planète+ A&E;Planète No Limit;Planète Choc;Planète Future;Planète Futur;Forum Planète,fr,active,,,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,
 ch_f3fy0n6mdh,planete-plus-canada.ca,Planete+ Canada,Planète+ Canada,ca,active,,,http://www.planetepluscanada.ca/,2026-11-23,
-ch_pa2nwa8cfb,planete-plus-crime.fr,Planete+ Crime,Planète+ Crime;Planète+ Crime+Investigation;Planète+ CI;Planète+ Justice;Planète Justice,fr,active,,,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,
+ch_pa2nwa8cfb,planete-plus-crime.fr,Planete+ Crime,Planète+ Crime;Planète+ Crime+Investigation;Planète+ CI;Planète+ Justice;Planète Justice;Planète CI,fr,active,,,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,2026-12-07
 ch_57zv1wz06x,planete-plus.fr,Planete+,Planète+,fr,active,,,http://planeteplus.com/,2026-11-23,
 ch_zqz738gnxb,planete-plus.pl,Planete+,,pl,active,,,http://www.planeteplus.pl/,2026-11-23,
 ch_ddjhvzmdrb,plano-tv.us,Plano TV,PTV,us,active,,,https://www.plano.gov/1565/Plano-TV,2026-11-23,
@@ -23656,7 +23656,7 @@ ch_vzhj64qzdj,sci-fi.au,Sci-Fi,FOX Sci-Fi,au,active,,,https://www.foxtel.com.au/
 ch_0xhaq6jqht,sci-fi.pl,Sci Fi,,pl,active,,,http://www.scifiuniversal.pl/,2026-11-23,
 ch_pshwsr3t6s,sci-fi.rs,Sci Fi,Scifi Србија,rs,active,,,https://scifi.rs/,2026-11-23,
 ch_54f1vzrk2x,sci-fi.ru,.sci-fi,,ru,active,,,https://mt.media/channels/sci-fi/,2026-11-23,
-ch_jfa3rh3p3r,science-and-vie-tv.fr,Science & Vie TV,,fr,active,,,http://www.science-et-vie.tv/,2026-11-23,
+ch_jfa3rh3p3r,science-and-vie-tv.fr,Science & Vie TV,Science et Vie TV;Science et Vie,fr,active,,,http://www.science-et-vie.tv/,2026-11-23,2026-12-07
 ch_1nask7f8k8,science-west.us,Science West,,us,active,ch_cps9970veg,,http://www.sciencechannel.com/,2026-11-23,
 ch_cps9970veg,science.us,Science,,us,active,,,http://www.sciencechannel.com/,2026-11-23,
 ch_1eqe8ysx19,scientology-network-kscn-tv.us,Scientology Network KSCN-TV,,us,active,ch_5syz70tjx9,,https://www.scientology.tv/,2026-11-23,
@@ -26191,7 +26191,7 @@ ch_wkcbccpqh5,tele-one-16.it,Tele One 16,,it,active,,,https://www.mediaoneonline
 ch_dgwtvdznbs,tele-oriental.do,Tele Oriental,,do,active,,,https://teleoriental.com.do/,2026-11-23,
 ch_bc4b2efcth,tele-pam.us,Tele Pam,,us,active,,,http://telepam.tv/,2026-11-23,
 ch_531wh41rrb,tele-pegaso-catania.it,Tele Pegaso Catania,,it,active,,,,2026-11-23,
-ch_zthbdte16b,tele-peyi.gf,Télé Péyi,,gf,active,,,,2026-11-27,
+ch_zthbdte16b,tele-peyi.gf,Télé Péyi,Télé Péyi Guyane,gf,active,,,,2026-11-27,2026-12-07
 ch_dyaf536b5v,tele-pinar.cu,Tele Pinar,,cu,active,,,https://www.telepinar.cu/,2026-11-23,
 ch_drddznf9ce,tele-pluriel.ht,Tele Pluriel,Télé Pluriel,ht,active,,,https://teleplurielhaiti.com/,2026-11-23,
 ch_q9ejsktf0f,tele-proyecto-tv.do,Tele Proyecto TV,,do,active,,,https://dominicanchannels.com/teleproyecto/,2026-11-23,
@@ -27636,7 +27636,7 @@ ch_rerdeqym92,tnc-tv-ed.us,TNC-TV-ED,Newbury Public/Education Channel,us,active,
 ch_x4nx0a4hfv,tnc-tv.us,TNC-TV,Newbury Government Channel,us,active,,,http://50.252.213.205/CablecastPublicSite/watch/1?channel=1,2026-11-23,
 ch_b6h9ny1e4r,tnc10.bz,TNC10,The National Channel 10,bz,active,,,https://tnc.bz/,2026-11-23,
 ch_xd5p4g9xfv,tne.cl,TNE,,cl,active,,,https://www.tnetv.cl/,2026-11-24,
-ch_k9r5h926gt,tnh.ht,TNH,,ht,active,,,,2026-11-27,
+ch_k9r5h926gt,tnh.ht,TNH,TNH Haïti,ht,active,,,,2026-11-27,2026-12-07
 ch_ehy66zeg6c,tnn16.th,TNN16,TNN24;News 24;UBC News;UTV News;IBC News,th,active,,,https://www.tnnthailand.com/,2026-11-23,
 ch_t1zwn5h968,tno-radio.ve,TNO Radio,,ve,active,,,https://tnoradio.com/,2026-11-24,
 ch_p378eft8bw,tnt-africa.uk,TNT Africa,Turner Classic Movies,uk,active,,,https://www.tnt.africa/,2026-11-23,
@@ -27840,7 +27840,7 @@ ch_mekd2xsj5r,trace-urban-caribbean-and-indian-ocean.fr,Trace Urban Caribbean An
 ch_95rk5qg8jz,trace-urban-international-hd.fr,Trace Urban International HD,,fr,active,ch_1sjhddzwee,,https://fr.trace.tv/trace-urban/,2026-11-23,
 ch_a83ztdh5s0,trace-urban-southern-africa.fr,Trace Urban Southern Africa,,fr,active,ch_1sjhddzwee,,https://fr.trace.tv/trace-urban/,2026-11-23,
 ch_1sjhddzwee,trace-urban.fr,Trace Urban,Trace TV,fr,active,,,https://fr.trace.tv/trace-urban/,2026-11-23,
-ch_zydhay0cbc,trace-vanilla-islands.fr,Trace Vanilla Islands,,fr,active,,,https://trace.company/activities/television/trace-vanillaislands/,2026-11-23,
+ch_zydhay0cbc,trace-vanilla-islands.fr,Trace Vanilla Islands,Trace Vanilla,fr,active,,,https://trace.company/activities/television/trace-vanillaislands/,2026-11-23,2026-12-07
 ch_xcs2en2yfm,trace-vault.uk,Trace Vault,,uk,active,,,https://trace.tv/uk/,2026-11-23,
 ch_w52z290rk6,trace-xmas.uk,Trace Xmas,,uk,active,,,https://trace.tv/uk/,2026-11-23,
 ch_0hxkfeymh4,trailer-park-boys-the-swearnet-show.us,Trailer Park Boys: The SwearNet Show,,us,active,,,https://watch.plex.tv/live-tv/channel/trailer-park-boys-the-swearnet-show,2026-11-23,
@@ -28297,7 +28297,7 @@ ch_3mme9acz6c,tv-brasil-internacional.br,TV Brasil Internacional,,br,active,,,ht
 ch_vqsf7t39w1,tv-brasil-oeste.br,TV Brasil Oeste,TVO,br,active,,,http://www.tbomt.com.br/,2026-11-24,
 ch_dt356gdm9t,tv-brasil.br,TV Brasil,,br,active,,,https://tvbrasil.ebc.com.br/,2026-11-23,
 ch_me0m4f6fs3,tv-bratislava.sk,TV Bratislava,,sk,active,,,https://www.tvbratislava.sk/,2026-11-23,
-ch_5ypknp86d7,tv-breizh.fr,TV Breizh,,fr,active,,,https://www.tvbreizh.fr/,2026-11-23,
+ch_5ypknp86d7,tv-breizh.fr,TV Breizh,Breizh,fr,active,,,https://www.tvbreizh.fr/,2026-11-23,2026-12-07
 ch_40r15dcsgz,tv-brics-portuguese.br,TV BRICS Portuguese,,br,active,,,,2026-11-24,
 ch_ysbzfxwzf1,tv-brics-spanish.es,TV BRICS Spanish,TV BRICS Español,es,active,,,,2026-11-23,
 ch_20tmap81dv,tv-brno-1.cz,TV Brno 1,,cz,active,,,https://tvbrno1.cz/,2026-11-23,
@@ -29855,7 +29855,7 @@ ch_5p8th6r85s,usa-today-sports.us,USA TODAY SPORTS,,us,active,,,https://watch.pl
 ch_33qwn2ay84,usa-today.us,USA TODAY,,us,active,,,https://www.usatoday.com/,2026-11-23,
 ch_qbsxs9pgze,usadba.ru,Usadba,Усадьба,ru,active,,,http://usadba.tv/,2026-11-23,
 ch_arh7ry8wt8,usedom-tv.de,Usedom TV,,de,active,,,https://www.usedomtv.de/,2026-11-23,
-ch_9zx78cbf8s,ushuaia-tv.fr,Ushuaia TV,Ushuaïa TV,fr,active,,,https://www.ushuaiatv.fr/,2026-11-23,
+ch_9zx78cbf8s,ushuaia-tv.fr,Ushuaia TV,Ushuaïa TV;Ushuaïa,fr,active,,,https://www.ushuaiatv.fr/,2026-11-23,2026-12-07
 ch_qh2ahn87a0,usil-tv.pe,USIL TV,,pe,active,,,https://usil.tv/,2026-11-24,
 ch_wpb44t42h1,usmptv.pe,USMPTV,,pe,active,,,https://usmptv.pe/,2026-11-24,
 ch_cxbmm40bwr,uspeh.ru,Uspeh,Успех,ru,active,,,https://www.uspeh-tv.ru/,2026-11-23,
