@@ -39,8 +39,11 @@ def credentials() -> tuple[str, str] | None:
     return (login, password) if login and password else None
 
 
+_refused = [False]              # the credentials were refused once: not asked again in this run
+
+
 def enabled() -> bool:
-    return credentials() is not None
+    return credentials() is not None and not _refused[0]
 
 
 def _serp():
@@ -56,13 +59,31 @@ def _serp():
 serp = _serp                    # replaced in tests
 
 
+def _message(body) -> str:
+    """The API's own message in an error body ({"status_code": ..., "status_message": ...}), on one line."""
+    import json
+    try:
+        data = json.loads(body or '{}')
+        return f'{data.get("status_code")} {data.get("status_message")}'
+    except (ValueError, TypeError, AttributeError):
+        return ''
+
+
 def _answer(method: str, *args) -> dict:
     """One call of the client (a method of SerpApi), its answer as a dictionary; any failure is a DownloadError."""
-    from dataforseo_client.exceptions import OpenApiException
+    from dataforseo_client.exceptions import ApiException, OpenApiException
     try:
         data = getattr(serp(), method)(*args, _request_timeout=TIMEOUT).to_dict()
+    except ApiException as exc:
+        if exc.status == 401:
+            # wrong login or password (the account's instead of the API's): said once, then the source is off
+            _refused[0] = True
+            raise net.DownloadError('DataForSEO refused the credentials (401): DATAFORSEO_LOGIN and DATAFORSEO_PASSWORD '
+                                    'must be the API login and password of https://app.dataforseo.com/api-access, '
+                                    "not the account's; DataForSEO is not asked again in this run") from exc
+        raise net.DownloadError(f'DataForSEO: HTTP {exc.status} {_message(exc.body) or exc.reason}') from exc
     except (OpenApiException, OSError, ValueError) as exc:
-        raise net.DownloadError(f'DataForSEO: {type(exc).__name__}: {exc}') from exc
+        raise net.DownloadError(f'DataForSEO: {type(exc).__name__}: {str(exc).splitlines()[0]}') from exc
     if data.get('status_code') != OK:
         raise net.DownloadError(f'DataForSEO: {data.get("status_code")} {data.get("status_message")}')
     return data
