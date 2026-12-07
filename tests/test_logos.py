@@ -1454,13 +1454,29 @@ def test_with_a_gate_open_each_decision_names_its_case_and_needs_a_proof_when_it
     assert cli.main([*root, 'keep', F3, '--case', f'n:{F3}', '--reason', 'on its site',
                      '--proof', 'https://france3.example/']) == 0
     assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'old']) == 1
-    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'no proof',
-                     '--unconfirmed']) == 0
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', 'not found',
+                     '--unconfirmed']) == 1                                            # which pages?
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason',
+                     'no web check done', '--unconfirmed', '--tried', 'https://tf1.example/']) == 1
+    assert cli.main([*root, 'reject', TF1, '--base', str(base), '--case', f'u:{TF1}', '--reason', ('old drawing on '
+                     'its site'), '--unconfirmed', '--tried', 'https://tf1.example/']) == 0
     assert Database(db.root).load().logos[(TF1, '')].origin == 'https://example.org/old.png'
     _, cases, path = ledger.paths(db.root)
     assert [(d['case'], d['action'], d['class']) for d in ledger.read(path)] == [
         (f'n:{F3}', 'keep', 'A'), (f'u:{TF1}', 'unconfirmed', 'A')]
     assert ledger.pending(ledger.read_cases(cases), ledger.read(path)) == []
+
+
+def test_a_logo_refused_or_set_aside_settles_its_other_cases():
+    from worldwide_tv_logos import ledger
+    cases = {k: {'key': k, 'kind': k[0], 'channel': k.split(':')[1]} for k in
+             (f'u:{TF1}', f'b:{TF1}', f'n:{F3}', f'b:{F3}', f'k:{TF1}:{F3}')}
+    assert ledger.pending(cases, [{'case': f'u:{TF1}', 'action': 'unconfirmed', 'channel': TF1},
+                                  {'case': f'n:{F3}', 'action': 'keep', 'channel': F3}]) == [f'b:{F3}', f'k:{TF1}:{F3}']
+    # set again after a refusal: the new logo's other cases are open again
+    assert ledger.pending(cases, [{'case': f'u:{TF1}', 'action': 'reject', 'channel': TF1},
+                                  {'case': f'u:{TF1}', 'action': 'set', 'channel': TF1}]) == [
+        f'b:{TF1}', f'n:{F3}', f'b:{F3}', f'k:{TF1}:{F3}']
 
 
 def test_the_gate_keeps_proven_logos_and_puts_back_the_rest(db, tmp_path_factory):

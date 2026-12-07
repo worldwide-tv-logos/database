@@ -135,6 +135,10 @@ is retried, never cached.
   - each decision names its case and says why: `keep <id> --case <key> --reason "..."`, `set ... --case`,
     `reject ... --case` (`--unconfirmed` when no proof was found), `remove <id> --case k:...`; a key that is not a
     case of the harvest, an action its kind does not allow or another channel than the case's is refused;
+  - a logo is set aside for what the pages showed, never unlooked: `reject --unconfirmed` names each page you
+    opened that did not confirm it (`--tried <url>`, repeated), unless the harvest has its own proof, and a reason
+    that says nothing was checked ("no web check done") is refused (in December 2026 an epg review dismissed its
+    100 cases that way);
   - a decision that vouches for a logo needs `--proof <page>` unless the harvest has its own proof (the logo FOUND
     on the channel's confirmed website, or Wikidata/Wikipedia): keeping a new logo, keeping an update with a
     DIFFERENT drawing or a `b:` case, `set` (except the brand's logo on a `b:` case); refusing for good and `remove`

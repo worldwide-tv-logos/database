@@ -21,7 +21,9 @@ from pathlib import Path
 
 ROOT = Path(os.environ.get('CLAUDE_PROJECT_DIR') or Path(__file__).resolve().parents[2])
 GATE = ROOT / 'temp' / 'gate'
-MAX_REFUSALS = 5
+# below the CLI's own limit of structured outputs refused (5: the run then ends with
+# error_max_structured_output_retries and no answer, measured on the hunt of Ireland of 2026-12-07)
+MAX_REFUSALS = 3
 PROTECTED = ('data/', 'logos/', 'sources/', 'missing/', 'temp/decisions.jsonl', 'temp/gate/', 'temp/harvest/',
              '.claude/', '.github/')
 
@@ -36,13 +38,18 @@ def pending() -> list[str]:
     cases_path = ROOT / where.read_text(encoding='utf-8').strip() if where.is_file() else None
     if cases_path is None or not cases_path.is_file():
         return []
-    keys = [c['key'] for c in json.loads(cases_path.read_text(encoding='utf-8'))]
+    cases = json.loads(cases_path.read_text(encoding='utf-8'))
     ledger_path = ROOT / 'temp' / 'decisions.jsonl'
-    done = set()
+    decisions = []
     if ledger_path.is_file():
-        done = {json.loads(line)['case'] for line in ledger_path.read_text(encoding='utf-8').splitlines()
-                if line.strip()}
-    return [k for k in keys if k not in done]
+        decisions = [json.loads(line) for line in ledger_path.read_text(encoding='utf-8').splitlines()
+                     if line.strip()]
+    # as worldwide_tv_logos.ledger.pending: a logo refused or set aside settles its other cases
+    done = {d['case'] for d in decisions}
+    last = {d['channel']: d['action'] for d in decisions if d.get('channel')}
+    gone = {ch for ch, action in last.items() if action in ('reject', 'unconfirmed')}
+    return [c['key'] for c in cases if c['key'] not in done
+            and not (c.get('kind') in ('n', 'u', 'b') and c.get('channel') in gone)]
 
 
 def relative(path: str) -> str:

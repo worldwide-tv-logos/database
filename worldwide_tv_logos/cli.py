@@ -630,14 +630,15 @@ def cmd_reject(args, db: Database) -> int:
         return 1
     action = 'unconfirmed' if args.unconfirmed else 'reject'
     try:
-        cls, _ = ledger.check(db.root, args.case, action, channel, reason=args.reason, proof=args.proof)
+        cls, _ = ledger.check(db.root, args.case, action, channel, reason=args.reason, proof=args.proof,
+                              tried=args.tried)
     except ledger.Refused as exc:
         print(f'refused: {exc}')
         return 1
     ops.restore(db, base, channel)
     db.save()
     ledger.record(db.root, args.case, action, channel, value=logo.origin, reason=args.reason, proof=args.proof,
-                  cls=cls)
+                  cls=cls, tried=args.tried)
     if args.unconfirmed:
         print(f'removed {logo.origin} for `{args.channel}` from this pull request (proposed again next time)')
         return 0
@@ -1269,6 +1270,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--unconfirmed', action='store_true',
                    help='no proof found (not wrong): removed from this pull request, proposed again next time')
     p.add_argument('--proof', default='', help='a page that shows it is wrong (required to refuse for good)')
+    p.add_argument('--tried', action='append', default=[],
+                   help='a page you opened that did not confirm the logo (repeat it): required with --unconfirmed '
+                        'in a harvest review')
     p.add_argument('--case', default='', help='key of the harvest case this settles (required with a gate open)')
     p.set_defaults(func=cmd_reject)
     p = sub.add_parser('unreject', help='propose again logos refused before (rows of data/rejected.csv)')
