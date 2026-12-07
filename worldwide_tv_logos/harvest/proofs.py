@@ -5,6 +5,10 @@ For each logo kept that does not come from Wikidata or the channel's Wikipedia a
 (sites.find), the logo is looked for on it (seen.seen_on: the same drawing in the page, read plainly or rendered by a
 browser), and the top of the home page is captured (web.screenshot) for the review sheet `sites-NN.png`: the logo
 found next to the website as people see it.
+
+A logo not found that way (a website that refuses robots, a logo shown on another page than the home page) is
+looked for with Google's search by image (sources/dataforseo.py, when its credentials are set): a page of the same
+website that shows it is a proof too ("FOUND on <site> (Google search by image)").
 """
 from __future__ import annotations
 
@@ -18,6 +22,7 @@ from PIL import Image
 from worldwide_tv_logos import net, seen, sites, web
 from worldwide_tv_logos.harvest.candidates import Candidate
 from worldwide_tv_logos.harvest.sheets import website_sheets
+from worldwide_tv_logos.sources import dataforseo, duckduckgo
 
 TRUSTED = {'wikidata', 'wikipedia'}                # the channel's own record: no other proof needed
 
@@ -33,7 +38,8 @@ class Proof:
     def text(self) -> str:
         host = urllib.parse.urlsplit(self.site).hostname or self.site
         where = f'{host}{"" if self.confirmed else " (site not confirmed)"}'
-        return {'found': f'FOUND on {where}', 'not found': f'not found on {where}',
+        how = f' ({self.detail})' if self.result == 'found' and self.detail else ''
+        return {'found': f'FOUND on {where}{how}', 'not found': f'not found on {where}',
                 'unreadable': f'{where} unreadable', 'no website': 'no website found'}[self.result]
 
 
@@ -69,4 +75,24 @@ def check_all(kept: list[tuple[dict, Candidate]], ctx, out: Path, log=print) -> 
                          Image.open(io.BytesIO(proof.screenshot)).convert('RGB')))
     if rows:
         website_sheets(rows, out)
+    reverse_check(kept, proofs, ctx, log)
     return proofs
+
+
+def reverse_check(kept: list[tuple[dict, Candidate]], proofs: dict[str, Proof], ctx, log=print,
+                  search=None) -> None:
+    """Google's search by image for the logos whose website is known but did not show them: a page of that website
+    among the pages that show the logo makes it FOUND there."""
+    todo = {cand.url: c['id'] for c, cand in kept
+            if c['id'] in proofs and proofs[c['id']].site and proofs[c['id']].result in ('not found', 'unreadable')
+            and cand.url.startswith('https://')}
+    if not todo or not (search or dataforseo.enabled()):
+        return
+    pages = (search or dataforseo.reverse)(list(todo), duckduckgo.country_name(ctx.root, ctx.cc),
+                                           (ctx.languages or ['en'])[0], log=log)
+    for url, cid in todo.items():
+        proof = proofs[cid]
+        page = dataforseo.on_site(pages.get(url) or [], proof.site)
+        if page:
+            proof.result, proof.site, proof.detail = 'found', page, 'Google search by image'
+            log(f'{cid}: website {proof.text()}')

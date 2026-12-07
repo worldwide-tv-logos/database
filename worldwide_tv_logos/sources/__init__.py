@@ -4,7 +4,8 @@ of SOURCES: `logos find`, harvests and hunts all go through it, so a source adde
 
 | Source | Rank | Asked | What |
 |---|---|---|---|
-| duckduckgo | 2 | deep | image search "<name> logo", images of 300 px or more, social and stock sites left out |
+| dataforseo | 2 | deep | Google Images "<name> logo" through DataForSEO (paid, needs DATAFORSEO_LOGIN/PASSWORD), the channel's site first |
+| duckduckgo | 2 | deep | only when dataforseo gave nothing: image search "<name> logo", images of 300 px or more, social and stock sites left out |
 | wikidata | 3 | always | current logo of the channel's item (P154, with dates) |
 | wikipedia | 2 | missing | image of the channel's article, in the country's languages then English (local files too) |
 | commons | 2 | missing | Commons files named after the channel with "logo" |
@@ -14,8 +15,9 @@ of SOURCES: `logos find`, harvests and hunts all go through it, so a source adde
 | xmltv-se | 1 | always | xmltv.se vector logos, by XMLTV ID |
 | website | 0 | deep | images named "logo" on the channel's home page |
 
-DuckDuckGo is asked first: it finds the most logos that the other sources miss (see duckduckgo.py), but its results
-are the least sure, so its rank stays below Wikidata's. Rank: at equal quality (SVG, size), the candidate of the higher
+An image search is asked first (Google's through DataForSEO, else DuckDuckGo): it finds the most logos that the
+other sources miss (see dataforseo.py, duckduckgo.py), but its results are the least sure, so its rank stays below
+Wikidata's. Rank: at equal quality (SVG, size), the candidate of the higher
 rank wins. Asked: `always` (local data, or read
 once per country), `missing` (one request or more per channel: only for channels without a logo, unless deep),
 `deep` (hunts and `logos find` only).
@@ -28,6 +30,7 @@ from dataclasses import dataclass
 from worldwide_tv_logos import net
 from worldwide_tv_logos.sources import (
     commons,
+    dataforseo,
     duckduckgo,
     iptvepg,
     iptvorg_logos,
@@ -50,10 +53,12 @@ class Source:
     rank: int
     asked: str            # always | missing | deep
     find: Callable
+    unless: str = ''      # not asked when this source gave candidates for the channel
 
 
 SOURCES = (
-    Source('duckduckgo', 2, 'deep', duckduckgo.find),
+    Source('dataforseo', 2, 'deep', dataforseo.find),
+    Source('duckduckgo', 2, 'deep', duckduckgo.find, unless='dataforseo'),
     Source('wikidata', 3, 'always', wikidata.find),
     Source('wikipedia', 2, 'missing', wikipedia.find),
     Source('commons', 2, 'missing', commons.find),
@@ -72,6 +77,8 @@ def collect(unit: dict, ctx: Context, only: set[str] | None = None) -> list[tupl
     out: list[tuple[str, str]] = []
     for s in SOURCES:
         if only is not None and s.name not in only:
+            continue
+        if s.unless and any(name == s.unless for name, _ in out):
             continue
         if (s.asked == 'deep' and not ctx.deep) or (s.asked == 'missing' and not (ctx.deep or ctx.missing(unit))):
             continue

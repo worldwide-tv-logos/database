@@ -64,7 +64,7 @@ from a harvest. Check the same three points, then:
 |---|---|
 | `sheet --changed` / `--channels A,B` / `--country cc` | contact sheets of logos of the repository (temp/sheets/): look at them instead of opening PNG files one by one |
 | `legibility [--country cc]` | logos whose drawing vanishes on their screen (white letters on light, navy on dark): report and contact sheets in temp/legibility/ |
-| `find <id>` | every candidate for a channel or feed (DuckDuckGo image search first, then Wikidata with its dates, Wikipedia, Commons, iptv-org, iptv-epg, picons, xmltv-se, the channel website), checked, ranked, on a contact sheet (temp/find/<id>/) with the current logo first |
+| `find <id>` | every candidate for a channel or feed (image search first: Google through DataForSEO, else DuckDuckGo; then Wikidata with its dates, Wikipedia, Commons, iptv-org, iptv-epg, picons, xmltv-se, the channel website), checked, ranked, on a contact sheet (temp/find/<id>/) with the current logo first |
 | `set <id> <url>` | add or replace a logo (same preparation and checks as a request) |
 | `keep <id> --case <key> --reason "..." [--proof <page>]` | keep a logo a harvest proposed: the decision is recorded (harvest review) |
 | `reject <channel id> --base ../base --reason "..."` | refuse a logo of a harvest: back to the logo of main, URL never proposed again |
@@ -76,14 +76,15 @@ from a harvest. Check the same three points, then:
 Wikidata gives dates: a logo with an end date, or whose file name gives a period already over ("2011-2017"), is an
 old branding and is never proposed. The website of the channel is the best proof of what is on air now.
 
-**Looking for a missing logo: start with `logos find`**, whose first source is a DuckDuckGo image search ("<name>
-logo", images of 300 px or more, social networks and stock-image sites left out; free, no key, through the `ddgs`
-package, which falls back to Bing). It finds the most logos that the other sources miss (about a quarter of the
+**Looking for a missing logo: start with `logos find`**, whose first source is an image search ("<name> logo"):
+Google Images through DataForSEO when its credentials are set (`DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD`; the
+channel's own website first), otherwise DuckDuckGo (images of 300 px or more, social networks and stock-image sites
+left out; free, no key, through the `ddgs` package, which falls back to Bing). It finds the most logos that the other sources miss (about a quarter of the
 channels without a logo in the 2026-11 hunts of eleven European countries), but its results are the least sure: most
 are photos, posters, older brandings, the brand logo of a numbered channel or a namesake. Look at every candidate on
 the sheet and keep one only when it is clearly this channel's current logo, ideally from its own website or owner
-(the address is under each tile). Searches are spaced (8 s, `WTL_DDG_PAUSE`); a throttled search answers nothing and
-is retried, never cached.
+(the address is under each tile). DuckDuckGo searches are spaced (8 s, `WTL_DDG_PAUSE`); a throttled search answers
+nothing and is retried, never cached.
 
 ## Autonomous work
 
@@ -110,7 +111,9 @@ is retried, never cached.
   channel's website (found by `sites.py`: iptv-org's address, Wikidata's, the home page, or one made from the name,
   confirmed when the name is in its title or domain; read plainly or by a headless browser), and `sites-NN.png` shows
   each logo next to the top of the website. "FOUND" on a confirmed site is a proof; the logo visible on the website
-  capture is one too.
+  capture is one too. A logo the website did not show to us is looked for with Google's search by image
+  (DataForSEO): "FOUND on <site> (Google search by image)" means Google saw it on a page of that website (the page
+  is the proof), which covers websites that refuse robots.
 - Give for every kept logo from such a source the page that confirmed it (`--proof` in a harvest review, one short
   line of the report otherwise), so that anyone can check your decisions.
 - Prefer, in this order: the logo on the channel's own website or press kit, a current Wikidata/Wikimedia Commons
