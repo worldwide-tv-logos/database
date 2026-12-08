@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-360 of 800 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+359 of 800 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -341,6 +341,7 @@
 | `ch_hs0x5xx9ch` | TV Maanaim | TVMaanaim.br |
 | `ch_3j21qnaad3` | TV Mais Familia | TVMaisFamilia.br |
 | `ch_7cvkc0tmha` | TV Mais Marica | TVMaisMarica.br |
+| `ch_ez2dck9ha3` | TV Mar | TVMar.br |
 | `ch_5vnpw7kgvx` | TV Mega Brejo | TVMegaBrejo.br |
 | `ch_g5cn5cnbcv` | TV Milagro | TVMilagro.br |
 | `ch_n51hf4argq` | TV Mirante Cocais | TVMiranteCocais.br |

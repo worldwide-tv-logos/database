@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1715 of 5026 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1715 of 5029 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -193,6 +193,7 @@
 | `ch_6g9msg6vp1` | BATV Public Channel | BATVPublicChannel.us |
 | `ch_n23h3bhw5c` | Bay Voice TV | BayVoiceTV.us |
 | `ch_9ggqye9zgq` | BB&T | BBT.us |
+| `ch_hvtvsrhtq8` | BBC Food | BBCFood.us |
 | `ch_k0d03e79rm` | BBC Kids | BBCKids.us |
 | `ch_m62a1atdvr` | BCAMtv Government Access | BCAMtvGovernmentAccess.us |
 | `ch_51s2rq9ys6` | BCAMtv Public Access | BCAMtvPublicAccess.us |
@@ -1881,6 +1882,7 @@
 | `ch_dkbyhbynze` | NBC Sports Philadelphia Plus | NBCSportsPhiladelphiaPlus.us |
 | `ch_d5jj5hmedh` | NBC Sports Washington Plus | NBCSportsWashingtonPlus.us |
 | `ch_bn158bdead` | NBC True CRMZ | NBCTrueCRMZ.us |
+| `ch_28fwh6023s` | NBCSN | NBCSN.us |
 | `ch_gj4jxrqbrc` | NCAA Season Ticket 0 | NCAASeasonTicket0.us |
 | `ch_vbfejcqcd4` | NCAA Season Ticket 1 | NCAASeasonTicket1.us |
 | `ch_z3nbbab25r` | NCAA Season Ticket 2 | NCAASeasonTicket2.us |
@@ -2071,6 +2073,7 @@
 | `ch_5d2mjrn85y` | Outdoor Channel International | OutdoorChannelInternational.us |
 | `ch_3sj0q8vygz` | P3TV | P3TV.us |
 | `ch_5z2se45wq6` | PAC 14 | PAC14.us |
+| `ch_5de4r8ddph` | Pac-12 Insider | Pac12Insider.us |
 | `ch_38gmd6enjj` | Pacific Blue | PacificBlue.us |
 | `ch_eqf2vn8xvm` | Pacific Island Network | PacificIslandNetwork.us |
 | `ch_xrvad3n8gw` | Pacvia TV | PacviaTV.us |

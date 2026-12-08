@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-300 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+300 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -26,6 +26,7 @@
 | `ch_cdhpev4k8g` | ATN Colors Bangla | ATNColorsBangla.ca |
 | `ch_5wt2d3wk4e` | ATN Colors Marathi | ATNColorsMarathi.ca |
 | `ch_r6fak85mva` | ATN Colors Rishtey | ATNColorsRishtey.ca |
+| `ch_ah4aykc5zj` | ATN Cricket Plus | ATNCricketPlus.ca |
 | `ch_20w8df86d4` | ATN DD Bharati | ATNDDBharati.ca |
 | `ch_5b9j9hvt6k` | ATN DD News | ATNDDNews.ca |
 | `ch_ae5ndxtkfn` | ATN DD Sports | ATNDDSports.ca |
@@ -107,6 +108,7 @@
 | `ch_zyydhdw4rg` | iTV Turkish Music | iTVTurkishMusic.ca |
 | `ch_jetzaq0vny` | iTV Urban Music | iTVUrbanMusic.ca |
 | `ch_hb5rxkgm6a` | Jhankar TV | JhankarTV.ca |
+| `ch_x8xz3bfp9s` | Joy TV | JoyTV.ca |
 | `ch_1ygv1xv2cc` | Just For Laughs Stand-Up | JustForLaughsStandUp.ca |
 | `ch_c7jhdmj0pq` | Kidoodle.TV | KidoodleTV.ca |
 | `ch_5pmg39td2j` | KOTV | KOTV.ca |
@@ -115,6 +117,8 @@
 | `ch_3f2sbbh7wa` | Legislative Assembly of Ontario | LegislativeAssemblyofOntario.ca |
 | `ch_d7fe4856hp` | Legislative Assembly of the Northwest Territories | LegislativeAssemblyoftheNorthwestTerritories.ca |
 | `ch_tjw403cn3p` | Legislative Assembly TV Nunavut | LegislativeAssemblyTVNunavut.ca |
+| `ch_rfevm6mspp` | Ligue Nationale de Hockey 1 | LigueNationaledeHockey1.ca |
+| `ch_dh3q4y3jfp` | Ligue Nationale de Hockey 2 | LigueNationaledeHockey2.ca |
 | `ch_9jr8nfx1nf` | Living Springs TV | LivingSpringsTV.ca |
 | `ch_dke3pbmj5w` | LS Times TV | LSTimesTV.ca |
 | `ch_8x13bez32d` | LTT TV | LTTTV.ca |
