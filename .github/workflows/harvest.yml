@@ -79,6 +79,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       AUTO_MERGE: ${{ vars.AUTO_MERGE }}
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      PYTHONUNBUFFERED: '1'     # each line logged when it happens: the log's times show where a harvest spends them
     steps:
       - uses: actions/checkout@v7
         with:

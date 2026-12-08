@@ -4,7 +4,7 @@ of SOURCES: `logos find`, harvests and hunts all go through it, so a source adde
 
 | Source | Rank | Asked | What |
 |---|---|---|---|
-| dataforseo | 2 | deep | Google Images "<name> logo" through DataForSEO (paid, needs DATAFORSEO_LOGIN/PASSWORD), the channel's site first |
+| dataforseo | 2 | deep | Google Images `"<brand>" channel logo` through DataForSEO (paid, needs DATAFORSEO_LOGIN/PASSWORD), the channel's site first |
 | duckduckgo | 2 | deep | only when dataforseo gave nothing: image search "<name> logo", images of 300 px or more, social and stock sites left out |
 | wikidata | 3 | always | current logo of the channel's item (P154, with dates) |
 | wikipedia | 2 | missing | image of the channel's article, in the country's languages then English (local files too) |
