@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-435 of 589 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+435 of 590 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -129,6 +129,7 @@
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
 | `ch_4ymctnbqty` | Short Films TV | ShortFilmsTV.fr |
 | `ch_7mr9mpxje0` | Sikka TV | SikkaTV.fr |
+| `ch_3whrjtt2sz` | Sport+ | SportPlus.fr |
 | `ch_jp59qaqgmf` | Sud1ere | Sud1ere.fr |
 | `ch_c2byardkqh` | Sundance TV | SundanceTV.fr |
 | `ch_v31gfex1s9` | Tebeo TV | TebeoTV.fr |

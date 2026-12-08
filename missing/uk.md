@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-479 of 599 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+479 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -34,6 +34,7 @@
 | `ch_brwq3s8p03` | Cartoonito MENA | CartoonitoMENA.uk |
 | `ch_as4zbaqwgt` | Cartoonito Nordic | CartoonitoNordic.uk |
 | `ch_f27ejbpxnc` | CBS Reality Africa | CBSRealityAfrica.uk |
+| `ch_rrjvmdj6x3` | Celeb TV UK | CelebTVUK.uk |
 | `ch_cxdy09tj17` | Channel 7 TV | Channel7TV.uk |
 | `ch_445smffgma` | Channel Europe | ChannelEurope.uk |
 | `ch_z0aeepf7w6` | Channel S | ChannelS.uk |

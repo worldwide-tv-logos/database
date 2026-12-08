@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-168 of 419 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+168 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -109,6 +109,7 @@
 | `ch_zx7s4m0w3n` | Kallpa TV | KallpaTV.pe |
 | `ch_2cp028dvdv` | KBO | KBO.pe |
 | `ch_bvc09hpxqm` | KeBuena | KeBuena.pe |
+| `ch_pn17c3jkcp` | Kids Toons | KidsToons.pe |
 | `ch_2v4qgk8se5` | Kora TV | KoraTV.pe |
 | `ch_z0k564pykx` | La 5ta | La5ta.pe |
 | `ch_yk4bnq9qw9` | La Islilla TV | LaIslillaTV.pe |

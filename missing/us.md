@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1715 of 5029 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1715 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -1216,6 +1216,7 @@
 | `ch_vcb33nvgda` | KFDA-TV 10.2 | KFDATV102.us |
 | `ch_dxv7p39wsb` | KFKZ-LD 35.6 | KFKZLD356.us |
 | `ch_f0yswzqwwd` | KFMS-LD 47.1 | KFMSLD471.us |
+| `ch_mjqpxykqb9` | KFMS-LD 47.5 | KFMSLD475.us |
 | `ch_sxswejb012` | KFOL-CD 30.1 | KFOLCD301.us |
 | `ch_t9es7m0jaw` | KFON TV | KFONTV.us |
 | `ch_xm08pf6jyx` | KFTV-DT 21.4 | KFTVDT214.us |
@@ -1882,7 +1883,6 @@
 | `ch_dkbyhbynze` | NBC Sports Philadelphia Plus | NBCSportsPhiladelphiaPlus.us |
 | `ch_d5jj5hmedh` | NBC Sports Washington Plus | NBCSportsWashingtonPlus.us |
 | `ch_bn158bdead` | NBC True CRMZ | NBCTrueCRMZ.us |
-| `ch_28fwh6023s` | NBCSN | NBCSN.us |
 | `ch_gj4jxrqbrc` | NCAA Season Ticket 0 | NCAASeasonTicket0.us |
 | `ch_vbfejcqcd4` | NCAA Season Ticket 1 | NCAASeasonTicket1.us |
 | `ch_z3nbbab25r` | NCAA Season Ticket 2 | NCAASeasonTicket2.us |
@@ -2373,6 +2373,7 @@
 | `ch_61syv8r5fj` | Revry Queer | RevryQueer.us |
 | `ch_40wpkstq5p` | Rey de Salem | ReydeSalem.us |
 | `ch_yfqbmq3tb8` | RFD-TV | RFDTV.us |
+| `ch_wf2vnqft70` | Riah TV | RiahTV.us |
 | `ch_9n3sbtq0rc` | Rialto Network | RialtoNetwork.us |
 | `ch_mawn9k30jf` | RICH | RICH.us |
 | `ch_z0xagn5rnb` | Right Side Broadcasting Network | RightSideBroadcastingNetwork.us |

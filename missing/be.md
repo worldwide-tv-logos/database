@@ -1,6 +1,6 @@
 # Belgium: channels without a logo
 
-126 of 158 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+126 of 159 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -12,6 +12,7 @@
 | `ch_5qcv217rwn` | EbS+ | EbSPlus.be |
 | `ch_6gbbb10565` | Eurosport 2 VL |  |
 | `ch_v8fv9588ym` | JapanimTV | JapanimTV.be |
+| `ch_24yxpsyenw` | Man-X |  |
 | `ch_a094ap86rc` | Nickelodeon Flanders | NickelodeonFlanders.be |
 | `ch_rsbk16fz8d` | Nickelodeon Wallonia | NickelodeonWallonia.be |
 | `ch_vsqtwdzfh9` | Pickx Live | PickxLive.be |

@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-300 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+301 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -108,7 +108,6 @@
 | `ch_zyydhdw4rg` | iTV Turkish Music | iTVTurkishMusic.ca |
 | `ch_jetzaq0vny` | iTV Urban Music | iTVUrbanMusic.ca |
 | `ch_hb5rxkgm6a` | Jhankar TV | JhankarTV.ca |
-| `ch_x8xz3bfp9s` | Joy TV | JoyTV.ca |
 | `ch_1ygv1xv2cc` | Just For Laughs Stand-Up | JustForLaughsStandUp.ca |
 | `ch_c7jhdmj0pq` | Kidoodle.TV | KidoodleTV.ca |
 | `ch_5pmg39td2j` | KOTV | KOTV.ca |

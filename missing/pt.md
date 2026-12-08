@@ -1,6 +1,6 @@
 # Portugal: channels without a logo
 
-116 of 142 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+116 of 143 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,6 +18,7 @@
 | `ch_htstcsq9e0` | Norte Litoral TV | NorteLitoralTV.pt |
 | `ch_984tm065af` | ON FM | ONFM.pt |
 | `ch_r6dc1jhrbc` | Radio Televisao Crista | RadioTelevisaoCrista.pt |
+| `ch_8e71ebkyhy` | Record News | RecordNews.pt |
 | `ch_16qxy9adfa` | RTPm America | RTPmAmerica.pt |
 | `ch_xxjgh5mj1s` | RTPm Asia | RTPmAsia.pt |
 | `ch_nvxgdayqr1` | SIC Internacional Africa | SICInternacionalAfrica.pt |
