@@ -942,6 +942,20 @@ def test_dataforseo_asks_again_in_english_and_falls_back_to_duckduckgo(tmp_path,
     assert calls[1][1][0][0].location_name == dataforseo.FALLBACK_LOCATION
 
 
+def test_dataforseo_puts_first_the_images_that_name_the_brand(tmp_path, monkeypatch):
+    from worldwide_tv_logos.sources import dataforseo
+    _dataforseo(monkeypatch, {'google_images_live_advanced': _images_answer(
+        {'type': 'images_search', 'url': 'https://shop.example/a', 'title': 'Sky TV',
+         'source_url': 'https://shop.example/Sky_Group_logo_2020_svg.webp'},
+        {'type': 'images_search', 'url': 'https://www.sky.com/', 'source_url': 'https://www.sky.com/sky-logo.svg'},
+        {'type': 'images_search', 'url': 'https://en.wikipedia.org/wiki/Sky_Nature', 'title': 'Sky Nature - Wikipedia',
+         'source_url': 'https://thumb.wikimedia.org/x/3840px-Sky_Nature_%28television_channel%29.svg.png'})})
+    unit = {'id': 'ch_nature0000', 'name': 'Sky Nature Ireland', 'website': 'https://www.sky.com/'}
+    assert dataforseo.find(unit, _ctx(tmp_path, {}, deep=True, cc='ie')) == [
+        'https://thumb.wikimedia.org/x/3840px-Sky_Nature_%28television_channel%29.svg.png',
+        'https://www.sky.com/sky-logo.svg', 'https://shop.example/Sky_Group_logo_2020_svg.webp']
+
+
 def test_dataforseo_searches_the_brand_and_asks_again_after_a_passing_error(tmp_path, monkeypatch):
     from worldwide_tv_logos.sources import dataforseo
     assert dataforseo.brand('BBC Four Ireland HD', 'Ireland') == 'BBC Four'
