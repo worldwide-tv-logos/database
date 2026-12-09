@@ -1,6 +1,6 @@
 # Netherlands: channels without a logo
 
-275 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+276 of 364 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -77,7 +77,6 @@
 | `ch_79nk9jtb66` | Tholen TV | TholenTV.nl |
 | `ch_58dpn1xjr3` | TMF | TMF.nl |
 | `ch_6s9sms54ng` | TV Berghem | TVBerghem.nl |
-| `ch_fbevtvymjz` | TV Ellef | TVEllef.nl |
 | `ch_pmyhh1ahrc` | Tweede Kamer: Actualiteitenkanaal | TweedeKamerActualiteitenkanaal.nl |
 | `ch_srhnwr4218` | Tweede Kamer: Aletta Jacobszaal | TweedeKamerAlettaJacobszaal.nl |
 | `ch_r8q4g492qa` | Tweede Kamer: Groen van Prinstererzaal | TweedeKamerGroenvanPrinstererzaal.nl |

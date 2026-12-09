@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-555 of 684 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+558 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -60,22 +60,18 @@
 | `ch_yy2zy0n9e0` | New Jerusalem Broadcasts | NewJerusalemBroadcasts.de |
 | `ch_t3kmt3cd7s` | Nice | Nice.de |
 | `ch_0pjthb0p5v` | Nicer Dicer TV | NicerDicerTV.de |
-| `ch_8f1pemaxj8` | Niederbayern TV Satellit | NiederbayernTVSatellit.de |
 | `ch_pd2vwn1phk` | Noviy Mir | NoviyMir.de |
 | `ch_7z75vzazhz` | Oberlausitz TV | OberlausitzTV.de |
-| `ch_qpf5yn4mag` | Oeins | Oeins.de |
 | `ch_kqkt8nf3xd` | OF-TV Offenbach | OFTVOffenbach.de |
 | `ch_a35yhcrbtm` | OK Dessau | OKDessau.de |
 | `ch_2st8gr9fc2` | OK Fulda | OKFulda.de |
 | `ch_b675dzwx49` | OK Giessen | OKGiessen.de |
 | `ch_qa3cntthht` | OK Kassel | OKKassel.de |
-| `ch_jdfpcs377y` | OK Magdeburg | OKMagdeburg.de |
 | `ch_qwm5dt2z69` | OK Merseburg-Querfurt | OKMerseburgQuerfurt.de |
 | `ch_c92924asrz` | OK Rhein-Main | OKRheinMain.de |
 | `ch_ygnx32a4zy` | OK Stendal | OKStendal.de |
 | `ch_yqmatz2mrb` | OK Suedwestpfalz | OKSuedwestpfalz.de |
 | `ch_t385nr0cys` | OK Wernigerode | OKWernigerode.de |
-| `ch_s1p4hsj15k` | oldenburg eins | oldenburgeins.de |
 | `ch_c69jkr4y2g` | One Terra |  |
 | `ch_z244rbtn92` | Ost West 24 | OstWest24.de |
 | `ch_ecza99x96h` | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de |

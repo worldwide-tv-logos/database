@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-240 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+242 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -95,7 +95,6 @@
 | `ch_fcdxmxs6n8` | ILCE Canal 13 Innova Conocimiento | ILCECanal13InnovaConocimiento.mx |
 | `ch_zqtxtmqqwc` | ILCE Canal 15 Summa Saberes | ILCECanal15SummaSaberes.mx |
 | `ch_zbd5xae12q` | Imagen Multicast | ImagenMulticast.mx |
-| `ch_xv9vnycqr9` | IMRyT | IMRyT.mx |
 | `ch_617mj5tt99` | Ingenio TV | IngenioTV.mx |
 | `ch_p9nb70daq2` | ITV Deportes | ITVDeportes.mx |
 | `ch_tpfes9w1cw` | La Imagen de Tierra Caliente | LaImagendeTierraCaliente.mx |
@@ -121,7 +120,6 @@
 | `ch_q8jj2m3wka` | Multimedios Guadalajara | MultimediosGuadalajara.mx |
 | `ch_saq0hzbt1p` | Multimedios Laguna | MultimediosLaguna.mx |
 | `ch_rarpxydp0t` | Multimedios Monterrey | MultimediosMonterrey.mx |
-| `ch_3b05v5gmah` | Multimedios Plus | MultimediosPlus.mx |
 | `ch_g6r0e7edsz` | Multimedios Puebla | MultimediosPuebla.mx |
 | `ch_k185m1q656` | Multimedios Saltillo | MultimediosSaltillo.mx |
 | `ch_5sazv2hs5t` | MVM Noticias | MVMNoticias.mx |

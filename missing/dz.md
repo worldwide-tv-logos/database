@@ -1,6 +1,6 @@
 # Algeria: channels without a logo
 
-21 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+25 of 44 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,12 +18,8 @@
 | `ch_baxej0pe8c` | One TV | OneTV.dz |
 | `ch_zb2f3hev12` | Sahra TV | SahraTV.dz |
 | `ch_ahfq0rw8er` | TV1 | TV1.dz |
-| `ch_snywp0r2jm` | TV3 | TV3.dz |
 | `ch_wa1es4pqyf` | TV4 | TV4.dz |
 | `ch_wt665yw2zr` | TV5 | TV5.dz |
 | `ch_2xr0zcj3xj` | TV6 | TV6.dz |
-| `ch_17qvc778zs` | TV7 | TV7.dz |
-| `ch_v9rnzmw2qd` | TV8 | TV8.dz |
-| `ch_jze96shd78` | TV9 | TV9.dz |
 | `ch_z9egrhw4w6` | WebTV Universite de Bejaia | WebTVUniversitedeBejaia.dz |
 | `ch_z99fk9x7wv` | ZAHRA TV | ZAHRATV.dz |

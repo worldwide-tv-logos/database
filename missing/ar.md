@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-261 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+262 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -138,7 +138,6 @@
 | `ch_3wm6mfhcf8` | Litus TV | LitusTV.ar |
 | `ch_9h4f8h2e95` | Live Peru TV Streaming | LivePeruTVStreaming.ar |
 | `ch_v0dmgwnjss` | Los Primeros TV | LosPrimerosTV.ar |
-| `ch_k12rwna0cd` | LT17 | LT17.ar |
 | `ch_bwf7tvd6sh` | LTO Television | LTOTelevision.ar |
 | `ch_d7jaqz46gp` | Malbec Play | MalbecPlay.ar |
 | `ch_k0bpm56ka8` | Mas FM | MasFM.ar |

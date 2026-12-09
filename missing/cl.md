@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-248 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+249 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -240,7 +240,6 @@
 | `ch_7wqcjne4at` | Viwix TV Terror | ViwixTVTerror.cl |
 | `ch_9hgzqens67` | Voz de Poder Television | VozdePoderTelevision.cl |
 | `ch_7w4bh41mqf` | VTV Vina del Mar y Valparaiso | VTVVinadelMaryValparaiso.cl |
-| `ch_5991q6evda` | Wapp | Wapp.cl |
 | `ch_2a56h85qza` | Wowly | Wowly.cl |
 | `ch_ttzdj7qacb` | Yungay Online | YungayOnline.cl |
 | `ch_yxzbj58fer` | Zapping Music | ZappingMusic.cl |

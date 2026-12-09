@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-301 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+302 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -301,7 +301,6 @@
 | `ch_f0vq9m88jk` | YourTV Burlington | YourTVBurlington.ca |
 | `ch_qtmg3ercxn` | YourTV Chatham-Kent | YourTVChathamKent.ca |
 | `ch_2j28ws50b1` | YourTV Cornwall | YourTVCornwall.ca |
-| `ch_naxwbg63t3` | YourTV Halton | YourTVHalton.ca |
 | `ch_nh6v6x100c` | YourTV Hawkesbury | YourTVHawkesbury.ca |
 | `ch_mx016ee382` | YourTV Huntsville | YourTVHuntsville.ca |
 | `ch_4gjv7h9mxy` | YourTV Kingston | YourTVKingston.ca |

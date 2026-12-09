@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-342 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+344 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -55,7 +55,6 @@
 | `ch_w2qw96nfkq` | Di.TV 92 | DiTV92.it |
 | `ch_y5s0p2awpv` | Donna Shopping | DonnaShopping.it |
 | `ch_mn1a6z6x3h` | Epiqa | Epiqa.it |
-| `ch_w4kn9mry4b` | eTv Marche | eTvMarche.it |
 | `ch_st45rmetrs` | Euro Indie Music Chart TV | EuroIndieMusicChartTV.it |
 | `ch_zaghjzrxt1` | Extra TV | ExtraTV.it |
 | `ch_jprhv9n2qs` | Fano TV | FanoTV.it |
@@ -70,7 +69,6 @@
 | `ch_2f87qt6zgk` | History Lab | HistoryLab.it |
 | `ch_k66gbyrc9w` | Il13 | Il13.it |
 | `ch_07wzdz4mdj` | Info Media News | InfoMediaNews.it |
-| `ch_fvr1fheep3` | Italia 7 | Italia7.it |
 | `ch_rbn4a1t2mg` | Italia Channel | ItaliaChannel.it |
 | `ch_nadg7g63ex` | Italia2TV | Italia2TV.it |
 | `ch_v6xyyasc6h` | Kiss Kiss Napoli TV | KissKissNapoliTV.it |

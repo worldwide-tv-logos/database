@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1715 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1716 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -422,7 +422,6 @@
 | `ch_892thhrh1b` | Cine Estelar | CineEstelar.us |
 | `ch_24kj0625k1` | Cine Familiar | CineFamiliar.us |
 | `ch_zt3wh18egq` | Cine Hispano | CineHispano.us |
-| `ch_h25x5z6g70` | Cine Latino | CineLatino.us |
 | `ch_2pkyhkd0th` | Cine Mexicano | CineMexicano.us |
 | `ch_1rh7e0c8cw` | Cine Nostalgia | CineNostalgia.us |
 | `ch_b42hkqjp98` | Cine Premiere | CinePremiere.us |
