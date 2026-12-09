@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-479 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+479 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -106,6 +106,7 @@
 | `ch_km3m59q5ay` | North Africa TV | NorthAfricaTV.uk |
 | `ch_v5d826r9nj` | Ocean News Network | OceanNewsNetwork.uk |
 | `ch_fzgttwatae` | Pet & Pal | PetPal.uk |
+| `ch_eecv00tegq` | Phoenix Chinese News and Entertainment |  |
 | `ch_p3w4xz1eyp` | Planet Eat TV | PlanetEatTV.uk |
 | `ch_6rm0syvqdh` | QVC2 | QVC2.uk |
 | `ch_2kvabjs0ta` | RAW TV | RAWTV.uk |

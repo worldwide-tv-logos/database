@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-555 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+555 of 684 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -76,6 +76,7 @@
 | `ch_yqmatz2mrb` | OK Suedwestpfalz | OKSuedwestpfalz.de |
 | `ch_t385nr0cys` | OK Wernigerode | OKWernigerode.de |
 | `ch_s1p4hsj15k` | oldenburg eins | oldenburgeins.de |
+| `ch_c69jkr4y2g` | One Terra |  |
 | `ch_z244rbtn92` | Ost West 24 | OstWest24.de |
 | `ch_ecza99x96h` | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de |
 | `ch_n21qm9kp9x` | Parlamentsfernsehen 3 | Parlamentsfernsehen3.de |
