@@ -18,6 +18,8 @@ jobs:
       contains(join(github.event.issue.labels.*.name, ','), 'logos:') ||
       contains(join(github.event.issue.labels.*.name, ','), 'channels:')
     runs-on: ubuntu-latest
+    outputs:
+      channel: ${{ steps.channel.outputs.channel }}
     env:
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
       AUTO_MERGE: ${{ vars.AUTO_MERGE }}
@@ -57,8 +59,30 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh issue edit ${{ github.event.issue.number }} -R ${{ github.repository }} --add-label check:passed --remove-label check:failed
+      - name: the channel of the request (for the jobs below)
+        id: channel
+        if: success()
+        run: |
+          c=$(cat temp/channel.txt 2>/dev/null || true)
+          if [[ "$c" =~ ^ch_[a-z0-9]{10}$ ]]; then echo "channel=$c" >> "$GITHUB_OUTPUT"; fi
+      - name: nothing left to do -> closed (a duplicate, or a logo wanted that is there now)
+        id: closed
+        if: failure() && steps.validator.outcome == 'failure' && hashFiles('temp/close.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          reason=$(jq -r .reason temp/close.json)
+          { echo "Closed automatically:"; echo; cat temp/errors.md; echo; echo "Reopen it with a comment if this is a mistake."; } > temp/comment.md
+          gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file temp/comment.md
+          gh issue edit "$N" -R "$GITHUB_REPOSITORY" --remove-label check:passed --remove-label approved || true
+          if [ "$reason" = duplicate ]; then
+            gh issue close "$N" -R "$GITHUB_REPOSITORY" --duplicate-of "$(jq -r .of temp/close.json)" \
+              || gh issue close "$N" -R "$GITHUB_REPOSITORY" --reason "not planned"
+          else
+            gh issue close "$N" -R "$GITHUB_REPOSITORY" --reason completed
+          fi
       - name: invalid request
-        if: failure() && steps.validator.outcome == 'failure'
+        if: failure() && steps.validator.outcome == 'failure' && hashFiles('temp/close.json') == ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -68,6 +92,7 @@ jobs:
       - name: image refused -> Claude suggests a better file
         if: >-
           failure() && steps.validator.outcome == 'failure' && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
+          hashFiles('temp/close.json') == '' &&
           (contains(github.event.issue.labels.*.name, 'logos:add') || contains(github.event.issue.labels.*.name, 'logos:edit'))
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
@@ -139,8 +164,7 @@ jobs:
         if: >-
           success() && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
           contains(github.event.issue.labels.*.name, 'logos:request')
-        # a logo wanted by someone else: looked for by the weekly hunt of its country, and the request closed by
-        # `logos notify` (update.yml) once its channel has a logo
+        # a logo wanted by someone else: jobs find_external and publish_external
         uses: anthropics/claude-code-action@v1
         env:
           DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}         # logos find: Google Images
@@ -262,3 +286,92 @@ jobs:
               gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file temp/comment.md ;;
             *) echo "unknown decision: $decision"; exit 1 ;;
           esac
+
+  # A logo wanted by someone without write access. Claude is given the channel ID checked above, never the issue
+  # text, in a job with nothing to steal (no static secret: `logos find` uses DuckDuckGo here; checkout without its
+  # token; the workflow token is read-only) and no way to write: it answers the URL of the logo it chose, or none.
+  # The next job, without Claude, applies it with `logos set` (the same automatic checks as a request) and publishes
+  # it like the maintainers' requests. Found nothing: the request stays open, closed by `logos notify` once a hunt
+  # or a contributor gives the channel a logo.
+  find_external:
+    needs: validate
+    if: >-
+      needs.validate.result == 'success' && needs.validate.outputs.channel != '' &&
+      !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+      contains(github.event.issue.labels.*.name, 'logos:request')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: read
+    outputs:
+      verdict: ${{ steps.find.outputs.structured_output }}
+    env:
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      CHANNEL: ${{ needs.validate.outputs.channel }}
+    steps:
+      - uses: actions/checkout@v7
+        if: env.HAS_CLAUDE == 'true'
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.3.3
+        if: env.HAS_CLAUDE == 'true'
+      - run: uv sync --extra browser
+        if: env.HAS_CLAUDE == 'true'
+      - name: headless browser for the channel websites (web.py)
+        if: env.HAS_CLAUDE == 'true'
+        run: uv run playwright install --with-deps chromium
+      - name: Claude looks for the logo (an answer only)
+        id: find
+        if: env.HAS_CLAUDE == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          allowed_non_write_users: '*'
+          prompt: |
+            Someone asks for the logo of the channel ${{ needs.validate.outputs.channel }} of this repository
+            (`uv run logos channel ${{ needs.validate.outputs.channel }}`: its name, country, website). Follow
+            CLAUDE.md ("Reviewing a logo" and "Autonomous work": a doubt is never published): run
+            `uv run logos find ${{ needs.validate.outputs.channel }}`, look at the contact sheet it writes
+            (temp/find/<id>/), and confirm on the web (the channel's website, `uv run logos seen-on <page> <url>`)
+            that a candidate is the current logo of this exact channel. Answer with the structured output only:
+            `url`, the direct https URL of the logo chosen, or "" when nothing is good enough; `report`, a few lines
+            in English for the request (what you chose and the page that proves it, or why nothing was kept), signed
+            "Search by Claude (automated)".
+          claude_args: |
+            --permission-mode default
+            --max-turns 40
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos find:*),Bash(uv run logos seen-on:*),Bash(uv run logos channel:*)"
+            --json-schema '{"type":"object","properties":{"url":{"type":"string","maxLength":2000},"report":{"type":"string","maxLength":4000}},"required":["url","report"]}'
+
+  publish_external:
+    needs: [validate, find_external]
+    if: needs.find_external.result == 'success' && needs.find_external.outputs.verdict != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    env:
+      AUTO_MERGE: ${{ vars.AUTO_MERGE }}
+      N: ${{ github.event.issue.number }}
+      CHANNEL: ${{ needs.validate.outputs.channel }}
+      VERDICT: ${{ needs.find_external.outputs.verdict }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.3.3
+      - run: uv sync
+      - name: the logo found applied (same checks as a request) and published, or the report on the request
+        run: |
+          mkdir -p temp
+          url=$(jq -r .url <<< "$VERDICT")
+          jq -r .report <<< "$VERDICT" > temp/report.md
+          if [[ "$url" =~ ^https://[^[:space:]]+$ ]] && uv run logos set "$CHANNEL" "$url" --origin "issue #$N"; then
+            uv run logos verdict ready < temp/report.md
+            printf 'Logo found by Claude for the request #%s.\n\nCloses #%s\n' "$N" "$N" > temp/request.md
+            bash .github/scripts/publish.sh "request/$N" "Logo for request #$N" temp/request.md
+          else
+            [ -n "$url" ] && printf '\n\n(The file chosen did not pass the automatic checks: nothing published.)\n' >> temp/report.md
+            gh issue comment "$N" -R "$GITHUB_REPOSITORY" --body-file temp/report.md
+          fi
