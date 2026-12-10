@@ -68,8 +68,9 @@ jobs:
             echo "new channels without a logo in: $countries"
             gh workflow run harvest.yml -R "$GITHUB_REPOSITORY" -f mode=new -f country="$countries"
           fi
-      - name: notify the processed issues
-        if: steps.update.outputs.processed != ''
+      # every day, also when no issue was applied: the logo requests whose channel has a logo now (a hunt, a harvest)
+      # are closed
+      - name: notify the processed issues, close the logo requests fulfilled
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: uv run logos notify --commit "$(git rev-parse --short HEAD)"
