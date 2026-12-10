@@ -1,10 +1,9 @@
 # Austria: channels without a logo
 
-95 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+97 of 120 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
-| `ch_j1mv6snfq0` | Abimago TV | AbimagoTV.at |
 | `ch_nn475mbye9` | ATV Aichfeld | ATVAichfeld.at |
 | `ch_e5meq7e8fr` | GipsyTv Wien | GipsyTvWien.at |
 | `ch_636a2w6pap` | HiWay TV | HiWayTV.at |
@@ -26,6 +25,5 @@
 | `ch_59y9z30dhe` | Uppera Balkan | UpperaBalkan.at |
 | `ch_dnffeh2y0b` | UPPERA Community TV | UPPERACommunityTV.at |
 | `ch_bx5ae9kbqq` | VM1 Sehen | VM1Sehen.at |
-| `ch_2bk0tx88sh` | Wachauer Fernsehen | WachauerFernsehen.at |
 | `ch_m3h3vpacvc` | Waidwerk-TV | WaidwerkTV.at |
 | `ch_yxkyzsj1q6` | Yu Planet TV | YuPlanetTV.at |

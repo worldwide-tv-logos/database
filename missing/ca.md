@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-302 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+302 of 611 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -96,6 +96,7 @@
 | `ch_bjcnccway7` | HPItv | HPItv.ca |
 | `ch_k46qgt777z` | HPTV Persian | HPTVPersian.ca |
 | `ch_btrkwnr8jh` | Hyder TV | HyderTV.ca |
+| `ch_vbrrse0qet` | ICI Television | ICITelevision.ca |
 | `ch_5952fhvfrs` | ICnet 1 | ICnet1.ca |
 | `ch_ww00q0w2nt` | ICnet 2 | ICnet2.ca |
 | `ch_cgstkt1a4v` | icnet 3 | icnet3.ca |

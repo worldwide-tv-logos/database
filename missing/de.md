@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-558 of 683 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+559 of 684 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -84,7 +84,6 @@
 | `ch_1k1ygfaaya` | Radio 21 TV | Radio21TV.de |
 | `ch_6v63qne83d` | Radio Weser TV Bremen | RadioWeserTVBremen.de |
 | `ch_hvydafdm9h` | Regio TV Bodensee | RegioTVBodensee.de |
-| `ch_k2581yq7az` | Regio TV Rostock | RegioTVRostock.de |
 | `ch_e7a14r08nh` | Regio TV Stuttgart | RegioTVStuttgart.de |
 | `ch_smv0r4er4f` | rheinlOKal | rheinlOKal.de |
 | `ch_weygecr73r` | RiC International | RiCInternational.de |
@@ -101,6 +100,7 @@
 | `ch_gsawxb9d1r` | Santhora TV | SanthoraTV.de |
 | `ch_najkjkb4pw` | SchwarzRotGoldTV | SchwarzRotGoldTV.de |
 | `ch_2wjjvpwtna` | Seenluft24 | Seenluft24.de |
+| `ch_0kettyeh7e` | Serien+ |  |
 | `ch_j6mjncrk11` | Shop 24 Direct | Shop24Direct.de |
 | `ch_eeag5vkzkw` | Sky Sport Kompakt 4 | SkySportKompakt4.de |
 | `ch_qhtn75c9dh` | Sky Sport Kompakt 5 | SkySportKompakt5.de |

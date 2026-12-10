@@ -1,6 +1,6 @@
 # Portugal: channels without a logo
 
-116 of 143 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+117 of 143 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -29,5 +29,4 @@
 | `ch_ajwt77kg07` | TV Mana Russkiy | TVManaRusskiy.pt |
 | `ch_gxkjj2cjcb` | TV Verdade | TVVerdade.pt |
 | `ch_s87e8bzcsw` | TVI Ficcao | TVIFiccao.pt |
-| `ch_h3sm52fvy6` | TVI Internacional | TVIInternacional.pt |
 | `ch_1dcps22ejp` | WEB TV Paixao FM | WEBTVPaixaoFM.pt |

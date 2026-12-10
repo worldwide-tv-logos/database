@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-435 of 590 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+437 of 590 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -25,7 +25,6 @@
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
 | `ch_7rd0qds1vj` | Canal+ Action Ouest | CanalPlusActionOuest.fr |
-| `ch_7vbnv08b3e` | Canal+ Caraibes | CanalPlusCaraibes.fr |
 | `ch_8ffg9617ex` | Canal+ Cinema Ouest | CanalPlusCinemaOuest.fr |
 | `ch_0d0p7s4xgb` | Canal+ Cinema Reunion | CanalPlusCinemaReunion.fr |
 | `ch_nttrfn1xmp` | Canal+ Elles Centre | CanalPlusEllesCentre.fr |
@@ -95,7 +94,6 @@
 | `ch_1rf24dazd6` | Nina TV French | NinaTVFrench.fr |
 | `ch_fymdpjrvjb` | NLM TV | NLMTV.fr |
 | `ch_a293as68yj` | Nollywood TV Epic | NollywoodTVEpic.fr |
-| `ch_580vf5gd4q` | OCS | OCS.fr |
 | `ch_ewj2q93cy7` | OFIVE TV | OFIVETV.fr |
 | `ch_57pmn0ng16` | P2M TV | P2MTV.fr |
 | `ch_swjmrptyk3` | Persiana Docs | PersianaDocs.fr |

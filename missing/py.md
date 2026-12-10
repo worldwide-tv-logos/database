@@ -1,6 +1,6 @@
 # Paraguay: channels without a logo
 
-98 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+99 of 164 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -24,7 +24,6 @@
 | `ch_t23phcw7mw` | El Observador TV | ElObservadorTV.py |
 | `ch_shfa1f5x7d` | En Lengua de Senas TV | EnLenguadeSenasTV.py |
 | `ch_e9xzc4y8pb` | FM Frutillar TV | FMFrutillarTV.py |
-| `ch_hyc7bfstqn` | Gen | Gen.py |
 | `ch_zwc1wg26pb` | GO TV | GOTV.py |
 | `ch_prxkvd94vq` | Integracion TV | IntegracionTV.py |
 | `ch_n7jwnk1d9f` | Invasiva TV | InvasivaTV.py |
