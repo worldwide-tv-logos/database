@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-302 of 611 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+302 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -269,7 +269,6 @@
 | `ch_j5vy4knt8t` | TV Punjab | TVPunjab.ca |
 | `ch_sbmdjwvaba` | TVA Abitibi-Temiscamingue | TVAAbitibiTemiscamingue.ca |
 | `ch_a29a0n5ej7` | TVA Est-du-Quebec | TVAEstduQuebec.ca |
-| `ch_j2t8ywyqcq` | TVA Montreal +3 | TVAMontrealPlus3.ca |
 | `ch_pxc5psfyhw` | TVA Sports 2 | TVASports2.ca |
 | `ch_ve111jkkba` | TVA Sports 3 | TVASports3.ca |
 | `ch_99j3bq1kqe` | TVC9 | TVC9.ca |
