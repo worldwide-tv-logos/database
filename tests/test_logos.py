@@ -241,15 +241,39 @@ def _logo_issue(n, kind, cid):
             'body': f'### Channel ID\n\n{cid}\n\n### Logo URL\n\nhttps://example.org/{n}.svg\n'}
 
 
-def test_a_second_logo_request_for_the_same_channel_is_refused(db):
+def test_a_second_request_for_the_same_channel_is_a_duplicate(db):
     others = [_logo_issue(769, 'logos:add', ALS), _logo_issue(771, 'logos:add', TF1),
               _logo_issue(775, 'logos:edit', ALS),
-              {'number': 700, 'labels': ['logos:request'], 'body': f'### Channel ID\n\n{ALS}\n'}]
+              {'number': 700, 'labels': ['logos:request'], 'body': f'### Channel ID\n\n{F3}\n'}]
     first, second = (issues.parse(n, ['logos:add'], _logo_issue(n, 'logos:add', ALS)['body']) for n in (769, 770))
-    assert issues.earlier_request(first, db, others) == ''                      # the first one goes on
-    assert issues.earlier_request(second, db, others).startswith('#769 already asks for a logo of this channel')
-    wanted = issues.parse(9, ['logos:request'], f'### Channel ID\n\n{ALS}\n')
-    assert issues.earlier_request(wanted, db, others) == ''                     # a logo wanted is not a duplicate
+    assert issues.earlier_request(first, db, others) is None                    # the first one goes on
+    number, why = issues.earlier_request(second, db, others)
+    assert number == 769 and why.startswith('#769 already asks for a logo of this channel')
+
+    def wanted(n, cid):
+        return issues.parse(n, ['logos:request'], f'### Channel ID\n\n{cid}\n')
+    assert issues.earlier_request(wanted(701, F3), db, others)[0] == 700        # a second logo wanted
+    assert issues.earlier_request(wanted(800, ALS), db, others)[0] == 769       # someone already sends it
+    assert issues.earlier_request(wanted(600, ALS), db, others) is None         # the first one
+
+
+def test_issue_validate_says_which_requests_to_close(db, tmp_path):
+    def run(n, kind, cid, others=()):
+        (tmp_path / 'open.json').write_text(json.dumps(list(others)), encoding='utf-8')
+        cli.main(['--root', str(db.root), 'issue-validate', '--number', str(n), '--labels', kind,
+                  '--body', f'### Channel ID\n\n{cid}\n', '--open', str(tmp_path / 'open.json')])
+        close = db.root / 'temp' / 'close.json'
+        channel = db.root / 'temp' / 'channel.txt'
+        return (json.loads(close.read_text()) if close.is_file() else None,
+                channel.read_text() if channel.is_file() else None)
+    assert run(5, 'logos:request', ALS) == (None, ALS)                          # valid: the channel for the search
+    assert run(6, 'logos:request', ALS, [{'number': 5, 'labels': ['logos:request'],
+                                          'body': f'### Channel ID\n\n{ALS}\n'}]) == (
+        {'reason': 'duplicate', 'of': 5}, None)
+    issues.apply(issues.parse(1, ['logos:add'], BODY), db,
+                 downloader={'https://example.org/f3-alsace.png': png(1000, 400)}.__getitem__)
+    db.save()
+    assert run(7, 'logos:request', ALS) == ({'reason': 'completed'}, None)     # it has a logo now
 
 
 def test_notify_closes_the_logo_requests_whose_channel_has_a_logo_now(db, monkeypatch):

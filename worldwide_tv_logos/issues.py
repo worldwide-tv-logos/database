@@ -167,29 +167,37 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
 LOGO_FORMS = ('logos:add', 'logos:edit')
 
 
-def earlier_request(req: Request, db: Database, others: list[dict]) -> str:
-    """An open logos/add or logos/edit request for the same channel, opened before this one (issues as the GitHub API
-    gives them: number, labels, body): one request per channel. On 2026-12-10, a contributor sent each logo twice,
-    "Color" then "White"; the white version for dark screens is made from the colour logo here."""
-    if req.kind not in LOGO_FORMS:
-        return ''
+def earlier_request(req: Request, db: Database, others: list[dict]) -> tuple[int, str] | None:
+    """An open request for the same channel, opened before this one (issues as the GitHub API gives them: number,
+    labels, body): (its number, why this one is a duplicate), or None. One request per channel: a second logos/add
+    or logos/edit (on 2026-12-10 a contributor sent each logo twice, "Color" then "White"; the white version for
+    dark screens is made from the colour logo here), a second logo wanted, or a logo wanted while someone already
+    sends an image for it. The duplicate is closed by the workflow."""
+    if req.kind in LOGO_FORMS:
+        kinds = LOGO_FORMS
+        why = ('already asks for a logo of this channel: one request per channel. The white version for dark screens '
+               'is made automatically from the colour logo: send the colour logo only (to change the logo asked for, '
+               'edit that request)')
+    elif req.kind == 'logos:request':
+        kinds = LOGO_FORMS + ('logos:request',)
+        why = 'already asks for (or sends) the logo of this channel: one request per channel, follow that one'
+    else:
+        return None
     try:
         cid = channel_of(req, db).id
     except ops.RequestError:
-        return ''
+        return None
     for raw in sorted(others, key=lambda x: x['number']):
         labels = [x['name'] if isinstance(x, dict) else x for x in raw.get('labels') or ()]
-        if raw['number'] >= req.number or not any(k in labels for k in LOGO_FORMS):
+        kind = next((k for k in kinds if k in labels), None)
+        if raw['number'] >= req.number or kind is None:
             continue
         try:
-            other = parse(raw['number'], labels, raw.get('body') or '')
-            if channel_of(other, db).id == cid:
-                return (f'#{raw["number"]} already asks for a logo of this channel: one request per channel. The '
-                        'white version for dark screens is made automatically from the colour logo: send the colour '
-                        'logo only, and close this request if it is the same logo in white')
+            if channel_of(parse(raw['number'], [kind], raw.get('body') or ''), db).id == cid:
+                return raw['number'], f'#{raw["number"]} {why}'
         except ops.RequestError:
             continue
-    return ''
+    return None
 
 
 def fulfilled_requests(db: Database, requests: list[dict]) -> list[tuple[int, str]]:

@@ -164,16 +164,28 @@ def _preview(db: Database, req) -> None:
 def cmd_issue_validate(args, db: Database) -> int:
     body = os.environ.get('RAW_BODY', '') if args.body is None else args.body
     labels = [x.strip() for x in (args.labels or '').split(',') if x.strip()]
+    temp = db.root / 'temp'
+    temp.mkdir(exist_ok=True)
+    for name in ('close.json', 'channel.txt'):
+        (temp / name).unlink(missing_ok=True)
+    close = None              # a request with nothing left to do: closed by the workflow (temp/close.json)
     try:
         req = issues.parse(args.number or 0, labels, body)
         errors = issues.validate(req, db)
         if args.open and Path(args.open).is_file():
             twice = issues.earlier_request(req, db, json.loads(Path(args.open).read_text(encoding='utf-8')))
-            errors += [twice] if twice else []
+            if twice:
+                errors.append(twice[1])
+                close = {'reason': 'duplicate', 'of': twice[0]}
+        if req.kind == 'logos:request' and not close and any('already has a logo' in e for e in errors):
+            close = {'reason': 'completed'}
+        if req.kind.startswith('logos:') and not errors:
+            (temp / 'channel.txt').write_text(issues.channel_of(req, db).id, encoding='utf-8')
     except ops.RequestError as exc:
         errors = [str(exc)]
-    out = db.root / 'temp' / 'errors.md'
-    out.parent.mkdir(exist_ok=True)
+    if close:
+        (temp / 'close.json').write_text(json.dumps(close), encoding='utf-8')
+    out = temp / 'errors.md'
     out.write_text('\n'.join(f'- {e}' for e in errors), encoding='utf-8')
     if not errors and req.kind in ('logos:add', 'logos:edit'):
         _preview(db, req)
