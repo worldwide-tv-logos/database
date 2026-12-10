@@ -236,6 +236,47 @@ def test_every_form_action(db):
     assert issues.apply(gone, db)[0] == f'removed logos/{ALS}.png'
 
 
+def _logo_issue(n, kind, cid):
+    return {'number': n, 'labels': [{'name': kind}, {'name': 'check:passed'}],
+            'body': f'### Channel ID\n\n{cid}\n\n### Logo URL\n\nhttps://example.org/{n}.svg\n'}
+
+
+def test_a_second_logo_request_for_the_same_channel_is_refused(db):
+    others = [_logo_issue(769, 'logos:add', ALS), _logo_issue(771, 'logos:add', TF1),
+              _logo_issue(775, 'logos:edit', ALS),
+              {'number': 700, 'labels': ['logos:request'], 'body': f'### Channel ID\n\n{ALS}\n'}]
+    first, second = (issues.parse(n, ['logos:add'], _logo_issue(n, 'logos:add', ALS)['body']) for n in (769, 770))
+    assert issues.earlier_request(first, db, others) == ''                      # the first one goes on
+    assert issues.earlier_request(second, db, others).startswith('#769 already asks for a logo of this channel')
+    wanted = issues.parse(9, ['logos:request'], f'### Channel ID\n\n{ALS}\n')
+    assert issues.earlier_request(wanted, db, others) == ''                     # a logo wanted is not a duplicate
+
+
+def test_notify_closes_the_logo_requests_whose_channel_has_a_logo_now(db, monkeypatch):
+    class GitHub(FakeGitHub):
+        def __init__(self):
+            super().__init__([])
+            self.closed = []
+
+        def open_issues(self, label):
+            assert label == 'logos:request'
+            return [{'number': 30, 'body': f'### Channel ID\n\n{ALS}\n'},
+                    {'number': 31, 'body': f'### Channel ID\n\n{TF1}\n'},
+                    {'number': 32, 'body': '### Channel ID\n\nnot an id\n'}]
+
+        def edit_issue(self, n, **fields):
+            self.closed.append((n, fields))
+    issues.apply(issues.parse(1, ['logos:add'], BODY), db,
+                 downloader={'https://example.org/f3-alsace.png': png(1000, 400)}.__getitem__)
+    db.save()
+    gh = GitHub()
+    monkeypatch.setattr(cli.net, 'GitHub', lambda: gh)
+    monkeypatch.setattr(cli.iptvorg, 'load', lambda root: IPTV)
+    assert cli.main(['--root', str(db.root), 'notify']) == 0                      # no changes.json: still closes
+    assert gh.closed == [(30, {'state': 'closed', 'state_reason': 'completed'})]
+    assert gh.comments[0][0] == 30 and 'has a logo now' in gh.comments[0][1]
+
+
 def test_forms_take_our_channel_id_only(db):
     fake = {'https://example.org/f3-alsace.png': png(1000, 400)}
     for other in ('France3.fr@Alsace', 'france-3-alsace.fr', 'France 3 Alsace'):  # iptv-org ID, slug, name

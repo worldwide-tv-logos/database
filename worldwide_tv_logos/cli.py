@@ -167,6 +167,9 @@ def cmd_issue_validate(args, db: Database) -> int:
     try:
         req = issues.parse(args.number or 0, labels, body)
         errors = issues.validate(req, db)
+        if args.open and Path(args.open).is_file():
+            twice = issues.earlier_request(req, db, json.loads(Path(args.open).read_text(encoding='utf-8')))
+            errors += [twice] if twice else []
     except ops.RequestError as exc:
         errors = [str(exc)]
     out = db.root / 'temp' / 'errors.md'
@@ -211,14 +214,19 @@ def cmd_update(args, db: Database) -> int:
 
 
 def cmd_notify(args, db: Database) -> int:
-    """After the update commit is pushed: tell each processed issue what changed."""
-    path = db.root / 'temp' / 'changes.json'
-    if not path.is_file():
-        return 0
+    """After the update commit is pushed: tell each processed issue what changed, and close the logo requests
+    (logos/request) whose channel has a logo now: found by a hunt or a harvest, or added by another request. Before,
+    a request answered "nothing good enough" stayed open for good, even once the logo was there."""
     gh = net.GitHub()
-    for number, changes in json.loads(path.read_text(encoding='utf-8')).items():
-        gh.comment(int(number), 'Applied in ' + (args.commit or 'the latest update') + ':\n\n'
-                   + '\n'.join(f'- {c}' for c in changes))
+    path = db.root / 'temp' / 'changes.json'
+    if path.is_file():
+        for number, changes in json.loads(path.read_text(encoding='utf-8')).items():
+            gh.comment(int(number), 'Applied in ' + (args.commit or 'the latest update') + ':\n\n'
+                       + '\n'.join(f'- {c}' for c in changes))
+    for number, label in issues.fulfilled_requests(db, gh.open_issues('logos:request')):
+        gh.comment(number, f'{label} has a logo now (see the website): this request is fulfilled.')
+        gh.edit_issue(number, state='closed', state_reason='completed')
+        print(f'#{number}: logo request fulfilled, closed')
     return 0
 
 
@@ -1179,6 +1187,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--number', type=int)
     p.add_argument('--labels')
     p.add_argument('--body')
+    p.add_argument('--open', help='JSON of the open issues (gh issue list --json number,labels,body): a second '
+                                  'logo request for the same channel is refused')
     p.add_argument('--offline', action='store_true')
     p.set_defaults(func=cmd_issue_validate)
     p = sub.add_parser('update', help='apply approved issues (GITHUB_REPOSITORY, GITHUB_TOKEN)')

@@ -22,6 +22,10 @@ jobs:
       HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
       AUTO_MERGE: ${{ vars.AUTO_MERGE }}
       N: ${{ github.event.issue.number }}
+      # Claude runs in this job (write permissions) for the maintainers' requests only; the requests of other people
+      # are reviewed by the job review_external, which holds issues: write only (claude-code-action refuses an
+      # author without write access, and asks for minimal permissions when they are let in)
+      TRUSTED: ${{ contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) }}
     steps:
       - name: edited after approval -> approval withdrawn (the new content has not been reviewed)
         if: github.event.action == 'edited' && contains(github.event.issue.labels.*.name, 'approved')
@@ -40,7 +44,13 @@ jobs:
         env:
           RAW_BODY: ${{ github.event.issue.body }}
           LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
-        run: uv run logos issue-validate --number ${{ github.event.issue.number }} --labels "$LABELS"
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # the open requests: a second logo request for the same channel is refused (one per channel)
+          mkdir -p temp
+          gh issue list -R "$GITHUB_REPOSITORY" --state open --limit 300 --json number,labels,body > temp/open.json \
+            || echo '[]' > temp/open.json
+          uv run logos issue-validate --number "$N" --labels "$LABELS" --open temp/open.json
       - name: valid request
         if: success()
         env:
@@ -57,10 +67,13 @@ jobs:
           gh issue edit ${{ github.event.issue.number }} -R ${{ github.repository }} --add-label check:failed --remove-label check:passed
       - name: image refused -> Claude suggests a better file
         if: >-
-          failure() && steps.validator.outcome == 'failure' && env.HAS_CLAUDE == 'true' &&
+          failure() && steps.validator.outcome == 'failure' && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
           (contains(github.event.issue.labels.*.name, 'logos:add') || contains(github.event.issue.labels.*.name, 'logos:edit'))
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}         # logos find: Google Images
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
@@ -79,8 +92,13 @@ jobs:
             --max-turns 25
             --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos find:*),Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*)"
       - name: review by Claude (approves or refuses)
-        if: success() && env.HAS_CLAUDE == 'true' && !contains(github.event.issue.labels.*.name, 'logos:request')
+        if: >-
+          success() && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
+          !contains(github.event.issue.labels.*.name, 'logos:request')
         uses: anthropics/claude-code-action@v1
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}         # logos find: Google Images
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
@@ -118,8 +136,15 @@ jobs:
             gh workflow run update.yml -R "$GITHUB_REPOSITORY"
           fi
       - name: a logo wanted -> Claude looks for it
-        if: success() && env.HAS_CLAUDE == 'true' && contains(github.event.issue.labels.*.name, 'logos:request')
+        if: >-
+          success() && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
+          contains(github.event.issue.labels.*.name, 'logos:request')
+        # a logo wanted by someone else: looked for by the weekly hunt of its country, and the request closed by
+        # `logos notify` (update.yml) once its channel has a logo
         uses: anthropics/claude-code-action@v1
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}         # logos find: Google Images
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: |
@@ -135,9 +160,83 @@ jobs:
             --max-turns 40
             --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(uv run logos find:*),Bash(uv run logos set:*),Bash(uv run logos verdict:*)"
       - name: pull request with the logo found (merged when Claude says ready unless AUTO_MERGE is false)
-        if: success() && env.HAS_CLAUDE == 'true' && contains(github.event.issue.labels.*.name, 'logos:request')
+        if: >-
+          success() && env.HAS_CLAUDE == 'true' && env.TRUSTED == 'true' &&
+          contains(github.event.issue.labels.*.name, 'logos:request')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           printf 'Logo found by Claude for the request #%s.\n\nCloses #%s\n' "$N" "$N" > temp/request.md
           bash .github/scripts/publish.sh "request/$N" "Logo for request #$N" temp/request.md
+
+  # The requests of people without write access (claude-code-action needs allowed_non_write_users for them): checked
+  # again here, then reviewed by Claude with the workflow token of this job only (issues: write, contents: read).
+  # The issue text is data (CLAUDE.md); the image has passed the automatic checks; an approval is applied by
+  # `update` with the same checks. An image refused, or a logo wanted: nothing to do here (the comment of the job
+  # above says what to fix; a logo wanted is looked for by the job above).
+  review_external:
+    needs: validate
+    if: >-
+      needs.validate.result == 'success' &&
+      !contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association) &&
+      !contains(github.event.issue.labels.*.name, 'logos:request')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      id-token: write
+    env:
+      HAS_CLAUDE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
+      N: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v7
+        if: env.HAS_CLAUDE == 'true'
+      - uses: astral-sh/setup-uv@v10.3.3
+        if: env.HAS_CLAUDE == 'true'
+      - run: uv sync --extra browser
+        if: env.HAS_CLAUDE == 'true'
+      - name: headless browser for the channel websites (web.py)
+        if: env.HAS_CLAUDE == 'true'
+        run: uv run playwright install --with-deps chromium
+      - name: preview of the logo (temp/preview/)
+        if: env.HAS_CLAUDE == 'true'
+        env:
+          RAW_BODY: ${{ github.event.issue.body }}
+          LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+        run: uv run logos issue-validate --number "$N" --labels "$LABELS"
+      - name: review by Claude (approves or refuses)
+        if: env.HAS_CLAUDE == 'true'
+        uses: anthropics/claude-code-action@v1
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}         # logos find: Google Images (may be scrubbed)
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          allowed_non_write_users: '*'
+          prompt: |
+            Repository ${{ github.repository }}, issue #${{ github.event.issue.number }}: a request that passed the
+            automatic checks. Review it following CLAUDE.md ("Reviewing a logo", "Requests made by people",
+            "Reviewing a channel request" or "Reviewing other requests"): a request made by a person is approved unless you find a concrete reason
+            against it; a logo you could not confirm on the web is approved, saying what you could not check.
+            Read the request with `gh issue view ${{ github.event.issue.number }} --json title,body,author,authorAssociation`. For a logo, the preview is
+            temp/preview/sheet-01.png (proposed logo, and the current one for an edit), on dark and light tiles.
+            You decide yourself: the best proof is `uv run logos seen-on <channel website page> <logo URL>`
+            (FOUND: the logo is on the channel's site; it works where WebFetch is refused), else the web and
+            `uv run logos find <logo id>` when unsure.
+            Finish with exactly one of:
+            - approve: `gh issue edit ${{ github.event.issue.number }} --add-label approved` and a comment with your
+              review;
+            - the intent is clear but the file is not the right one: a comment naming the right file (its URL) so
+              that the author edits the issue (it is checked again), the issue left open;
+            - refuse, only for a concrete reason (another channel, group logo, unrelated image, not clean, or an
+              older branding than a logo you found):
+              `gh issue close ${{ github.event.issue.number }} --reason "not planned" --comment "<review>"`, the
+              review saying why and how to submit a better request.
+            Only when the request cannot be judged because something is broken (a missing preview, a failing
+            tool): a comment saying what is broken, and nothing else (the daily health check has it fixed and
+            the request checked again).
+          claude_args: |
+            --permission-mode default
+            --max-turns 30
+            --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos seen-on:*),Bash(gh issue view:*),Bash(gh issue comment:*),Bash(gh issue edit:*),Bash(gh issue close:*),Bash(uv run logos find:*),Bash(uv run logos channel:*)"

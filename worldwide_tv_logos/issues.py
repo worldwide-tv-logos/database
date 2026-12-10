@@ -164,6 +164,49 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
     return [f'{c.id}: ' + ', '.join(out)]
 
 
+LOGO_FORMS = ('logos:add', 'logos:edit')
+
+
+def earlier_request(req: Request, db: Database, others: list[dict]) -> str:
+    """An open logos/add or logos/edit request for the same channel, opened before this one (issues as the GitHub API
+    gives them: number, labels, body): one request per channel. On 2026-12-10, a contributor sent each logo twice,
+    "Color" then "White"; the white version for dark screens is made from the colour logo here."""
+    if req.kind not in LOGO_FORMS:
+        return ''
+    try:
+        cid = channel_of(req, db).id
+    except ops.RequestError:
+        return ''
+    for raw in sorted(others, key=lambda x: x['number']):
+        labels = [x['name'] if isinstance(x, dict) else x for x in raw.get('labels') or ()]
+        if raw['number'] >= req.number or not any(k in labels for k in LOGO_FORMS):
+            continue
+        try:
+            other = parse(raw['number'], labels, raw.get('body') or '')
+            if channel_of(other, db).id == cid:
+                return (f'#{raw["number"]} already asks for a logo of this channel: one request per channel. The '
+                        'white version for dark screens is made automatically from the colour logo: send the colour '
+                        'logo only, and close this request if it is the same logo in white')
+        except ops.RequestError:
+            continue
+    return ''
+
+
+def fulfilled_requests(db: Database, requests: list[dict]) -> list[tuple[int, str]]:
+    """The open logos/request issues whose channel has a logo now (found by a hunt, or added by a request):
+    (number, channel label)."""
+    out = []
+    for raw in requests:
+        try:
+            req = parse(raw['number'], ['logos:request'], raw.get('body') or '')
+            c = channel_of(req, db)
+        except ops.RequestError:
+            continue
+        if _has_logo(db, c.id):
+            out.append((raw['number'], f'`{c.id}` ({c.name})'))
+    return out
+
+
 def validate(req: Request, db: Database, downloader=None) -> list[str]:
     """Problems that prevent the request from being applied (empty list: valid). Downloads the image to check it."""
     if req.kind == 'channels:add':
