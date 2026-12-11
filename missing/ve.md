@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-104 of 195 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+104 of 196 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -53,6 +53,7 @@
 | `ch_38bgwsmt9n` | MDA Television | MDATelevision.ve |
 | `ch_d83aefqdj7` | MovieFe | MovieFe.ve |
 | `ch_0fmn7ktamh` | Omega TV | OmegaTV.ve |
+| `ch_tbx8bvs3hh` | Optiradio FM | OptiradioFM.ve |
 | `ch_p4yksmv72t` | Oxigeno TV | OxigenoTV.ve |
 | `ch_t2wawvr4g5` | Planet TV | PlanetTV.ve |
 | `ch_7k5fnffraa` | Pop 92.3 FM | Pop923FM.ve |

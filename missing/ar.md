@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-262 of 481 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+262 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -107,6 +107,7 @@
 | `ch_ah70nypxd6` | CM El Canal de la Musica | CMElCanaldelaMusica.ar |
 | `ch_9ts5dkgyg4` | CnAr Deportes | CnArDeportes.ar |
 | `ch_fagac87jc9` | CnAr Noticias | CnArNoticias.ar |
+| `ch_cnqzaz5hzx` | CNM Noticias | CNMNoticias.ar |
 | `ch_d88z3jpb0a` | Comarca TV | ComarcaTV.ar |
 | `ch_btk4rz049v` | Complejo Dance | ComplejoDance.ar |
 | `ch_ff08mbhtvs` | Conexion Educativa | ConexionEducativa.ar |

@@ -1,12 +1,13 @@
 # Canada: channels without a logo
 
-302 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+298 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_sbpmpqx9mj` | 5AAB TV | 5AABTV.ca |
 | `ch_368zc6bzhc` | Afghan Nobel Movies | AfghanNobelMovies.ca |
 | `ch_ta9eakfnvy` | Afghan Nobel TV | AfghanNobelTV.ca |
+| `ch_yfvd7p5015` | All TV | AllTV.ca |
 | `ch_w9m6d3zg7q` | AMG TV | AMGTV.ca |
 | `ch_etrfpyqyxg` | Apna Punjab TV | ApnaPunjabTV.ca |
 | `ch_1h5f2ddvya` | APTN Languages | APTNLanguages.ca |
@@ -53,9 +54,11 @@
 | `ch_a6gm1m6v75` | Avis de recherche | Avisderecherche.ca |
 | `ch_ffsfcrc86s` | Azan TV | AzanTV.ca |
 | `ch_59xsgtff05` | BBC Toronto Gaunda Punjab | BBCTorontoGaundaPunjab.ca |
+| `ch_rjeydc75pd` | Bell Fibe TV1 | BellFibeTV1.ca |
 | `ch_dcgtp3frva` | Belmedia TV | BelmediaTV.ca |
 | `ch_93yffcj667` | C Malayalam TV | CMalayalamTV.ca |
 | `ch_3t99y0yawg` | Cable 14 Hamilton | Cable14Hamilton.ca |
+| `ch_f9z710hngk` | Canada Chinese Television | CanadaChineseTelevision.ca |
 | `ch_tjf487pfcn` | Canada One | CanadaOne.ca |
 | `ch_gzsdaqw5cr` | Canal de l'Assemblee | CanaldelAssemblee.ca |
 | `ch_04281ytrex` | Canal Indigo | CanalIndigo.ca |
@@ -69,9 +72,11 @@
 | `ch_fbe5xnzh8m` | CB24TV | CB24TV.ca |
 | `ch_72rnbtay24` | CBN | CBN.ca |
 | `ch_0qk4zcr4wf` | CBS Sports Network Canada | CBSSportsNetworkCanada.ca |
+| `ch_0yp025add9` | Channel Punjabi | ChannelPunjabi.ca |
 | `ch_zf33gk5cq2` | Channel Y | ChannelY.ca |
 | `ch_wp273gv637` | CHAT-TV | CHATTV.ca |
 | `ch_053087wr24` | CHCO-TV | CHCOTV.ca |
+| `ch_mm7bge88wz` | CIIT-DT | CIITDT.ca |
 | `ch_arqr3yexss` | CityNews Edmonton | CityNewsEdmonton.ca |
 | `ch_bpcrj15bsv` | CityNews Toronto | CityNewsToronto.ca |
 | `ch_gf0ng6ke8w` | CityNews Vancouver | CityNewsVancouver.ca |
@@ -86,14 +91,15 @@
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |
 | `ch_eg731addy6` | GH Canada TV | GHCanadaTV.ca |
-| `ch_1pv14k7mdh` | GINX Esports TV Canada | GINXEsportsTVCanada.ca |
 | `ch_0671ntfdq4` | GTN Canada | GTNCanada.ca |
 | `ch_9w4f1e4ger` | GurSikh Sabha TV | GurSikhSabhaTV.ca |
 | `ch_c9gdt7qr0d` | Halla Bol! Kids TV | HallaBolKidsTV.ca |
 | `ch_z8xcta9g79` | Hay River TV | HayRiverTV.ca |
+| `ch_74zmq3a15t` | Hollywood Suite 2010s+ | HollywoodSuite2010sPlus.ca |
 | `ch_v3j6jah1s2` | Hope Channel Canada | HopeChannelCanada.ca |
 | `ch_kmeq27w8ea` | House Assembly of Newfoundland and Labrador | HouseAssemblyofNewfoundlandandLabrador.ca |
 | `ch_bjcnccway7` | HPItv | HPItv.ca |
+| `ch_wjs1jp3830` | HPItv Canada | HPItvCanada.ca |
 | `ch_k46qgt777z` | HPTV Persian | HPTVPersian.ca |
 | `ch_btrkwnr8jh` | Hyder TV | HyderTV.ca |
 | `ch_vbrrse0qet` | ICI Television | ICITelevision.ca |
@@ -122,14 +128,18 @@
 | `ch_9jr8nfx1nf` | Living Springs TV | LivingSpringsTV.ca |
 | `ch_dke3pbmj5w` | LS Times TV | LSTimesTV.ca |
 | `ch_8x13bez32d` | LTT TV | LTTTV.ca |
+| `ch_p21y74ngc0` | Mega Cosmos | MegaCosmos.ca |
+| `ch_q9pkx83m4z` | Merit TV | MeritTV.ca |
 | `ch_p8m1ep3n2e` | Miracle Channel | MiracleChannel.ca |
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
+| `ch_y8s1k5sy1v` | Natyf TV | NatyfTV.ca |
 | `ch_cxb7vrkgtx` | Neepawa Access TV | NeepawaAccessTV.ca |
 | `ch_qm34bqgp0m` | NETV Toronto | NETVToronto.ca |
 | `ch_rntf2v1hrq` | Newfoundland TV | NewfoundlandTV.ca |
 | `ch_9cvcdcp6kk` | NHL Centre Ice 10 | NHLCentreIce10.ca |
 | `ch_x8vb0ndfqe` | NHL Centre Ice 11 | NHLCentreIce11.ca |
+| `ch_4111nnx1b6` | NHL Centre Ice 12 | NHLCentreIce12.ca |
 | `ch_3bt5yjqbcy` | NHL Centre Ice 2 | NHLCentreIce2.ca |
 | `ch_s23kb9zexb` | NHL Centre Ice 3 | NHLCentreIce3.ca |
 | `ch_975rhy34t0` | NHL Centre Ice 4 | NHLCentreIce4.ca |
@@ -140,6 +150,7 @@
 | `ch_sx14xpgr29` | NHL Centre Ice 9 | NHLCentreIce9.ca |
 | `ch_ze9w70hey4` | NHL Centre Ice Extra Info Channel | NHLCentreIceExtraInfoChannel.ca |
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
+| `ch_dn8mr88k8c` | OneSoccer | OneSoccer.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
 | `ch_f3fy0n6mdh` | Planete+ Canada | PlanetePlusCanada.ca |
@@ -245,9 +256,12 @@
 | `ch_0e2c1wjr3e` | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca |
 | `ch_14czq67d10` | Stingray Treehouse | StingrayTreehouse.ca |
 | `ch_33hm1ap15r` | Stingray Urban Beat | StingrayUrbanBeat.ca |
+| `ch_1pv14k7mdh` | Super Channel Quest | SuperChannelQuest.ca |
 | `ch_fm8883m2cg` | Super Channel Quest |  |
+| `ch_t100kggvqh` | Sur Sagar TV | SurSagarTV.ca |
 | `ch_qsh0gb1gq8` | TAG TV | TAGTV.ca |
 | `ch_78dyehsvt1` | Tamazgha Monde TV | TamazghaMondeTV.ca |
+| `ch_zc0ctn8899` | Tamil One | TamilOne.ca |
 | `ch_j78ev1p8jy` | TamilVision-TV | TamilVisionTV.ca |
 | `ch_pxhqxaxbgs` | Tele a la carte 1 | Telealacarte1.ca |
 | `ch_1dw4hyyygh` | Tele a la carte 2 | Telealacarte2.ca |
@@ -292,7 +306,7 @@
 | `ch_vf1am63gcs` | Venus Information Channel | VenusInformationChannel.ca |
 | `ch_9nqejy2vsh` | Venus Preview | VenusPreview.ca |
 | `ch_5qrhvmngfg` | WCGtv | WCGtv.ca |
-| `ch_7yg1hpdzt6` | WildBrainTV | WildBrainTV.ca |
+| `ch_15m80rmc0g` | WOWtv | WOWtv.ca |
 | `ch_cfnvw5x931` | WWE Network | WWENetwork.ca |
 | `ch_8wz5t16fzh` | Yes TV Calgary | YesTVCalgary.ca |
 | `ch_5hhradtax9` | Yes TV Edmonton | YesTVEdmonton.ca |

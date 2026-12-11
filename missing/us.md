@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1717 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1717 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -641,6 +641,7 @@
 | `ch_23msj82kcn` | Disney Junior | DisneyJunior.us |
 | `ch_yeqj51bjn9` | Divine TV UK | DivineTVUK.us |
 | `ch_as9p2jyyx1` | Divine TV USA | DivineTVUSA.us |
+| `ch_86rxq41ysn` | DJ DURO TV | DJDUROTV.us |
 | `ch_7naa0kkcev` | DKN | DKN.us |
 | `ch_1yb46g04gd` | DNews | DNews.us |
 | `ch_6xe0w16bw7` | DNTV Channel 22 | DNTVChannel22.us |

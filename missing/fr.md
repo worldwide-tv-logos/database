@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-437 of 591 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+438 of 595 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -15,6 +15,7 @@
 | `ch_gvvjmey2z6` | Afro Novelas | AfroNovelas.fr |
 | `ch_bx2944f83n` | Al Rawda | AlRawda.fr |
 | `ch_wvwmjg73w6` | Al-Faydatou Tidjania TV | AlFaydatouTidjaniaTV.fr |
+| `ch_9qcv5asd5v` | AnimationVideoPhoto WebTV | AnimationVideoPhotoWebTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
 | `ch_8y3jx5nsmz` | BAZIK TV Hot | BAZIKTVHot.fr |
@@ -31,6 +32,7 @@
 | `ch_h9tghmqcp5` | Canal+ Elles Ouest | CanalPlusEllesOuest.fr |
 | `ch_nbsyjq7t1c` | Canal+ Family Centre | CanalPlusFamilyCentre.fr |
 | `ch_bb3z1b000c` | Canal+ Family Ouest | CanalPlusFamilyOuest.fr |
+| `ch_cev3vxyd1e` | Canal+ Magic | CanalPlusMagic.fr |
 | `ch_yx4hcqgs66` | Canal+ Pop Centre | CanalPlusPopCentre.fr |
 | `ch_gbzp49qy3w` | Canal+ Pop Ouest | CanalPlusPopOuest.fr |
 | `ch_xxv8ragfha` | Canal+ Premiere Ouest | CanalPlusPremiereOuest.fr |
@@ -40,7 +42,6 @@
 | `ch_xr3j6xs0wg` | Cannes Lerins TV | CannesLerinsTV.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
-| `ch_h1zym0mynk` | Ciné+ Club |  |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
 | `ch_3bds95ytc0` | Cuisines | Cuisines.fr |
 | `ch_08aj4v09h1` | D5Music | D5Music.fr |
@@ -96,6 +97,7 @@
 | `ch_a293as68yj` | Nollywood TV Epic | NollywoodTVEpic.fr |
 | `ch_ewj2q93cy7` | OFIVE TV | OFIVETV.fr |
 | `ch_57pmn0ng16` | P2M TV | P2MTV.fr |
+| `ch_w351s158qh` | Persiana China | PersianaChina.fr |
 | `ch_swjmrptyk3` | Persiana Docs | PersianaDocs.fr |
 | `ch_a0w8f3y4xj` | Persiana Emirates | PersianaEmirates.fr |
 | `ch_m562jy1jks` | Persiana Fight | PersianaFight.fr |
@@ -139,6 +141,7 @@
 | `ch_ch7qj39ey5` | Trace Naija | TraceNaija.fr |
 | `ch_ak50fp99b6` | TTN TV | TTNTV.fr |
 | `ch_n92k555ntb` | TV Alsace | TVAlsace.fr |
+| `ch_1bh0mqesr1` | TV Alsace International | TVAlsaceInternational.fr |
 | `ch_1jn99qtmad` | TV Erstein | TVErstein.fr |
 | `ch_kqbydgdh3c` | TV Finance | TVFinance.fr |
 | `ch_3ydw70za2d` | TV Lourdes | TVLourdes.fr |

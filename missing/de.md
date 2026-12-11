@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-559 of 684 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+559 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -60,6 +60,7 @@
 | `ch_yy2zy0n9e0` | New Jerusalem Broadcasts | NewJerusalemBroadcasts.de |
 | `ch_t3kmt3cd7s` | Nice | Nice.de |
 | `ch_0pjthb0p5v` | Nicer Dicer TV | NicerDicerTV.de |
+| `ch_3872rx6n2j` | NordTV24 | NordTV24.de |
 | `ch_pd2vwn1phk` | Noviy Mir | NoviyMir.de |
 | `ch_7z75vzazhz` | Oberlausitz TV | OberlausitzTV.de |
 | `ch_kqkt8nf3xd` | OF-TV Offenbach | OFTVOffenbach.de |
