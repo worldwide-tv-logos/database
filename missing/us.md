@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1716 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1717 of 5030 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -1919,7 +1919,6 @@
 | `ch_8arfx1htyj` | Newsy Top Stories | NewsyTopStories.us |
 | `ch_cqzb3qwfbt` | Next Level Sports Entertainment | NextLevelSportsEntertainment.us |
 | `ch_0ns9brz3m7` | NFL Channel | NFLChannel.us |
-| `ch_s46tsnzyss` | NFL RedZone | NFLRedZone.us |
 | `ch_2y8g2fj41z` | NFL Sunday Ticket | NFLSundayTicket.us |
 | `ch_nzzyp5zgpe` | NFL Sunday Ticket 1 | NFLSundayTicket1.us |
 | `ch_v703w1cqwy` | NFL Sunday Ticket 10 | NFLSundayTicket10.us |

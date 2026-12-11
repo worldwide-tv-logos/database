@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-479 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+480 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -65,7 +65,6 @@
 | `ch_hwbqxc4ak3` | GoalUK | GoalUK.uk |
 | `ch_ybwh9rar92` | GOD TV Asia | GODTVAsia.uk |
 | `ch_p3evmqaj77` | Goodnews TV | GoodnewsTV.uk |
-| `ch_ek952ddz3d` | GREAT! movies | GREATmovies.uk |
 | `ch_yphzy1wbq0` | Hala London TV Cartoon | HalaLondonTVCartoon.uk |
 | `ch_yz845d4y7x` | Hala London TV Movies | HalaLondonTVMovies.uk |
 | `ch_bsw171x5db` | Hala London TV Series | HalaLondonTVSeries.uk |
@@ -124,5 +123,6 @@
 | `ch_hhhs3ma10s` | Totalmusic 2000s | Totalmusic2000s.uk |
 | `ch_k2x2xraznz` | Venus TV | VenusTV.uk |
 | `ch_gpn1sb3f12` | Verite TV | VeriteTV.uk |
+| `ch_bd4rmfh5bg` | Vivid TV |  |
 | `ch_85vwg52jes` | Yanga! TV | YangaTV.uk |
 | `ch_2n8scbnbay` | Zee TV UK | ZeeTVUK.uk |

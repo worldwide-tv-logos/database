@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-437 of 590 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+437 of 591 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -157,3 +157,4 @@
 | `ch_nvmb43psve` | Vosges TV | VosgesTV.fr |
 | `ch_k0mk0vwkyd` | Wataaa TV | WataaaTV.fr |
 | `ch_vkc5qsf23y` | XilamTV | XilamTV.fr |
+| `ch_5xzekrpkat` | XXL |  |

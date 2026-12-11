@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-344 of 623 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+344 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -234,6 +234,7 @@
 | `ch_mqrdq639tc` | Telepace News | TelepaceNews.it |
 | `ch_nctcbvnffc` | Telepavia | Telepavia.it |
 | `ch_hqac9vfgyw` | TelePordenone | TelePordenone.it |
+| `ch_9myk5ca1k8` | Teleradio Padre Pio |  |
 | `ch_qadahzv6pg` | TeleRama | TeleRama.it |
 | `ch_6aadrd585j` | TeleReggio | TeleReggio.it |
 | `ch_rwm54f0x3m` | Teleromagna | Teleromagna.it |
