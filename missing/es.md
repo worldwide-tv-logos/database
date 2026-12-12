@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-400 of 678 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+401 of 678 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -266,7 +266,6 @@
 | `ch_as39fcstq2` | TVG Pequerrechos | TVGPequerrechos.es |
 | `ch_bvtw2k2met` | TVM Cordoba | TVMCordoba.es |
 | `ch_qde7tkrzt7` | TVOMIX | TVOMIX.es |
-| `ch_v3v4akwey1` | TVR La Rioja | TVRLaRioja.es |
 | `ch_aj3854py7h` | TVReus | TVReus.es |
 | `ch_gjmyd0n3g5` | UDTV | UDTV.es |
 | `ch_5rs9bzcx9j` | Univers TV | UniversTV.es |

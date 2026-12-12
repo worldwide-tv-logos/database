@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-130 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+134 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -59,15 +59,11 @@
 | `ch_90zy0mr4ab` | Radio America Estereo Ibarra | RadioAmericaEstereoIbarra.ec |
 | `ch_srbxd1nkme` | Radio America Estereo Quito | RadioAmericaEstereoQuito.ec |
 | `ch_cpzg1exvxv` | Radio America Estereo Tulcan | RadioAmericaEstereoTulcan.ec |
-| `ch_y2vm89dre3` | Radio Antena Uno Cuenca | RadioAntenaUnoCuenca.ec |
-| `ch_tj4w39af5n` | Radio Bonita 106.7 FM La Mana | RadioBonita1067FMLaMana.ec |
 | `ch_ykd5826072` | Radio Cuenca Estereo | RadioCuencaEstereo.ec |
 | `ch_3m1ngj4qgk` | Radio EXA 92.5 FM Quito | RadioEXA925FMQuito.ec |
 | `ch_fm1e9420k8` | Radio Fantastica 98.9 FM Tulcan | RadioFantastica989FMTulcan.ec |
-| `ch_vy3v9465cz` | Radio FM Mundo Quito | RadioFMMundoQuito.ec |
 | `ch_eptyt5qznj` | Radio La Nueva 97.7 FM Tulcan | RadioLaNueva977FMTulcan.ec |
 | `ch_4avx9aqjyn` | Radio La Original TV | RadioLaOriginalTV.ec |
-| `ch_xbjtwb0v70` | Radio Monumental 1510 AM Quito | RadioMonumental1510AMQuito.ec |
 | `ch_pzmq8376mt` | Radio Punto Rojo 89.7 FM Guayaquil | RadioPuntoRojo897FMGuayaquil.ec |
 | `ch_q3c58w56me` | RecTV | RecTV.ec |
 | `ch_9s7wqqfmdk` | Red TVE Ventanas | RedTVEVentanas.ec |

@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-298 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+303 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -54,7 +54,6 @@
 | `ch_a6gm1m6v75` | Avis de recherche | Avisderecherche.ca |
 | `ch_ffsfcrc86s` | Azan TV | AzanTV.ca |
 | `ch_59xsgtff05` | BBC Toronto Gaunda Punjab | BBCTorontoGaundaPunjab.ca |
-| `ch_rjeydc75pd` | Bell Fibe TV1 | BellFibeTV1.ca |
 | `ch_dcgtp3frva` | Belmedia TV | BelmediaTV.ca |
 | `ch_93yffcj667` | C Malayalam TV | CMalayalamTV.ca |
 | `ch_3t99y0yawg` | Cable 14 Hamilton | Cable14Hamilton.ca |
@@ -128,12 +127,10 @@
 | `ch_9jr8nfx1nf` | Living Springs TV | LivingSpringsTV.ca |
 | `ch_dke3pbmj5w` | LS Times TV | LSTimesTV.ca |
 | `ch_8x13bez32d` | LTT TV | LTTTV.ca |
-| `ch_p21y74ngc0` | Mega Cosmos | MegaCosmos.ca |
 | `ch_q9pkx83m4z` | Merit TV | MeritTV.ca |
 | `ch_p8m1ep3n2e` | Miracle Channel | MiracleChannel.ca |
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
-| `ch_y8s1k5sy1v` | Natyf TV | NatyfTV.ca |
 | `ch_cxb7vrkgtx` | Neepawa Access TV | NeepawaAccessTV.ca |
 | `ch_qm34bqgp0m` | NETV Toronto | NETVToronto.ca |
 | `ch_rntf2v1hrq` | Newfoundland TV | NewfoundlandTV.ca |
@@ -150,7 +147,6 @@
 | `ch_sx14xpgr29` | NHL Centre Ice 9 | NHLCentreIce9.ca |
 | `ch_ze9w70hey4` | NHL Centre Ice Extra Info Channel | NHLCentreIceExtraInfoChannel.ca |
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
-| `ch_dn8mr88k8c` | OneSoccer | OneSoccer.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
 | `ch_f3fy0n6mdh` | Planete+ Canada | PlanetePlusCanada.ca |
@@ -306,7 +302,6 @@
 | `ch_vf1am63gcs` | Venus Information Channel | VenusInformationChannel.ca |
 | `ch_9nqejy2vsh` | Venus Preview | VenusPreview.ca |
 | `ch_5qrhvmngfg` | WCGtv | WCGtv.ca |
-| `ch_15m80rmc0g` | WOWtv | WOWtv.ca |
 | `ch_cfnvw5x931` | WWE Network | WWENetwork.ca |
 | `ch_8wz5t16fzh` | Yes TV Calgary | YesTVCalgary.ca |
 | `ch_5hhradtax9` | Yes TV Edmonton | YesTVEdmonton.ca |

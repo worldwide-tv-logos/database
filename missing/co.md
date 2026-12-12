@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-302 of 504 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+303 of 504 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -140,7 +140,6 @@
 | `ch_sa2a7bqm2a` | PS Television | PSTelevision.co |
 | `ch_rf4t99k44e` | PSC Television | PSCTelevision.co |
 | `ch_2hjwk5ktr3` | Quinchia Television | QuinchiaTelevision.co |
-| `ch_wads7jdv8h` | Radio La Kalle 96.9 FM Bogota | RadioLaKalle969FMBogota.co |
 | `ch_tts5fx3phj` | Radiola TV | RadiolaTV.co |
 | `ch_az1z8r7nc1` | Radios Unidas Television | RadiosUnidasTelevision.co |
 | `ch_z070shs64j` | RCN HD2 | RCNHD2.co |
