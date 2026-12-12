@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-438 of 595 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+421 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -22,6 +22,8 @@
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
 | `ch_hy2x375g79` | Berbere Jeunesse | BerbereJeunesse.fr |
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
+| `ch_e5gb9k94wt` | BFM Grands Reportages | BFMGrandsReportages.fr |
+| `ch_ahbj140mve` | Box Office Thriller | BoxOfficeThriller.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
@@ -32,6 +34,19 @@
 | `ch_h9tghmqcp5` | Canal+ Elles Ouest | CanalPlusEllesOuest.fr |
 | `ch_nbsyjq7t1c` | Canal+ Family Centre | CanalPlusFamilyCentre.fr |
 | `ch_bb3z1b000c` | Canal+ Family Ouest | CanalPlusFamilyOuest.fr |
+| `ch_rxag22577p` | Canal+ Live 10 | CanalPlusLive10.fr |
+| `ch_hng3h8g1mb` | Canal+ Live 11 | CanalPlusLive11.fr |
+| `ch_9tj7yj0jq6` | Canal+ Live 12 | CanalPlusLive12.fr |
+| `ch_ej6mxtzaex` | Canal+ Live 13 | CanalPlusLive13.fr |
+| `ch_1kzwj2xpjt` | Canal+ Live 14 | CanalPlusLive14.fr |
+| `ch_3ncmfe71ng` | Canal+ Live 15 | CanalPlusLive15.fr |
+| `ch_twfz4w6azp` | Canal+ Live 16 | CanalPlusLive16.fr |
+| `ch_zd8tca6a7m` | Canal+ Live 17 | CanalPlusLive17.fr |
+| `ch_sf8tkkwymy` | Canal+ Live 18 | CanalPlusLive18.fr |
+| `ch_v3be0jk1ew` | Canal+ Live 19 | CanalPlusLive19.fr |
+| `ch_1xkkr3p0dm` | Canal+ Live 7 | CanalPlusLive7.fr |
+| `ch_sam1gzdqwz` | Canal+ Live 8 | CanalPlusLive8.fr |
+| `ch_qhh36gw68n` | Canal+ Live 9 | CanalPlusLive9.fr |
 | `ch_cev3vxyd1e` | Canal+ Magic | CanalPlusMagic.fr |
 | `ch_yx4hcqgs66` | Canal+ Pop Centre | CanalPlusPopCentre.fr |
 | `ch_gbzp49qy3w` | Canal+ Pop Ouest | CanalPlusPopOuest.fr |
@@ -80,10 +95,12 @@
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
+| `ch_h198ffmh7s` | Ligue 1+ | Ligue1Plus.fr |
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
 | `ch_9qabywb8bw` | Lyon Capitale TV | LyonCapitaleTV.fr |
 | `ch_96cf30t9xk` | Melody d'Afrique | MelodydAfrique.fr |
+| `ch_s50mqp8t6v` | Mieux | Mieux.fr |
 | `ch_5hhqhaeqs2` | Movies Central | MoviesCentral.fr |
 | `ch_kn4ec5ps6v` | Museum TV English | MuseumTVEnglish.fr |
 | `ch_vv1ka2wxkd` | MyZen Nature | MyZenNature.fr |
@@ -120,10 +137,16 @@
 | `ch_m8vbaac9tn` | Pretty TV | PrettyTV.fr |
 | `ch_p214dmp7zk` | Proximus TV RegInfo | ProximusTVRegInfo.fr |
 | `ch_91kekx8nek` | Puissance TV | PuissanceTV.fr |
+| `ch_ps2kbvv6ge` | Punch TV | PunchTV.fr |
 | `ch_x70v5590pz` | Radio Frontieres | RadioFrontieres.fr |
 | `ch_s8apcnjhc8` | Radio Karaoke | RadioKaraoke.fr |
 | `ch_nzzhk6261h` | Reveil TV SAT | ReveilTVSAT.fr |
-| `ch_56zkvd83gf` | RMC Sport Access 2 | RMCSportAccess2.fr |
+| `ch_zpf0kqrtr4` | RMC After Foot TV | RMCAfterFootTV.fr |
+| `ch_m4dw1xv8j6` | RMC Mecanic | RMCMecanic.fr |
+| `ch_2v5f9fkmnt` | RMC Mystere | RMCMystere.fr |
+| `ch_yss9rc8z86` | RMC Talk Info | RMCTalkInfo.fr |
+| `ch_zg67d5y6fa` | RMC Talk Sport | RMCTalkSport.fr |
+| `ch_psp8p4mv60` | RMC Wow | RMCWow.fr |
 | `ch_6v9gh02y82` | RTVHF | RTVHF.fr |
 | `ch_by4p9h7swq` | RugbyZone.TV | RugbyZoneTV.fr |
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
@@ -139,6 +162,7 @@
 | `ch_bkdbkwa0f9` | TLVA | TLVA.fr |
 | `ch_x8xpzvvvxq` | Trace Ivoire | TraceIvoire.fr |
 | `ch_ch7qj39ey5` | Trace Naija | TraceNaija.fr |
+| `ch_dmbschdckt` | Trotters TV | TrottersTV.fr |
 | `ch_ak50fp99b6` | TTN TV | TTNTV.fr |
 | `ch_n92k555ntb` | TV Alsace | TVAlsace.fr |
 | `ch_1bh0mqesr1` | TV Alsace International | TVAlsaceInternational.fr |

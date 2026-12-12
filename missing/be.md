@@ -1,6 +1,6 @@
 # Belgium: channels without a logo
 
-126 of 159 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+126 of 160 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,6 +8,7 @@
 | `ch_jjhbp0x5xt` | BAM-TV | BAMTV.be |
 | `ch_hxqkrmh5bp` | Belgian Federal Parliament | BelgianFederalParliament.be |
 | `ch_sx89qh7e6y` | City Music TV | CityMusicTV.be |
+| `ch_qnnk459005` | Disney Jr. | DisneyJr.be |
 | `ch_6fzmc3525c` | EbS | EbS.be |
 | `ch_5qcv217rwn` | EbS+ | EbSPlus.be |
 | `ch_6gbbb10565` | Eurosport 2 VL |  |

@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-359 of 800 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+359 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -270,6 +270,7 @@
 | `ch_40r15dcsgz` | TV BRICS Portuguese | TVBRICSPortuguese.br |
 | `ch_a63ckd2tmn` | TV Brusque | TVBrusque.br |
 | `ch_zqmj0kmxep` | TV Cachoeira | TVCachoeira.br |
+| `ch_bps0wm4v79` | TV Cajui Piaui | TVCajuiPiaui.br |
 | `ch_8gkp9tm75s` | TV CAJUI WEB | TVCAJUIWEB.br |
 | `ch_t7cfjg3nxd` | TV Camara 2 | TVCamara2.br |
 | `ch_zj018a1n37` | TV Camara Porto Alegre | TVCamaraPortoAlegre.br |
