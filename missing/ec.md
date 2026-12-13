@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-134 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+136 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -30,7 +30,6 @@
 | `ch_w317cck07w` | Educa TV | EducaTV.ec |
 | `ch_ey55h7z868` | El Canal del Futbol 2 | ElCanaldelFutbol2.ec |
 | `ch_3n4jba3md7` | El Canal del Futbol 3 | ElCanaldelFutbol3.ec |
-| `ch_6sncwx6w0w` | ESTV Canal Peninsular | ESTVCanalPeninsular.ec |
 | `ch_mya6jsp5h1` | Gloriavision TV | GloriavisionTV.ec |
 | `ch_t9yabtqn4t` | Hatv Gonzanama | HatvGonzanama.ec |
 | `ch_4ahg3btkbe` | Infinita TV | InfinitaTV.ec |
@@ -88,7 +87,6 @@
 | `ch_apxwmy8zvy` | TV Chunchi | TVChunchi.ec |
 | `ch_3vd8m54pse` | TV Cisne | TVCisne.ec |
 | `ch_0akc4q0wrq` | TV Legislativa | TVLegislativa.ec |
-| `ch_dc71wv1pq1` | TV Universal Ecuador | TVUniversalEcuador.ec |
 | `ch_f48a0v707v` | TvOro | TvOro.ec |
 | `ch_yn84w7b9z6` | TVS Canal 13 | TVSCanal13.ec |
 | `ch_f4shkj6sze` | Unicentro Canal 6 | UnicentroCanal6.ec |

@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1717 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1725 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -320,7 +320,6 @@
 | `ch_wb6r1bgct5` | BYU TV Latin America | BYUTVLatinAmerica.us |
 | `ch_cmx06ze4xp` | C Sat | CSat.us |
 | `ch_xzsw9x676g` | Cable Hits | CableHits.us |
-| `ch_31kx6znvfr` | California Music Channel | CaliforniaMusicChannel.us |
 | `ch_r0fp96nman` | CAM Access | CAMAccess.us |
 | `ch_12g6j78g54` | CAM-ED | CAMED.us |
 | `ch_eda1t9ntsx` | Camera Smile TV | CameraSmileTV.us |
@@ -329,15 +328,12 @@
 | `ch_fy26f2ymqz` | CAN TV21 | CANTV21.us |
 | `ch_s4vbvybb6a` | CAN TV27 | CANTV27.us |
 | `ch_6pdzrmnnk0` | CAN TV36 | CANTV36.us |
-| `ch_7hq09qddt7` | Canal 57 | Canal57.us |
 | `ch_sqm5rxssad` | Canal 6 USA | Canal6USA.us |
 | `ch_b4x1a3s667` | Canal de la Fe | CanaldelaFe.us |
-| `ch_4n1260ezh9` | Canal Infantil | CanalInfantil.us |
 | `ch_69qg1gnns4` | Canal SUR | CanalSUR.us |
 | `ch_76gcr31vsv` | Cannella Response TV Verizon Fios | CannellaResponseTVVerizonFios.us |
 | `ch_87mzse8t1c` | Canton Community TV Government Station | CantonCommunityTVGovernmentStation.us |
 | `ch_c4kjrw5ysf` | Capital City Connection Montgomery | CapitalCityConnectionMontgomery.us |
-| `ch_ervdmfm5yx` | Capital Community Media Channel 21 | CapitalCommunityMediaChannel21.us |
 | `ch_a9r2g1n8mm` | Capital Community Media Channel 22 | CapitalCommunityMediaChannel22.us |
 | `ch_kyqsvaw63s` | Capital Community Media Channel 23 | CapitalCommunityMediaChannel23.us |
 | `ch_aaj7tzpt4z` | CAPS Channel 15 | CAPSChannel15.us |
@@ -345,14 +341,12 @@
 | `ch_dp7vvnfx8x` | Captital OTB Betting | CaptitalOTBBetting.us |
 | `ch_d04c3ttrq9` | Caribbean World Channel | CaribbeanWorldChannel.us |
 | `ch_x5ybx6j0sv` | Carmel TV | CarmelTV.us |
-| `ch_qz4nxtka53` | Cars.TV | CarsTV.us |
 | `ch_406qqvrh0b` | Cartoon Cartoons | CartoonCartoons.us |
 | `ch_ka4r9hafn6` | Cartoon Network Latin America | CartoonNetworkLatinAmerica.us |
 | `ch_56xae8jjex` | Cartoonito Latin America | CartoonitoLatinAmerica.us |
 | `ch_4zwg8739wp` | CAT-TV Channel 1075 | CATTVChannel1075.us |
 | `ch_8fqdwjqkbs` | CAT-TV Channel 1085 | CATTVChannel1085.us |
 | `ch_mggsjcg19w` | CAT-TV Channel 1095 | CATTVChannel1095.us |
-| `ch_y5p0b6z3d3` | Catholic Faith Network | CatholicFaithNetwork.us |
 | `ch_k2yc4k03q8` | Catholic TV | CatholicTV.us |
 | `ch_vmmcd2cjwz` | Cats 24/7 | Cats247.us |
 | `ch_pnx0b5nwaz` | CATS City Channel | CATSCityChannel.us |
@@ -360,7 +354,6 @@
 | `ch_g15cqy0npb` | CATS Library Channel | CATSLibraryChannel.us |
 | `ch_nspjag6aj3` | Cazador de Homicidas | CazadordeHomicidas.us |
 | `ch_mje9tmf6sr` | CBN Espanol | CBNEspanol.us |
-| `ch_x2vp3n7rzg` | CBN Family | CBNFamily.us |
 | `ch_x1kze0fp1b` | CBN News | CBNNews.us |
 | `ch_artgtp39w4` | CBS News Baltimore | CBSNewsBaltimore.us |
 | `ch_zge562gt7j` | CBS News Chicago | CBSNewsChicago.us |
@@ -1992,7 +1985,6 @@
 | `ch_058cp2decs` | NHL Center Ice 787 | NHLCenterIce787.us |
 | `ch_fx97tw02cw` | NHL Center Ice 8 | NHLCenterIce8.us |
 | `ch_3x4ga5kgnb` | NHL Center Ice 9 | NHLCenterIce9.us |
-| `ch_fts852n6tb` | NHL Network | NHLNetwork.us |
 | `ch_drbz7fwzzw` | NHL Network Alternate | NHLNetworkAlternate.us |
 | `ch_vmwz505dfz` | Nick Clasico | NickClasico.us |
 | `ch_rrpcp5vpsa` | Nick Classico | NickClassico.us |

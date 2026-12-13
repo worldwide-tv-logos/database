@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-242 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+245 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -181,7 +181,6 @@
 | `ch_x8na10r917` | Sky View | SkyView.mx |
 | `ch_jy93v5n2xt` | Solo TV | SoloTV.mx |
 | `ch_cz8yr6pdah` | SQCS Canal 4 | SQCSCanal4.mx |
-| `ch_qndj5g6959` | Star Channel | StarChannel.mx |
 | `ch_0y36hfq2yz` | Suma TV | SumaTV.mx |
 | `ch_p17p57cx56` | TDN Mexico | TDNMexico.mx |
 | `ch_p5jhbw7hjc` | Tele 10 | Tele10.mx |
@@ -190,7 +189,6 @@
 | `ch_y2bjc28yab` | Tele Yucatan | TeleYucatan.mx |
 | `ch_anb4wyv795` | Telebachillerato | Telebachillerato.mx |
 | `ch_57mq766pff` | Teleclasica | Teleclasica.mx |
-| `ch_2k9d9b91j2` | Telehit Musica | TelehitMusica.mx |
 | `ch_fy1mepanhw` | Telemar Campeche | TelemarCampeche.mx |
 | `ch_3jr7vfxn8j` | Telemax | Telemax.mx |
 | `ch_420s96fnkw` | Teleplay Sureste | TeleplaySureste.mx |
@@ -273,4 +271,3 @@
 | `ch_bacqvzqp59` | XHTRES-TDT | XHTRESTDT.mx |
 | `ch_4pjg8s8spy` | XHZHZ-TDT | XHZHZTDT.mx |
 | `ch_6f8y0kt7m8` | Xti Network | XtiNetwork.mx |
-| `ch_kmwt9cs05w` | ZAZ | ZAZ.mx |

@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-428 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+431 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -145,9 +145,7 @@
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
 | `ch_4ymctnbqty` | Short Films TV | ShortFilmsTV.fr |
 | `ch_7mr9mpxje0` | Sikka TV | SikkaTV.fr |
-| `ch_3whrjtt2sz` | Sport+ | SportPlus.fr |
 | `ch_jp59qaqgmf` | Sud1ere | Sud1ere.fr |
-| `ch_c2byardkqh` | Sundance TV | SundanceTV.fr |
 | `ch_v31gfex1s9` | Tebeo TV | TebeoTV.fr |
 | `ch_f8ygq4xrc1` | Tele Bocal | TeleBocal.fr |
 | `ch_ejdvks1zqg` | TeleAntilles | TeleAntilles.fr |
@@ -170,7 +168,6 @@
 | `ch_n4ge9kefsx` | TV5Monde Latin America | TV5MondeLatinAmerica.fr |
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
 | `ch_kktk307haf` | Télé Kréol |  |
-| `ch_9ak554hwc8` | Ultra Nature | UltraNature.fr |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
 | `ch_ddyg0yss08` | ViaOccitanie Toulouse | ViaOccitanieToulouse.fr |
 | `ch_zg4acsyj3a` | VOIE TV | VOIETV.fr |

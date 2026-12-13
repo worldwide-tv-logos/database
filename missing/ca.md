@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-303 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+308 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -86,7 +86,6 @@
 | `ch_2x3c8nyb8e` | CTV 2 Alberta | CTV2Alberta.ca |
 | `ch_1jc2xtmqfb` | DesheBideshe TV | DesheBidesheTV.ca |
 | `ch_g7dtn0kx5f` | Deshi TV | DeshiTV.ca |
-| `ch_3g3yhek734` | EMCI TV America | EMCITVAmerica.ca |
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |
 | `ch_eg731addy6` | GH Canada TV | GHCanadaTV.ca |
@@ -149,7 +148,6 @@
 | `ch_wnr0ktwx7e` | Nova Scotia Legislative TV | NovaScotiaLegislativeTV.ca |
 | `ch_0n889nbyg1` | ONNtv | ONNtv.ca |
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
-| `ch_f3fy0n6mdh` | Planete+ Canada | PlanetePlusCanada.ca |
 | `ch_vr85mv7mgt` | Players TV | PlayersTV.ca |
 | `ch_68s9tshcmc` | Plymouth Rock TV | PlymouthRockTV.ca |
 | `ch_kdp44awgx5` | Prime Asia TV | PrimeAsiaTV.ca |
@@ -252,12 +250,10 @@
 | `ch_0e2c1wjr3e` | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca |
 | `ch_14czq67d10` | Stingray Treehouse | StingrayTreehouse.ca |
 | `ch_33hm1ap15r` | Stingray Urban Beat | StingrayUrbanBeat.ca |
-| `ch_1pv14k7mdh` | Super Channel Quest | SuperChannelQuest.ca |
 | `ch_fm8883m2cg` | Super Channel Quest |  |
 | `ch_t100kggvqh` | Sur Sagar TV | SurSagarTV.ca |
 | `ch_qsh0gb1gq8` | TAG TV | TAGTV.ca |
 | `ch_78dyehsvt1` | Tamazgha Monde TV | TamazghaMondeTV.ca |
-| `ch_zc0ctn8899` | Tamil One | TamilOne.ca |
 | `ch_j78ev1p8jy` | TamilVision-TV | TamilVisionTV.ca |
 | `ch_pxhqxaxbgs` | Tele a la carte 1 | Telealacarte1.ca |
 | `ch_1dw4hyyygh` | Tele a la carte 2 | Telealacarte2.ca |
@@ -267,7 +263,6 @@
 | `ch_86asmm1bms` | Tele a la carte 6 | Telealacarte6.ca |
 | `ch_9ard5fvt62` | Tele Culturelle Medias | TeleCulturelleMedias.ca |
 | `ch_r2pbceat9f` | Telebimbi | Telebimbi.ca |
-| `ch_5xz31vt3ea` | Teletoon French | TeletoonFrench.ca |
 | `ch_t9dgcmf8r4` | Telile TV | TelileTV.ca |
 | `ch_xg6q0md4ra` | The Channel TV | TheChannelTV.ca |
 | `ch_6h9jpy77mn` | The Cowboy Channel Canada | TheCowboyChannelCanada.ca |

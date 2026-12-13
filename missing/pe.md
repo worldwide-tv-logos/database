@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-168 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+169 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -86,7 +86,6 @@
 | `ch_skj8g9wrw3` | Foro TV | ForoTV.pe |
 | `ch_zmezcatjdb` | FullTV | FullTV.pe |
 | `ch_jn86s85ebr` | Genios TV | GeniosTV.pe |
-| `ch_57n99m4wfy` | Global TV | GlobalTV.pe |
 | `ch_avdk81s5pc` | Gold Valley TV | GoldValleyTV.pe |
 | `ch_xq84460vw2` | Goresam TV | GoresamTV.pe |
 | `ch_5883k7bpsw` | GRAMI TV | GRAMITV.pe |

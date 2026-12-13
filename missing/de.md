@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-559 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+561 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -73,7 +73,6 @@
 | `ch_ygnx32a4zy` | OK Stendal | OKStendal.de |
 | `ch_yqmatz2mrb` | OK Suedwestpfalz | OKSuedwestpfalz.de |
 | `ch_t385nr0cys` | OK Wernigerode | OKWernigerode.de |
-| `ch_c69jkr4y2g` | One Terra |  |
 | `ch_z244rbtn92` | Ost West 24 | OstWest24.de |
 | `ch_ecza99x96h` | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de |
 | `ch_n21qm9kp9x` | Parlamentsfernsehen 3 | Parlamentsfernsehen3.de |
@@ -127,6 +126,5 @@
 | `ch_gqn08qks4a` | TV:SCHWERIN | TVSCHWERIN.de |
 | `ch_8escx8qrrq` | TVRUS+ | TVRUSPlus.de |
 | `ch_e4weqqrsa7` | Vodafone TV | VodafoneTV.de |
-| `ch_gc2a12e12r` | WDR 1 Live | WDR1Live.de |
 | `ch_1jeq5jcrn0` | WTV | WTV.de |
 | `ch_w9qrjfxg7h` | YOL TV | YOLTV.de |

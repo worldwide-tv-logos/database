@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-303 of 504 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+306 of 505 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -47,6 +47,7 @@
 | `ch_9hcjy9qrxn` | Canal Telefamilia | CanalTelefamilia.co |
 | `ch_27hv9myxtg` | Canal Telemontes de Maria | CanalTelemontesdeMaria.co |
 | `ch_ynajtxegx2` | Canal TeleNorte | CanalTeleNorte.co |
+| `ch_10y4g5pw5r` | Canal Territorio | CanalTerritorio.co |
 | `ch_ymyzr6mmmy` | Canal Tronc TV | CanalTroncTV.co |
 | `ch_3dmcgpcsg3` | Canal TV3 | CanalTV3.co |
 | `ch_jjqbjetpwd` | Canal UTV | CanalUTV.co |
@@ -153,7 +154,6 @@
 | `ch_rc2ek13tq9` | Safari Television | SafariTelevision.co |
 | `ch_sny9m571hw` | Salsa Latina FM | SalsaLatinaFM.co |
 | `ch_h181v921hr` | San Vicente TV | SanVicenteTV.co |
-| `ch_dnf3erne15` | SAN.tv | SANtv.co |
 | `ch_dd7x4n3y6n` | Satel Canal 4 | SatelCanal4.co |
 | `ch_fxxwwdaqjj` | Segovision | Segovision.co |
 | `ch_91y30fx09a` | Senal Villeta Dulce | SenalVilletaDulce.co |
@@ -161,8 +161,6 @@
 | `ch_0nqs1xm07r` | Son Corazon | SonCorazon.co |
 | `ch_cvkh4pdbd9` | Son Latino | SonLatino.co |
 | `ch_26qb4nhqkw` | Son Popular | SonPopular.co |
-| `ch_0cqjt123ha` | Sonson TV | SonsonTV.co |
-| `ch_q3h03z7pmv` | Star Channel | StarChannel.co |
 | `ch_fjet29qstc` | Supia TV | SupiaTV.co |
 | `ch_05yrsp9rb1` | Survision TV | SurvisionTV.co |
 | `ch_gcscwctdt9` | Tamesis TeVe | TamesisTeVe.co |

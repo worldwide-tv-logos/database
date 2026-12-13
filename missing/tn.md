@@ -1,6 +1,6 @@
 # Tunisia: channels without a logo
 
-13 of 28 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+14 of 28 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_cq84ba05sh` | Al Janoubiya TV | AlJanoubiyaTV.tn |
 | `ch_r444ahgd00` | Attessia TV | AttessiaTV.tn |
 | `ch_p491ja6qpm` | Baya TV | BayaTV.tn |
-| `ch_2pxxtapt0m` | Carthage+ | CarthagePlus.tn |
 | `ch_7fesg6egcd` | CNB TV | CNBTV.tn |
 | `ch_22a46ab6z7` | Hannibal TV | HannibalTV.tn |
 | `ch_7rfhj8zgfk` | IFM TV | IFMTV.tn |

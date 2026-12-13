@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-359 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+364 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -240,7 +240,6 @@
 | `ch_rf8es3ssnk` | Superflix TV | SuperflixTV.br |
 | `ch_megxctpwwx` | Tabela Conmebol TV | TabelaConmebolTV.br |
 | `ch_k52yq3b4sz` | Tela Brasil TV | TelaBrasilTV.br |
-| `ch_f8n0fvmf6z` | Telecine Action | TelecineAction.br |
 | `ch_xkhv4nn2d3` | TNT Sports 3 | TNTSports3.br |
 | `ch_pyh03907qv` | Tooncast Brasil | TooncastBrasil.br |
 | `ch_m5xftx29xx` | Trip Brasil Channel | TripBrasilChannel.br |
@@ -322,7 +321,6 @@
 | `ch_wkz2j3bdd6` | TV Goiania Band | TVGoianiaBand.br |
 | `ch_b2xbdn4cd3` | TV GRANDE NATAL HDTV BRASIL | TVGRANDENATALHDTVBRASIL.br |
 | `ch_xtzm4bd790` | TV Grao Para | TVGraoPara.br |
-| `ch_3qabwb7prf` | TV Guanandi | TVGuanandi.br |
 | `ch_eyt35cq8e9` | TV Guara | TVGuara.br |
 | `ch_7mypsxnc0c` | TV Horizonte | TVHorizonte.br |
 | `ch_mt5qsrxbby` | TV Iguacu | TVIguacu.br |
@@ -379,13 +377,10 @@
 | `ch_m1apcg5ypd` | TV Sim Cachoeiro | TVSimCachoeiro.br |
 | `ch_qve427834j` | TV Sim Colatina | TVSimColatina.br |
 | `ch_zbfwh2aknd` | TV Sim Sao Mateus | TVSimSaoMateus.br |
-| `ch_hntkqqcmdb` | TV Subae | TVSubae.br |
-| `ch_k2ezdxspd9` | TV Sul de Minas | TVSuldeMinas.br |
 | `ch_tr76rymne8` | TV Tapajos | TVTapajos.br |
 | `ch_j4zkwhbbg6` | TV Taroba Londrina | TVTarobaLondrina.br |
 | `ch_y4wea4hkvj` | TV TEM Itapetininga | TVTEMItapetininga.br |
 | `ch_36x7fagjc4` | TV TEM Sao Jose do Rio Preto | TVTEMSaoJosedoRioPreto.br |
-| `ch_c94ydw2cmh` | TV Thathi Campinas | TVThathiCampinas.br |
 | `ch_4x6h01mrte` | TV Tibagi | TVTibagi.br |
 | `ch_c180s29xek` | TV Tribuna Band | TVTribunaBand.br |
 | `ch_9dr8v36yms` | TV Tropical | TVTropical.br |

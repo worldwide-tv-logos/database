@@ -1,10 +1,9 @@
 # Argentina: channels without a logo
 
-262 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+267 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
-| `ch_dd6p0j47xp` | 13Max Television | 13MaxTelevision.ar |
 | `ch_bkbj3d0wts` | 5 TV Olavarria | 5TVOlavarria.ar |
 | `ch_syry4dn495` | Abra TV | AbraTV.ar |
 | `ch_azpybsrmpc` | Acequia TV | AcequiaTV.ar |
@@ -24,7 +23,6 @@
 | `ch_xme99zx4za` | Cadena Cover's Clasicos | CadenaCoversClasicos.ar |
 | `ch_38m7hfkhst` | Calchaqui TV | CalchaquiTV.ar |
 | `ch_rzaa88ea6x` | Canal 1 | Canal1.ar |
-| `ch_g3asd2c5dk` | Canal 10 de Junin | Canal10deJunin.ar |
 | `ch_6q1630fcqx` | Canal 10 Neuquen | Canal10Neuquen.ar |
 | `ch_r7a4n7aq4w` | Canal 10 San Rafael | Canal10SanRafael.ar |
 | `ch_v84kdvb41f` | Canal 11 La Rioja | Canal11LaRioja.ar |
@@ -107,7 +105,6 @@
 | `ch_ah70nypxd6` | CM El Canal de la Musica | CMElCanaldelaMusica.ar |
 | `ch_9ts5dkgyg4` | CnAr Deportes | CnArDeportes.ar |
 | `ch_fagac87jc9` | CnAr Noticias | CnArNoticias.ar |
-| `ch_cnqzaz5hzx` | CNM Noticias | CNMNoticias.ar |
 | `ch_d88z3jpb0a` | Comarca TV | ComarcaTV.ar |
 | `ch_btk4rz049v` | Complejo Dance | ComplejoDance.ar |
 | `ch_ff08mbhtvs` | Conexion Educativa | ConexionEducativa.ar |
@@ -117,7 +114,6 @@
 | `ch_hc02dh598r` | CyD Litoral | CyDLitoral.ar |
 | `ch_qgv4pqp3hz` | Dance TV | DanceTV.ar |
 | `ch_j9wh7djeka` | Dial Radio TV | DialRadioTV.ar |
-| `ch_my47tcwc8x` | Diputados TV | DiputadosTV.ar |
 | `ch_9jyda25sdc` | Disney Jr. Latin America | DisneyJrLatinAmerica.ar |
 | `ch_dzecjxfe9k` | DSR Medios | DSRMedios.ar |
 | `ch_7vt00cmytr` | El Histonauta TV | ElHistonautaTV.ar |
@@ -180,7 +176,6 @@
 | `ch_r3de5nthmc` | Super Kaos TV | SuperKaosTV.ar |
 | `ch_wz89qgsydm` | Tango TV | TangoTV.ar |
 | `ch_h31ffq3zwk` | Te lo Cuento y Que | TeloCuentoyQue.ar |
-| `ch_t10z3jq5jc` | TEC TV | TECTV.ar |
 | `ch_sx0hega4qn` | TechScience 365 | TechScience365.ar |
 | `ch_7zkthq5an0` | Telecinco | Telecinco.ar |
 | `ch_0pd4mdsjnf` | Telecondor Satelital | TelecondorSatelital.ar |

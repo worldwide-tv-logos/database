@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-401 of 678 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+406 of 678 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,7 +11,6 @@
 | `ch_br5npx11rm` | 101tv Sevilla | 101tvSevilla.es |
 | `ch_t7yjbcfcsz` | 11 TV | 11TV.es |
 | `ch_c5m9h1pdnh` | 12tv | 12tv.es |
-| `ch_s80jhgj8zz` | 12tv Alicante | 12tvAlicante.es |
 | `ch_zwm7ca3rc6` | 24 Horas Canarias | 24HorasCanarias.es |
 | `ch_t2ek1atb2s` | 24 Horas Catalunya | 24HorasCatalunya.es |
 | `ch_vgbzs7nzg0` | 25 TV | 25TV.es |
@@ -82,7 +81,6 @@
 | `ch_hdps4f79f5` | Cordoba TV | CordobaTV.es |
 | `ch_t2syk5tp8d` | Corts Valencianes | CortsValencianes.es |
 | `ch_g9rjjjnzan` | Costa del Sol TV | CostadelSolTV.es |
-| `ch_aync1snava` | Costa Noroeste TV Sanlucar de Barrameda | CostaNoroesteTVSanlucardeBarrameda.es |
 | `ch_dswy1vvh75` | Cristiana TV | CristianaTV.es |
 | `ch_med0ghyr9j` | DAZN MotoGP |  |
 | `ch_rem4fd66cq` | EiTB 2 | EiTB2.es |
@@ -153,7 +151,6 @@
 | `ch_mdqtqzfff4` | LaLiga Inside | LaLigaInside.es |
 | `ch_t5vjvsjcqf` | LaLiga TV Bar 1 | LaLigaTVBar1.es |
 | `ch_wsnv243zge` | LaLiga TV Bar 4 | LaLigaTVBar4.es |
-| `ch_kt90p9y8c6` | Lancelot TV Lanzarote | LancelotTVLanzarote.es |
 | `ch_m7f7ezcn3r` | Lebrija TV | LebrijaTV.es |
 | `ch_fqxffp8ttq` | Liga de Campeones 2 UHD por Movistar Plus+ | LigadeCampeones2UHDporMovistarPlusPlus.es |
 | `ch_2vhvb62kms` | Liga de Campeones UHD por Movistar Plus+ | LigadeCampeonesUHDporMovistarPlusPlus.es |
@@ -203,7 +200,6 @@
 | `ch_ssrfs3t54f` | Rakuten TV Spotlight | RakutenTVSpotlight.es |
 | `ch_zg5az007mw` | Rakuten TV Top Movies | RakutenTVTopMovies.es |
 | `ch_h2m2512r9v` | Real Madrid TV English | RealMadridTVEnglish.es |
-| `ch_z5w5sd6pyf` | Ribera TV | RiberaTV.es |
 | `ch_hjaj2f77xv` | Romance por Movistar Plus+ |  |
 | `ch_pyk2tbdd9x` | ROTV Valencia | ROTVValencia.es |
 | `ch_b0xgdyf5gh` | RTV El Vendrell | RTVElVendrell.es |
@@ -235,7 +231,6 @@
 | `ch_80x9jtq8tg` | Thader TV | ThaderTV.es |
 | `ch_2f57xxdn62` | Tito TV | TitoTV.es |
 | `ch_kjpve2cnt9` | Torrevision | Torrevision.es |
-| `ch_vzy8ee6y8x` | Torrevision Alhaurin de la Torre | TorrevisionAlhaurindelaTorre.es |
 | `ch_3pk303ekb2` | Trebujena TV | TrebujenaTV.es |
 | `ch_jgyavaphs9` | Tuya La Janda Television | TuyaLaJandaTelevision.es |
 | `ch_6f4kb0c7hf` | TV Benavente | TVBenavente.es |

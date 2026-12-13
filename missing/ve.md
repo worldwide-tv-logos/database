@@ -1,11 +1,10 @@
 # Venezuela: channels without a logo
 
-104 of 196 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+105 of 196 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_m14p3wag0y` | 1 Baseball Network | 1BaseballNetwork.ve |
-| `ch_22wnk4y32e` | AbejalesTV | AbejalesTV.ve |
 | `ch_8cck3rfgbx` | Alba TV | AlbaTV.ve |
 | `ch_55q6k36wmj` | Amavision Canal 7 | AmavisionCanal7.ve |
 | `ch_q48hhhg2sw` | Apure TV | ApureTV.ve |

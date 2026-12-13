@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-249 of 491 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+251 of 492 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -108,6 +108,7 @@
 | `ch_w6m9t33erp` | Latinos Radio | LatinosRadio.cl |
 | `ch_a2kt9y93mv` | Lautaro Educa TV | LautaroEducaTV.cl |
 | `ch_13e1ky8vvj` | Legua TV | LeguaTV.cl |
+| `ch_jhyvtfe4cc` | LibelulaChile TV | LibelulaChileTV.cl |
 | `ch_dmxj8cy6aw` | Llanquihue TV | LlanquihueTV.cl |
 | `ch_nkt9xn3zda` | Lo Hermida Television | LoHermidaTelevision.cl |
 | `ch_x3ca1ytyv1` | LTV | LTV.cl |
@@ -150,14 +151,12 @@
 | `ch_s2mg4es7gw` | Quilicura TV | QuilicuraTV.cl |
 | `ch_0neas5ye5j` | Quilicura TV Kids | QuilicuraTVKids.cl |
 | `ch_fca6jfvnac` | Quillayino TV | QuillayinoTV.cl |
-| `ch_hf6zs9yv96` | Quinta Vision | QuintaVision.cl |
 | `ch_yrn9d8ymzb` | Qultura | Qultura.cl |
 | `ch_5w8fm332tf` | Radio Bohemia TV | RadioBohemiaTV.cl |
 | `ch_9ypy9357eb` | Radio Camila TV | RadioCamilaTV.cl |
 | `ch_2hj402xvfy` | Radio Chiloe | RadioChiloe.cl |
 | `ch_e1v2pe4c97` | Radio Contemporanea Coihueco | RadioContemporaneaCoihueco.cl |
 | `ch_jgg48c2nm1` | Radio Duna | RadioDuna.cl |
-| `ch_t2gfejvmzf` | Radio Edelweiss | RadioEdelweiss.cl |
 | `ch_n5nhhnrxx8` | Radio Fantasia TV | RadioFantasiaTV.cl |
 | `ch_cffqaw6mkx` | Radio Favorita | RadioFavorita.cl |
 | `ch_9yqfgt1ccz` | Radio Frecuencia Uno | RadioFrecuenciaUno.cl |

@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-344 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+348 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -29,7 +29,6 @@
 | `ch_y00f6xp6x2` | Bergamo TV | BergamoTV.it |
 | `ch_60zzrpyzfp` | BFC Forbes | BFCForbes.it |
 | `ch_gss4be9jry` | Bizzarro Movies | BizzarroMovies.it |
-| `ch_wa16yvktpa` | Boing Africa | BoingAfrica.it |
 | `ch_7yp5mv538f` | Brindiamo Channel | BrindiamoChannel.it |
 | `ch_q3wtr8tedb` | ByoBlu | ByoBlu.it |
 | `ch_an8a5dbgz5` | CafeTV24 | CafeTV24.it |
@@ -109,12 +108,9 @@
 | `ch_gh81c1fvyc` | PrimAntenna TV | PrimAntennaTV.it |
 | `ch_sw7yyy50kw` | Quarto Canale Flegreo | QuartoCanaleFlegreo.it |
 | `ch_7pwfap1np2` | Radio 105 TV | Radio105TV.it |
-| `ch_cmxpkja2kd` | Radio 51 TV | Radio51TV.it |
 | `ch_tgphhgbkfc` | Radio Adige TV | RadioAdigeTV.it |
-| `ch_3p0escksh7` | Radio Birikina TV | RadioBirikinaTV.it |
 | `ch_h8m8b9fw4p` | Radio Bruno TV | RadioBrunoTV.it |
 | `ch_tag9jagz50` | Radio Capital TiVu | RadioCapitalTiVu.it |
-| `ch_18khxfrq7s` | Radio Ibiza TV | RadioIbizaTV.it |
 | `ch_w7gfs1e5nm` | Radio Iglesias Sardegna | RadioIglesiasSardegna.it |
 | `ch_kgm49a51kq` | Radio Millenium TV | RadioMilleniumTV.it |
 | `ch_d4a3fxa42n` | Radio Parsifal Radio Visione | RadioParsifalRadioVisione.it |
