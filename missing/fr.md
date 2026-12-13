@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-421 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+428 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -95,12 +95,10 @@
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
-| `ch_h198ffmh7s` | Ligue 1+ | Ligue1Plus.fr |
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
 | `ch_9qabywb8bw` | Lyon Capitale TV | LyonCapitaleTV.fr |
 | `ch_96cf30t9xk` | Melody d'Afrique | MelodydAfrique.fr |
-| `ch_s50mqp8t6v` | Mieux | Mieux.fr |
 | `ch_5hhqhaeqs2` | Movies Central | MoviesCentral.fr |
 | `ch_kn4ec5ps6v` | Museum TV English | MuseumTVEnglish.fr |
 | `ch_vv1ka2wxkd` | MyZen Nature | MyZenNature.fr |
@@ -141,12 +139,7 @@
 | `ch_x70v5590pz` | Radio Frontieres | RadioFrontieres.fr |
 | `ch_s8apcnjhc8` | Radio Karaoke | RadioKaraoke.fr |
 | `ch_nzzhk6261h` | Reveil TV SAT | ReveilTVSAT.fr |
-| `ch_zpf0kqrtr4` | RMC After Foot TV | RMCAfterFootTV.fr |
-| `ch_m4dw1xv8j6` | RMC Mecanic | RMCMecanic.fr |
-| `ch_2v5f9fkmnt` | RMC Mystere | RMCMystere.fr |
-| `ch_yss9rc8z86` | RMC Talk Info | RMCTalkInfo.fr |
 | `ch_zg67d5y6fa` | RMC Talk Sport | RMCTalkSport.fr |
-| `ch_psp8p4mv60` | RMC Wow | RMCWow.fr |
 | `ch_6v9gh02y82` | RTVHF | RTVHF.fr |
 | `ch_by4p9h7swq` | RugbyZone.TV | RugbyZoneTV.fr |
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
