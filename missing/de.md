@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-561 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+566 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -45,7 +45,6 @@
 | `ch_fp14rm9stz` | KW TV Wildau | KWTVWildau.de |
 | `ch_96q6c2daed` | Lalish TV | LalishTV.de |
 | `ch_z7pqpg2jbt` | Landlust TV | LandlustTV.de |
-| `ch_9cxa31r8n6` | MC EU | MCEU.de |
 | `ch_4dtrf9bh5k` | MC TV | MCTV.de |
 | `ch_yzec55baqm` | Mein TV Shop | MeinTVShop.de |
 | `ch_t9kqkmf0d7` | Mission Erweckung der Welt | MissionErweckungderWelt.de |
@@ -60,7 +59,6 @@
 | `ch_yy2zy0n9e0` | New Jerusalem Broadcasts | NewJerusalemBroadcasts.de |
 | `ch_t3kmt3cd7s` | Nice | Nice.de |
 | `ch_0pjthb0p5v` | Nicer Dicer TV | NicerDicerTV.de |
-| `ch_3872rx6n2j` | NordTV24 | NordTV24.de |
 | `ch_pd2vwn1phk` | Noviy Mir | NoviyMir.de |
 | `ch_7z75vzazhz` | Oberlausitz TV | OberlausitzTV.de |
 | `ch_kqkt8nf3xd` | OF-TV Offenbach | OFTVOffenbach.de |
@@ -73,7 +71,6 @@
 | `ch_ygnx32a4zy` | OK Stendal | OKStendal.de |
 | `ch_yqmatz2mrb` | OK Suedwestpfalz | OKSuedwestpfalz.de |
 | `ch_t385nr0cys` | OK Wernigerode | OKWernigerode.de |
-| `ch_z244rbtn92` | Ost West 24 | OstWest24.de |
 | `ch_ecza99x96h` | Parlamentsfernsehen 2 | Parlamentsfernsehen2.de |
 | `ch_n21qm9kp9x` | Parlamentsfernsehen 3 | Parlamentsfernsehen3.de |
 | `ch_hc35eaj6mh` | Parlamentsfernsehen 4 | Parlamentsfernsehen4.de |
@@ -100,11 +97,9 @@
 | `ch_gsawxb9d1r` | Santhora TV | SanthoraTV.de |
 | `ch_najkjkb4pw` | SchwarzRotGoldTV | SchwarzRotGoldTV.de |
 | `ch_2wjjvpwtna` | Seenluft24 | Seenluft24.de |
-| `ch_0kettyeh7e` | Serien+ |  |
 | `ch_j6mjncrk11` | Shop 24 Direct | Shop24Direct.de |
 | `ch_eeag5vkzkw` | Sky Sport Kompakt 4 | SkySportKompakt4.de |
 | `ch_qhtn75c9dh` | Sky Sport Kompakt 5 | SkySportKompakt5.de |
-| `ch_hdd75xvx17` | Sophia TV | SophiaTV.de |
 | `ch_4asxa56xek` | Sophia TV Espanol | SophiaTVEspanol.de |
 | `ch_wbm679xyts` | Sophia TV Francais | SophiaTVFrancais.de |
 | `ch_327cmf3gds` | Sophia TV Portugues | SophiaTVPortugues.de |

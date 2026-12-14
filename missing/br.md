@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-364 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+365 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -235,7 +235,6 @@
 | `ch_vqc1sfpqeh` | SporTV 2 Alternativo | SporTV2Alternativo.br |
 | `ch_5mbnsbfkc1` | SporTV Alternativo | SporTVAlternativo.br |
 | `ch_61rhq1remq` | SRTV PB | SRTVPB.br |
-| `ch_g5rr6qxnh1` | Star Channel | StarChannel.br |
 | `ch_7bcw17az7d` | STZ TV | STZTV.br |
 | `ch_rf8es3ssnk` | Superflix TV | SuperflixTV.br |
 | `ch_megxctpwwx` | Tabela Conmebol TV | TabelaConmebolTV.br |

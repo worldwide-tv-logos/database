@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-308 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+311 of 620 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -100,7 +100,6 @@
 | `ch_wjs1jp3830` | HPItv Canada | HPItvCanada.ca |
 | `ch_k46qgt777z` | HPTV Persian | HPTVPersian.ca |
 | `ch_btrkwnr8jh` | Hyder TV | HyderTV.ca |
-| `ch_vbrrse0qet` | ICI Television | ICITelevision.ca |
 | `ch_5952fhvfrs` | ICnet 1 | ICnet1.ca |
 | `ch_ww00q0w2nt` | ICnet 2 | ICnet2.ca |
 | `ch_cgstkt1a4v` | icnet 3 | icnet3.ca |
@@ -113,7 +112,6 @@
 | `ch_zyydhdw4rg` | iTV Turkish Music | iTVTurkishMusic.ca |
 | `ch_jetzaq0vny` | iTV Urban Music | iTVUrbanMusic.ca |
 | `ch_hb5rxkgm6a` | Jhankar TV | JhankarTV.ca |
-| `ch_1ygv1xv2cc` | Just For Laughs Stand-Up | JustForLaughsStandUp.ca |
 | `ch_c7jhdmj0pq` | Kidoodle.TV | KidoodleTV.ca |
 | `ch_5pmg39td2j` | KOTV | KOTV.ca |
 | `ch_wrgk5ytt6z` | Legislative Assembly of British Columbia | LegislativeAssemblyofBritishColumbia.ca |
@@ -250,7 +248,6 @@
 | `ch_0e2c1wjr3e` | Stingray Today's Latin Pop | StingrayTodaysLatinPop.ca |
 | `ch_14czq67d10` | Stingray Treehouse | StingrayTreehouse.ca |
 | `ch_33hm1ap15r` | Stingray Urban Beat | StingrayUrbanBeat.ca |
-| `ch_fm8883m2cg` | Super Channel Quest |  |
 | `ch_t100kggvqh` | Sur Sagar TV | SurSagarTV.ca |
 | `ch_qsh0gb1gq8` | TAG TV | TAGTV.ca |
 | `ch_78dyehsvt1` | Tamazgha Monde TV | TamazghaMondeTV.ca |

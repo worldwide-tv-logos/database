@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1725 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1752 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -355,21 +355,12 @@
 | `ch_nspjag6aj3` | Cazador de Homicidas | CazadordeHomicidas.us |
 | `ch_mje9tmf6sr` | CBN Espanol | CBNEspanol.us |
 | `ch_x1kze0fp1b` | CBN News | CBNNews.us |
-| `ch_artgtp39w4` | CBS News Baltimore | CBSNewsBaltimore.us |
-| `ch_zge562gt7j` | CBS News Chicago | CBSNewsChicago.us |
-| `ch_08bwkkxzyt` | CBS News Colorado | CBSNewsColorado.us |
 | `ch_3zgezfmej3` | CBS News Detroit | CBSNewsDetroit.us |
 | `ch_hyvyzkh456` | CBS News DFW | CBSNewsDFW.us |
-| `ch_x8g2xjz7xw` | CBS News Los Angeles | CBSNewsLosAngeles.us |
 | `ch_mpn1q6kzvb` | CBS News Miami | CBSNewsMiami.us |
-| `ch_nk3xw841bb` | CBS News Minnesota | CBSNewsMinnesota.us |
-| `ch_fzr5d1qj21` | CBS News New York | CBSNewsNewYork.us |
 | `ch_1j48ngfbb1` | CBS News Philly | CBSNewsPhilly.us |
-| `ch_bk1mqcc5tb` | CBS News Sacramento | CBSNewsSacramento.us |
 | `ch_s19swt7nt9` | CBS Sports Golazo Network | CBSSportsGolazoNetwork.us |
-| `ch_26atecs23w` | CBS Sports HQ | CBSSportsHQ.us |
 | `ch_t406qrhapa` | CBSN Live Event | CBSNLiveEvent.us |
-| `ch_zgh72gtgyr` | CBTV Internacional | CBTVInternacional.us |
 | `ch_4x95ac6pz8` | CC Made in Germany | CCMadeinGermany.us |
 | `ch_hth7bxzex3` | CC-TV | CCTV.us |
 | `ch_ez0h6eccay` | CCGTV | CCGTV.us |
@@ -405,20 +396,15 @@
 | `ch_835aca2gze` | Cheers | Cheers.us |
 | `ch_yzxbpjfvbr` | Chef Roc Show | ChefRocShow.us |
 | `ch_ea802yzwnt` | Chesapeake Television | ChesapeakeTelevision.us |
-| `ch_55egxfn5rg` | Chicago Sports Network | ChicagoSportsNetwork.us |
-| `ch_568t98cmxh` | Choppertown | Choppertown.us |
 | `ch_ggymfm1d4c` | Christ TV | ChristTV.us |
 | `ch_0e9pmwrs2q` | Christian Youth Channel CYC | ChristianYouthChannelCYC.us |
 | `ch_fkt9f72xt7` | Cine !!jaja!! | Cinejaja.us |
 | `ch_txk79db2r4` | Cine Adrenalina | CineAdrenalina.us |
 | `ch_hn0gr7ns89` | Cine Amor | CineAmor.us |
 | `ch_892thhrh1b` | Cine Estelar | CineEstelar.us |
-| `ch_24kj0625k1` | Cine Familiar | CineFamiliar.us |
-| `ch_zt3wh18egq` | Cine Hispano | CineHispano.us |
 | `ch_2pkyhkd0th` | Cine Mexicano | CineMexicano.us |
 | `ch_1rh7e0c8cw` | Cine Nostalgia | CineNostalgia.us |
 | `ch_b42hkqjp98` | Cine Premiere | CinePremiere.us |
-| `ch_eh5rqrk8tn` | Cine Premium | CinePremium.us |
 | `ch_yjb96tv6cx` | Cine Series | CineSeries.us |
 | `ch_22wvwsfd74` | Cine Sony | CineSony.us |
 | `ch_c70cbz4edx` | Cine Sureno | CineSureno.us |
@@ -437,10 +423,8 @@
 | `ch_00cs5xdmaf` | City of Fairborn | CityofFairborn.us |
 | `ch_mfme3zjdwb` | City of Fairfax Channel 12 | CityofFairfaxChannel12.us |
 | `ch_zjfqvbj0b7` | City of Fairfield Channel 26 | CityofFairfieldChannel26.us |
-| `ch_kwz6d6vjrw` | City of Flagstaff | CityofFlagstaff.us |
 | `ch_88n6gdnmmw` | City of Louisville | CityofLouisville.us |
 | `ch_fcsz5yj8ax` | City of Miami TV | CityofMiamiTV.us |
-| `ch_fc814zxw7t` | City of Pompano Beach | CityofPompanoBeach.us |
 | `ch_7awtqhrvwj` | City of Pueblo Channel 17 | CityofPuebloChannel17.us |
 | `ch_vr03yz7ajm` | City of Tracy Channel 26 | CityofTracyChannel26.us |
 | `ch_4bfp55wtfa` | City of Vacaville Channel 26 | CityofVacavilleChannel26.us |
@@ -466,32 +450,23 @@
 | `ch_5eg520a1s6` | Classic TV Comedy | ClassicTVComedy.us |
 | `ch_py8rc012a8` | Classic TV Drama | ClassicTVDrama.us |
 | `ch_0a22rk386e` | Classica | Classica.us |
-| `ch_gwevsbfdja` | Clinton Township Television | ClintonTownshipTelevision.us |
 | `ch_4ns71pn9ae` | Cloudflare TV | CloudflareTV.us |
-| `ch_3bc1wwkpgw` | Clubbing TV | ClubbingTV.us |
-| `ch_xr5mwp8jb8` | CMAC 2 | CMAC2.us |
-| `ch_hy2a2md5ge` | CMAC 3 | CMAC3.us |
 | `ch_tqhpv3ct6j` | CMAP Channel 17 | CMAPChannel17.us |
 | `ch_sn8c01bg4s` | CMAP Channel 18 | CMAPChannel18.us |
 | `ch_2pwzrn4qjh` | CMAP Channel 19 | CMAPChannel19.us |
 | `ch_wdhw04jg0g` | CMAP Channel 20 | CMAPChannel20.us |
-| `ch_ncvx673z9m` | CMNtv | CMNtv.us |
 | `ch_0kw2dafk79` | CMT Equal Play | CMTEqualPlay.us |
 | `ch_dpyga9hf42` | CMT Pluto TV | CMTPlutoTV.us |
 | `ch_fkrrbh1121` | CNBC Marathon | CNBCMarathon.us |
-| `ch_bmaf567ygk` | CNET | CNET.us |
 | `ch_rakdsef8vg` | CNJN | CNJN.us |
-| `ch_mm6sg37fpx` | CNN en Espanol | CNNenEspanol.us |
 | `ch_y5raea7xyr` | CNN RePlay | CNNRePlay.us |
 | `ch_ech6bwh8ry` | COA-TV | COATV.us |
 | `ch_cnexs5vqan` | CobbTV | CobbTV.us |
 | `ch_a96799p4fk` | COE-TV Channel 19 | COETVChannel19.us |
 | `ch_2tf9pjnf47` | COE-TV Channel 2 | COETVChannel2.us |
 | `ch_0ym6h31gzd` | Collier TV | CollierTV.us |
-| `ch_a6av1svs5f` | Columbia Heights Channel 16 | ColumbiaHeightsChannel16.us |
 | `ch_wme4ht2smg` | Combate World | CombateWorld.us |
 | `ch_p7gfmywkmm` | Comedia Made in Spain | ComediaMadeinSpain.us |
-| `ch_k6h8fgy9gh` | Comedy Central Africa | ComedyCentralAfrica.us |
 | `ch_vabydd7hy0` | Comedy Central Animation | ComedyCentralAnimation.us |
 | `ch_n0ccpyfcsn` | Comedy Central en Espanol | ComedyCentralenEspanol.us |
 | `ch_q4x6gnpszv` | Comedy Central Latin America | ComedyCentralLatinAmerica.us |
@@ -504,13 +479,11 @@
 | `ch_hfpdn2k45w` | Community Access Media | CommunityAccessMedia.us |
 | `ch_759zda29d6` | Community Media of South Central PA | CommunityMediaofSouthCentralPA.us |
 | `ch_z543k894r6` | CommunityTV Channel 189 | CommunityTVChannel189.us |
-| `ch_5dzejd7b1k` | Complex | Complex.us |
 | `ch_c02b0x4cap` | Concert Channel | ConcertChannel.us |
 | `ch_9057jzev48` | Concho Sports Network | ConchoSportsNetwork.us |
 | `ch_0945zj7dv1` | Concord TV | ConcordTV.us |
 | `ch_v4rdnp194k` | Constance Meyer: Jueza en practicas | ConstanceMeyerJuezaenpracticas.us |
 | `ch_5bhkx24zqd` | Consulenze Illegali | ConsulenzeIllegali.us |
-| `ch_88c35z5mca` | CONtv | CONtv.us |
 | `ch_yzas6ygzrp` | CONtv Anime | CONtvAnime.us |
 | `ch_anspf3yxmh` | Cops | Cops.us |
 | `ch_w8b3f5bz1f` | Coral Gables TV | CoralGablesTV.us |

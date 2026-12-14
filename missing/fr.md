@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-431 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+434 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -44,9 +44,6 @@
 | `ch_zd8tca6a7m` | Canal+ Live 17 | CanalPlusLive17.fr |
 | `ch_sf8tkkwymy` | Canal+ Live 18 | CanalPlusLive18.fr |
 | `ch_v3be0jk1ew` | Canal+ Live 19 | CanalPlusLive19.fr |
-| `ch_1xkkr3p0dm` | Canal+ Live 7 | CanalPlusLive7.fr |
-| `ch_sam1gzdqwz` | Canal+ Live 8 | CanalPlusLive8.fr |
-| `ch_qhh36gw68n` | Canal+ Live 9 | CanalPlusLive9.fr |
 | `ch_cev3vxyd1e` | Canal+ Magic | CanalPlusMagic.fr |
 | `ch_yx4hcqgs66` | Canal+ Pop Centre | CanalPlusPopCentre.fr |
 | `ch_gbzp49qy3w` | Canal+ Pop Ouest | CanalPlusPopOuest.fr |

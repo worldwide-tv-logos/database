@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-251 of 492 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+254 of 492 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -86,7 +86,6 @@
 | `ch_nrrn053yan` | Galactika Media | GalactikaMedia.cl |
 | `ch_enynrbt6jz` | Generacion Kpop | GeneracionKpop.cl |
 | `ch_px2baevs1c` | Geovision | Geovision.cl |
-| `ch_01x810a2mx` | Girovisual | Girovisual.cl |
 | `ch_299gam2kay` | Goza TV | GozaTV.cl |
 | `ch_qtgk5d7bv4` | Gracia TV | GraciaTV.cl |
 | `ch_y3bnze8gtp` | Grupo Libra TV | GrupoLibraTV.cl |
@@ -156,7 +155,6 @@
 | `ch_9ypy9357eb` | Radio Camila TV | RadioCamilaTV.cl |
 | `ch_2hj402xvfy` | Radio Chiloe | RadioChiloe.cl |
 | `ch_e1v2pe4c97` | Radio Contemporanea Coihueco | RadioContemporaneaCoihueco.cl |
-| `ch_jgg48c2nm1` | Radio Duna | RadioDuna.cl |
 | `ch_n5nhhnrxx8` | Radio Fantasia TV | RadioFantasiaTV.cl |
 | `ch_cffqaw6mkx` | Radio Favorita | RadioFavorita.cl |
 | `ch_9yqfgt1ccz` | Radio Frecuencia Uno | RadioFrecuenciaUno.cl |
@@ -244,4 +242,3 @@
 | `ch_yxzbj58fer` | Zapping Music | ZappingMusic.cl |
 | `ch_htsdnk6t69` | Zona Play TV | ZonaPlayTV.cl |
 | `ch_awdz27x8ev` | Zonal TV | ZonalTV.cl |
-| `ch_hs5j2tdppf` | Zoom Tecnologico Plus | ZoomTecnologicoPlus.cl |

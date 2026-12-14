@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-348 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+349 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -190,7 +190,6 @@
 | `ch_asarm5jcs5` | SporTVL | SporTVL.it |
 | `ch_sbzswt0wr4` | ST Europe Channel | STEuropeChannel.it |
 | `ch_n49ktq95wb` | Stereo 5 TV | Stereo5TV.it |
-| `ch_j04q8g4yad` | Studio 100 Puglia | Studio100Puglia.it |
 | `ch_9dcvsx90c7` | Super J TV Teramo | SuperJTVTeramo.it |
 | `ch_kc3qmv5p79` | Super TV | SuperTV.it |
 | `ch_8mg7qapzs7` | T9 | T9.it |

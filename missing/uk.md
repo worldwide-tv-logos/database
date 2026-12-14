@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-482 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+485 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -20,7 +20,6 @@
 | `ch_1bgr34ra6m` | Asena TV | AsenaTV.uk |
 | `ch_v3wkqteh32` | AstraMarket | AstraMarket.uk |
 | `ch_y0nbe1xg3f` | ATN Bangla UK | ATNBanglaUK.uk |
-| `ch_8a3srzgqy4` | BBC Lifestyle | BBCLifestyle.uk |
 | `ch_41w6fkgzb2` | BBC UHD 2 | BBCUHD2.uk |
 | `ch_m02agzjwhs` | BBC UHD 3 | BBCUHD3.uk |
 | `ch_3p9mz0zb9f` | BBC UHD 4 | BBCUHD4.uk |
@@ -33,7 +32,6 @@
 | `ch_nscerkp12y` | Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk |
 | `ch_brwq3s8p03` | Cartoonito MENA | CartoonitoMENA.uk |
 | `ch_as4zbaqwgt` | Cartoonito Nordic | CartoonitoNordic.uk |
-| `ch_f27ejbpxnc` | CBS Reality Africa | CBSRealityAfrica.uk |
 | `ch_cxdy09tj17` | Channel 7 TV | Channel7TV.uk |
 | `ch_445smffgma` | Channel Europe | ChannelEurope.uk |
 | `ch_z0aeepf7w6` | Channel S | ChannelS.uk |
@@ -62,7 +60,6 @@
 | `ch_3g77q02qkg` | Five Somali TV | FiveSomaliTV.uk |
 | `ch_9xvbt9nrt9` | Foodies | Foodies.uk |
 | `ch_hwbqxc4ak3` | GoalUK | GoalUK.uk |
-| `ch_ybwh9rar92` | GOD TV Asia | GODTVAsia.uk |
 | `ch_p3evmqaj77` | Goodnews TV | GoodnewsTV.uk |
 | `ch_yphzy1wbq0` | Hala London TV Cartoon | HalaLondonTVCartoon.uk |
 | `ch_yz845d4y7x` | Hala London TV Movies | HalaLondonTVMovies.uk |

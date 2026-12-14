@@ -1,6 +1,6 @@
 # Paraguay: channels without a logo
 
-99 of 167 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+100 of 167 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -47,7 +47,6 @@
 | `ch_mtsmstsprj` | Productiva TV | ProductivaTV.py |
 | `ch_s3zwpkvmeq` | Radio Aregua TV | RadioAreguaTV.py |
 | `ch_a8mp8b500q` | Radio Ciudad 98.9 FM TV | RadioCiudad989FMTV.py |
-| `ch_3kz6yyttg3` | Radio Nacional del Paraguay | RadioNacionaldelParaguay.py |
 | `ch_qmp932pcb4` | Radio TV El Arca del Pacto | RadioTVElArcadelPacto.py |
 | `ch_dntmsktdqv` | RCSC TV | RCSCTV.py |
 | `ch_gp6avzt0yg` | Red Informativa TV | RedInformativaTV.py |

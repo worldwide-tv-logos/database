@@ -1,6 +1,6 @@
 # New Zealand: channels without a logo
 
-61 of 72 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+62 of 72 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,7 +11,6 @@
 | `ch_f6j21vv7xv` | Sky Box Office 041 | SkyBoxOffice041.nz |
 | `ch_fby05jzm2d` | Sky Box Office 042 | SkyBoxOffice042.nz |
 | `ch_p7wf1h01k0` | Sky Box Office 043 | SkyBoxOffice043.nz |
-| `ch_799tb9gap6` | Sky Box Sets | SkyBoxSets.nz |
 | `ch_jzar6s8nsp` | Sky Sport | SkySport.nz |
 | `ch_vttqq8qb94` | Sky Sport 8 | SkySport8.nz |
 | `ch_46btnrv23e` | Sky Sport News | SkySportNews.nz |
