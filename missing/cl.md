@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-254 of 492 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+254 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -166,6 +166,7 @@
 | `ch_1kqf45h95g` | Radio Popular TV | RadioPopularTV.cl |
 | `ch_wpez20bbw7` | Radio Q | RadioQ.cl |
 | `ch_a1z1btbj2e` | Radio Rancagua FM | RadioRancaguaFM.cl |
+| `ch_8v5957ya29` | RADIO REBUENA | RADIOREBUENA.cl |
 | `ch_rw9cr31yjr` | Radio Ritmo FM | RadioRitmoFM.cl |
 | `ch_q0prh3bvxc` | Radio Tributo Valentina | RadioTributoValentina.cl |
 | `ch_d1zhyfypdf` | Radio Uniem | RadioUniem.cl |

@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-267 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+269 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -140,7 +140,6 @@
 | `ch_k0bpm56ka8` | Mas FM | MasFM.ar |
 | `ch_pcpm4c7p3z` | Mercurio Noticias | MercurioNoticias.ar |
 | `ch_g4w5q2rkz0` | Metro TV | MetroTV.ar |
-| `ch_ypteep46h9` | Metropolitana FM | MetropolitanaFM.ar |
 | `ch_90k960xeve` | Milenio TV | MilenioTV.ar |
 | `ch_md7wd0b6xn` | Milenium TV | MileniumTV.ar |
 | `ch_a4rkab8aph` | Monte TV | MonteTV.ar |
@@ -152,7 +151,6 @@
 | `ch_fzvj3dcxdr` | Patagonia TV | PatagoniaTV.ar |
 | `ch_3qpssyabpx` | Pinamar TV | PinamarTV.ar |
 | `ch_myast9jdme` | Play Television | PlayTelevision.ar |
-| `ch_cc53f9tpfw` | PowerHD | PowerHD.ar |
 | `ch_c62tthmtfy` | Quantica TV | QuanticaTV.ar |
 | `ch_2pm43r4nwk` | Quatro TV | QuatroTV.ar |
 | `ch_zjfj9d1y0n` | Quiero Musica en mi Idioma | QuieroMusicaenmiIdioma.ar |
