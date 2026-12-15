@@ -3024,7 +3024,7 @@ ch_qye1qv42gc,bfm-dici-alpes-du-sud.fr,BFM DICI Alpes du Sud,,fr,active,,,https:
 ch_g401k2jjzk,bfm-dici-haute-provence.fr,BFM DICI Haute-Provence,,fr,active,,,https://www.bfmtv.com/bfm-dici/haute-provence/,2026-11-23,
 ch_h8x5gtpg0w,bfm-grand-lille.fr,BFM Grand Lille,,fr,active,,,https://www.bfmtv.com/grand-lille/,2026-11-23,
 ch_1qmz1b3mw6,bfm-grand-littoral.fr,BFM Grand Littoral,,fr,active,,,https://www.bfmtv.com/grand-littoral/,2026-11-23,
-ch_e5gb9k94wt,bfm-grands-reportages-2.fr,BFM Grands Reportages,,fr,active,,,,2026-12-12,
+ch_e5gb9k94wt,bfm-grands-reportages-2.fr,BFM Grands Reportages,,fr,merged,ch_r3qt39ex4g,,,2026-12-12,2026-12-15
 ch_r3qt39ex4g,bfm-grands-reportages.fr,BFM Grands Reportages,,fr,active,,,,2026-11-24,
 ch_nrmsb0fpkc,bfm-lyon.fr,BFM Lyon,,fr,active,,,https://www.bfmtv.com/lyon/,2026-11-23,
 ch_e9rm6c099b,bfm-marseille.fr,BFM Marseille,BFM Marseille Provence,fr,active,,,https://www.bfmtv.com/marseille/,2026-11-23,2026-12-07
@@ -4697,42 +4697,42 @@ ch_ghx02s0454,canal-plus-ha-ha.fr,Canal+ Ha Ha!,,fr,active,,,,2026-11-23,
 ch_hg4pq7f4qc,canal-plus-kids.fr,Canal+ Kids,,fr,active,,,https://www.canalplus.com/,2026-11-23,
 ch_k72crfrz5a,canal-plus-kuchnia.pl,Canal+ Kuchnia,,pl,active,,,https://canalpluskuchnia.pl/,2026-11-23,
 ch_m6ctq7rh6z,canal-plus-live-1-2.fr,Canal+ Live 1,,fr,active,,,,2026-11-23,
-ch_dj2paa1c03,canal-plus-live-1.fr,CANAL+LIVE 1,,fr,active,,,,2026-11-24,
-ch_rxag22577p,canal-plus-live-10-2.fr,Canal+ Live 10,,fr,active,,,,2026-12-12,
+ch_dj2paa1c03,canal-plus-live-1.fr,CANAL+LIVE 1,,fr,merged,ch_m6ctq7rh6z,,,2026-11-24,2026-12-15
+ch_rxag22577p,canal-plus-live-10-2.fr,Canal+ Live 10,,fr,merged,ch_qjs7nm0ajd,,,2026-12-12,2026-12-15
 ch_qjs7nm0ajd,canal-plus-live-10.fr,CANAL+LIVE 10,,fr,active,,,,2026-11-24,
-ch_hng3h8g1mb,canal-plus-live-11-2.fr,Canal+ Live 11,,fr,active,,,,2026-12-12,
+ch_hng3h8g1mb,canal-plus-live-11-2.fr,Canal+ Live 11,,fr,merged,ch_ezwnbxvkd6,,,2026-12-12,2026-12-15
 ch_ezwnbxvkd6,canal-plus-live-11.fr,CANAL+LIVE 11,,fr,active,,,,2026-11-24,
-ch_9tj7yj0jq6,canal-plus-live-12-2.fr,Canal+ Live 12,,fr,active,,,,2026-12-12,
+ch_9tj7yj0jq6,canal-plus-live-12-2.fr,Canal+ Live 12,,fr,merged,ch_ak4vmnejkg,,,2026-12-12,2026-12-15
 ch_ak4vmnejkg,canal-plus-live-12.fr,CANAL+LIVE 12,,fr,active,,,,2026-11-24,
-ch_ej6mxtzaex,canal-plus-live-13-2.fr,Canal+ Live 13,,fr,active,,,,2026-12-12,
+ch_ej6mxtzaex,canal-plus-live-13-2.fr,Canal+ Live 13,,fr,merged,ch_ax2ghx0pw7,,,2026-12-12,2026-12-15
 ch_ax2ghx0pw7,canal-plus-live-13.fr,CANAL+LIVE 13,,fr,active,,,,2026-11-24,
-ch_1kzwj2xpjt,canal-plus-live-14-2.fr,Canal+ Live 14,,fr,active,,,,2026-12-12,
+ch_1kzwj2xpjt,canal-plus-live-14-2.fr,Canal+ Live 14,,fr,merged,ch_1v8fejd883,,,2026-12-12,2026-12-15
 ch_1v8fejd883,canal-plus-live-14.fr,CANAL+LIVE 14,,fr,active,,,,2026-11-24,
-ch_3ncmfe71ng,canal-plus-live-15-2.fr,Canal+ Live 15,,fr,active,,,,2026-12-12,
+ch_3ncmfe71ng,canal-plus-live-15-2.fr,Canal+ Live 15,,fr,merged,ch_msv1deevat,,,2026-12-12,2026-12-15
 ch_msv1deevat,canal-plus-live-15.fr,CANAL+LIVE 15,,fr,active,,,,2026-11-24,
-ch_twfz4w6azp,canal-plus-live-16-2.fr,Canal+ Live 16,,fr,active,,,,2026-12-12,
+ch_twfz4w6azp,canal-plus-live-16-2.fr,Canal+ Live 16,,fr,merged,ch_f7f5kmcdn6,,,2026-12-12,2026-12-15
 ch_f7f5kmcdn6,canal-plus-live-16.fr,CANAL+LIVE 16,,fr,active,,,,2026-11-24,
-ch_zd8tca6a7m,canal-plus-live-17-2.fr,Canal+ Live 17,,fr,active,,,,2026-12-12,
+ch_zd8tca6a7m,canal-plus-live-17-2.fr,Canal+ Live 17,,fr,merged,ch_tbj70w1swh,,,2026-12-12,2026-12-15
 ch_tbj70w1swh,canal-plus-live-17.fr,CANAL+LIVE 17,,fr,active,,,,2026-11-24,
-ch_sf8tkkwymy,canal-plus-live-18-2.fr,Canal+ Live 18,,fr,active,,,,2026-12-12,
+ch_sf8tkkwymy,canal-plus-live-18-2.fr,Canal+ Live 18,,fr,merged,ch_wet8jbtbj2,,,2026-12-12,2026-12-15
 ch_wet8jbtbj2,canal-plus-live-18.fr,CANAL+LIVE 18,,fr,active,,,,2026-11-24,
-ch_v3be0jk1ew,canal-plus-live-19-2.fr,Canal+ Live 19,,fr,active,,,,2026-12-12,
+ch_v3be0jk1ew,canal-plus-live-19-2.fr,Canal+ Live 19,,fr,merged,ch_6kwksjy93t,,,2026-12-12,2026-12-15
 ch_6kwksjy93t,canal-plus-live-19.fr,CANAL+LIVE 19,,fr,active,,,,2026-11-24,
 ch_6crggj6kcm,canal-plus-live-2-2.fr,Canal+ Live 2,,fr,active,,,,2026-11-23,
-ch_zh5pac435n,canal-plus-live-2.fr,CANAL+LIVE 2,,fr,active,,,,2026-11-24,
+ch_zh5pac435n,canal-plus-live-2.fr,CANAL+LIVE 2,,fr,merged,ch_6crggj6kcm,,,2026-11-24,2026-12-15
 ch_y61yvpp4ct,canal-plus-live-3-2.fr,Canal+ Live 3,,fr,active,,,,2026-11-23,
-ch_w0p9x330cz,canal-plus-live-3.fr,CANAL+LIVE 3,,fr,active,,,,2026-11-24,
+ch_w0p9x330cz,canal-plus-live-3.fr,CANAL+LIVE 3,,fr,merged,ch_y61yvpp4ct,,,2026-11-24,2026-12-15
 ch_8hqr61z8zb,canal-plus-live-4-2.fr,Canal+ Live 4,,fr,active,,,,2026-11-23,
-ch_rgnyrgbv0j,canal-plus-live-4.fr,CANAL+LIVE 4,,fr,active,,,,2026-11-24,
+ch_rgnyrgbv0j,canal-plus-live-4.fr,CANAL+LIVE 4,,fr,merged,ch_8hqr61z8zb,,,2026-11-24,2026-12-15
 ch_kqgerz4zz6,canal-plus-live-5-2.fr,Canal+ Live 5,,fr,active,,,,2026-11-23,
-ch_9vetd0fdgv,canal-plus-live-5.fr,CANAL+LIVE 5,,fr,active,,,,2026-11-24,
+ch_9vetd0fdgv,canal-plus-live-5.fr,CANAL+LIVE 5,,fr,merged,ch_kqgerz4zz6,,,2026-11-24,2026-12-15
 ch_ws4df65njs,canal-plus-live-6-2.fr,Canal+ Live 6,,fr,active,,,,2026-11-23,
-ch_d9yxsrevs0,canal-plus-live-6.fr,CANAL+LIVE 6,,fr,active,,,,2026-11-24,
-ch_1xkkr3p0dm,canal-plus-live-7-2.fr,Canal+ Live 7,,fr,active,,,,2026-12-12,
+ch_d9yxsrevs0,canal-plus-live-6.fr,CANAL+LIVE 6,,fr,merged,ch_ws4df65njs,,,2026-11-24,2026-12-15
+ch_1xkkr3p0dm,canal-plus-live-7-2.fr,Canal+ Live 7,,fr,merged,ch_e7te6kt1ey,,,2026-12-12,2026-12-15
 ch_e7te6kt1ey,canal-plus-live-7.fr,CANAL+LIVE 7,,fr,active,,,,2026-11-24,
-ch_sam1gzdqwz,canal-plus-live-8-2.fr,Canal+ Live 8,,fr,active,,,,2026-12-12,
+ch_sam1gzdqwz,canal-plus-live-8-2.fr,Canal+ Live 8,,fr,merged,ch_jtffqbf6ym,,,2026-12-12,2026-12-15
 ch_jtffqbf6ym,canal-plus-live-8.fr,CANAL+LIVE 8,,fr,active,,,,2026-11-24,
-ch_qhh36gw68n,canal-plus-live-9-2.fr,Canal+ Live 9,,fr,active,,,,2026-12-12,
+ch_qhh36gw68n,canal-plus-live-9-2.fr,Canal+ Live 9,,fr,merged,ch_78dcs07361,,,2026-12-12,2026-12-15
 ch_78dcs07361,canal-plus-live-9.fr,CANAL+LIVE 9,,fr,active,,,,2026-11-24,
 ch_cev3vxyd1e,canal-plus-magic.fr,Canal+ Magic,,fr,active,,,,2026-12-11,
 ch_p324710skf,canal-plus-motogp.fr,Canal+ MotoGP,,fr,active,,,https://www.canalplus.com/,2026-11-23,
@@ -15072,14 +15072,14 @@ ch_ggx9j6h4gx,light-channel.hu,Light Channel,,hu,active,,,,2026-11-23,
 ch_t34wcxte7c,light-tv-ghana.gh,Light TV Ghana,,gh,active,,,,2026-11-23,
 ch_xq8gr9d1c5,lighthouse-tv.gd,Lighthouse TV,,gd,active,,,https://lighthouseradiogd.com/home/,2026-11-23,
 ch_z1ezw8jvhx,ligue-1-plus-10.fr,Ligue 1+ 10,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
-ch_h198ffmh7s,ligue-1-plus-11.fr,Ligue 1+,,fr,active,,,,2026-12-12,
+ch_h198ffmh7s,ligue-1-plus-11.fr,Ligue 1+,,fr,merged,ch_56egv4am3d,,,2026-12-12,2026-12-15
 ch_v0gep2wze1,ligue-1-plus-2.fr,Ligue 1+ 2,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
 ch_1f643fbxxx,ligue-1-plus-3.fr,Ligue 1+ 3,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
 ch_464pmr5fwd,ligue-1-plus-4.fr,Ligue 1+ 4,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
 ch_893jcfcm74,ligue-1-plus-5.fr,Ligue 1+ 5,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
 ch_jgmn7xfhg6,ligue-1-plus-6.fr,Ligue 1+ 6,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
-ch_7espps7jp9,ligue-1-plus-7.fr,Ligue 1+ 7,,fr,active,,,,2026-11-24,
-ch_78rp397eab,ligue-1-plus-8.fr,Ligue 1+ 8,,fr,active,,,,2026-11-24,
+ch_7espps7jp9,ligue-1-plus-7.fr,Ligue 1+ 7,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-12-15
+ch_78rp397eab,ligue-1-plus-8.fr,Ligue 1+ 8,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-12-15
 ch_gx4wvfv1sg,ligue-1-plus-9.fr,Ligue 1+ 9,,fr,active,ch_56egv4am3d,,,2026-11-24,2026-11-24
 ch_56egv4am3d,ligue-1-plus.fr,Ligue 1+,,fr,active,,,,2026-11-24,
 ch_rfevm6mspp,ligue-nationale-de-hockey-1.ca,Ligue Nationale de Hockey 1,,ca,active,,,,2026-12-08,
@@ -19043,8 +19043,8 @@ ch_ctqmbvhz56,one.de,One,Einsfestival;EinsFestival,de,active,,,https://www.ardme
 ch_90hw80h4cp,one.mt,One,,mt,active,,,https://one.com.mt/,2026-11-23,
 ch_w0mn9tm399,onefm.lb,OneFM,One FM 99.1,lb,active,,,https://www.mtv.com.lb/OneTV/Live,2026-11-23,
 ch_xz00xwzgnq,oneradio-tv.ar,OneRadio TV,,ar,active,,,https://oneradio1073.com/,2026-11-24,
-ch_dn8mr88k8c,onesoccer-2.ca,OneSoccer,,ca,active,,,https://onesoccer.ca/,2026-12-11,
-ch_6v8t7m4zc4,onesoccer.ca,OneSoccer,,ca,active,,,,2026-11-27,
+ch_dn8mr88k8c,onesoccer-2.ca,OneSoccer,,ca,merged,ch_6v8t7m4zc4,,https://onesoccer.ca/,2026-12-11,2026-12-15
+ch_6v8t7m4zc4,onesoccer.ca,OneSoccer,,ca,active,,,https://onesoccer.ca/,2026-11-27,2026-12-15
 ch_5n4h5t8nkq,onetoro.es,OneToro,OneToro TV,es,active,,,,2026-11-26,
 ch_7cy69tcyqj,onetv.hk,OneTV,,hk,active,,,http://www.one-tv.com/,2026-11-23,
 ch_c8j5rrc9g6,onezed.za,OneZed,,za,active,,,https://onezed.dstv.com/,2026-11-23,
@@ -22826,15 +22826,15 @@ ch_1atspcrn36,rjtv.us,RJTV,Radio Javan TV,us,active,,,https://www.radiojavan.com
 ch_0fzn4cjxqf,rl-pro-tv.cd,RL PRO TV,,cd,active,,,,2026-11-23,
 ch_ajzvga8yn8,rlv-tv.ve,RLV TV,Radio Latina Venezuela TV,ve,active,,,https://radiolatinavzla.com/,2026-11-24,
 ch_mfxqqrd752,rlw-tv.za,RLW TV,,za,active,,,https://rlw.org.za/,2026-11-23,
-ch_zpf0kqrtr4,rmc-after-foot-tv-2.fr,RMC After Foot TV,After Foot TV,fr,active,,,,2026-12-12,
-ch_9nxxh6hks4,rmc-after-foot-tv.fr,RMC After Foot TV,,fr,active,,,,2026-11-24,
+ch_zpf0kqrtr4,rmc-after-foot-tv-2.fr,RMC After Foot TV,After Foot TV,fr,merged,ch_9nxxh6hks4,,,2026-12-12,2026-12-15
+ch_9nxxh6hks4,rmc-after-foot-tv.fr,RMC After Foot TV,After Foot TV,fr,active,,,,2026-11-24,2026-12-15
 ch_chcvh6m3b3,rmc-alerte-secours.fr,RMC Alerte Secours,,fr,active,,,,2026-11-24,
 ch_wfkaf64sqp,rmc-decouverte.fr,RMC Decouverte,RMC Découverte,fr,active,,,http://rmcdecouverte.bfmtv.com/,2026-11-23,
 ch_aqhjqwx8s0,rmc-life.fr,RMC Life,Chérie 25,fr,active,,,https://www.rmcbfmplay.com/chaine/rmc-life,2026-11-23,
-ch_m4dw1xv8j6,rmc-mecanic-2.fr,RMC Mecanic,RMC Mécanic,fr,active,,,,2026-12-12,
-ch_27x5q90d5y,rmc-mecanic.fr,RMC Mecanic,,fr,active,,,,2026-11-24,
-ch_2v5f9fkmnt,rmc-mystere-2.fr,RMC Mystere,RMC Mystère,fr,active,,,,2026-12-12,
-ch_ebw4phef4n,rmc-mystere.fr,RMC Mystère,,fr,active,,,,2026-11-24,
+ch_m4dw1xv8j6,rmc-mecanic-2.fr,RMC Mecanic,RMC Mécanic,fr,merged,ch_27x5q90d5y,,,2026-12-12,2026-12-15
+ch_27x5q90d5y,rmc-mecanic.fr,RMC Mecanic,RMC Mécanic,fr,active,,,,2026-11-24,2026-12-15
+ch_2v5f9fkmnt,rmc-mystere-2.fr,RMC Mystere,RMC Mystère,fr,merged,ch_ebw4phef4n,,,2026-12-12,2026-12-15
+ch_ebw4phef4n,rmc-mystere.fr,RMC Mystère,RMC Mystère,fr,active,,,,2026-11-24,2026-12-15
 ch_571r1p6682,rmc-sport-1.fr,RMC Sport 1,,fr,active,,,https://rmcsport.bfmtv.com/,2026-11-23,
 ch_h3f6tp1vj3,rmc-sport-2.fr,RMC Sport 2,,fr,closed,,,https://rmcsport.bfmtv.com/,2026-11-23,2026-12-13
 ch_cfg0vxw62r,rmc-sport-3.fr,RMC Sport 3,,fr,closed,,,https://rmcsport.bfmtv.com/,2026-11-23,
@@ -22859,11 +22859,11 @@ ch_qw5vcyegm5,rmc-sport-live-7.fr,RMC Sport Live 7,,fr,closed,,,https://rmcsport
 ch_n04h94cqvf,rmc-sport-live-8.fr,RMC Sport Live 8,,fr,closed,,,https://rmcsport.bfmtv.com/,2026-11-23,
 ch_b5s71t7ztp,rmc-sport-live-9.fr,RMC Sport Live 9,,fr,closed,,,https://rmcsport.bfmtv.com/,2026-11-23,
 ch_5t0kwyy3ay,rmc-story.fr,RMC Story,Numéro 23,fr,active,,,http://www.numero23.fr/,2026-11-23,
-ch_yss9rc8z86,rmc-talk-info-2.fr,RMC Talk Info,,fr,active,,,,2026-12-12,
+ch_yss9rc8z86,rmc-talk-info-2.fr,RMC Talk Info,,fr,merged,ch_n2677wvywn,,,2026-12-12,2026-12-15
 ch_n2677wvywn,rmc-talk-info.fr,RMC Talk Info,,fr,active,,,,2026-11-24,
-ch_zg67d5y6fa,rmc-talk-sport-2.fr,RMC Talk Sport,,fr,active,,,,2026-12-12,
+ch_zg67d5y6fa,rmc-talk-sport-2.fr,RMC Talk Sport,,fr,merged,ch_njw8tyt21s,,,2026-12-12,2026-12-15
 ch_njw8tyt21s,rmc-talk-sport.fr,RMC Talk Sport,,fr,active,,,,2026-11-24,
-ch_psp8p4mv60,rmc-wow-2.fr,RMC Wow,,fr,active,,,,2026-12-12,
+ch_psp8p4mv60,rmc-wow-2.fr,RMC Wow,,fr,merged,ch_ge7051gpc6,,,2026-12-12,2026-12-15
 ch_ge7051gpc6,rmc-wow.fr,RMC WOW,,fr,active,,,,2026-11-24,
 ch_tb87bfw395,rmk-tv-sciacca.it,RMK TV Sciacca,,it,active,,,,2026-11-23,
 ch_bw46ymj5r3,rms.mx,RMS,,mx,active,,,,2026-11-23,
@@ -25770,7 +25770,7 @@ ch_5kejn2x182,super-channel-12.mx,Super Channel 12,,mx,active,,,https://supercha
 ch_457dhz7b19,super-channel-fuse.ca,Super Channel Fuse,Super Channel 1,ca,active,,,https://www.superchannel.ca/Fuse,2026-11-23,
 ch_1s450bns93,super-channel-heart-and-home.ca,Super Channel Heart & Home,Super Channel 2,ca,active,,,https://www.superchannel.ca/HeartandHome,2026-11-23,
 ch_1pv14k7mdh,super-channel-quest-2.ca,Super Channel Quest,,ca,active,,,https://superchannel.ca/,2026-11-23,
-ch_fm8883m2cg,super-channel-quest.ca,Super Channel Quest,,ca,active,,,,2026-11-27,
+ch_fm8883m2cg,super-channel-quest.ca,Super Channel Quest,,ca,merged,ch_1pv14k7mdh,,,2026-11-27,2026-12-15
 ch_rr9yc4h2cf,super-channel-vault.ca,Super Channel Vault,Super Channel 3,ca,active,,,https://www.superchannel.ca/Vault,2026-11-23,
 ch_bttzhsfdbf,super-classics-tv.ar,Super Classics TV,,ar,active,,,,2026-11-23,
 ch_fs7ag7d4zf,super-drama-tv.jp,Super! Drama TV,スーパー！ドラマTV,jp,active,,,http://www.superdramatv.com/,2026-11-23,

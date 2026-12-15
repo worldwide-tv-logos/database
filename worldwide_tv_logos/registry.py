@@ -216,6 +216,23 @@ def refresh_editions(db: Database, iptv) -> int:
     return changed
 
 
+def unmapped_twin(db: Database, names, country: str) -> Channel | None:
+    """The channel of the registry that an iptv-org channel new to us already is: active, not an edition, of this
+    country, with no iptv-org ID (current or former), whose name or one of its aliases is one of `names` once
+    written as a slug. None when there is none, or several (not guessed). On 2026-12-12 the import registered 22
+    channels a second time (Ligue 1+, Canal+ Live 7 to 19, the RMC channels...) that had been added here from TV
+    guides two weeks before iptv-org listed them."""
+    keys = {slug_base(n) for n in names if n} - {''}
+    if not keys:
+        return None
+    ids = _ids(db)
+    hits = [c for c in db.channels.values()
+            if c.country == country and c.status == 'active' and not c.parent
+            and not any(x.source.startswith('iptv-org') for x in ids.get(c.id, ()))
+            and keys & {slug_base(n) for n in [c.name, *c.alias_list]}]
+    return hits[0] if len(hits) == 1 else None
+
+
 def init(db: Database, iptv, countries) -> dict[str, int]:
     """Every iptv-org channel and edition we need gets a registry row and its iptv-org ID: the channels and editions
     of the followed countries, the main channel of each edition, and the channels they were replaced by (the first
@@ -232,7 +249,7 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
         target = target.split('@')[0]
         if target in iptv.channels and target not in wanted:
             wanted[target] = {'id': target, 'channel': target, 'feed': ''}
-    stats = {'channels': 0, 'editions': 0, 'already': 0}
+    stats = {'channels': 0, 'editions': 0, 'matched': 0, 'already': 0}
     for logo_id in sorted(wanted, key=lambda i: ('@' in i, i.lower())):   # channels first: editions need them
         u = wanted[logo_id]
         if by_logo_id(db, logo_id) is not None:
@@ -254,6 +271,11 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
             stats['editions'] += 1
         else:
             status = 'closed' if rec.get('closed') or rec.get('replaced_by') else 'active'
+            twin = unmapped_twin(db, [rec.get('name') or '', *(rec.get('alt_names') or ())], country)
+            if twin is not None and status == 'active':      # added here before iptv-org listed it: same channel
+                map_id(db, twin, 'iptv-org', logo_id, 'match')
+                stats['matched'] += 1
+                continue
             c = add_channel(db, rec.get('name') or logo_id.split('.')[0], country, aliases=rec.get('alt_names') or (),
                             status=status, website=rec.get('website') or '', fallback=logo_id.split('.')[0])
             map_id(db, c, 'iptv-org', logo_id, 'import')

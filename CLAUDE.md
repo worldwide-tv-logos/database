@@ -167,8 +167,17 @@ The bot has already checked the format, the country code, the IDs and duplicates
 - **It exists and is a TV channel**: its website (or another reliable page) shows a channel of this name broadcast
   in this country; not a programme, a streaming catalogue section, a radio, or a channel listed here under another
   name (`uv run logos channel <slug or name>`; compare with the channels of the country on the website).
+- **Not here under another name**: the bot only compares the exact name. Also look up the brand alone and its
+  former names (`uv run logos channel "Canal+ Live"`, `"MultiSports"`; iptv-org's `alt_names`; the channel's
+  history on its website or Wikipedia). A channel renamed since it was registered is an edit of that row, never a new
+  one: refuse, naming the existing ID (in November 2026 "CANAL+LIVE 1" to 6 were approved as new channels while the
+  registry had them as "MultiSports 1" to 6).
 - **An edition** (*Main channel* given) is a regional or market version of that channel, with the same programmes
-  most of the day; a different channel of the same group is not an edition.
+  most of the day; a different channel of the same group is not an edition. A numbered or event version of a
+  channel ("Ligue 1+ 8", a multiplex for parallel matches) is an edition of it: without *Main channel*, answer
+  `suggest`, naming the main channel's ID for the author to add; when the main channel is not in the registry yet
+  (requested at the same time), say so and approve only the main channel's request (in November 2026 "Ligue 1+ 7" and
+  "8" were approved as channels of their own, recognised as Ligue 1+ multiplexes but without their main channel).
 - **A timeshift** (*Timeshift* given, "TF1 +1") repeats its main channel that many hours later: the channel's
   website, a TV provider's channel list or a TV listings site shows it, and its programmes are the main channel's
   shifted by those hours. The main channel is the one it repeats (never another timeshift), in the same market.
@@ -199,8 +208,10 @@ that proves it.
 The same summary lists the **channels missing from the registry**: a TV guide of epg gives them, and epg's reviewer
 found no channel of ours for them (`missing.json` of epg). For each one, check on the web that it is a TV channel
 broadcast in that country (its website, or another reliable page), not already here under another name
-(`uv run logos channel <name>`, also in the neighbouring countries for a channel of several markets), and not an
-edition of a channel here (then `--parent <id>`). A **timeshift** ("TF1 +1": the table gives its main channel
+(`uv run logos channel <name>`, also the brand alone and its former names, and in the neighbouring countries for a
+channel of several markets: a renamed channel is `channel-edit` of its row, never a new one), and not an
+edition of a channel here (then `--parent <id>`; a numbered or event version, "Ligue 1+ 8", is an edition of its
+channel: add the main channel first when it is missing too). A **timeshift** ("TF1 +1": the table gives its main channel
 and its hours, checked by epg's reviewer) is added with `--parent <id> --timeshift <hours>` once you have seen it
 exists (a TV provider's channel list, a TV listings site, the channel's website). Then
 `uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]

@@ -940,7 +940,8 @@ def cmd_channels_init(args, db: Database) -> int:
     followed countries, every one with a logo. Only adds what is missing: run every night by the update workflow."""
     stats = registry.init(db, iptvorg.load(db.root), sorted(db.countries))
     db.save()
-    print(f'{stats["channels"]} channel(s) and {stats["editions"]} edition(s) registered, {stats["already"]} already '
+    print(f'{stats["channels"]} channel(s) and {stats["editions"]} edition(s) registered, {stats["matched"]} '
+          f'channel(s) already here mapped to their new iptv-org ID, {stats["already"]} already '
           f'there, {stats["country changed"]} edition(s) moved to their broadcast country; {len(db.channels)} in the '
           'registry')
     return 0
