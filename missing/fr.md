@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-434 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+435 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -23,7 +23,6 @@
 | `ch_hy2x375g79` | Berbere Jeunesse | BerbereJeunesse.fr |
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
 | `ch_e5gb9k94wt` | BFM Grands Reportages | BFMGrandsReportages.fr |
-| `ch_ahbj140mve` | Box Office Thriller | BoxOfficeThriller.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
@@ -51,7 +50,6 @@
 | `ch_cxmjvy4h04` | Canal+ Series Reunion | CanalPlusSeriesReunion.fr |
 | `ch_q439fx69cd` | Canal+ Sport Reunion | CanalPlusSportReunion.fr |
 | `ch_3e4m1g7px3` | Canal+ Sports Myanmar | CanalPlusSportsMyanmar.fr |
-| `ch_xr3j6xs0wg` | Cannes Lerins TV | CannesLerinsTV.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
@@ -75,6 +73,7 @@
 | `ch_zxwya4nsm1` | FashionTV Paris L'Original | FashionTVParisLOriginal.fr |
 | `ch_xeprg3jeny` | FashionTV Singapore | FashionTVSingapore.fr |
 | `ch_f7h2hqng8q` | FashionTV Tokyo | FashionTVTokyo.fr |
+| `ch_bsakgnmqf8` | France TV Docs |  |
 | `ch_v6p4t8gs4w` | Francophonie24 | Francophonie24.fr |
 | `ch_20bac32g8e` | FX 2 | FX2.fr |
 | `ch_yz04rjh6vs` | Gaming TV | GamingTV.fr |

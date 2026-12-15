@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1752 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1753 of 5032 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -1523,7 +1523,6 @@
 | `ch_13tfctna40` | Maxcine Kids | MaxcineKids.us |
 | `ch_5ddjx3bb9a` | MBC 1 USA | MBC1USA.us |
 | `ch_brtwet43f9` | MBC 3 USA | MBC3USA.us |
-| `ch_qrzn7stkyg` | MBC America | MBCAmerica.us |
 | `ch_tf28da20et` | MBC Drama USA | MBCDramaUSA.us |
 | `ch_1wmje3wxp9` | MBC Masr USA | MBCMasrUSA.us |
 | `ch_nn3fb4mfby` | MCAET TV | MCAETTV.us |
@@ -2676,6 +2675,7 @@
 | `ch_030yestdxa` | TBNK To Go 2 | TBNKToGo2.us |
 | `ch_fareb49bfv` | TBNK To Go 3 | TBNKToGo3.us |
 | `ch_pbb440ecdf` | TCM | TCM.us |
+| `ch_3rng6zn6jh` | TCM Middle East | TCMMiddleEast.us |
 | `ch_49stxy7mqe` | TCT | TCT.us |
 | `ch_0x9j2gq9mk` | TCT Kids | TCTKids.us |
 | `ch_jmakcxfcmz` | TCTV Channel 22 | TCTVChannel22.us |
