@@ -216,6 +216,17 @@ def refresh_editions(db: Database, iptv) -> int:
     return changed
 
 
+def edition_twin(db: Database, parent: Channel, name: str) -> Channel | None:
+    """The edition of `parent` that an iptv-org feed new to us already is: active, of this name as a slug, with no
+    iptv-org ID. On 2026-12-10 the import registered 10 US station editions a second time (Fox KLJB, CBS WTVF...)
+    that had been added here on 2026-11-27 (#408). None when there is none, or several."""
+    key, ids = slug_base(name), _ids(db)
+    hits = [c for c in db.channels.values()
+            if c.parent == parent.id and c.status == 'active' and slug_base(c.name) == key
+            and not any(x.source.startswith('iptv-org') for x in ids.get(c.id, ()))]
+    return hits[0] if len(hits) == 1 else None
+
+
 def unmapped_twin(db: Database, names, country: str) -> Channel | None:
     """The channel of the registry that an iptv-org channel new to us already is: active, not an edition, of this
     country, with no iptv-org ID (current or former), whose name or one of its aliases is one of `names` once
@@ -264,6 +275,11 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
             base = rec.get('name') or u['channel'].split('.')[0]
             if not name.lower().startswith(base.lower()):
                 name = f'{base} {name}'
+            twin = edition_twin(db, parent, name)
+            if twin is not None:                                  # added here before iptv-org listed it
+                map_id(db, twin, 'iptv-org-feed', logo_id, 'match')
+                stats['matched'] += 1
+                continue
             c = add_channel(db, name, edition_country(feed, parent.country),
                             status=parent.status if parent.status == 'closed' else 'active',
                             parent=parent.id, website=rec.get('website') or '', fallback=logo_id.replace('@', ' '))
@@ -287,6 +303,69 @@ def init(db: Database, iptv, countries) -> dict[str, int]:
             c.status, c.parent = 'merged', new.id
     stats['country changed'] = refresh_editions(db, iptv)
     return stats
+
+
+def twice(db: Database, warnings: list[str]) -> list[str]:
+    """Channels registered twice: active rows of one country with the same name (as a slug), the same parent and
+    the same timeshift. An error, so that no change adding one is merged (December 2026: 39 such pairs, made by the
+    iptv-org import and by requests, each splitting a channel's guide in two); a warning only when every row of the
+    group has an iptv-org ID of its own (iptv-org itself lists them apart, as LoveHipHop.us and LoveandHipHop.us)."""
+    groups: dict[tuple, list[Channel]] = {}
+    for c in db.channels.values():
+        if c.status == 'active':
+            groups.setdefault((slug_base(c.name), c.country, c.parent, c.timeshift), []).append(c)
+    errors, ids = [], _ids(db)
+    for (_, cc, _, _), rows in sorted(groups.items()):
+        if len(rows) < 2:
+            continue
+        rows.sort(key=lambda c: (c.added, c.id))
+        own = [next((x.external_id for x in ids.get(c.id, ()) if x.source in ('iptv-org', 'iptv-org-feed')), '')
+               for c in rows]
+        line = (f'data/channels.csv {", ".join(c.id for c in rows)}: "{rows[0].name}" ({cc}) is registered '
+                f'{len(rows)} times')
+        if all(own) and len(set(own)) == len(own):
+            warnings.append(f'{line}, each with its own iptv-org ID ({", ".join(own)})')
+        else:
+            errors.append(f'{line}: keep one, `logos channel-delete <other> --into <kept>`')
+    return errors
+
+
+def delete_twin(db: Database, c: Channel, into: Channel) -> list[str]:
+    """Delete `c`, a channel registered twice, into `into`, the row kept: its iptv-org and Wikidata IDs move to
+    `into` (unless `into` has one of that source), its name and aliases become aliases of `into`, its website fills an
+    empty one. Refused (the reasons returned, nothing changed) unless both are of one country, `into` is not merged,
+    their names are the same as a slug (or one is an alias of the other), and `c` has no logo and no edition."""
+    names = {slug_base(n) for n in [c.name, *c.alias_list]} - {''}
+    problems = []
+    if c.id == into.id:
+        problems.append('the row kept is the row deleted')
+    if c.country != into.country:
+        problems.append(f'{c.id} is of {c.country}, {into.id} of {into.country}')
+    if into.status == 'merged':
+        problems.append(f'{into.id} is merged: give the channel it merged into')
+    if not names & {slug_base(n) for n in [into.name, *into.alias_list]}:
+        problems.append(f'"{c.name}" and "{into.name}" are not the same name: not a channel registered twice')
+    if any(k[0] == c.id for k in db.logos):
+        problems.append(f'{c.id} has a logo: `logos remove {c.id}` first, or keep the row that has it')
+    if any(x.parent == c.id for x in db.channels.values()):
+        problems.append(f'{c.id} has editions or rows merged into it: give them the row kept first')
+    if problems:
+        return problems
+    held = {x.source for x in _ids(db).get(into.id, ())}
+    for x in list(_ids(db).get(c.id, ())):
+        del db.external_ids[(x.source, x.external_id)]
+        if x.source not in held:
+            map_id(db, into, x.source, x.external_id, 'review')
+    db.__dict__.pop('_ids_cache', None)
+    extra = [n for n in [c.name, *c.alias_list] if n and slug_base(n) != slug_base(into.name)
+             and n not in into.alias_list]
+    if extra:
+        into.aliases = ';'.join([*into.alias_list, *extra])
+    if c.website and not into.website:
+        into.website = c.website
+    into.updated = today()
+    del db.channels[c.id]
+    return []
 
 
 TIMESHIFT_MAX = 48
@@ -338,6 +417,7 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
         errors += [f'{where}: {e}' for e in timeshift_problems(db, c)]
         if not DATE_RE.match(c.added) or (c.updated and not DATE_RE.match(c.updated)):
             errors.append(f'{where}: dates must be YYYY-MM-DD')
+    errors += twice(db, warnings)
     for x in db.external_ids.values():
         where = f'data/external_ids.csv {x.source}:{x.external_id}'
         if x.channel_id not in db.channels:

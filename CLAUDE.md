@@ -68,7 +68,8 @@ from a harvest. Check the same three points, then:
 | `set <id> <url>` | add or replace a logo (same preparation and checks as a request) |
 | `keep <id> --case <key> --reason "..." [--proof <page>]` | keep a logo a harvest proposed: the decision is recorded (harvest review) |
 | `reject <channel id> --base ../base --reason "..."` | refuse a logo of a harvest: back to the logo of main, URL never proposed again |
-| `move <id> <other id>` / `remove <id>` | a channel registered twice / remove a wrong logo |
+| `move <id> <other id>` / `remove <id>` | the logo of a channel registered twice / remove a wrong logo |
+| `channel-delete <id> --into <kept>` | a channel registered twice (same name and country): the row deleted, its IDs, name and website given to the row kept (its logo first with `move`). The only way a `ch_` ID goes away; `logos validate` refuses two active rows of one name, parent and timeshift in a country |
 | `pending` | the cases of the harvest without a decision yet (harvest review) |
 | `channel <ref>` / `channel-add` / `channel-edit` / `channel-map` | our channel registry (`data/channels.csv`): `ch_` IDs that never change, iptv-org and Wikidata IDs mapped; see roadmap/ |
 | `verdict ready\|hold "<report>"` | your decision for the workflow: `ready` is merged automatically, `hold` (something broken) is closed and done again (`review:redo`) |
@@ -170,7 +171,8 @@ The bot has already checked the format, the country code, the IDs and duplicates
 - **Not here under another name**: the bot only compares the exact name. Also look up the brand alone and its
   former names (`uv run logos channel "Canal+ Live"`, `"MultiSports"`; iptv-org's `alt_names`; the channel's
   history on its website or Wikipedia). A channel renamed since it was registered is an edit of that row, never a new
-  one: refuse, naming the existing ID (in November 2026 "CANAL+LIVE 1" to 6 were approved as new channels while the
+  one: refuse, naming the existing ID; two rows of one channel already here are settled with `channel-delete`,
+  never with `--status merged` (in November 2026 "CANAL+LIVE 1" to 6 were approved as new channels while the
   registry had them as "MultiSports 1" to 6).
 - **An edition** (*Main channel* given) is a regional or market version of that channel, with the same programmes
   most of the day; a different channel of the same group is not an edition. A numbered or event version of a

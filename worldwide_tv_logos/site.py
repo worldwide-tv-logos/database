@@ -28,6 +28,20 @@ def _dump(path: Path, data) -> None:
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8', newline='\n')
 
 
+def duplicate_of(db: Database, c) -> str:
+    """The channel a merged row is a duplicate of (the same channel registered twice: same name, or one's name is an
+    alias of the other), '' for any other row. A duplicate is not a channel of its own: its ID still resolves
+    (channels.json, status merged, its parent), but it is never listed as a closed channel next to the one kept
+    (in December 2026 the country page of France showed a closed "Ligue 1+" beside Ligue 1+). A channel replaced
+    by another one (another name: Syfy replaced by SciFi) stays listed, closed, as history."""
+    main = db.channels.get(c.parent) if c.status == 'merged' and c.parent else None
+    if main is None:
+        return ''
+    ours = {registry.slug_base(n) for n in [c.name, *c.alias_list]} - {''}
+    theirs = {registry.slug_base(n) for n in [main.name, *main.alias_list]} - {''}
+    return main.id if ours & theirs else ''
+
+
 def channels_json(db: Database) -> dict:
     """Every channel with its IDs and logo; an edition without a logo of its own gives its channel's (`logo_from`)."""
     def logo(cid: str, variant: str = '') -> str | None:
@@ -45,6 +59,8 @@ def channels_json(db: Database) -> dict:
     for c in sorted(db.channels.values(), key=lambda c: (c.country, c.slug)):
         source = c.id
         if logo(c.id) is None and c.parent and c.status != 'merged' and logo(c.parent):
+            source = c.parent
+        if duplicate_of(db, c) and logo(c.parent):              # a duplicate shows the logo of the channel kept
             source = c.parent
         out.append({'id': c.id, 'slug': c.slug, 'name': c.name, 'aliases': c.alias_list, 'country': c.country,
                     'status': c.status, 'parent': c.parent or None,
@@ -71,6 +87,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
         main = db.channels.get(c.parent) if c.parent and c.status != 'merged' else None
         if c.parent and c.status != 'merged' and (main is None or main.country == c.country):
             continue                                               # listed with its channel
+        if duplicate_of(db, c):
+            continue                                               # the channel kept is listed, found by this ID
         # an edition of another country's channel (beIN Sports 1 France of beIN Sports 1, Qatar) is also listed on
         # its own country's page, so that each country page lists every channel of that country
         ident = registry.iptv_id(db, c.id)
@@ -101,6 +119,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
     for c in db.channels.values():                           # an edition is found under its channel's card
         main = db.channels.get(c.parent) if c.parent and c.status != 'merged' else None
         if main and (c.id in other_ids or main.country == c.country):   # its ID too, even without others
+            other_ids[c.parent] |= other_ids.get(c.id, set()) | {c.id}
+        if duplicate_of(db, c):                                    # a duplicate's ID finds the channel kept
             other_ids[c.parent] |= other_ids.get(c.id, set()) | {c.id}
     names = {x['code'].lower(): x for x in countries}
     index, search = [], []
