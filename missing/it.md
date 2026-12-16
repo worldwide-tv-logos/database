@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-349 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+353 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -129,16 +129,12 @@
 | `ch_y8g8ex52pe` | Rete 82+ | Rete82Plus.it |
 | `ch_2ccsf26ppf` | Rete Biella TV | ReteBiellaTV.it |
 | `ch_zwwje7h1z6` | Rete TV Italia | ReteTVItalia.it |
-| `ch_t0286ep5tw` | Retemia | Retemia.it |
 | `ch_89xq53e622` | Retesole Lazio | RetesoleLazio.it |
 | `ch_j4d0x691qx` | Roma TV 82 | RomaTV82.it |
 | `ch_2aeh54z338` | Romantica TV | RomanticaTV.it |
 | `ch_amxk0p77te` | RTC Quarta Rete | RTCQuartaRete.it |
-| `ch_hrcn98cryb` | RTL 102.5 Bro&Sis | RTL1025BroSis.it |
-| `ch_2msdb5jcw2` | RTL 102.5 Napule | RTL1025Napule.it |
 | `ch_qaw3ggd3qf` | RTL 102.5 Traffic | RTL1025Traffic.it |
 | `ch_skqf8nwsp3` | RTM TV | RTMTV.it |
-| `ch_vychxttjdk` | RTP | RTP.it |
 | `ch_vexgn42gwa` | RTTR Trento | RTTRTrento.it |
 | `ch_dbkfbaq7mw` | RTV Ilirida Music | RTVIliridaMusic.it |
 | `ch_3jbt4af7ga` | RTV38 | RTV38.it |

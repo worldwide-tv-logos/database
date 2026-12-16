@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-365 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+366 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -57,7 +57,6 @@
 | `ch_wqcenqyq5w` | Catve2 | Catve2.br |
 | `ch_v31347q7jv` | CazeTV | CazeTV.br |
 | `ch_s7tad9nhfy` | CBN Rio | CBNRio.br |
-| `ch_ky9ey8r1ax` | CBN SP | CBNSP.br |
 | `ch_4cdqj292n2` | Central TV | CentralTV.br |
 | `ch_21sz47bjtx` | CINDIE TV | CINDIETV.br |
 | `ch_heyecstanj` | CineBrasil TV | CineBrasilTV.br |
