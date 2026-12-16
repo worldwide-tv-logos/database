@@ -1270,7 +1270,7 @@ def test_registry_init_is_complete_and_can_run_again(bare):
     db = bare
     stats = registry.init(db, REG_IPTV, ['fr', 'de'])
     # TF1@HD is a quality feed: not an edition; Old TV is closed
-    assert stats == {'channels': 4, 'editions': 3, 'already': 0, 'country changed': 0}
+    assert stats == {'channels': 4, 'editions': 3, 'matched': 0, 'already': 0, 'country changed': 0}
     assert registry.resolve(db, 'OldTV.fr') is None
     # an edition broadcast in one other country takes it; a region keeps its channel's
     assert registry.resolve(db, 'TF1.fr@Belgique').slug == 'tf1-belgique.be'
@@ -1289,6 +1289,23 @@ def test_registry_init_is_complete_and_can_run_again(bare):
     assert registry.refresh_editions(db, REG_IPTV) == 1 and be.slug == 'tf1-belgique.be'
     be.country, be.updated = 'fr', '2026-11-23'                    # edited here: left alone
     assert registry.refresh_editions(db, REG_IPTV) == 0
+
+
+def test_registry_init_maps_a_channel_added_here_before_iptv_org_listed_it(bare):
+    db = bare
+    tf1 = registry.add_channel(db, 'TF1', 'fr')                       # added from a TV guide, no iptv-org ID yet
+    alias = registry.add_channel(db, 'France Trois', 'fr', aliases=['FR3'])
+    ed = registry.add_channel(db, 'New TV', 'fr', parent=tf1.id)          # an edition is never taken
+    stats = registry.init(db, REG_IPTV, ['fr'])
+    assert stats['matched'] == 2 and stats['channels'] == 1                  # only New TV is registered
+    assert registry.resolve(db, 'TF1.fr') is tf1 and registry.resolve(db, 'France3.fr') is alias
+    assert registry.resolve(db, 'NewTV.fr') is not ed
+    assert db.external_ids[('iptv-org', 'TF1.fr')].method == 'match'
+    assert registry.init(db, REG_IPTV, ['fr'])['matched'] == 0               # mapped once
+    registry.add_channel(db, 'Twin', 'fr')
+    registry.add_channel(db, 'Twin', 'fr')                                   # two rows of that name: not guessed
+    assert registry.unmapped_twin(db, ['Twin'], 'fr') is None
+    assert registry.unmapped_twin(db, ['TF1'], 'fr') is None                 # mapped already
 
 
 def test_registry_check_and_merge(bare, tmp_path):
