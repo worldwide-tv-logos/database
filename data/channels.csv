@@ -4701,25 +4701,25 @@ ch_k72crfrz5a,canal-plus-kuchnia.pl,Canal+ Kuchnia,,pl,active,,,https://canalplu
 ch_m6ctq7rh6z,canal-plus-live-1-2.fr,Canal+ Live 1,,fr,active,,,,2026-11-23,
 ch_dj2paa1c03,canal-plus-live-1.fr,CANAL+LIVE 1,,fr,merged,ch_m6ctq7rh6z,,,2026-11-24,2026-12-15
 ch_rxag22577p,canal-plus-live-10-2.fr,Canal+ Live 10,,fr,merged,ch_qjs7nm0ajd,,,2026-12-12,2026-12-15
-ch_qjs7nm0ajd,canal-plus-live-10.fr,CANAL+LIVE 10,,fr,active,,,,2026-11-24,
+ch_qjs7nm0ajd,canal-plus-live-10.fr,Canal+ Live 10,CANAL+LIVE 10,fr,active,,,,2026-11-24,2026-12-16
 ch_hng3h8g1mb,canal-plus-live-11-2.fr,Canal+ Live 11,,fr,merged,ch_ezwnbxvkd6,,,2026-12-12,2026-12-15
-ch_ezwnbxvkd6,canal-plus-live-11.fr,CANAL+LIVE 11,,fr,active,,,,2026-11-24,
+ch_ezwnbxvkd6,canal-plus-live-11.fr,Canal+ Live 11,CANAL+LIVE 11,fr,active,,,,2026-11-24,2026-12-16
 ch_9tj7yj0jq6,canal-plus-live-12-2.fr,Canal+ Live 12,,fr,merged,ch_ak4vmnejkg,,,2026-12-12,2026-12-15
-ch_ak4vmnejkg,canal-plus-live-12.fr,CANAL+LIVE 12,,fr,active,,,,2026-11-24,
+ch_ak4vmnejkg,canal-plus-live-12.fr,Canal+ Live 12,CANAL+LIVE 12,fr,active,,,,2026-11-24,2026-12-16
 ch_ej6mxtzaex,canal-plus-live-13-2.fr,Canal+ Live 13,,fr,merged,ch_ax2ghx0pw7,,,2026-12-12,2026-12-15
-ch_ax2ghx0pw7,canal-plus-live-13.fr,CANAL+LIVE 13,,fr,active,,,,2026-11-24,
+ch_ax2ghx0pw7,canal-plus-live-13.fr,Canal+ Live 13,CANAL+LIVE 13,fr,active,,,,2026-11-24,2026-12-16
 ch_1kzwj2xpjt,canal-plus-live-14-2.fr,Canal+ Live 14,,fr,merged,ch_1v8fejd883,,,2026-12-12,2026-12-15
-ch_1v8fejd883,canal-plus-live-14.fr,CANAL+LIVE 14,,fr,active,,,,2026-11-24,
+ch_1v8fejd883,canal-plus-live-14.fr,Canal+ Live 14,CANAL+LIVE 14,fr,active,,,,2026-11-24,2026-12-16
 ch_3ncmfe71ng,canal-plus-live-15-2.fr,Canal+ Live 15,,fr,merged,ch_msv1deevat,,,2026-12-12,2026-12-15
-ch_msv1deevat,canal-plus-live-15.fr,CANAL+LIVE 15,,fr,active,,,,2026-11-24,
+ch_msv1deevat,canal-plus-live-15.fr,Canal+ Live 15,CANAL+LIVE 15,fr,active,,,,2026-11-24,2026-12-16
 ch_twfz4w6azp,canal-plus-live-16-2.fr,Canal+ Live 16,,fr,merged,ch_f7f5kmcdn6,,,2026-12-12,2026-12-15
-ch_f7f5kmcdn6,canal-plus-live-16.fr,CANAL+LIVE 16,,fr,active,,,,2026-11-24,
+ch_f7f5kmcdn6,canal-plus-live-16.fr,Canal+ Live 16,CANAL+LIVE 16,fr,active,,,,2026-11-24,2026-12-16
 ch_zd8tca6a7m,canal-plus-live-17-2.fr,Canal+ Live 17,,fr,merged,ch_tbj70w1swh,,,2026-12-12,2026-12-15
-ch_tbj70w1swh,canal-plus-live-17.fr,CANAL+LIVE 17,,fr,active,,,,2026-11-24,
+ch_tbj70w1swh,canal-plus-live-17.fr,Canal+ Live 17,CANAL+LIVE 17,fr,active,,,,2026-11-24,2026-12-16
 ch_sf8tkkwymy,canal-plus-live-18-2.fr,Canal+ Live 18,,fr,merged,ch_wet8jbtbj2,,,2026-12-12,2026-12-15
-ch_wet8jbtbj2,canal-plus-live-18.fr,CANAL+LIVE 18,,fr,active,,,,2026-11-24,
+ch_wet8jbtbj2,canal-plus-live-18.fr,Canal+ Live 18,CANAL+LIVE 18,fr,active,,,,2026-11-24,2026-12-16
 ch_v3be0jk1ew,canal-plus-live-19-2.fr,Canal+ Live 19,,fr,merged,ch_6kwksjy93t,,,2026-12-12,2026-12-15
-ch_6kwksjy93t,canal-plus-live-19.fr,CANAL+LIVE 19,,fr,active,,,,2026-11-24,
+ch_6kwksjy93t,canal-plus-live-19.fr,Canal+ Live 19,CANAL+LIVE 19,fr,active,,,,2026-11-24,2026-12-16
 ch_6crggj6kcm,canal-plus-live-2-2.fr,Canal+ Live 2,,fr,active,,,,2026-11-23,
 ch_zh5pac435n,canal-plus-live-2.fr,CANAL+LIVE 2,,fr,merged,ch_6crggj6kcm,,,2026-11-24,2026-12-15
 ch_y61yvpp4ct,canal-plus-live-3-2.fr,Canal+ Live 3,,fr,active,,,,2026-11-23,
@@ -4731,11 +4731,11 @@ ch_9vetd0fdgv,canal-plus-live-5.fr,CANAL+LIVE 5,,fr,merged,ch_kqgerz4zz6,,,2026-
 ch_ws4df65njs,canal-plus-live-6-2.fr,Canal+ Live 6,,fr,active,,,,2026-11-23,
 ch_d9yxsrevs0,canal-plus-live-6.fr,CANAL+LIVE 6,,fr,merged,ch_ws4df65njs,,,2026-11-24,2026-12-15
 ch_1xkkr3p0dm,canal-plus-live-7-2.fr,Canal+ Live 7,,fr,merged,ch_e7te6kt1ey,,,2026-12-12,2026-12-15
-ch_e7te6kt1ey,canal-plus-live-7.fr,CANAL+LIVE 7,,fr,active,,,,2026-11-24,
+ch_e7te6kt1ey,canal-plus-live-7.fr,Canal+ Live 7,CANAL+LIVE 7,fr,active,,,,2026-11-24,2026-12-16
 ch_sam1gzdqwz,canal-plus-live-8-2.fr,Canal+ Live 8,,fr,merged,ch_jtffqbf6ym,,,2026-12-12,2026-12-15
-ch_jtffqbf6ym,canal-plus-live-8.fr,CANAL+LIVE 8,,fr,active,,,,2026-11-24,
+ch_jtffqbf6ym,canal-plus-live-8.fr,Canal+ Live 8,CANAL+LIVE 8,fr,active,,,,2026-11-24,2026-12-16
 ch_qhh36gw68n,canal-plus-live-9-2.fr,Canal+ Live 9,,fr,merged,ch_78dcs07361,,,2026-12-12,2026-12-15
-ch_78dcs07361,canal-plus-live-9.fr,CANAL+LIVE 9,,fr,active,,,,2026-11-24,
+ch_78dcs07361,canal-plus-live-9.fr,Canal+ Live 9,CANAL+LIVE 9,fr,active,,,,2026-11-24,2026-12-16
 ch_cev3vxyd1e,canal-plus-magic.fr,Canal+ Magic,,fr,active,,,,2026-12-11,
 ch_p324710skf,canal-plus-motogp.fr,Canal+ MotoGP,,fr,active,,,https://www.canalplus.com/,2026-11-23,
 ch_m10yk44ycd,canal-plus-now.pl,Canal+ Now,,pl,active,,,http://www.canalplus.pl/,2026-11-23,
