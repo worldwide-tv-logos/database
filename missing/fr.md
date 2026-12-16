@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-435 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+435 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -91,10 +91,12 @@
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
+| `ch_41yq3r5wcs` | Les Marseillais 24/24 |  |
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
 | `ch_9qabywb8bw` | Lyon Capitale TV | LyonCapitaleTV.fr |
 | `ch_96cf30t9xk` | Melody d'Afrique | MelodydAfrique.fr |
+| `ch_47njtkvxwj` | MOTUS La Chaîne |  |
 | `ch_5hhqhaeqs2` | Movies Central | MoviesCentral.fr |
 | `ch_kn4ec5ps6v` | Museum TV English | MuseumTVEnglish.fr |
 | `ch_vv1ka2wxkd` | MyZen Nature | MyZenNature.fr |
@@ -147,6 +149,7 @@
 | `ch_ejdvks1zqg` | TeleAntilles | TeleAntilles.fr |
 | `ch_r8fz6qak2k` | TeleToon Africa | TeleToonAfrica.fr |
 | `ch_bkdbkwa0f9` | TLVA | TLVA.fr |
+| `ch_y6h2j51v1k` | Top Action |  |
 | `ch_x8xpzvvvxq` | Trace Ivoire | TraceIvoire.fr |
 | `ch_ch7qj39ey5` | Trace Naija | TraceNaija.fr |
 | `ch_dmbschdckt` | Trotters TV | TrottersTV.fr |
@@ -163,6 +166,7 @@
 | `ch_7x06np5nem` | TV Tarn | TVTarn.fr |
 | `ch_n4ge9kefsx` | TV5Monde Latin America | TV5MondeLatinAmerica.fr |
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
+| `ch_c8szvsct7g` | TV5MONDE Voyage |  |
 | `ch_kktk307haf` | Télé Kréol |  |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
 | `ch_ddyg0yss08` | ViaOccitanie Toulouse | ViaOccitanieToulouse.fr |
