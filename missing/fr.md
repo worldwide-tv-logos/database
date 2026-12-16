@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-435 of 606 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+418 of 577 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -22,7 +22,6 @@
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
 | `ch_hy2x375g79` | Berbere Jeunesse | BerbereJeunesse.fr |
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
-| `ch_e5gb9k94wt` | BFM Grands Reportages | BFMGrandsReportages.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
@@ -33,16 +32,6 @@
 | `ch_h9tghmqcp5` | Canal+ Elles Ouest | CanalPlusEllesOuest.fr |
 | `ch_nbsyjq7t1c` | Canal+ Family Centre | CanalPlusFamilyCentre.fr |
 | `ch_bb3z1b000c` | Canal+ Family Ouest | CanalPlusFamilyOuest.fr |
-| `ch_rxag22577p` | Canal+ Live 10 | CanalPlusLive10.fr |
-| `ch_hng3h8g1mb` | Canal+ Live 11 | CanalPlusLive11.fr |
-| `ch_9tj7yj0jq6` | Canal+ Live 12 | CanalPlusLive12.fr |
-| `ch_ej6mxtzaex` | Canal+ Live 13 | CanalPlusLive13.fr |
-| `ch_1kzwj2xpjt` | Canal+ Live 14 | CanalPlusLive14.fr |
-| `ch_3ncmfe71ng` | Canal+ Live 15 | CanalPlusLive15.fr |
-| `ch_twfz4w6azp` | Canal+ Live 16 | CanalPlusLive16.fr |
-| `ch_zd8tca6a7m` | Canal+ Live 17 | CanalPlusLive17.fr |
-| `ch_sf8tkkwymy` | Canal+ Live 18 | CanalPlusLive18.fr |
-| `ch_v3be0jk1ew` | Canal+ Live 19 | CanalPlusLive19.fr |
 | `ch_cev3vxyd1e` | Canal+ Magic | CanalPlusMagic.fr |
 | `ch_yx4hcqgs66` | Canal+ Pop Centre | CanalPlusPopCentre.fr |
 | `ch_gbzp49qy3w` | Canal+ Pop Ouest | CanalPlusPopOuest.fr |
@@ -137,7 +126,6 @@
 | `ch_x70v5590pz` | Radio Frontieres | RadioFrontieres.fr |
 | `ch_s8apcnjhc8` | Radio Karaoke | RadioKaraoke.fr |
 | `ch_nzzhk6261h` | Reveil TV SAT | ReveilTVSAT.fr |
-| `ch_zg67d5y6fa` | RMC Talk Sport | RMCTalkSport.fr |
 | `ch_6v9gh02y82` | RTVHF | RTVHF.fr |
 | `ch_by4p9h7swq` | RugbyZone.TV | RugbyZoneTV.fr |
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |

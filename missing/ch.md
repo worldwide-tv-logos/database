@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-107 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+108 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -17,7 +17,6 @@
 | `ch_0xaqhssczr` | Canal Alpha Neuchatel | CanalAlphaNeuchatel.ch |
 | `ch_cgk0g5pvrb` | CH Music TV | CHMusicTV.ch |
 | `ch_vcm7qq6mmg` | Diaspora-TV Switzerland | DiasporaTVSwitzerland.ch |
-| `ch_fe3kh31maq` | Die Neue Zeit TV | DieNeueZeitTV.ch |
 | `ch_7pc43hws72` | First Channel | FirstChannel.ch |
 | `ch_md9342a2r4` | Game TV | GameTV.ch |
 | `ch_qbjxh6t4k8` | HitExpress TV | HitExpressTV.ch |
