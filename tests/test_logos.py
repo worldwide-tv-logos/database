@@ -366,6 +366,26 @@ def test_site_data(db, tmp_path):
     assert json.loads((out / 'countries.json').read_text(encoding='utf-8'))[0]['name'] == 'France'
 
 
+def test_a_merged_duplicate_is_not_listed_but_a_replaced_channel_is(db, tmp_path):
+    import json
+
+    from worldwide_tv_logos import site
+    ops.set_logo(db, TF1, png(800, 300), 'x')
+    dup = registry.add_channel(db, 'TF1', 'fr', status='merged', parent=TF1)          # registered twice
+    ops.set_logo(db, dup.id, png(900, 300), 'y')
+    old = registry.add_channel(db, 'Old Name', 'fr', status='merged', parent=TF1)     # replaced: history
+    db.save()
+    out = tmp_path / 'api'
+    site.build(db, IPTV, [], out)
+    page = {c['id']: c for c in json.loads((out / 'countries' / 'fr.json').read_text(encoding='utf-8'))['channels']}
+    assert dup.id not in page and page[old.id]['replaced_by'] == TF1
+    search = json.loads((out / 'search.json').read_text(encoding='utf-8'))
+    assert dup.id in next(r for r in search if r[0] == TF1)[4].split()              # its ID finds TF1
+    rows = {c['id']: c for c in json.loads((out / 'channels.json').read_text(encoding='utf-8'))['channels']}
+    assert (rows[dup.id]['status'], rows[dup.id]['parent'], rows[dup.id]['logo_from']) == ('merged', TF1, TF1)
+    assert site.duplicate_of(db, db.channels[old.id]) == ''
+
+
 def test_an_edition_of_another_countrys_channel_is_also_on_its_own_country_page(db, tmp_path):
     import json
 
@@ -1306,6 +1326,40 @@ def test_registry_init_maps_a_channel_added_here_before_iptv_org_listed_it(bare)
     registry.add_channel(db, 'Twin', 'fr')                                   # two rows of that name: not guessed
     assert registry.unmapped_twin(db, ['Twin'], 'fr') is None
     assert registry.unmapped_twin(db, ['TF1'], 'fr') is None                 # mapped already
+
+
+def test_a_channel_registered_twice_is_an_error_and_is_deleted_into_the_row_kept(bare):
+    db = bare
+    registry.init(db, REG_IPTV, ['fr'])
+    tf1 = registry.resolve(db, 'TF1.fr')
+    dup = registry.add_channel(db, 'TF1', 'fr', aliases=['TF 1'], website='https://tf1.example')
+    registry.map_id(db, dup, 'wikidata', 'Q42', 'review')
+    errors = registry.check(db)
+    assert any('"TF1" (fr) is registered 2 times' in e and dup.id in e for e in errors)
+    other = registry.add_channel(db, 'France 2', 'fr')
+    assert registry.delete_twin(db, dup, other)                              # another name: refused
+    ed = registry.add_channel(db, 'TF1 Nord', 'fr', parent=dup.id)
+    assert any('editions' in p for p in registry.delete_twin(db, dup, tf1))  # its editions first
+    ed.parent = tf1.id
+    assert registry.delete_twin(db, dup, tf1) == []
+    assert dup.id not in db.channels and registry.resolve(db, 'Q42') is tf1    # its Wikidata ID moved
+    assert 'TF 1' in tf1.alias_list and not any('registered' in e for e in registry.check(db))
+    # iptv-org itself lists two channels of one name: a warning, not an error
+    a, b = registry.add_channel(db, 'Twin', 'fr'), registry.add_channel(db, 'Twin', 'fr')
+    registry.map_id(db, a, 'iptv-org', 'TwinA.fr', 'import')
+    registry.map_id(db, b, 'iptv-org', 'TwinB.fr', 'import')
+    warnings = []
+    assert not any('Twin' in e for e in registry.check(db, warnings)) and any('Twin' in w for w in warnings)
+
+
+def test_registry_init_maps_an_edition_added_here_before_iptv_org_listed_it(bare):
+    db = bare
+    registry.init(db, IptvOrg(REG_IPTV.channels, {}), ['fr'])
+    f3 = registry.resolve(db, 'France3.fr')
+    alsace = registry.add_channel(db, 'France 3 Alsace', 'fr', parent=f3.id)   # added from a TV guide
+    stats = registry.init(db, REG_IPTV, ['fr'])
+    assert registry.resolve(db, 'France3.fr@Alsace') is alsace and stats['matched'] >= 1
+    assert not any('registered' in e for e in registry.check(db))
 
 
 def test_registry_check_and_merge(bare, tmp_path):

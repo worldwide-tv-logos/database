@@ -1043,6 +1043,26 @@ def cmd_channel_edit(args, db: Database) -> int:
     return 0
 
 
+def cmd_channel_delete(args, db: Database) -> int:
+    """A channel registered twice: the row deleted, its IDs, name and website given to the row kept (registry.delete_twin).
+    The only way a `ch_` ID goes away: a duplicate is not a channel, a channel that closed or was replaced stays."""
+    c, into = _channel(db, args.ref), _channel(db, args.into)
+    if c is None or into is None:
+        return 1
+    before = set(registry.check(db))
+    problems = registry.delete_twin(db, c, into)
+    if problems:
+        print('\n'.join(f'{c.id}: {p}' for p in problems))
+        return 1
+    errors = [e for e in registry.check(db) if e not in before]     # other pairs still to settle do not block it
+    if errors:
+        print('\n'.join(errors))
+        return 1
+    db.save()
+    print(f'{c.id} deleted, {into.id} {into.slug} kept')
+    return 0
+
+
 def cmd_channel_map(args, db: Database) -> int:
     c = _channel(db, args.ref)
     if c is None:
@@ -1379,6 +1399,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--parent', help='main channel, or the channel it merged into ("" for none)')
     p.add_argument('--timeshift', type=int, help='hours its main channel is shifted by (0 for none)')
     p.set_defaults(func=cmd_channel_edit)
+    p = sub.add_parser('channel-delete', help='delete a channel registered twice, its IDs given to the row kept')
+    p.add_argument('ref')
+    p.add_argument('--into', required=True, help='the row kept (same name and country)')
+    p.set_defaults(func=cmd_channel_delete)
     p = sub.add_parser('status-check', help='closed channels that a TV guide still gives programmes for (review)')
     p.set_defaults(func=cmd_status_check)
     p = sub.add_parser('channel-map', help='map an iptv-org or Wikidata ID to a channel of the registry')
