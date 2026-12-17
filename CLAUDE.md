@@ -265,7 +265,8 @@ schedule; a channel you could not check is left as it is (it comes back another 
 alone.
 
 It also lists **time zones to check**: channels without one (countries of several zones), and those whose zone, from
-iptv-org, is outside their country (a channel of a country broadcast for another one, or an iptv-org mistake). The
+iptv-org, is outside their country and broadcast area (most often an iptv-org mistake for a channel made for
+several countries). The
 time zone is the one its schedule is given in: its website or TV listings site shows it (a US station follows its
 city: `America/Chicago`; a FAST channel follows the market it is made for). Set it with
 `uv run logos channel-edit <id> --timezone <zone>` (IANA, `Continent/City`); when the zone given is right, set the

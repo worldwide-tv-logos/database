@@ -457,6 +457,85 @@ def zones_of(country: str) -> tuple[str, ...]:
     return country_zones().get(TZ_COUNTRY.get(country, country.upper()).lower(), ())
 
 
+# The zone of a US station follows its city (iptv-org's feed `broadcast_area`, `ct/USLAX`, gives it; its
+# `timezones` are often another continent's: America/Santiago for Los Angeles): its state's zone, or for a city of a
+# state of two zones, the one of that city when it is not the state's main one.
+_E, _C, _M, _P = 'America/New_York', 'America/Chicago', 'America/Denver', 'America/Los_Angeles'
+US_STATE_ZONES = {
+    'AL': _C, 'AK': 'America/Anchorage', 'AZ': 'America/Phoenix', 'AR': _C, 'CA': _P, 'CO': _M, 'CT': _E, 'DE': _E,
+    'DC': _E, 'FL': _E, 'GA': _E, 'HI': 'Pacific/Honolulu', 'ID': 'America/Boise', 'IL': _C,
+    'IN': 'America/Indiana/Indianapolis', 'IA': _C, 'KS': _C, 'KY': _E, 'LA': _C, 'ME': _E, 'MD': _E, 'MA': _E,
+    'MI': 'America/Detroit', 'MN': _C, 'MS': _C, 'MO': _C, 'MT': _M, 'NE': _C, 'NV': _P, 'NH': _E, 'NJ': _E,
+    'NM': _M, 'NY': _E, 'NC': _E, 'ND': _C, 'OH': _E, 'OK': _C, 'OR': _P, 'PA': _E, 'RI': _E, 'SC': _E, 'SD': _C,
+    'TN': _C, 'TX': _C, 'UT': _M, 'VT': _E, 'VA': _E, 'WA': _P, 'WV': _E, 'WI': _C, 'WY': _M,
+    'PR': 'America/Puerto_Rico', 'GU': 'Pacific/Guam', 'VI': 'America/St_Thomas', 'AS': 'Pacific/Pago_Pago',
+    'MP': 'Pacific/Saipan'}
+US_CITY_ZONES = {                     # (state, city as iptv-org names it) in the other zone of a state of two
+    **{('FL', x): _C for x in ('Pensacola', 'Fort Walton Beach', 'Destin', 'Panama City', 'Panama City Beach',
+                               'Marianna', 'Crestview', 'Niceville')},
+    **{('ID', x): _P for x in ("Coeur d'Alene", 'Lewiston', 'Moscow', 'Sandpoint')},
+    **{('IN', x): _C for x in ('Evansville', 'Gary', 'Hammond', 'Michigan City', 'Merrillville', 'Valparaiso')},
+    **{('KS', x): _M for x in ('Goodland', 'Sharon Springs', 'Tribune', 'Syracuse')},
+    **{('KY', x): _C for x in ('Bowling Green', 'Paducah', 'Owensboro', 'Madisonville', 'Murray', 'Hopkinsville',
+                               'Henderson', 'Glasgow')},
+    **{('MI', x): _C for x in ('Iron Mountain', 'Menominee', 'Ironwood')},
+    **{('ND', x): _M for x in ('Dickinson', 'Bowman', 'Beach')},
+    **{('NE', x): _M for x in ('Scottsbluff', 'Alliance', 'Sidney', 'Gering', 'Chadron', 'Ogallala')},
+    **{('OR', x): 'America/Boise' for x in ('Ontario', 'Nyssa', 'Vale')},
+    **{('SD', x): _M for x in ('Rapid City', 'Lead', 'Spearfish', 'Belle Fourche', 'Eagle Butte', 'Deadwood',
+                               'Sturgis', 'Hot Springs')},
+    **{('TN', x): _E for x in ('Chattanooga', 'Cleveland', 'Knoxville', 'Kingsport', 'Johnson City', 'Greeneville',
+                               'Clinton', 'Jellico', 'Sneedville', 'Tazewell', 'Bristol', 'Oak Ridge', 'Morristown')},
+    **{('TX', x): _M for x in ('El Paso',)},
+}
+
+
+# The zone a national channel's schedule is given in, for a country of several zones: when iptv-org gives a feed
+# of that country alone a zone of another continent (Music Choice: Australia/Melbourne), it is a mistake of its data.
+MAIN_ZONES = {
+    'ar': 'America/Argentina/Buenos_Aires', 'au': 'Australia/Sydney', 'br': 'America/Sao_Paulo',
+    'ca': 'America/Toronto', 'cd': 'Africa/Kinshasa', 'cl': 'America/Santiago', 'cn': 'Asia/Shanghai',
+    'cy': 'Asia/Nicosia', 'de': 'Europe/Berlin', 'ec': 'America/Guayaquil', 'es': 'Europe/Madrid',
+    'gl': 'America/Nuuk', 'id': 'Asia/Jakarta', 'kz': 'Asia/Almaty', 'mn': 'Asia/Ulaanbaatar',
+    'mx': 'America/Mexico_City', 'my': 'Asia/Kuala_Lumpur', 'nz': 'Pacific/Auckland', 'pf': 'Pacific/Tahiti',
+    'pg': 'Pacific/Port_Moresby', 'pt': 'Europe/Lisbon', 'ru': 'Europe/Moscow', 'ua': 'Europe/Kyiv',
+    'us': 'America/New_York', 'uz': 'Asia/Tashkent'}
+
+
+def area_zones(c: Channel, feed: dict, iptv) -> tuple[list[str], bool]:
+    """The zones a channel may be in, from its feed's broadcast area: those of its US cities (True: exact), else
+    those of its own country and of the countries of the area (False)."""
+    areas = feed.get('broadcast_area') or ()
+    cities = [iptv.cities.get(a[3:]) if a.startswith('ct/') else {'country': 'US', 'subdivision': a[2:], 'name': ''}
+              for a in areas if a.startswith(('ct/', 's/US-'))]
+    states = [((x or {}).get('subdivision') or '').removeprefix('US-') for x in cities]
+    if cities and len(cities) == len(areas) and all(x and x.get('country') == 'US' and s in US_STATE_ZONES
+                                                    for x, s in zip(cities, states)):
+        out = []
+        for x, s in zip(cities, states):
+            z = US_CITY_ZONES.get((s, x['name']), US_STATE_ZONES[s])
+            if z not in out:
+                out.append(z)
+        return out, True
+    ccs = [c.country]
+    for a in feed.get('broadcast_area') or ():
+        if a.startswith(('c/', 's/', 'ct/')):
+            ccs.append(a.split('/')[1][:2].lower())
+        elif a.startswith('r/'):
+            ccs += [x.lower() for x in (getattr(iptv, 'regions', {}).get(a[2:]) or {}).get('countries') or ()]
+    out = []
+    for cc in ccs:
+        out += [z for z in zones_of('uk' if cc == 'gb' else cc) if z not in out]
+    return out, False
+
+
+def feed_of(db: Database, iptv, c: Channel, main_feeds: dict | None = None) -> dict:
+    """The iptv-org feed of a row: its edition's, or its channel's main feed; {} when it has none."""
+    channel, _, fid = iptv_id(db, c.id).partition('@')
+    main_feeds = _main_feeds(iptv) if main_feeds is None else main_feeds
+    return (iptv.feeds.get((channel, fid)) if fid else main_feeds.get(channel)) or {}
+
+
 def category_of(db: Database, c: Channel) -> str:
     """The category shown for a channel: its own, else its channel's for an edition (followed up the parents)."""
     seen = set()
@@ -482,15 +561,22 @@ def fill(db: Database, iptv, only=None) -> dict[str, int]:
     for c in sorted(db.channels.values(), key=lambda c: (bool(c.parent), c.slug)):
         if c.status == 'merged' or (only is not None and c.id not in only):
             continue
-        ident = iptv_id(db, c.id)
-        channel, _, fid = ident.partition('@')
-        feed = (iptv.feeds.get((channel, fid)) if fid else main_feeds.get(channel)) or {}
+        channel, _, fid = iptv_id(db, c.id).partition('@')
+        feed = feed_of(db, iptv, c, main_feeds)
         zones, local = feed.get('timezones') or [], zones_of(c.country)
-        zone = next((z for z in zones if z in local), zones[0] if zones else '')
-        if not zone and c.parent in db.channels:
-            zone = db.channels[c.parent].timezone
-        if not zone and len(local) == 1:
-            zone = local[0]
+        allowed, exact = area_zones(c, feed, iptv)
+        parent = db.channels[c.parent].timezone if c.parent in db.channels else ''
+        if exact:                                        # a US station: its city's zone
+            zone = next((z for z in zones if z in allowed), allowed[0])
+        else:                                            # the feed's zone of the country, then of the area
+            own = 'GB' if c.country == 'uk' else c.country.upper()
+            national = all(a in (f'c/{own}', 'c/UK') if c.country == 'uk' else
+                           a == f'c/{own}' or a.startswith((f's/{own}-', f'ct/{own}'))
+                           for a in feed.get('broadcast_area') or ())
+            zone = (next((z for z in zones if z in local), '') or next((z for z in zones if z in allowed), '')
+                    or (local[0] if len(local) == 1 else '')
+                    or (MAIN_ZONES.get(c.country, '') if zones and national else '') or parent
+                    or (zones[0] if zones else ''))
         category = '' if fid else category_from_iptv((iptv.channels.get(channel) or {}).get('categories'))
         for name, value in (('timezone', zone), ('category', category)):
             if value and value != getattr(c, name) and (not c.updated or not getattr(c, name)):
@@ -558,9 +644,21 @@ def strict_problems(db: Database, c: Channel) -> list[str]:
     return out
 
 
-def zone_warnings(db: Database) -> list[str]:
+def zone_doubtful(db: Database, c: Channel, iptv=None, main_feeds=None) -> bool:
+    """A zone that is neither one of the channel's country nor of its broadcast area (with iptv-org's data; without
+    it, of its country), never confirmed here (`updated` empty)."""
+    if not c.timezone or c.updated or not zones_of(c.country):
+        return False
+    if iptv is None:
+        return c.timezone not in zones_of(c.country)
+    return c.timezone not in area_zones(c, feed_of(db, iptv, c, main_feeds), iptv)[0]
+
+
+def zone_warnings(db: Database, iptv=None) -> list[str]:
     """What the daily review completes: active rows without a time zone, active channels without a category (an
-    edition takes its channel's), time zones outside the channel's country. One line each, with a few examples."""
+    edition takes its channel's), time zones outside the channel's country and broadcast area. One line each, with a
+    few examples."""
+    main_feeds = _main_feeds(iptv) if iptv is not None else None
     def line(rows: list[Channel], what: str) -> list[str]:
         if not rows:
             return []
@@ -571,12 +669,13 @@ def zone_warnings(db: Database) -> list[str]:
     active = [c for c in db.channels.values() if c.status == 'active']
     no_zone = [c for c in active if not c.timezone]
     no_category = [c for c in active if not category_of(db, c)] if db.categories else []
-    outside = [c for c in active if c.timezone and zones_of(c.country) and c.timezone not in zones_of(c.country)]
+    outside = [c for c in active if zone_doubtful(db, c, iptv, main_feeds)]
     return (line(no_zone, 'without a time zone') + line(no_category, 'without a category')
-            + line(outside, "with a time zone outside the channel's country"))
+            + line(outside, "with a time zone outside the channel's country"
+                   + (' and broadcast area' if iptv is not None else '')))
 
 
-def check(db: Database, warnings: list[str] | None = None) -> list[str]:
+def check(db: Database, warnings: list[str] | None = None, iptv=None) -> list[str]:
     """Errors of data/channels.csv and data/external_ids.csv, and logos of no registry channel."""
     errors = []
     warnings = [] if warnings is None else warnings
@@ -606,7 +705,7 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
             errors.append(f'{where}: dates must be YYYY-MM-DD')
     errors += twice(db, warnings)
     errors += labels_problems(db)
-    warnings += zone_warnings(db)
+    warnings += zone_warnings(db, iptv)
     for x in db.external_ids.values():
         where = f'data/external_ids.csv {x.source}:{x.external_id}'
         if x.channel_id not in db.channels:
