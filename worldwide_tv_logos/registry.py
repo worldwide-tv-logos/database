@@ -538,6 +538,26 @@ def zone_problems(db: Database, c: Channel) -> list[str]:
     return out
 
 
+# Channels added here (by a request or `channel-add`, no iptv-org ID) since this day must come with their time zone
+# and category (an edition: its channel's category); iptv-org's channels are completed by `fill` and the review.
+STRICT_SINCE = '2026-12-18'
+
+
+def strict_problems(db: Database, c: Channel) -> list[str]:
+    """What an active channel added here since STRICT_SINCE lacks: its time zone, its category. Only once the
+    registry has its categories (data/categories.csv)."""
+    if (not db.categories or c.status != 'active' or c.added < STRICT_SINCE
+            or any(x.source in ('iptv-org', 'iptv-org-feed') for x in _ids(db).get(c.id, ()))):
+        return []
+    out = []
+    if not c.timezone:
+        out.append('a channel added here needs its time zone (--timezone, `Europe/Paris`)')
+    if not category_of(db, c):
+        out.append(f'a channel added here needs its category (--category: {", ".join(db.categories)}), '
+                   "unless it is an edition (its channel's)")
+    return out
+
+
 def zone_warnings(db: Database) -> list[str]:
     """What the daily review completes: active rows without a time zone, active channels without a category (an
     edition takes its channel's), time zones outside the channel's country. One line each, with a few examples."""
@@ -581,7 +601,7 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
         if c.status == 'merged' and not c.parent:
             errors.append(f'{where}: a merged channel needs the channel it became (parent)')
         errors += [f'{where}: {e}' for e in timeshift_problems(db, c)]
-        errors += [f'{where}: {e}' for e in zone_problems(db, c)]
+        errors += [f'{where}: {e}' for e in zone_problems(db, c) + strict_problems(db, c)]
         if not DATE_RE.match(c.added) or (c.updated and not DATE_RE.match(c.updated)):
             errors.append(f'{where}: dates must be YYYY-MM-DD')
     errors += twice(db, warnings)

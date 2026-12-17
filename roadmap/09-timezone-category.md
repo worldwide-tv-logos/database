@@ -33,7 +33,7 @@ small fixed set that fits the channels of every country, with category names in 
 |---|---|---|---|
 | 1 | database#1019 | Schema and tools: columns, checks (errors for unknown values, warnings for what is missing), `channels-fill`, `channel-add`/`channel-edit` options, request forms, `channels.json`, `categories.json`, `languages` of `countries/<cc>.json` | Done |
 | 2 | database#1020 | Data: `channels-fill` run, names in the languages of the followed countries (`category-label`, `country-add --languages`), `channels-fill` in the nightly `update` | Done |
-| 3 | database#1021 | Strict checks, the daily review completes what iptv-org does not give | To do |
+| 3 | database#1021 | Strict checks (a channel added here since 2026-12-18 needs its zone and category: `registry.STRICT_SINCE`), the daily review completes what iptv-org does not give (40 categories and 20 zones a day, `status-check`) | Done |
 | 4 | website#24 | Category filter in the country's language, channel time zone | To do |
 
 ## Published

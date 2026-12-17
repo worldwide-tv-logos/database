@@ -124,7 +124,9 @@ guide of worldwide-tv-logos/epg still gives real programmes for. Claude checks e
 status with `logos channel-edit` (kept against iptv-org afterwards; a channel confirmed closed is not asked again
 for 90 days). The same run lists the channels that a guide of epg gives and that are not in the registry
 (`missing.json` of epg, checked by epg's reviewer, proposed for a week): Claude adds the real ones with
-`logos channel-add`, and epg maps their guide by name at its next pass. One pull request (branch `status/check`),
+`logos channel-add`, and epg maps their guide by name at its next pass. It also lists 40 channels without a
+category and 20 time zones to check, which Claude sets with `logos channel-edit --category` / `--timezone` (a
+channel it could not check comes back another day). One pull request (branch `status/check`),
 merged when Claude says it is ready.
 
 ## site-check
