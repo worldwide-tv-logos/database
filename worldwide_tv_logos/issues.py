@@ -11,6 +11,7 @@ KINDS = ('logos:add', 'logos:edit', 'logos:remove', 'logos:request', 'channels:a
 # form label -> field name (labels of the issue forms, without « (optional) »)
 FIELDS = {'channel id': 'channel', 'feed id': 'feed', 'logo url': 'url', 'reason': 'reason', 'notes': 'notes', 'channel name': 'name', 'country': 'country',
           'website': 'website', 'other names': 'aliases', 'main channel': 'parent', 'timeshift': 'timeshift', 'status': 'status',
+          'category': 'category', 'time zone': 'timezone',
           'iptv-org id': 'iptv', 'wikidata id': 'wikidata'}
 EMPTY = {'', '_no response_', '~', 'none', '-'}
 
@@ -62,6 +63,11 @@ def channel_of(req: Request, db: Database):
     return c
 
 
+def _category(req: Request) -> str:
+    """The category code of a request: the dropdown gives `news (News)`."""
+    return req.get('category').split(' ')[0].strip().lower()
+
+
 def _has_logo(db: Database, cid: str) -> bool:
     return (cid, '') in db.logos
 
@@ -100,6 +106,11 @@ def _channel_problems(req: Request, db: Database, current=None) -> list[str]:
         out.append(f'Timeshift must be a whole number of hours, from 1 to {registry.TIMESHIFT_MAX} (0 to remove it)')
     elif shift and int(shift) and not (req.get('parent') or (current is not None and current.parent)):
         out.append('A timeshift needs the channel it repeats: give its ID in *Main channel*')
+    category, zone = _category(req), req.get('timezone').strip()
+    if category and category not in db.categories:
+        out.append(f'Category must be one of {", ".join(db.categories)}')
+    if zone and zone not in registry.time_zones():
+        out.append(f'Time zone `{zone}` is not a time zone: give it as `Continent/City` (`Europe/Paris`)')
     if req.get('status') and req.get('status') not in ('active', 'closed'):
         out.append('Status must be `active` or `closed`')
     for kind, sources in (('iptv', ('iptv-org', 'iptv-org-feed')), ('wikidata', ('wikidata',))):
@@ -114,7 +125,7 @@ def _channel_problems(req: Request, db: Database, current=None) -> list[str]:
         if other is not None and (current is None or other.id != current.id):
             out.append(f'`{value}` is already the channel `{other.id}` ({other.name}) here')
     if current is not None and not any(req.get(f) for f in ('name', 'website', 'aliases', 'parent', 'timeshift',
-                                                            'status', 'iptv', 'wikidata')):
+                                                            'status', 'iptv', 'wikidata', 'category', 'timezone')):
         out.append('Nothing to change: fill in at least one field')
     return out
 
@@ -127,10 +138,19 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
     parent = req.get('parent').strip().lower() if req.get('parent') else None
     aliases = [a.strip() for a in req.get('aliases').split(';') if a.strip()]
     shift = req.get('timeshift').strip().lower().removeprefix('+').removesuffix('h').strip()
+    category, zone = _category(req), req.get('timezone').strip()
     if current is None:
+        main = db.channels.get(parent or '')
+        if not zone and main is not None:
+            zone = main.timezone
+        if not zone and len(local := registry.zones_of(req.get('country').lower())) == 1:
+            zone = local[0]                                  # the country's only time zone
         c = registry.add_channel(db, req.get('name'), req.get('country'), aliases=aliases,
-                                 website=req.get('website'), parent=parent or '', timeshift=int(shift or 0) or '')
-        out = [f'added channel {c.id} ({c.slug})' + (f', timeshift +{c.timeshift} h' if c.timeshift else '')]
+                                 website=req.get('website'), parent=parent or '', timeshift=int(shift or 0) or '',
+                                 timezone=zone, category=category)
+        out = [f'added channel {c.id} ({c.slug})' + (f', timeshift +{c.timeshift} h' if c.timeshift else '')
+               + (f', category {c.category}' if c.category else '')
+               + (f', time zone {c.timezone}' if c.timezone else '')]
     else:
         c, out = current, []
         if req.get('name'):
@@ -152,6 +172,12 @@ def _apply_channel(req: Request, db: Database) -> list[str]:
         if req.get('status'):
             c.status = req.get('status')
             out.append(f'status {c.status}')
+        if category:
+            c.category = category
+            out.append(f'category {category}')
+        if zone:
+            c.timezone = zone
+            out.append(f'time zone {zone}')
         c.updated = registry.today()                      # edited here: iptv-org changes no longer overwrite it
     for kind in ('iptv', 'wikidata'):
         value = req.get(kind)

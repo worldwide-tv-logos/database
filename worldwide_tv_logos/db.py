@@ -1,5 +1,6 @@
 """The database: data/logos.csv, data/countries.csv, and the files they describe; our channel registry,
-data/channels.csv and data/external_ids.csv (see registry.py). The guide aliases (a guide channel ID of a source is
+data/channels.csv and data/external_ids.csv (see registry.py); the channel categories, data/categories.csv, and their
+names in each language, data/category_labels.csv. The guide aliases (a guide channel ID of a source is
 this channel) belong to worldwide-tv-logos/epg, which maps its guides to our channels (mapping/aliases.csv).
 
 Naming is derived from our channel ID (`ch_` + 10 characters, never changed) and never chosen by hand:
@@ -65,6 +66,8 @@ class Channel:
     status: str = 'active'    # active | closed | merged
     parent: str = ''          # edition (regional, timeshift): its main channel; merged: the channel it became
     timeshift: str = ''       # timeshift channel: the hours its parent's programmes are shifted by (1 to 48)
+    timezone: str = ''        # IANA time zone it is broadcast in (Europe/Paris); every row, editions included
+    category: str = ''        # one code of data/categories.csv; empty on an edition: its channel's
     website: str = ''
     added: str = ''           # YYYY-MM-DD
     updated: str = ''         # YYYY-MM-DD
@@ -135,6 +138,9 @@ class Database:
         self.root = Path(root)
         self.logos: dict[tuple[str, str], Logo] = {}
         self.countries: dict[str, str] = {}
+        self.languages: dict[str, list[str]] = {}      # followed country -> its languages (ISO 639-1), first = default
+        self.categories: dict[str, str] = {}           # category code -> what it holds (English), in display order
+        self.category_labels: dict[tuple[str, str], str] = {}     # (category, language) -> its name in that language
         self.channels: dict[str, Channel] = {}
         self.external_ids: dict[tuple[str, str], ExternalId] = {}
 
@@ -149,8 +155,31 @@ class Database:
         path = self.data_dir / 'countries.csv'
         if path.exists():
             with path.open(encoding='utf-8', newline='') as fh:
-                self.countries = {r['code']: r['name'] for r in csv.DictReader(fh)}
+                rows = list(csv.DictReader(fh))
+            self.countries = {r['code']: r['name'] for r in rows}
+            self.languages = {r['code']: [x.strip() for x in (r.get('languages') or '').split(',') if x.strip()]
+                              for r in rows}
+        path = self.data_dir / 'categories.csv'
+        if path.exists():
+            with path.open(encoding='utf-8', newline='') as fh:
+                self.categories = {r['id']: r['description'] for r in csv.DictReader(fh)}
+        path = self.data_dir / 'category_labels.csv'
+        if path.exists():
+            with path.open(encoding='utf-8', newline='') as fh:
+                self.category_labels = {(r['category'], r['language']): r['label'] for r in csv.DictReader(fh)}
         return self
+
+    def save_countries(self) -> None:
+        """data/countries.csv: the followed countries, their name and languages."""
+        with (self.data_dir / 'countries.csv').open('w', encoding='utf-8', newline='') as fh:
+            w = csv.writer(fh, lineterminator='\n')
+            w.writerow(['code', 'name', 'languages'])
+            for code, name in sorted(self.countries.items()):
+                w.writerow([code, name, ','.join(self.languages.get(code, ()))])
+
+    def label(self, category: str, language: str) -> str:
+        """The name of a category in a language, English when it has none there."""
+        return self.category_labels.get((category, language)) or self.category_labels.get((category, 'en'), category)
 
     def merge(self, base: Path, upstream: Path, ours: Path) -> None:
         """This database's rows replaced by the merge of `upstream` (main) and `ours` (our commit) against their

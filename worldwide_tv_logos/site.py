@@ -2,9 +2,10 @@
 the logos of this repository.
 
     countries.json            [{code, name, flag, channels, logos}]   countries with at least one channel
-    countries/<cc>.json       {code, name, flag, channels: [...]}     channels of a country, their editions and logos
+    countries/<cc>.json       {code, name, flag, languages, channels} channels of a country, their editions and logos
     search.json               [[id, name, cc, logos, other IDs]]      every channel, for the global search
     channels.json             {version, channels: [...]}              every channel of the registry (public API)
+    categories.json           {version, categories: [...]}            the categories and their names in each language
 
 A channel is listed in its country with its editions (`feeds`: our IDs of its regional or market versions, wherever
 they are broadcast). NSFW channels of iptv-org are left out. The website itself (site/, Nuxt) reads these files; it
@@ -64,12 +65,23 @@ def channels_json(db: Database) -> dict:
             source = c.parent
         out.append({'id': c.id, 'slug': c.slug, 'name': c.name, 'aliases': c.alias_list, 'country': c.country,
                     'status': c.status, 'parent': c.parent or None,
-                    'timeshift': int(c.timeshift) if c.timeshift.isdigit() else None, 'website': c.website or None,
+                    'timeshift': int(c.timeshift) if c.timeshift.isdigit() else None,
+                    'timezone': c.timezone or None, 'category': registry.category_of(db, c) or None,
+                    'website': c.website or None,
                     'iptv': ids.get(c.id, {}).get('iptv'), 'iptv_ids': sorted(iptv_ids.get(c.id, ())),
                     'wikidata': ids.get(c.id, {}).get('wikidata'),
                     'logo': logo(source), 'logo_white': logo(source, 'white'),
                     'logo_from': source if source != c.id else None})
     return {'version': 1, 'channels': out}
+
+
+def categories_json(db: Database) -> dict:
+    """The categories in display order, each with what it holds and its name in each language (`en` always; a
+    language without a name shows the English one)."""
+    return {'version': 1, 'categories': [
+        {'id': cid, 'description': description,
+         'labels': {lang: label for (c, lang), label in sorted(db.category_labels.items()) if c == cid}}
+        for cid, description in db.categories.items()]}
 
 
 def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict[str, int]:
@@ -98,7 +110,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
         merged = db.channels.get(c.parent) if c.status == 'merged' else None
         record = {'id': c.id, 'slug': c.slug, 'iptv': ident or None, 'country': c.country, 'name': c.name,
                   'alt_names': c.alias_list,
-                  **{k: rec.get(k) for k in IPTV_KEYS}, 'website': c.website or None,
+                  **{k: rec.get(k) for k in IPTV_KEYS}, 'category': registry.category_of(db, c) or None,
+                  'timezone': c.timezone or None, 'website': c.website or None,
                   'closed': (rec.get('closed') or 'yes') if c.status in ('closed', 'merged') else None,
                   'replaced_by': merged.id if merged else None,
                   'replaced_by_country': merged.country if merged else None,
@@ -109,7 +122,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
         for e in sorted(editions.get(c.id, []), key=lambda e: e.name.lower()):
             record['feeds'].append({'id': e.id, 'slug': e.slug, 'name': e.name, 'is_main': False, 'format': None,
                                     'country': e.country, 'closed': e.status == 'closed',
-                                    'timeshift': int(e.timeshift) if e.timeshift.isdigit() else None})
+                                    'timeshift': int(e.timeshift) if e.timeshift.isdigit() else None,
+                                    'timezone': e.timezone or None})
             record['logos'] += logos_of(e.id, e.id)
         by_country[c.country].append(record)
     other_ids: dict[str, set[str]] = defaultdict(set)      # what the global search also finds a channel by
@@ -130,7 +144,8 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
         info = names.get(cc, {'name': cc.upper(), 'flag': ''})
         channels.sort(key=lambda c: c['name'].lower())
         _dump(out / 'countries' / f'{cc}.json',
-              {'code': cc, 'name': info['name'], 'flag': info.get('flag', ''), 'channels': channels})
+              {'code': cc, 'name': info['name'], 'flag': info.get('flag', ''),
+               'languages': db.languages.get(cc) or [], 'channels': channels})
         on_air = [c for c in channels if not c['closed']]          # counts: open channels, as in missing/
         index.append({'code': cc, 'name': info['name'], 'flag': info.get('flag', ''), 'channels': len(on_air),
                       'logos': sum(1 for c in on_air if c['logos'])})
@@ -140,5 +155,6 @@ def build(db: Database, iptv: IptvOrg, countries: list[dict], out: Path) -> dict
     _dump(out / 'countries.json', index)
     _dump(out / 'search.json', search)
     _dump(out / 'channels.json', channels_json(db))
+    _dump(out / 'categories.json', categories_json(db))
     return {'countries': len(index), 'channels': sum(x['channels'] for x in index),
             'with_logo': sum(x['logos'] for x in index)}

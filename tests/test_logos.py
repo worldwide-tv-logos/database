@@ -1511,7 +1511,7 @@ def test_a_channel_can_be_added_and_edited_by_a_request(db):
     assert issues.validate(req, db) == []
     out = issues.apply(req, db)
     c = registry.resolve(db, 'alsace-20-plus.fr')
-    assert out == [f'{c.id}: added channel {c.id} (alsace-20-plus.fr), wikidata ID Q42']
+    assert out == [f'{c.id}: added channel {c.id} (alsace-20-plus.fr), time zone Europe/Paris, wikidata ID Q42']
     assert (c.alias_list, c.website, registry.resolve(db, 'Q42').id) == (['A20 Plus', 'Alsace20+'], 'https://www.alsace20.tv/', c.id)
     assert registry.check(db) == []
     # the same channel again, by another of its names
@@ -1817,3 +1817,158 @@ def test_the_gate_sets_aside_the_logos_without_a_decision_and_holds_too_many_rem
     decisions = [{'case': f'u:{TF1}', 'action': 'keep', 'channel': TF1, 'class': 'B', 'proof': 'https://h',
                   'auto': True}] * 2
     assert gate.run(db.root, base, ledger.read_cases(cases), decisions, cases.parent, max_b=1).hold
+
+
+# Time zones and categories ----------------------------------------------------------------------------------------
+
+REPO = __import__('pathlib').Path(__file__).resolve().parent.parent
+
+
+@pytest.fixture
+def cats(db):
+    """The test registry with the repository's categories and their English names."""
+    for name in ('categories.csv', 'category_labels.csv'):
+        (db.root / 'data' / name).write_bytes((REPO / 'data' / name).read_bytes())
+    return Database(db.root).load()
+
+
+def test_every_iptv_category_maps_to_one_of_ours_the_most_specific_first(cats):
+    assert set(registry.IPTV_CATEGORIES.values()) == set(cats.categories) == set(registry.CATEGORY_PRIORITY)
+    assert registry.category_from_iptv(['news']) == 'news'
+    assert registry.category_from_iptv(['cooking']) == 'lifestyle'
+    assert registry.category_from_iptv(['general', 'news']) == 'news'          # the more specific wins
+    assert registry.category_from_iptv(['news', 'kids']) == 'kids'             # a kids' news channel is for kids
+    assert registry.category_from_iptv(['unknown']) == registry.category_from_iptv([]) == ''
+
+
+def test_the_request_forms_offer_exactly_our_categories(cats):
+    import re
+    for form in ('07_channels_add.yml', '08_channels_edit.yml'):
+        text = (REPO / '.github' / 'ISSUE_TEMPLATE' / form).read_text(encoding='utf-8')
+        block = text.split('id: category', 1)[1].split('  - type:', 1)[0]
+        options = re.findall(r"^        - '(.+)'$", block, flags=re.MULTILINE)
+        assert [o.split(' ')[0] for o in options] == list(cats.categories), form
+        assert all(o == f'{c} ({cats.label(c, "en")})' for o, c in zip(options, cats.categories))
+
+
+FILL_IPTV = IptvOrg(
+    {'France3.fr': {'id': 'France3.fr', 'name': 'France 3', 'country': 'FR', 'categories': ['general']},
+     'TF1.fr': {'id': 'TF1.fr', 'name': 'TF1', 'country': 'FR', 'categories': ['entertainment', 'news']}},
+    {('France3.fr', 'National'): {'is_main': True, 'timezones': ['America/Toronto', 'Europe/Paris']},
+     ('France3.fr', 'Alsace'): {'timezones': []},
+     ('TF1.fr', 'SD'): {'is_main': True, 'timezones': ['Indian/Reunion']}})
+
+
+def test_fill_takes_iptv_org_zone_and_category_and_respects_edits(cats):
+    db = cats
+    stats = registry.fill(db, FILL_IPTV)
+    f3, als, tf1, bis = (db.channels[x] for x in (F3, ALS, TF1, BIS))
+    assert (f3.timezone, f3.category) == ('Europe/Paris', 'general')        # the feed's zone of the country first
+    assert (als.timezone, als.category) == ('Europe/Paris', '')             # its channel's zone; category inherited
+    assert registry.category_of(db, als) == 'general'
+    assert (tf1.timezone, tf1.category) == ('Indian/Reunion', 'news')       # iptv-org's zone, even another country's
+    assert (bis.timezone, bis.category) == ('Europe/Paris', '')             # no iptv-org ID: the country's only zone
+    assert stats == {'timezone': 4, 'category': 2}
+    assert not any(c.updated for c in db.channels.values())                 # never marked as edited by a person
+    tf1.timezone, tf1.updated = 'Europe/Paris', '2026-12-17'                # set here: kept
+    bis.timezone = ''
+    assert registry.fill(db, FILL_IPTV) == {'timezone': 1, 'category': 0}
+    assert (tf1.timezone, bis.timezone) == ('Europe/Paris', 'Europe/Paris')
+    f3.category = 'news'                                                    # not edited here: follows iptv-org
+    registry.fill(db, FILL_IPTV, only={TF1})
+    assert f3.category == 'news'                                            # not one of `only`
+    registry.fill(db, FILL_IPTV)
+    assert f3.category == 'general'
+    db.channels[BIS].status, db.channels[BIS].parent, bis.timezone = 'merged', TF1, ''
+    registry.fill(db, FILL_IPTV)
+    assert bis.timezone == ''                                               # a merged row is left alone
+
+
+def test_zone_and_category_checks(cats):
+    db = cats
+    registry.fill(db, FILL_IPTV)
+    warnings = []
+    assert registry.check(db, warnings) == []
+    assert [w for w in warnings if 'time zone' in w or 'category' in w] == [
+        f'data/channels.csv: 1 active channel(s) without a category, e.g. {BIS} (TF1 Bis)',
+        (f"data/channels.csv: 1 active channel(s) with a time zone outside the channel's country, e.g. {TF1} (TF1, "
+         'Indian/Reunion)')]
+    db.channels[TF1].timezone, db.channels[BIS].category = 'Europe/Pariss', 'cooking'
+    errors = registry.check(db)
+    assert f'data/channels.csv {TF1}: time zone `Europe/Pariss` is not an IANA time zone (`Europe/Paris`)' in errors
+    assert any(e.startswith(f'data/channels.csv {BIS}: category `cooking` is not one of general, news') for e in errors)
+
+
+def test_category_names_are_required_in_the_languages_of_the_followed_countries(cats):
+    db = cats
+    assert registry.labels_problems(db) == []
+    db.languages['fr'] = ['fr']
+    assert registry.labels_problems(db) == [
+        'data/countries.csv fr: no name in `fr` for ' + ', '.join(db.categories) + ' (data/category_labels.csv)']
+    for cid in db.categories:
+        db.category_labels[(cid, 'fr')] = cid.title()
+    assert registry.labels_problems(db) == []
+    db.languages['fr'] = ['french']
+    db.category_labels[('cooking', 'fr')] = 'Cuisine'
+    del db.category_labels[('news', 'en')]
+    assert registry.labels_problems(db) == [
+        'data/category_labels.csv: `news` has no English name',
+        'data/category_labels.csv: `cooking` is not a category of data/categories.csv',
+        'data/countries.csv fr: language `french` must be an ISO 639-1 code (`fr`)']
+    assert db.label('news', 'de') == 'news' and db.label('sports', 'de') == 'Sports'   # English when none
+
+
+def test_zones_categories_and_languages_are_saved_and_published(cats, tmp_path):
+    db = cats
+    registry.fill(db, FILL_IPTV)
+    db.languages['fr'] = ['fr']
+    db.save()
+    db.save_countries()
+    again = Database(db.root).load()
+    for cid in again.categories:                                            # names are written in the CSV by hand
+        again.category_labels[(cid, 'fr')] = f'{cid} (fr)'
+    assert (again.channels[F3].timezone, again.channels[F3].category) == ('Europe/Paris', 'general')
+    assert again.languages == {'fr': ['fr']} and again.countries == {'fr': 'France'}
+    channels = {c['id']: c for c in site.channels_json(again)['channels']}
+    assert (channels[ALS]['category'], channels[ALS]['timezone']) == ('general', 'Europe/Paris')   # inherited
+    assert (channels[BIS]['category'], channels[TF1]['timeshift']) == (None, None)
+    categories = site.categories_json(again)['categories']
+    assert [c['id'] for c in categories] == list(again.categories)
+    assert categories[1]['labels'] == {'en': 'News', 'fr': 'news (fr)'}
+    site.build(again, FILL_IPTV, [{'code': 'FR', 'name': 'France', 'flag': ''}], tmp_path / 'out')
+    country = json.loads((tmp_path / 'out' / 'countries' / 'fr.json').read_text(encoding='utf-8'))
+    assert country['languages'] == ['fr']
+    f3 = next(c for c in country['channels'] if c['id'] == F3)
+    assert (f3['category'], f3['timezone'], f3['feeds'][0]['timezone']) == ('general', 'Europe/Paris', 'Europe/Paris')
+    assert (tmp_path / 'out' / 'categories.json').is_file()
+
+
+def test_channel_add_and_edit_set_zone_and_category(cats):
+    db, root = cats, str(cats.root)
+    assert cli.main(['--root', root, 'channel-add', 'Canal Test', '--country', 'fr', '--category', 'news']) == 0
+    c = registry.resolve(Database(cats.root).load(), 'canal-test.fr')
+    assert (c.timezone, c.category) == ('Europe/Paris', 'news')            # France has a single zone
+    assert cli.main(['--root', root, 'channel-add', 'Canal Bad', '--country', 'fr', '--category', 'cooking']) == 1
+    assert cli.main(['--root', root, 'channel-edit', c.id, '--timezone', 'Indian/Reunion', '--category', '']) == 0
+    c = Database(db.root).load().channels[c.id]
+    assert (c.timezone, c.category, bool(c.updated)) == ('Indian/Reunion', '', True)
+    assert cli.main(['--root', root, 'channel-edit', c.id, '--timezone', 'Mars/Olympus']) == 1
+    assert cli.main(['--root', root, 'channel-add', 'Canal Ouest', '--country', 'us', '--any-country']) == 0
+    assert registry.resolve(Database(db.root).load(), 'canal-ouest.us').timezone == ''   # several zones: none
+
+
+def test_category_and_zone_by_request(cats):
+    db = cats
+    body = ADD_CHANNEL.replace('### iptv-org ID (optional)',
+                               '### Category (optional)\n\nnews (News)\n\n### Time zone (optional)\n\n_No response_\n\n'
+                               '### iptv-org ID (optional)').replace('Q42', '_No response_')
+    req = issues.parse(40, ['channels:add', 'approved'], body)
+    assert issues.validate(req, db) == []
+    out = issues.apply(req, db)
+    c = registry.resolve(db, 'alsace-20-plus.fr')
+    assert (c.category, c.timezone) == ('news', 'Europe/Paris') and 'category news' in out[0]
+    edit = f'### Channel ID\n\n{c.id}\n\n### Category (optional)\n\nkids (Kids)\n\n### Reason\n\nyouth channel\n'
+    issues.apply(issues.parse(41, ['channels:edit'], edit), db)
+    assert c.category == 'kids'
+    bad = edit.replace('### Category (optional)\n\nkids (Kids)', '### Time zone (optional)\n\nParis')
+    assert any('Time zone `Paris`' in x for x in issues.validate(issues.parse(42, ['channels:edit'], bad), db))

@@ -6,14 +6,18 @@ and Wikidata IDs of each channel). See roadmap/01-channel-registry.md.
 - slug: readable and unique (`france-3-alsace.fr`), derived from the name; it may change on a rename, so it is never
   used as a key by other files.
 - iptv-org is a source: `init` gives an ID to each iptv-org channel and edition we need, and can be run again (it only
-  adds what is missing).
+  adds what is missing); `fill` gives each row the time zone of its iptv-org feed and the category of its iptv-org
+  channel (see "Time zones and categories" below).
 """
 from __future__ import annotations
 
 import datetime
+import functools
+import importlib.resources
 import re
 import secrets
 import unicodedata
+import zoneinfo
 
 from worldwide_tv_logos.db import CHANNEL_RE, Channel, Database, ExternalId
 
@@ -143,11 +147,13 @@ def units(db: Database, cc: str) -> list[dict]:
 
 
 def add_channel(db: Database, name: str, country: str, *, aliases=(), status: str = 'active', parent: str = '',
-                website: str = '', fallback: str = '', timeshift: int | str = '') -> Channel:
+                website: str = '', fallback: str = '', timeshift: int | str = '', timezone: str = '',
+                category: str = '') -> Channel:
     country = country.lower()
     c = Channel(new_id(db.channels), make_slug(name, country, {x.slug for x in db.channels.values()}, fallback),
                 name, ';'.join(a for a in aliases if a and a != name), country, status, parent=parent,
-                timeshift=str(timeshift or ''), website=website, added=today())
+                timeshift=str(timeshift or ''), timezone=timezone, category=category, website=website,
+                added=today())
     db.channels[c.id] = c
     return c
 
@@ -390,6 +396,165 @@ def timeshift_problems(db: Database, c: Channel) -> list[str]:
     return []
 
 
+# Time zones and categories ----------------------------------------------------------------------------------------
+#
+# Every row has the IANA time zone it is broadcast in (an edition may be in another zone than its channel: US East
+# and West feeds, Canal+ Antilles), and every channel one category of data/categories.csv (an edition with none takes
+# its channel's). Both come from iptv-org (`fill`: `channels-init` fills the rows it registers, `channels-fill` every
+# row): the zone of the channel's feed (feeds.json `timezones`), the category from iptv-org's categories mapped to
+# ours; a channel edited here (`updated`) only gets what it lacks. What iptv-org does not give is set by the daily
+# review (`channel-edit`), never guessed.
+
+# iptv-org category -> ours (https://iptv-org.github.io/api/categories.json)
+IPTV_CATEGORIES = {
+    'general': 'general', 'public': 'general',
+    'news': 'news', 'weather': 'news', 'business': 'news', 'legislative': 'news',
+    'sports': 'sports', 'outdoor': 'sports',
+    'movies': 'movies', 'series': 'movies', 'classic': 'movies',
+    'entertainment': 'entertainment', 'comedy': 'entertainment', 'family': 'entertainment',
+    'interactive': 'entertainment', 'relax': 'entertainment',
+    'kids': 'kids', 'animation': 'kids',
+    'documentary': 'knowledge', 'science': 'knowledge', 'education': 'knowledge', 'culture': 'knowledge',
+    'travel': 'knowledge',
+    'music': 'music',
+    'lifestyle': 'lifestyle', 'cooking': 'lifestyle', 'auto': 'lifestyle', 'woman': 'lifestyle',
+    'religious': 'religion',
+    'shop': 'shopping',
+    'xxx': 'adult',
+}
+# a channel with several iptv-org categories gets the most specific of ours (a kids' news channel is a kids' channel)
+CATEGORY_PRIORITY = ('adult', 'shopping', 'religion', 'kids', 'news', 'sports', 'music', 'movies', 'knowledge',
+                     'lifestyle', 'entertainment', 'general')
+LANGUAGE_RE = re.compile(r'^[a-z]{2,3}$')
+TZ_COUNTRY = {'uk': 'GB'}                       # iptv-org's country code -> ISO 3166 (zone.tab)
+
+
+def category_from_iptv(categories) -> str:
+    """Our category for a list of iptv-org categories: the first of CATEGORY_PRIORITY among them, '' for none."""
+    ours = {IPTV_CATEGORIES[x] for x in categories or () if x in IPTV_CATEGORIES}
+    return next((x for x in CATEGORY_PRIORITY if x in ours), '')
+
+
+@functools.cache
+def time_zones() -> frozenset[str]:
+    """Every IANA time zone (the `tzdata` package: Windows has no zone database of its own)."""
+    return frozenset(zoneinfo.available_timezones())
+
+
+@functools.cache
+def country_zones() -> dict[str, tuple[str, ...]]:
+    """ISO country code (lowercase) -> its time zones, from the zone.tab of the IANA database."""
+    text = (importlib.resources.files('tzdata') / 'zoneinfo' / 'zone.tab').read_text(encoding='utf-8')
+    out: dict[str, list[str]] = {}
+    for line in text.splitlines():
+        if line and not line.startswith('#'):
+            cc, _, zone = line.split('\t')[:3]
+            out.setdefault(cc.lower(), []).append(zone)
+    return {k: tuple(v) for k, v in out.items()}
+
+
+def zones_of(country: str) -> tuple[str, ...]:
+    return country_zones().get(TZ_COUNTRY.get(country, country.upper()).lower(), ())
+
+
+def category_of(db: Database, c: Channel) -> str:
+    """The category shown for a channel: its own, else its channel's for an edition (followed up the parents)."""
+    seen = set()
+    while c is not None and c.id not in seen:
+        if c.category:
+            return c.category
+        seen.add(c.id)
+        c = db.channels.get(c.parent) if c.parent and c.status != 'merged' else None
+    return ''
+
+
+def _main_feeds(iptv) -> dict[str, dict]:
+    return {channel: f for (channel, _), f in iptv.feeds.items() if f.get('is_main')}
+
+
+def fill(db: Database, iptv, only=None) -> dict[str, int]:
+    """Time zone and category from iptv-org (see above), for every row or the rows of `only` (IDs). A row not edited
+    here (`updated` empty) follows iptv-org; an edited one only gets what it lacks; nothing is ever emptied.
+    `updated` is never set here: it means edited by a person. Returns how many rows got or changed each field."""
+    main_feeds = _main_feeds(iptv)
+    stats = {'timezone': 0, 'category': 0}
+    # parents first: an edition without a zone of its own takes its channel's
+    for c in sorted(db.channels.values(), key=lambda c: (bool(c.parent), c.slug)):
+        if c.status == 'merged' or (only is not None and c.id not in only):
+            continue
+        ident = iptv_id(db, c.id)
+        channel, _, fid = ident.partition('@')
+        feed = (iptv.feeds.get((channel, fid)) if fid else main_feeds.get(channel)) or {}
+        zones, local = feed.get('timezones') or [], zones_of(c.country)
+        zone = next((z for z in zones if z in local), zones[0] if zones else '')
+        if not zone and c.parent in db.channels:
+            zone = db.channels[c.parent].timezone
+        if not zone and len(local) == 1:
+            zone = local[0]
+        category = '' if fid else category_from_iptv((iptv.channels.get(channel) or {}).get('categories'))
+        for name, value in (('timezone', zone), ('category', category)):
+            if value and value != getattr(c, name) and (not c.updated or not getattr(c, name)):
+                setattr(c, name, value)
+                stats[name] += 1
+    return stats
+
+
+def labels_problems(db: Database) -> list[str]:
+    """data/categories.csv, data/category_labels.csv and the languages of data/countries.csv: every category has an
+    English name, and a name in every language of a followed country."""
+    errors = []
+    for cid in db.categories:
+        if not re.match(r'^[a-z]+$', cid):
+            errors.append(f'data/categories.csv: `{cid}` must be lowercase letters')
+        if not db.category_labels.get((cid, 'en'), '').strip():
+            errors.append(f'data/category_labels.csv: `{cid}` has no English name')
+    for (cid, lang), label in sorted(db.category_labels.items()):
+        if cid not in db.categories:
+            errors.append(f'data/category_labels.csv: `{cid}` is not a category of data/categories.csv')
+        if not LANGUAGE_RE.match(lang):
+            errors.append(f'data/category_labels.csv: language `{lang}` must be an ISO 639-1 code (`fr`)')
+        if not label.strip():
+            errors.append(f'data/category_labels.csv: `{cid}` has an empty name in `{lang}`')
+    for cc, langs in sorted(db.languages.items()):
+        for lang in langs:
+            if not LANGUAGE_RE.match(lang):
+                errors.append(f'data/countries.csv {cc}: language `{lang}` must be an ISO 639-1 code (`fr`)')
+                continue
+            missing = [cid for cid in db.categories if not db.category_labels.get((cid, lang), '').strip()]
+            if missing:
+                errors.append(f'data/countries.csv {cc}: no name in `{lang}` for {", ".join(missing)} '
+                              '(data/category_labels.csv)')
+    return errors
+
+
+def zone_problems(db: Database, c: Channel) -> list[str]:
+    """Errors of a row's time zone and category: an IANA zone and a code of data/categories.csv."""
+    out = []
+    if c.timezone and c.timezone not in time_zones():
+        out.append(f'time zone `{c.timezone}` is not an IANA time zone (`Europe/Paris`)')
+    if c.category and db.categories and c.category not in db.categories:
+        out.append(f'category `{c.category}` is not one of {", ".join(db.categories)}')
+    return out
+
+
+def zone_warnings(db: Database) -> list[str]:
+    """What the daily review completes: active rows without a time zone, active channels without a category (an
+    edition takes its channel's), time zones outside the channel's country. One line each, with a few examples."""
+    def line(rows: list[Channel], what: str) -> list[str]:
+        if not rows:
+            return []
+        rows.sort(key=lambda c: c.slug)
+        shown = ', '.join(f'{c.id} ({c.name}{", " + c.timezone if "outside" in what else ""})'
+                          for c in rows[:5])
+        return [f'data/channels.csv: {len(rows)} active channel(s) {what}, e.g. {shown}']
+    active = [c for c in db.channels.values() if c.status == 'active']
+    no_zone = [c for c in active if not c.timezone]
+    no_category = [c for c in active if not category_of(db, c)] if db.categories else []
+    outside = [c for c in active if c.timezone and zones_of(c.country) and c.timezone not in zones_of(c.country)]
+    return (line(no_zone, 'without a time zone') + line(no_category, 'without a category')
+            + line(outside, "with a time zone outside the channel's country"))
+
+
 def check(db: Database, warnings: list[str] | None = None) -> list[str]:
     """Errors of data/channels.csv and data/external_ids.csv, and logos of no registry channel."""
     errors = []
@@ -415,9 +580,12 @@ def check(db: Database, warnings: list[str] | None = None) -> list[str]:
         if c.status == 'merged' and not c.parent:
             errors.append(f'{where}: a merged channel needs the channel it became (parent)')
         errors += [f'{where}: {e}' for e in timeshift_problems(db, c)]
+        errors += [f'{where}: {e}' for e in zone_problems(db, c)]
         if not DATE_RE.match(c.added) or (c.updated and not DATE_RE.match(c.updated)):
             errors.append(f'{where}: dates must be YYYY-MM-DD')
     errors += twice(db, warnings)
+    errors += labels_problems(db)
+    warnings += zone_warnings(db)
     for x in db.external_ids.values():
         where = f'data/external_ids.csv {x.source}:{x.external_id}'
         if x.channel_id not in db.channels:

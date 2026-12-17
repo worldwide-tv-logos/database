@@ -61,6 +61,32 @@ body:
       description: 'For a timeshift channel only ("TF1 +1"), the hours its main channel is shifted by; give that channel in *Main channel*'
       placeholder: '1'
 
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category (optional)
+      description: "What the channel mostly shows. An edition (with a *Main channel*) takes its channel's: leave it empty"
+      options:
+        - 'general (General)'
+        - 'news (News)'
+        - 'sports (Sports)'
+        - 'movies (Movies & Series)'
+        - 'entertainment (Entertainment)'
+        - 'kids (Kids)'
+        - 'knowledge (Knowledge)'
+        - 'music (Music)'
+        - 'lifestyle (Lifestyle)'
+        - 'religion (Religion)'
+        - 'shopping (Shopping)'
+        - 'adult (Adult)'
+
+  - type: input
+    id: timezone
+    attributes:
+      label: Time zone (optional)
+      description: "The time zone it is broadcast in, as `Continent/City` ([list](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)). By default its main channel's, or its country's when the country has only one"
+      placeholder: 'Europe/Paris'
+
   - type: input
     id: iptv
     attributes:
