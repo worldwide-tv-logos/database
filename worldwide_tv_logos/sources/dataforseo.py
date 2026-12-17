@@ -3,8 +3,10 @@
 - `find`: Google Images for `"<brand>" channel logo` (live mode, one SERP of up to 100 images per channel, about
   0.002 USD), in the country's location and language. The brand is the name without the edition's country or
   quality ("BBC Four Ireland HD" -> "BBC Four"), in quotes so that Google keeps it whole (unquoted, "W Ireland" gave
-  the logo of the WEEE Forum and "Kingdom TV" the one of a series). Results ordered: the channel's website, then the
-  files that say they are a logo (SVG, "logo" in their address), then Google's order; JPEG files that do not say so
+  the logo of the WEEE Forum and "Kingdom TV" the one of a series). Results ordered: the images that name the brand (each
+  of its words in their address or title), then the channel's website, then the files that say they are a logo (SVG,
+  "logo" in their address), then Google's order (logos first alone put on 2026-12-08 the logos of other companies of
+  the same pages first: Sky Group for Sky Nature, a garage for Dave, the platform Saorview for Near TV); JPEG files that do not say so
   are left out (on the hunt of Ireland of 2026-12-07 they were photos: BBC programmes, Sky Sports racing, imgur and
   reddit captures), and so are the old versions of Wikimedia files (/archive/). Asked before DuckDuckGo, which is then asked only when this
   source gives nothing (no key, an error, no result): Google's images are better ranked than DuckDuckGo's, which on
@@ -205,6 +207,14 @@ def query_of(unit: dict, country: str, ambiguous: bool) -> str:
     return f'"{name}" {country} channel logo' if ambiguous and country else f'"{name}" channel logo'
 
 
+def names_brand(hit: dict, words: list[str]) -> bool:
+    """Every word of the brand in the image's address (its site included: levante-tv.es/img/logo.svg) or title
+    ("sky" and "nature" in Sky_Nature_(television_channel).svg; not in sky.com/sky-logo.svg nor Sky_Group_logo.webp)."""
+    url = hit.get('image') or ''
+    text = names.key(_host(url) + ' ' + _path(url) + ' ' + (hit.get('title') or ''))
+    return bool(words) and all(w in text for w in words)
+
+
 def find(unit: dict, ctx) -> list[str]:
     if not enabled():
         return []
@@ -216,10 +226,12 @@ def find(unit: dict, ctx) -> list[str]:
     language = (ctx.languages or ['en'])[0]
     hits = ctx.cached('dataforseo', f'{query}|{country}|{language}', lambda: images(query, country, language),
                       MAX_AGE)
-    # the images of the channel's own website first, then those that say they are a logo, then Google's order
+    # those that name the brand, then the channel's own website, then those that say they are a logo, then Google's
     own = _host(unit.get('website') or '')
+    words = names.words(brand(name, country))
     hits = [h for h in hits if usable(h)]
-    hits.sort(key=lambda h: (not (own and (_host(h['page']) == own or _host(h['image']) == own)),
+    hits.sort(key=lambda h: (not names_brand(h, words),
+                             not (own and (_host(h['page']) == own or _host(h['image']) == own)),
                              not says_logo(h['image'])))
     out: list[str] = []
     for h in hits:
