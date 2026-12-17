@@ -33,6 +33,7 @@ channel before giving it a logo.
 | 6 | [Publication](06-publication.md) | `channels.json`, and logo lookup from a guide ID or a name (`guides.json` removed: `mapping.json` of epg) | Done |
 | 7 | [canonical-catalog integration](07-catalog-integration.md) | The catalogue sends its unknown channels and stores our IDs | Moved (canonical-catalog, step 13) |
 | 8 | [Lookup API](08-api.md) | Read-only FastAPI on Vercel: guide ID, free name or whole XMLTV list → channels and logos | Replaced (API of the website) |
+| 9 | [Time zone and category](09-timezone-category.md) | Every channel's IANA time zone and one of 12 categories, named in its country's language | In progress |
 
 Steps 1 and 2 come first and in this order; 3 to 6 can then be done in any order; 7 needs 4 and 6; 8 needs 6.
 

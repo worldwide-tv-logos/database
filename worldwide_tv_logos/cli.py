@@ -607,22 +607,27 @@ def cmd_country_add(args, db: Database) -> int:
     """Follow a country (data/countries.csv): harvested and hunted every week, with its missing/<cc>.md list. The code
     is iptv-org's (`uk` for the United Kingdom)."""
     iptv = iptvorg.load(db.root)
+    languages = [x.strip().lower() for x in (args.languages or '').split(',') if x.strip()]
     for code in args.code:
         cc = code.lower()
         if cc in db.countries:
-            print(f'`{cc}` is already followed')
+            if languages:
+                db.languages[cc] = languages
+                print(f'`{cc}`: languages {", ".join(languages)}')
+            else:
+                print(f'`{cc}` is already followed')
             continue
         names = {c['code'].lower(): c['name'] for c in iptvorg.load_countries(db.root)}
         if cc not in names or not iptv.country_channels(cc):
             print(f'`{cc}`: no channel of this country in iptv-org')
             return 1
         db.countries[cc] = names[cc]
+        db.languages[cc] = languages
         print(f'`{cc}` ({names[cc]}) followed: {len(iptv.country_channels(cc))} channels')
-    path = db.data_dir / 'countries.csv'
-    with path.open('w', encoding='utf-8', newline='') as fh:
-        w = csv.writer(fh, lineterminator='\n')
-        w.writerow(['code', 'name'])
-        w.writerows(sorted(db.countries.items()))
+    if errors := registry.labels_problems(db):
+        print('\n'.join(errors))
+        return 1
+    db.save_countries()
     return 0
 
 
@@ -938,12 +943,39 @@ def cmd_watch_iptvorg(args, db: Database) -> int:
 def cmd_channels_init(args, db: Database) -> int:
     """Register (data/channels.csv, data/external_ids.csv) every iptv-org channel and edition we need: those of the
     followed countries, every one with a logo. Only adds what is missing: run every night by the update workflow."""
-    stats = registry.init(db, iptvorg.load(db.root), sorted(db.countries))
+    iptv = iptvorg.load(db.root)
+    before = set(db.channels)
+    stats = registry.init(db, iptv, sorted(db.countries))
+    filled = registry.fill(db, iptv, only=set(db.channels) - before)     # the rows it registered
     db.save()
     print(f'{stats["channels"]} channel(s) and {stats["editions"]} edition(s) registered, {stats["matched"]} '
           f'channel(s) already here mapped to their new iptv-org ID, {stats["already"]} already '
           f'there, {stats["country changed"]} edition(s) moved to their broadcast country; {len(db.channels)} in the '
-          'registry')
+          f'registry; time zone of {filled["timezone"]} and category of {filled["category"]} row(s) set from iptv-org')
+    return 0
+
+
+def cmd_channels_fill(args, db: Database) -> int:
+    """Time zone and category of every row from iptv-org (registry.fill; channels-init fills the rows it registers
+    only), then what is left for the review, per country."""
+    filled = registry.fill(db, iptvorg.load(db.root))
+    db.save()
+    print(f'time zone of {filled["timezone"]} and category of {filled["category"]} row(s) set from iptv-org')
+    active = [c for c in db.channels.values() if c.status == 'active']
+    by: dict[str, list[int]] = {}
+    for c in active:
+        n = by.setdefault(c.country, [0, 0, 0, 0])
+        n[0] += 1
+        n[1] += not c.timezone
+        n[2] += not registry.category_of(db, c)
+        local = registry.zones_of(c.country)
+        n[3] += bool(c.timezone and local and c.timezone not in local)
+    print('country  active  no zone  no category  zone outside the country')
+    for cc, (n, z, k, o) in sorted(by.items(), key=lambda x: -x[1][0]):
+        if not args.country or cc in args.country:
+            print(f'{cc:7}  {n:6}  {z:7}  {k:11}  {o}')
+    totals = [sum(v[i] for v in by.values()) for i in range(4)]
+    print(f'all      {totals[0]:6}  {totals[1]:7}  {totals[2]:11}  {totals[3]}')
     return 0
 
 
@@ -969,6 +1001,8 @@ def cmd_channel(args, db: Database) -> int:
     for k, v in vars(c).items():
         if v:
             print(f'{k}: {v}')
+    if not c.category and (category := registry.category_of(db, c)):
+        print(f'category: {category} (its channel\'s)')
     for x in sorted((x for x in db.external_ids.values() if x.channel_id == c.id), key=lambda x: x.key):
         print(f'{x.source}: {x.external_id} ({x.method}, {x.added})')
     for e in (e for e in db.channels.values() if e.parent == c.id):
@@ -1000,9 +1034,13 @@ def cmd_channel_add(args, db: Database) -> int:
     if same and not args.force:
         print(f'already in the registry: {", ".join(f"{c.id} ({c.name})" for c in same)}; --force to add anyway')
         return 1
+    zone = args.timezone or (parent.timezone if parent else '')
+    if not zone and len(local := registry.zones_of(args.country.lower())) == 1:
+        zone = local[0]                                     # the country's only time zone
     c = registry.add_channel(db, args.name, args.country, aliases=args.alias or (), website=args.website or '',
-                             parent=parent.id if parent else '', timeshift=args.timeshift or '')
-    if problems := registry.timeshift_problems(db, c):
+                             parent=parent.id if parent else '', timeshift=args.timeshift or '', timezone=zone,
+                             category=args.category or '')
+    if problems := registry.timeshift_problems(db, c) + registry.zone_problems(db, c):
         print('\n'.join(problems))
         return 1
     db.save()
@@ -1033,6 +1071,10 @@ def cmd_channel_edit(args, db: Database) -> int:
         c.parent = parent.id if parent else ''
     if args.timeshift is not None:
         c.timeshift = str(args.timeshift or '')
+    if args.timezone is not None:
+        c.timezone = args.timezone
+    if args.category is not None:
+        c.category = args.category
     c.updated = registry.today()
     errors = registry.check(db)
     if errors:
@@ -1234,6 +1276,8 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_reprocess)
     p = sub.add_parser('country-add', help='follow countries (data/countries.csv): weekly harvests and hunts')
     p.add_argument('code', nargs='+', help="iptv-org country codes, e.g. de uk us ('uk' for the United Kingdom)")
+    p.add_argument('--languages', help='its languages, ISO 639-1, the main one first (fr,nl,de); also changes '
+                   'those of a country already followed. The category names must exist in each one')
     p.set_defaults(func=cmd_country_add)
     p = sub.add_parser('harvest', help='collect the best logo of each channel of a country for review (temp/)')
     p.add_argument('--country', required=True, help='two-letter code, e.g. es')
@@ -1372,6 +1416,10 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_watch_iptvorg)
     p = sub.add_parser('channels-init', help='register the iptv-org channels we need in our registry (adds only)')
     p.set_defaults(func=cmd_channels_init)
+    p = sub.add_parser('channels-fill', help='time zone and category of every channel from iptv-org, then what is '
+                       'left to review, per country')
+    p.add_argument('--country', nargs='+', help='only show these countries in the table')
+    p.set_defaults(func=cmd_channels_fill)
     p = sub.add_parser('channel', help='show a channel of the registry (our ID, slug, iptv-org or Wikidata ID), or find channels by name')
     p.add_argument('ref')
     p.set_defaults(func=cmd_channel)
@@ -1386,6 +1434,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--website')
     p.add_argument('--parent', help='main channel of this edition')
     p.add_argument('--timeshift', type=int, help='timeshift channel: hours its main channel (--parent) is shifted by')
+    p.add_argument('--timezone', help='IANA time zone it is broadcast in (Europe/Paris); default: its main '
+                   "channel's, or the country's only one")
+    p.add_argument('--category', help='one code of data/categories.csv (an edition takes its channel\'s)')
     p.add_argument('--any-country', action='store_true', help='allow a country that is not followed')
     p.add_argument('--force', action='store_true', help='add even if a channel of the country has the same name')
     p.set_defaults(func=cmd_channel_add)
@@ -1398,6 +1449,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument('--status', choices=registry.STATUSES)
     p.add_argument('--parent', help='main channel, or the channel it merged into ("" for none)')
     p.add_argument('--timeshift', type=int, help='hours its main channel is shifted by (0 for none)')
+    p.add_argument('--timezone', help='IANA time zone it is broadcast in (Europe/Paris)')
+    p.add_argument('--category', help='one code of data/categories.csv ("" for none: an edition takes its '
+                   'channel\'s)')
     p.set_defaults(func=cmd_channel_edit)
     p = sub.add_parser('channel-delete', help='delete a channel registered twice, its IDs given to the row kept')
     p.add_argument('ref')

@@ -189,6 +189,10 @@ The bot has already checked the format, the country code, the IDs and duplicates
   shifted (worldwide-tv-logos/epg).
 - **An edit** is backed by its reason (a renamed or closed channel shown on its website or in the news). A rename is
   an edit of the same channel, never a new one.
+- **Category and time zone**, when given: the category is what the channel mostly shows (its website, its
+  schedule), one of `data/categories.csv`; an edition takes its channel's, so leave it empty unless the edition
+  really differs. The time zone is the one its schedule is given in (a channel of the overseas departments has its
+  own: `America/Guadeloupe`, not `Europe/Paris`). A wrong one is a reason to answer `suggest` with the right one.
 - Approve when these hold, even when you could not open every page (say what you could not check); refuse only for a
   concrete reason, saying it.
 

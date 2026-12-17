@@ -41,7 +41,8 @@ heavy use.
 | File | Content |
 |---|---|
 | [`logos.json`](https://cdn.worldwide-tv.dev/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
-| [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `timeshift` (a timeshift channel: the hours its `parent` is shifted by), `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
+| [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `timeshift` (a timeshift channel: the hours its `parent` is shifted by), `timezone` (IANA, `Europe/Paris`), `category` (a code of `categories.json`; an edition without one gives its channel's), `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
+| [`categories.json`](https://cdn.worldwide-tv.dev/database/categories.json) | the 12 channel categories in display order: `id`, `description`, `labels` (the name in each language, `en` always: show the country's language, `languages` of `countries/<cc>.json`, else English) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
 [`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv.dev/docs/getting-started/api).
@@ -98,10 +99,14 @@ Maintainers: [MAINTAINING.md](MAINTAINING.md). Everyone: [code of conduct](CODE_
 ## Layout
 
 ```
-data/channels.csv    our channels: id, slug, name, aliases, country, status, parent, timeshift, website, added, updated
+data/channels.csv    our channels: id, slug, name, aliases, country, status, parent, timeshift, timezone, category,
+                     website, added, updated
 data/external_ids.csv their iptv-org and Wikidata IDs: channel_id, source, external_id, method, added
 data/logos.csv       the index: channel, variant, width, height, origin, added, updated
-data/countries.csv   countries followed (missing/ lists, weekly harvest and hunt)
+data/countries.csv   countries followed (missing/ lists, weekly harvest and hunt) and their languages
+data/categories.csv  the channel categories: id, description
+data/category_labels.csv  their names: category, language, label (every category in English and in each
+                     language of a followed country)
 data/rejected.csv    logos refused in review, never proposed again
 logos/               the logos (PNG), named after our channel ID
 sources/             the originals they were built from (same name, original extension)
