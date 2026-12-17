@@ -92,7 +92,7 @@ def validate(db: Database, iptv, warnings: list[str] | None = None) -> list[str]
     for code in db.countries:
         if not re.match(r'^[a-z]{2}$', code):
             errors.append(f'data/countries.csv: `{code}` must be a lowercase two-letter code')
-    return errors + registry.check(db, warnings)
+    return errors + registry.check(db, warnings, iptv)
 
 
 def cmd_validate(args, db: Database) -> int:
@@ -979,8 +979,10 @@ def cmd_category_label(args, db: Database) -> int:
 def cmd_channels_fill(args, db: Database) -> int:
     """Time zone and category of every row from iptv-org (registry.fill; channels-init fills the rows it registers
     only), then what is left for the review, per country."""
-    filled = registry.fill(db, iptvorg.load(db.root))
+    iptv = iptvorg.load(db.root)
+    filled = registry.fill(db, iptv)
     db.save()
+    main_feeds = registry._main_feeds(iptv)
     print(f'time zone of {filled["timezone"]} and category of {filled["category"]} row(s) set from iptv-org')
     active = [c for c in db.channels.values() if c.status == 'active']
     by: dict[str, list[int]] = {}
@@ -989,9 +991,8 @@ def cmd_channels_fill(args, db: Database) -> int:
         n[0] += 1
         n[1] += not c.timezone
         n[2] += not registry.category_of(db, c)
-        local = registry.zones_of(c.country)
-        n[3] += bool(c.timezone and local and c.timezone not in local)
-    print('country  active  no zone  no category  zone outside the country')
+        n[3] += registry.zone_doubtful(db, c, iptv, main_feeds)
+    print('country  active  no zone  no category  zone outside the country and broadcast area')
     for cc, (n, z, k, o) in sorted(by.items(), key=lambda x: -x[1][0]):
         if not args.country or cc in args.country:
             print(f'{cc:7}  {n:6}  {z:7}  {k:11}  {o}')
@@ -1061,7 +1062,8 @@ def cmd_channel_add(args, db: Database) -> int:
     c = registry.add_channel(db, args.name, args.country, aliases=args.alias or (), website=args.website or '',
                              parent=parent.id if parent else '', timeshift=args.timeshift or '', timezone=zone,
                              category=args.category or '')
-    if problems := registry.timeshift_problems(db, c) + registry.zone_problems(db, c):
+    if problems := (registry.timeshift_problems(db, c) + registry.zone_problems(db, c)
+                    + registry.strict_problems(db, c)):
         print('\n'.join(problems))
         return 1
     db.save()
@@ -1221,6 +1223,47 @@ def timeshift_cases(db: Database, today: str) -> list[dict]:
     return out
 
 
+CATEGORY_BATCH = 40      # channels without a category listed for the daily review
+ZONE_BATCH = 20          # time zones to check listed for the daily review
+
+
+def _review_order(db: Database, rows: list, today: str) -> list:
+    """The channels of the followed countries first, those with a logo before; in each group a new order every day,
+    so that a channel that could not be checked comes back another day without blocking the others."""
+    import hashlib
+
+    def key(c):
+        return (c.country not in db.countries, db.shown_logo(c.id) is None,
+                hashlib.sha1(f'{today}:{c.id}'.encode()).hexdigest())
+    return sorted(rows, key=key)
+
+
+def category_cases(db: Database, today: str) -> tuple[list[dict], int]:
+    """Active channels without a category, except editions of an active channel (they take its category: their
+    channel is listed instead): the first CATEGORY_BATCH of the day, and how many there are."""
+    rows = [c for c in db.channels.values() if c.status == 'active' and not registry.category_of(db, c)
+            and not (c.parent in db.channels and db.channels[c.parent].status == 'active')]
+    out = [{'id': c.id, 'name': c.name, 'country': c.country, 'website': c.website,
+            'iptv': registry.iptv_id(db, c.id)} for c in _review_order(db, rows, today)[:CATEGORY_BATCH]]
+    return out, len(rows)
+
+
+def zone_cases(db: Database, today: str, iptv=None) -> tuple[list[dict], int]:
+    """Active channels without a time zone, and those whose zone (from iptv-org) is neither of their country nor of
+    their broadcast area and was not confirmed here (`updated` empty: `channel-edit --timezone <the same>` confirms
+    it): the first ZONE_BATCH of the day, and how many there are."""
+    main_feeds = registry._main_feeds(iptv) if iptv is not None else None
+    rows = [c for c in db.channels.values() if c.status == 'active'
+            and (not c.timezone or registry.zone_doubtful(db, c, iptv, main_feeds))]
+    out = []
+    for c in _review_order(db, rows, today)[:ZONE_BATCH]:
+        local = registry.zones_of(c.country)
+        out.append({'id': c.id, 'name': c.name, 'country': c.country, 'website': c.website, 'timezone': c.timezone,
+                    'zones': list(local[:6]) + (['...'] if len(local) > 6 else []),
+                    'parent': c.parent if c.parent in db.channels else ''})
+    return out, len(rows)
+
+
 def cmd_status_check(args, db: Database) -> int:
     """For review (status_check.yml), in temp/status/summary.md: the channels closed here that a TV guide still gives
     programmes for (the reviewer sets their status with channel-edit, kept against iptv-org afterwards), and the
@@ -1230,6 +1273,8 @@ def cmd_status_check(args, db: Database) -> int:
     cases = status_cases(db, guides.epg_mapping(db.root), today)
     missing = missing_cases(db, guides.epg_file(db.root, 'missing.json'), today)
     shifts = timeshift_cases(db, today)
+    categories, no_category = category_cases(db, today)
+    zones, zones_left = zone_cases(db, today, iptvorg.load(db.root))
     lines = ['# Status of channels', '',
              (f'{len(cases)} channels are closed here (from iptv-org, most often) while a TV guide still gives '
               'programmes for them (worldwide-tv-logos/epg), and '
@@ -1256,10 +1301,26 @@ def cmd_status_check(args, db: Database) -> int:
                   + (f'`{s["parent"]}`' if s['parent'] else '') + ' | '
                   + (', '.join(f'`{x}` {n}' for x, n in s['candidates']) or 'none found by name') + ' |'
                   for s in shifts]
+    if categories:
+        lines += ['', '## Channels without a category', '',
+                  (f'{len(categories)} of the {no_category} active channels without a category (an edition takes its '
+                  "channel's): `channel-edit <id> --category <code>`, codes in `data/categories.csv`."), '',
+                  '| Channel | Country | Website | iptv-org ID |', '|---|---|---|---|']
+        lines += [f'| {c["name"]} `{c["id"]}` | {c["country"]} | {c["website"] or ""} | {c["iptv"]} |'
+                  for c in categories]
+    if zones:
+        lines += ['', '## Time zones to check', '',
+                  (f'{len(zones)} of the {zones_left} active channels without a time zone, or with one (from '
+                   'iptv-org) outside their country and broadcast area: `channel-edit <id> --timezone <zone>`; the '
+                   'same zone confirms it.'), '',
+                  '| Channel | Country | Website | Time zone now | Zones of the country |', '|---|---|---|---|---|']
+        lines += [f'| {z["name"]} `{z["id"]}` | {z["country"]} | {z["website"] or ""} | {z["timezone"] or "none"} | '
+                  + ', '.join(z['zones']) + (f' (edition of `{z["parent"]}`)' if z['parent'] else '') + ' |'
+                  for z in zones]
     out = db.root / 'temp' / 'status'
     out.mkdir(parents=True, exist_ok=True)
     (out / 'summary.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
-    n = len(cases) + len(missing) + len(shifts)
+    n = len(cases) + len(missing) + len(shifts) + len(categories) + len(zones)
     print(f'cases: {n}')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as fh:

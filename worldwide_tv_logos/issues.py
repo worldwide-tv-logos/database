@@ -107,6 +107,12 @@ def _channel_problems(req: Request, db: Database, current=None) -> list[str]:
     elif shift and int(shift) and not (req.get('parent') or (current is not None and current.parent)):
         out.append('A timeshift needs the channel it repeats: give its ID in *Main channel*')
     category, zone = _category(req), req.get('timezone').strip()
+    if current is None and db.categories:                  # a new channel comes with its category and time zone
+        main = db.channels.get(req.get('parent').strip().lower()) if req.get('parent') else None
+        if not category and main is None:
+            out.append('Category is required (an edition, with a *Main channel*, takes its channel\'s)')
+        if not zone and not (main is not None and main.timezone) and len(registry.zones_of(country)) != 1:
+            out.append('Time zone is required: this country has several (`America/New_York`, `America/Chicago`...)')
     if category and category not in db.categories:
         out.append(f'Category must be one of {", ".join(db.categories)}')
     if zone and zone not in registry.time_zones():

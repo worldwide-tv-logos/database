@@ -26,6 +26,14 @@ small fixed set that fits the channels of every country, with category names in 
   (`be`: `fr,nl,de`; `ch`: `de,fr,it`; `ca`: `en,fr`; `lu`: `lb,fr,de`; `dz`, `ma`, `tn`: `ar,fr`; `us`: `en,es`).
 - **Filled** (2026-12-17): 31,614 rows got a zone and 16,985 a category; of 31,708 active channels, 125 without a
   zone, 5,122 without a category, 2,523 with a zone outside their country (mostly FAST channels in us and uk).
+- **Cleared before the daily review** (2026-12-17, step 3):
+  - Zones: iptv-org's feed zones are often another continent's (America/Santiago for Los Angeles stations). The
+    fill now takes a US station's zone from its city (`broadcast_area`, `ct/USLAX`, with iptv-org's `cities.json`),
+    accepts a zone of the broadcast area (countries and `regions.json`), and gives a national feed with another
+    continent's zone its country's main zone. 114 of the 125 channels without a zone set by hand (city or market
+    known). Left for the review: 11 without a zone, 65 doubtful zones (feeds made for other countries).
+  - Categories: 356 set from the genres of their programmes in epg's guides (4 days), each one read against what
+    the channel is; guides with one label for the whole day were not used alone. Left: about 3,260.
 
 ## Steps
 
@@ -33,7 +41,7 @@ small fixed set that fits the channels of every country, with category names in 
 |---|---|---|---|
 | 1 | database#1019 | Schema and tools: columns, checks (errors for unknown values, warnings for what is missing), `channels-fill`, `channel-add`/`channel-edit` options, request forms, `channels.json`, `categories.json`, `languages` of `countries/<cc>.json` | Done |
 | 2 | database#1020 | Data: `channels-fill` run, names in the languages of the followed countries (`category-label`, `country-add --languages`), `channels-fill` in the nightly `update` | Done |
-| 3 | database#1021 | Strict checks, the daily review completes what iptv-org does not give | To do |
+| 3 | database#1021 | Strict checks (a channel added here since 2026-12-18 needs its zone and category: `registry.STRICT_SINCE`), the daily review completes what iptv-org does not give (40 categories and 20 zones a day, `status-check`) | Done |
 | 4 | website#24 | Category filter in the country's language, channel time zone | To do |
 
 ## Published

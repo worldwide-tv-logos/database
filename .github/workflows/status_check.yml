@@ -29,7 +29,7 @@ jobs:
           fetch-depth: 0
       - uses: astral-sh/setup-uv@v10.3.3
       - run: uv sync
-      - name: closed channels with programmes, channels missing from the registry
+      - name: closed channels with programmes, channels missing from the registry, categories and time zones to set
         id: cases
         run: uv run logos status-check
       - name: review by Claude
@@ -42,12 +42,13 @@ jobs:
           allowed_bots: github-actions    # started by the clock (.github/scripts/clock.py)
           prompt: |
             You check the channels of ${{ github.repository }} listed in temp/status/summary.md, following
-            CLAUDE.md ("Status of closed channels and missing channels"): decide EVERY channel yourself, nobody
+            CLAUDE.md ("Status of closed channels and missing channels", which also covers the channels without a
+            category and the time zones to check): decide EVERY channel yourself, nobody
             reviews after you. Finish with exactly one `uv run logos verdict ready "<report>"`, the report listing
             every channel, the decision and the page that proves it.
           claude_args: |
             --permission-mode default
-            --max-turns 200
+            --max-turns 400
             --allowedTools "Read,Glob,Grep,WebFetch,WebSearch,Bash(uv run logos channel:*),Bash(uv run logos channel-edit:*),Bash(uv run logos channel-add:*),Bash(uv run logos lookup:*),Bash(uv run logos verdict:*)"
       - name: why Claude stopped
         if: steps.review.outcome == 'failure'

@@ -1858,7 +1858,7 @@ FILL_IPTV = IptvOrg(
      'TF1.fr': {'id': 'TF1.fr', 'name': 'TF1', 'country': 'FR', 'categories': ['entertainment', 'news']}},
     {('France3.fr', 'National'): {'is_main': True, 'timezones': ['America/Toronto', 'Europe/Paris']},
      ('France3.fr', 'Alsace'): {'timezones': []},
-     ('TF1.fr', 'SD'): {'is_main': True, 'timezones': ['Indian/Reunion']}})
+     ('TF1.fr', 'SD'): {'is_main': True, 'timezones': ['Indian/Reunion'], 'broadcast_area': ['c/RE']}})
 
 
 def test_fill_takes_iptv_org_zone_and_category_and_respects_edits(cats):
@@ -1868,7 +1868,7 @@ def test_fill_takes_iptv_org_zone_and_category_and_respects_edits(cats):
     assert (f3.timezone, f3.category) == ('Europe/Paris', 'general')        # the feed's zone of the country first
     assert (als.timezone, als.category) == ('Europe/Paris', '')             # its channel's zone; category inherited
     assert registry.category_of(db, als) == 'general'
-    assert (tf1.timezone, tf1.category) == ('Indian/Reunion', 'news')       # iptv-org's zone, even another country's
+    assert (tf1.timezone, tf1.category) == ('Indian/Reunion', 'news')       # iptv-org's zone, of its broadcast area
     assert (bis.timezone, bis.category) == ('Europe/Paris', '')             # no iptv-org ID: the country's only zone
     assert stats == {'timezone': 4, 'category': 2}
     assert not any(c.updated for c in db.channels.values())                 # never marked as edited by a person
@@ -1886,6 +1886,38 @@ def test_fill_takes_iptv_org_zone_and_category_and_respects_edits(cats):
     assert bis.timezone == ''                                               # a merged row is left alone
 
 
+def test_fill_corrects_iptv_org_zones_with_the_broadcast_area(cats):
+    db = cats
+    iptv = IptvOrg(
+        {'KABC.us': {'id': 'KABC.us', 'country': 'US'}, 'KOIN.us': {'id': 'KOIN.us', 'country': 'US'},
+         'WTVC.us': {'id': 'WTVC.us', 'country': 'US'}, 'MC.us': {'id': 'MC.us', 'country': 'US'},
+         'ESPNLA.us': {'id': 'ESPNLA.us', 'country': 'US'}, 'CNNI.us': {'id': 'CNNI.us', 'country': 'US'}},
+        {('KABC.us', 'SD'): {'is_main': True, 'timezones': ['America/Santiago'], 'broadcast_area': ['ct/USLAX']},
+         ('KOIN.us', 'SD'): {'is_main': True, 'timezones': ['America/Chicago'], 'broadcast_area': ['ct/USPDX']},
+         ('WTVC.us', 'SD'): {'is_main': True, 'timezones': [], 'broadcast_area': ['ct/USCHA']},
+         ('MC.us', 'SD'): {'is_main': True, 'timezones': ['Australia/Melbourne'], 'broadcast_area': ['c/US']},
+         ('ESPNLA.us', 'SD'): {'is_main': True, 'timezones': ['Europe/London'], 'broadcast_area': ['c/CO', 'c/PE']},
+         ('CNNI.us', 'SD'): {'is_main': True, 'timezones': ['Europe/London'], 'broadcast_area': ['r/EUR']}},
+        {'USLAX': {'country': 'US', 'subdivision': 'US-CA', 'name': 'Los Angeles'},
+         'USPDX': {'country': 'US', 'subdivision': 'US-OR', 'name': 'Portland'},
+         'USCHA': {'country': 'US', 'subdivision': 'US-TN', 'name': 'Chattanooga'}},
+        {'EUR': {'code': 'EUR', 'countries': ['GB', 'FR']}})
+    rows = {i: registry.add_channel(db, i.split('.')[0], 'us', category='news') for i in iptv.channels}
+    from worldwide_tv_logos.db import ExternalId
+    for i, c in rows.items():
+        db.external_ids[('iptv-org', i)] = ExternalId(c.id, 'iptv-org', i)
+    registry.fill(db, iptv)
+    got = {i: c.timezone for i, c in rows.items()}
+    assert got['KABC.us'] == 'America/Los_Angeles'          # its city's zone, not iptv-org's other continent
+    assert got['KOIN.us'] == 'America/Los_Angeles'          # same, even when iptv-org's zone is of the country
+    assert got['WTVC.us'] == 'America/New_York'             # a city of the other zone of a state of two
+    assert got['MC.us'] == 'America/New_York'               # a national feed: the country's main zone
+    assert got['ESPNLA.us'] == 'Europe/London'              # a feed for other countries: left for the review
+    assert got['CNNI.us'] == 'Europe/London'                # inside its broadcast region: kept
+    doubtful = {i for i, c in rows.items() if registry.zone_doubtful(db, c, iptv)}
+    assert doubtful == {'ESPNLA.us'}
+
+
 def test_zone_and_category_checks(cats):
     db = cats
     registry.fill(db, FILL_IPTV)
@@ -1895,6 +1927,8 @@ def test_zone_and_category_checks(cats):
         f'data/channels.csv: 1 active channel(s) without a category, e.g. {BIS} (TF1 Bis)',
         (f"data/channels.csv: 1 active channel(s) with a time zone outside the channel's country, e.g. {TF1} (TF1, "
          'Indian/Reunion)')]
+    assert registry.zone_warnings(db, FILL_IPTV) == [                             # inside its broadcast area
+        f'data/channels.csv: 1 active channel(s) without a category, e.g. {BIS} (TF1 Bis)']
     db.channels[TF1].timezone, db.channels[BIS].category = 'Europe/Pariss', 'cooking'
     errors = registry.check(db)
     assert f'data/channels.csv {TF1}: time zone `Europe/Pariss` is not an IANA time zone (`Europe/Paris`)' in errors
@@ -1945,22 +1979,30 @@ def test_zones_categories_and_languages_are_saved_and_published(cats, tmp_path):
     assert (tmp_path / 'out' / 'categories.json').is_file()
 
 
-def test_channel_add_and_edit_set_zone_and_category(cats):
+def test_channel_add_and_edit_set_zone_and_category(cats, monkeypatch):
+    monkeypatch.setattr(registry, 'STRICT_SINCE', '2026-12-01')   # after the test registry's rows
     db, root = cats, str(cats.root)
     assert cli.main(['--root', root, 'channel-add', 'Canal Test', '--country', 'fr', '--category', 'news']) == 0
     c = registry.resolve(Database(cats.root).load(), 'canal-test.fr')
     assert (c.timezone, c.category) == ('Europe/Paris', 'news')            # France has a single zone
     assert cli.main(['--root', root, 'channel-add', 'Canal Bad', '--country', 'fr', '--category', 'cooking']) == 1
-    assert cli.main(['--root', root, 'channel-edit', c.id, '--timezone', 'Indian/Reunion', '--category', '']) == 0
+    assert cli.main(['--root', root, 'channel-edit', c.id, '--timezone', 'Indian/Reunion', '--category', 'kids']) == 0
     c = Database(db.root).load().channels[c.id]
-    assert (c.timezone, c.category, bool(c.updated)) == ('Indian/Reunion', '', True)
+    assert (c.timezone, c.category, bool(c.updated)) == ('Indian/Reunion', 'kids', True)
+    assert cli.main(['--root', root, 'channel-edit', c.id, '--category', '']) == 1      # added here: needs one
     assert cli.main(['--root', root, 'channel-edit', c.id, '--timezone', 'Mars/Olympus']) == 1
-    assert cli.main(['--root', root, 'channel-add', 'Canal Ouest', '--country', 'us', '--any-country']) == 0
-    assert registry.resolve(Database(db.root).load(), 'canal-ouest.us').timezone == ''   # several zones: none
+    us = ['--root', root, 'channel-add', 'Canal Ouest', '--country', 'us', '--any-country', '--category', 'news']
+    assert cli.main(us) == 1                                                # several zones: none given, refused
+    assert cli.main([*us, '--timezone', 'America/Los_Angeles']) == 0
+    assert cli.main(['--root', root, 'channel-add', 'Canal Nord', '--country', 'fr']) == 1     # no category
+    assert cli.main(['--root', root, 'channel-add', 'Canal Test 2', '--country', 'fr', '--parent', c.id]) == 0
 
 
-def test_category_and_zone_by_request(cats):
+def test_category_and_zone_by_request(cats, monkeypatch):
+    monkeypatch.setattr(registry, 'STRICT_SINCE', '2026-12-01')   # after the test registry's rows
     db = cats
+    plain = issues.parse(39, ['channels:add'], ADD_CHANNEL.replace('Q42', '_No response_'))
+    assert 'Category is required' in ' '.join(issues.validate(plain, db))            # France: zone found, not category
     body = ADD_CHANNEL.replace('### iptv-org ID (optional)',
                                '### Category (optional)\n\nnews (News)\n\n### Time zone (optional)\n\n_No response_\n\n'
                                '### iptv-org ID (optional)').replace('Q42', '_No response_')
@@ -2001,3 +2043,46 @@ def test_the_repository_names_every_category_in_each_followed_language():
     db = Database(REPO).load()
     assert registry.labels_problems(db) == []
     assert all(db.languages.get(cc) for cc in db.countries)                          # every followed country
+
+
+def test_only_channels_added_here_since_the_strict_day_must_have_zone_and_category(cats, monkeypatch):
+    db = cats
+    late = registry.add_channel(db, 'Canal Late', 'fr')                      # no zone, no category
+    late.added = registry.STRICT_SINCE
+    errors = registry.check(db)
+    assert f'data/channels.csv {late.id}: a channel added here needs its time zone (--timezone, `Europe/Paris`)' in errors
+    assert any(e.startswith(f'data/channels.csv {late.id}: a channel added here needs its category') for e in errors)
+    late.added = '2026-12-01'                                               # before: a warning only
+    assert registry.check(db) == []
+    late.added = registry.STRICT_SINCE
+    registry.map_id(db, late, 'iptv-org', 'Late.fr', 'import')              # iptv-org's: completed by fill and review
+    assert registry.check(db) == []
+    edition = registry.add_channel(db, 'Canal Late 2', 'fr', parent=TF1, timezone='Europe/Paris')
+    edition.added = registry.STRICT_SINCE
+    db.channels[TF1].category = 'news'
+    assert registry.check(db) == []                                         # its channel's category
+
+
+def test_the_daily_review_lists_channels_without_category_and_zones_to_check(cats, monkeypatch):
+    db = cats
+    registry.fill(db, FILL_IPTV)                       # F3 general, TF1 news in Indian/Reunion, BIS no category
+    us = registry.add_channel(db, 'KXYZ', 'us', category='news')                 # several zones: none
+    cases, total = cli.category_cases(db, '2026-12-18')
+    assert ([c['id'] for c in cases], total) == ([BIS], 1)                       # ALS takes France 3's
+    db.channels[F3].category = ''
+    assert {c['id'] for c in cli.category_cases(db, '2026-12-18')[0]} == {BIS, F3}   # its edition through it
+    zones, total = cli.zone_cases(db, '2026-12-18')
+    assert {z['id'] for z in zones} == {TF1, us.id} and total == 2
+    assert next(z for z in zones if z['id'] == TF1)['zones'] == ['Europe/Paris']
+    db.channels[TF1].updated = '2026-12-18'                                      # confirmed here: no longer listed
+    assert [z['id'] for z in cli.zone_cases(db, '2026-12-18')[0]] == [us.id]
+    monkeypatch.setattr(cli, 'CATEGORY_BATCH', 1)
+    db.countries['us'] = 'United States'
+    order = {d: cli.category_cases(db, d)[0][0]['id'] for d in ('2026-12-18', '2026-12-19', '2026-12-20')}
+    assert set(order.values()) <= {BIS, F3}                                       # followed countries first
+    db.save()
+    from worldwide_tv_logos import guides
+    monkeypatch.setattr(guides, 'epg_file', lambda root, name, *a, **k: {})        # no guide read in tests
+    assert cli.main(['--root', str(db.root), 'status-check']) == 0
+    summary = (db.root / 'temp' / 'status' / 'summary.md').read_text(encoding='utf-8')
+    assert '## Channels without a category' in summary and '## Time zones to check' in summary

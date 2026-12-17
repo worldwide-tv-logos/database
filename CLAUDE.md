@@ -222,9 +222,11 @@ edition of a channel here (then `--parent <id>`; a numbered or event version, "L
 channel: add the main channel first when it is missing too). A **timeshift** ("TF1 +1": the table gives its main channel
 and its hours, checked by epg's reviewer) is added with `--parent <id> --timeshift <hours>` once you have seen it
 exists (a TV provider's channel list, a TV listings site, the channel's website). Then
-`uv run logos channel-add "<name>" --country <cc> [--website <url>] [--alias "<other name>"] [--parent <id>]
-[--timeshift <hours>]`
-(`--any-country` for a country not followed). Not a real channel, or not checkable: add nothing, say why (it is no
+`uv run logos channel-add "<name>" --country <cc> --category <code> [--timezone <zone>] [--website <url>]
+[--alias "<other name>"] [--parent <id>] [--timeshift <hours>]`
+(`--any-country` for a country not followed). A new channel needs its category (an edition takes its channel's:
+leave it out) and its time zone, given by `--timezone` in a country of several zones (otherwise its main
+channel's or the country's only one). Not a real channel, or not checkable: add nothing, say why (it is no
 longer proposed after a week). Once added, epg maps its guide by name at its next pass.
 
 The same summary lists the **timeshift channels to complete**: channels whose name says a timeshift ("ITV4 +1",
@@ -236,6 +238,39 @@ without the shift; `uv run logos channel <name>` finds others. Then
 ("+" is part of the name, a numbered channel): `uv run logos channel-edit <id> --timeshift 0`, so that it is
 not asked again for 90 days. Not checkable: change nothing (it is asked again tomorrow) and say why. A timeshift
 never gets a logo of its own. epg then gives it its parent's guide, shifted, when no guide lists it.
+
+The same summary lists **channels without a category** (a few each day, the followed countries and the channels with
+a logo first; an edition takes its channel's, so its channel is listed). For each one, find what the channel mostly
+shows: its website (programmes, "about" page), its schedule on a TV listings site, its Wikipedia article. Then
+`uv run logos channel-edit <id> --category <code>`, one of `data/categories.csv`:
+
+| Code | For |
+|---|---|
+| `general` | a mix for everyone (news, series, films, entertainment), public service generalist channels |
+| `news` | news, weather, business, parliament |
+| `sports` | sport, live or magazines; hunting, fishing, outdoors |
+| `movies` | films and series, classic ones included |
+| `entertainment` | entertainment, comedy, game shows, reality TV, family programmes |
+| `kids` | children and youth, cartoons |
+| `knowledge` | documentaries, science, history, culture, education, travel |
+| `music` | music videos, concerts |
+| `lifestyle` | cooking, home, fashion, cars, women's channels |
+| `religion` | religious channels |
+| `shopping` | teleshopping |
+| `adult` | adult channels |
+
+The category is what the channel shows most of the day, not its owner or one programme: a news channel of a sports
+group is `news`; a local channel with its news and magazines is `general`. A doubt between two is settled by the
+schedule; a channel you could not check is left as it is (it comes back another day), never guessed from its name
+alone.
+
+It also lists **time zones to check**: channels without one (countries of several zones), and those whose zone, from
+iptv-org, is outside their country and broadcast area (most often an iptv-org mistake for a channel made for
+several countries). The
+time zone is the one its schedule is given in: its website or TV listings site shows it (a US station follows its
+city: `America/Chicago`; a FAST channel follows the market it is made for). Set it with
+`uv run logos channel-edit <id> --timezone <zone>` (IANA, `Continent/City`); when the zone given is right, set the
+same zone, which confirms it (it is no longer listed). Not checkable: change nothing, say so.
 
 ## Health check (`health.yml`, autonomous)
 

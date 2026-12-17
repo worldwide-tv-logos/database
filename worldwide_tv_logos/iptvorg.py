@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import time
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 
 from worldwide_tv_logos.net import USER_AGENT
@@ -16,6 +16,8 @@ MAX_AGE = 86400
 class IptvOrg:
     channels: dict[str, dict]                 # id -> channel record
     feeds: dict[tuple[str, str], dict]        # (channel, feed) -> feed record
+    cities: dict[str, dict] = field(default_factory=dict)    # code (USLAX) -> {country, subdivision, name}
+    regions: dict[str, dict] = field(default_factory=dict)   # code (EUR) -> {name, countries: [FR, ...]}
 
     def status_warning(self, channel: str, feed: str = '') -> str | None:
         """A logo whose channel changed in iptv-org since it was added: removed, closed or replaced."""
@@ -52,7 +54,9 @@ def load(root: Path, opener=None) -> IptvOrg:
     cache = Path(root) / '.cache' / 'iptvorg'
     channels = {c['id']: c for c in _get('channels.json', cache, opener)}
     feeds = {(f['channel'], f['id']): f for f in _get('feeds.json', cache, opener)}
-    return IptvOrg(channels, feeds)
+    cities = {c['code']: c for c in _get('cities.json', cache, opener)}
+    regions = {r['code']: r for r in _get('regions.json', cache, opener)}
+    return IptvOrg(channels, feeds, cities, regions)
 
 
 def load_countries(root: Path, opener=None) -> list[dict]:
