@@ -21,7 +21,8 @@ logo (`logos find`) and comments its URL, so that the author only has to edit th
 
 Every night, `update` runs `logos watch-iptvorg` before `logos channels-init`: a channel renamed at iptv-org keeps
 our ID and its logo (the new iptv-org ID mapped to it, the old one kept as `iptv-org-former`), a closed one is marked
-closed, names and websites follow unless the channel was edited here. A channel removed from iptv-org is a
+closed, names and websites follow unless the channel was edited here. Then `logos channels-fill` gives every
+channel the time zone of its iptv-org feed and its category (a channel edited here only gets what it lacks). A channel removed from iptv-org is a
 **warning** of `logos validate`, never an error: it never blocks the nightly update.
 
 ## changes

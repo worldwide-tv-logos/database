@@ -138,7 +138,7 @@ class Database:
         self.root = Path(root)
         self.logos: dict[tuple[str, str], Logo] = {}
         self.countries: dict[str, str] = {}
-        self.languages: dict[str, list[str]] = {}      # followed country -> its languages (ISO 639-1), first = default
+        self.languages: dict[str, list[str]] = {}      # followed country -> its languages (`fr`, `pt-br`), first = default
         self.categories: dict[str, str] = {}           # category code -> what it holds (English), in display order
         self.category_labels: dict[tuple[str, str], str] = {}     # (category, language) -> its name in that language
         self.channels: dict[str, Channel] = {}
@@ -178,8 +178,20 @@ class Database:
                 w.writerow([code, name, ','.join(self.languages.get(code, ()))])
 
     def label(self, category: str, language: str) -> str:
-        """The name of a category in a language, English when it has none there."""
-        return self.category_labels.get((category, language)) or self.category_labels.get((category, 'en'), category)
+        """The name of a category in a language: a regional language (`pt-br`) without a name of its own takes its
+        language's (`pt`), then English."""
+        for lang in (language, language.split('-')[0], 'en'):
+            if self.category_labels.get((category, lang), '').strip():
+                return self.category_labels[(category, lang)]
+        return category
+
+    def save_labels(self) -> None:
+        """data/category_labels.csv, sorted by category then language."""
+        with (self.data_dir / 'category_labels.csv').open('w', encoding='utf-8', newline='') as fh:
+            w = csv.writer(fh, lineterminator='\n')
+            w.writerow(['category', 'language', 'label'])
+            for (cid, lang), label in sorted(self.category_labels.items()):
+                w.writerow([cid, lang, label])
 
     def merge(self, base: Path, upstream: Path, ours: Path) -> None:
         """This database's rows replaced by the merge of `upstream` (main) and `ours` (our commit) against their

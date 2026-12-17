@@ -1826,9 +1826,11 @@ REPO = __import__('pathlib').Path(__file__).resolve().parent.parent
 
 @pytest.fixture
 def cats(db):
-    """The test registry with the repository's categories and their English names."""
-    for name in ('categories.csv', 'category_labels.csv'):
-        (db.root / 'data' / name).write_bytes((REPO / 'data' / name).read_bytes())
+    """The test registry with the repository's categories and their English names only."""
+    (db.root / 'data' / 'categories.csv').write_bytes((REPO / 'data' / 'categories.csv').read_bytes())
+    lines = (REPO / 'data' / 'category_labels.csv').read_text(encoding='utf-8').splitlines()
+    (db.root / 'data' / 'category_labels.csv').write_text(
+        '\n'.join([lines[0], *(x for x in lines[1:] if x.split(',')[1] == 'en')]) + '\n', encoding='utf-8')
     return Database(db.root).load()
 
 
@@ -1914,7 +1916,7 @@ def test_category_names_are_required_in_the_languages_of_the_followed_countries(
     assert registry.labels_problems(db) == [
         'data/category_labels.csv: `news` has no English name',
         'data/category_labels.csv: `cooking` is not a category of data/categories.csv',
-        'data/countries.csv fr: language `french` must be an ISO 639-1 code (`fr`)']
+        'data/countries.csv fr: language `french` must be an ISO 639-1 code (`fr`, `pt-br`)']
     assert db.label('news', 'de') == 'news' and db.label('sports', 'de') == 'Sports'   # English when none
 
 
@@ -1972,3 +1974,30 @@ def test_category_and_zone_by_request(cats):
     assert c.category == 'kids'
     bad = edit.replace('### Category (optional)\n\nkids (Kids)', '### Time zone (optional)\n\nParis')
     assert any('Time zone `Paris`' in x for x in issues.validate(issues.parse(42, ['channels:edit'], bad), db))
+
+
+def test_category_names_by_command_and_regional_languages(cats):
+    root = str(cats.root)
+    assert cli.main(['--root', root, 'category-label', 'sports', 'pt', 'Desporto']) == 0
+    assert cli.main(['--root', root, 'category-label', 'sports', 'pt-BR', 'Esportes']) == 0
+    assert cli.main(['--root', root, 'category-label', 'cooking', 'pt', 'Culinária']) == 1     # not a category
+    assert cli.main(['--root', root, 'category-label', 'news', 'portuguese', 'Notícias']) == 1
+    db = Database(cats.root).load()
+    assert db.label('sports', 'pt-br') == 'Esportes' and db.label('sports', 'pt') == 'Desporto'
+    assert db.label('news', 'pt-br') == 'News'                                       # neither: English
+    for cid in db.categories:
+        db.category_labels.setdefault((cid, 'pt'), cid.title())
+    db.save_labels()
+    db = Database(cats.root).load()
+    db.languages = {'br': ['pt-br'], 'pt': ['pt']}
+    assert registry.labels_problems(db) == []                                       # pt-br takes pt's other names
+    labels = {c['id']: c['labels'] for c in site.categories_json(db)['categories']}
+    assert (labels['sports']['pt-br'], labels['news']['pt-br'], labels['news']['pt']) == ('Esportes', 'News', 'News')
+    assert cli.main(['--root', root, 'category-label', 'sports', 'pt-br', '']) == 0      # removed
+    assert Database(cats.root).load().label('sports', 'pt-br') == 'Desporto'
+
+
+def test_the_repository_names_every_category_in_each_followed_language():
+    db = Database(REPO).load()
+    assert registry.labels_problems(db) == []
+    assert all(db.languages.get(cc) for cc in db.countries)                          # every followed country

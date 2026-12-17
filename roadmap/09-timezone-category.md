@@ -21,13 +21,18 @@ small fixed set that fits the channels of every country, with category names in 
 - **Names**: the channels store the code only; `data/category_labels.csv` gives the names (`category,language,label`),
   English always, and every language of a followed country (`languages` of `data/countries.csv`, first = default).
 - **Edits**: a row not edited here (`updated` empty) follows iptv-org; an edited one only gets what it lacks.
+- **Languages** (step 2): 10 languages for the 32 followed countries: `en`, `fr`, `es`, `pt` (`pt-br` for Brazil:
+  "Esportes"), `de`, `it`, `nl`, `pl`, `ar`, `lb`; countries with several list them all, the main one first
+  (`be`: `fr,nl,de`; `ch`: `de,fr,it`; `ca`: `en,fr`; `lu`: `lb,fr,de`; `dz`, `ma`, `tn`: `ar,fr`; `us`: `en,es`).
+- **Filled** (2026-12-17): 31,614 rows got a zone and 16,985 a category; of 31,708 active channels, 125 without a
+  zone, 5,122 without a category, 2,523 with a zone outside their country (mostly FAST channels in us and uk).
 
 ## Steps
 
 | # | Issue | What | Status |
 |---|---|---|---|
 | 1 | database#1019 | Schema and tools: columns, checks (errors for unknown values, warnings for what is missing), `channels-fill`, `channel-add`/`channel-edit` options, request forms, `channels.json`, `categories.json`, `languages` of `countries/<cc>.json` | Done |
-| 2 | database#1020 | Data: `channels-fill` run, names in the languages of the followed countries, `channels-fill` in the nightly `update` | To do |
+| 2 | database#1020 | Data: `channels-fill` run, names in the languages of the followed countries (`category-label`, `country-add --languages`), `channels-fill` in the nightly `update` | Done |
 | 3 | database#1021 | Strict checks, the daily review completes what iptv-org does not give | To do |
 | 4 | website#24 | Category filter in the country's language, channel time zone | To do |
 

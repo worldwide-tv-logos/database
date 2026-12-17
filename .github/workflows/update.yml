@@ -26,6 +26,8 @@ jobs:
         run: uv run logos watch-iptvorg
       - name: register the new channels of the followed countries in our registry (data/channels.csv; adds only)
         run: uv run logos channels-init
+      - name: time zone and category of every channel from iptv-org (rows edited here only get what they lack)
+        run: uv run logos channels-fill
       - run: uv run logos validate
       - run: uv run logos export
       # pushed by sync.sh: git push, else through the GitHub API (push_api.py), GitHub answering pushes to this

@@ -955,6 +955,27 @@ def cmd_channels_init(args, db: Database) -> int:
     return 0
 
 
+def cmd_category_label(args, db: Database) -> int:
+    """The name of a category in a language (data/category_labels.csv); an empty name removes it."""
+    if args.category not in db.categories:
+        print(f'`{args.category}` is not a category ({", ".join(db.categories)})')
+        return 1
+    language = args.language.lower()
+    if not registry.LANGUAGE_RE.match(language):
+        print(f'`{args.language}` is not an ISO 639-1 code (`fr`, `pt-br`)')
+        return 1
+    if args.label.strip():
+        db.category_labels[(args.category, language)] = args.label.strip()
+    else:
+        db.category_labels.pop((args.category, language), None)
+    if errors := registry.labels_problems(db):
+        print('\n'.join(errors))
+        return 1
+    db.save_labels()
+    print(f'{args.category} ({language}): {db.label(args.category, language)}')
+    return 0
+
+
 def cmd_channels_fill(args, db: Database) -> int:
     """Time zone and category of every row from iptv-org (registry.fill; channels-init fills the rows it registers
     only), then what is left for the review, per country."""
@@ -1276,7 +1297,8 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_reprocess)
     p = sub.add_parser('country-add', help='follow countries (data/countries.csv): weekly harvests and hunts')
     p.add_argument('code', nargs='+', help="iptv-org country codes, e.g. de uk us ('uk' for the United Kingdom)")
-    p.add_argument('--languages', help='its languages, ISO 639-1, the main one first (fr,nl,de); also changes '
+    p.add_argument('--languages', help='its languages, ISO 639-1, the main one first (fr,nl,de; pt-br where the '
+                   'names differ from pt); also changes '
                    'those of a country already followed. The category names must exist in each one')
     p.set_defaults(func=cmd_country_add)
     p = sub.add_parser('harvest', help='collect the best logo of each channel of a country for review (temp/)')
@@ -1416,6 +1438,11 @@ def main(argv: list[str] | None = None) -> int:
     p.set_defaults(func=cmd_watch_iptvorg)
     p = sub.add_parser('channels-init', help='register the iptv-org channels we need in our registry (adds only)')
     p.set_defaults(func=cmd_channels_init)
+    p = sub.add_parser('category-label', help='the name of a category in a language (data/category_labels.csv)')
+    p.add_argument('category')
+    p.add_argument('language', help='ISO 639-1 (fr), or with a region where the name differs (pt-br)')
+    p.add_argument('label', help='its name ("" removes it)')
+    p.set_defaults(func=cmd_category_label)
     p = sub.add_parser('channels-fill', help='time zone and category of every channel from iptv-org, then what is '
                        'left to review, per country')
     p.add_argument('--country', nargs='+', help='only show these countries in the table')
