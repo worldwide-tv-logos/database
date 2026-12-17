@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-418 of 577 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+418 of 588 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -15,6 +15,7 @@
 | `ch_gvvjmey2z6` | Afro Novelas | AfroNovelas.fr |
 | `ch_bx2944f83n` | Al Rawda | AlRawda.fr |
 | `ch_wvwmjg73w6` | Al-Faydatou Tidjania TV | AlFaydatouTidjaniaTV.fr |
+| `ch_2pj3w8ad19` | Alerte Cobra |  |
 | `ch_9qcv5asd5v` | AnimationVideoPhoto WebTV | AnimationVideoPhotoWebTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
@@ -41,12 +42,15 @@
 | `ch_3e4m1g7px3` | Canal+ Sports Myanmar | CanalPlusSportsMyanmar.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
+| `ch_csbr5g1pxx` | Ciné by Pluto TV |  |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
 | `ch_3bds95ytc0` | Cuisines | Cuisines.fr |
 | `ch_08aj4v09h1` | D5Music | D5Music.fr |
 | `ch_0d97a870mh` | D5tv | D5tv.fr |
+| `ch_vdymz3pc9g` | DAZN Ringside |  |
 | `ch_empw9t49a1` | Demain TV | DemainTV.fr |
 | `ch_hmbqx6eyhd` | EDAN | EDAN.fr |
+| `ch_31364ywcce` | Enquêtes de Choc |  |
 | `ch_ggt6ea4jhr` | Equidia Pro 1 | EquidiaPro1.fr |
 | `ch_ksmsxxfwbw` | Equidia Pro 2 | EquidiaPro2.fr |
 | `ch_r68bwym6qd` | Euronews Hungarian | EuronewsHungarian.fr |
@@ -75,6 +79,7 @@
 | `ch_2y2d3v71v3` | Horyaal 24 TV | Horyaal24TV.fr |
 | `ch_0m78gn3t0e` | Hotbird 4K1 | Hotbird4K1.fr |
 | `ch_04s1hgtvsj` | Humanity | Humanity.fr |
+| `ch_cv13xmfh80` | Investigation by Pluto TV |  |
 | `ch_9f8brd5bwn` | Iran Nama | IranNama.fr |
 | `ch_9br57s2tj3` | Kanal Turan | KanalTuran.fr |
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
@@ -118,6 +123,12 @@
 | `ch_gzhekb9cgf` | Persiana Turkiye | PersianaTurkiye.fr |
 | `ch_randf5nncf` | Persiana Two | PersianaTwo.fr |
 | `ch_04ae9hskrc` | Persiana Vibe | PersianaVibe.fr |
+| `ch_z2nhys7nx7` | Pluto TV Animaux |  |
+| `ch_0xqydh3khy` | Pluto TV ANIME GO! |  |
+| `ch_12skrxgp9r` | Pluto TV Anime Retro |  |
+| `ch_e6chrx3q8w` | Pluto TV Comédies Cultes |  |
+| `ch_psw95cn4z3` | Pluto TV Cuisine |  |
+| `ch_3p8kqw9csb` | Pluto TV Girls Club |  |
 | `ch_ng5c7bjy3p` | Premium Sports LIVE | PremiumSportsLIVE.fr |
 | `ch_m8vbaac9tn` | Pretty TV | PrettyTV.fr |
 | `ch_p214dmp7zk` | Proximus TV RegInfo | ProximusTVRegInfo.fr |

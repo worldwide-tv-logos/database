@@ -1,6 +1,6 @@
 # Morocco: channels without a logo
 
-20 of 30 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+21 of 30 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_jrc1axq6xt` | Arryadia HD1 | ArryadiaHD1.ma |
 | `ch_xbp58tnjqc` | Arryadia HD2 | ArryadiaHD2.ma |
 | `ch_40m0fzt5ep` | Arryadia HD3 | ArryadiaHD3.ma |
-| `ch_xgdebgan9e` | Canal Atlas Fight | CanalAtlasFight.ma |
 | `ch_dechtwfppp` | Cote & Sport 1 | CoteSport1.ma |
 | `ch_dtfh2mtnwv` | Cote & Sport 2 | CoteSport2.ma |
 | `ch_8jyerxrxff` | L'Match | LMatch.ma |

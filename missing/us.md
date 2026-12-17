@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1753 of 5032 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1753 of 5034 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -598,6 +598,7 @@
 | `ch_32na2wgpm9` | Discovery Channel Latin America | DiscoveryChannelLatinAmerica.us |
 | `ch_30bdv6fmw6` | Discovery Channel Middle East & Africa | DiscoveryChannelMiddleEastAfrica.us |
 | `ch_mahcvqvcmg` | Discovery Family Africa | DiscoveryFamilyAfrica.us |
+| `ch_ckycwv8z39` | Discovery Family Middle East | DiscoveryFamilyMiddleEast.us |
 | `ch_rhpmpjkcqe` | Discovery Science | DiscoveryScience.us |
 | `ch_g5svsa1vep` | Discovery Science Latin America | DiscoveryScienceLatinAmerica.us |
 | `ch_yxf8zpj409` | Dish Business TV | DishBusinessTV.us |
@@ -1140,6 +1141,7 @@
 | `ch_akm8gc0xr8` | KAHC-LD 43.6 | KAHCLD436.us |
 | `ch_wsy50c88ra` | KALO TV | KALOTV.us |
 | `ch_50ja0kt96j` | KAUO-LD 15.5 | KAUOLD155.us |
+| `ch_pek4dmp6s3` | Kaybo Classics | KayboClassics.us |
 | `ch_r76yqxp8a0` | KAZQ 32.1 | KAZQ321.us |
 | `ch_s3y71mvda6` | KBEV | KBEV.us |
 | `ch_cs7a55b8zr` | KBFD-DT 32.1 | KBFDDT321.us |

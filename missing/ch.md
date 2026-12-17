@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-108 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+109 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -50,7 +50,6 @@
 | `ch_s83kb5w339` | Tele D | TeleD.ch |
 | `ch_wq5f29nbbn` | Tele Zentralschweiz | TeleZentralschweiz.ch |
 | `ch_a5ga164ksp` | Televista | Televista.ch |
-| `ch_307zsg1wpn` | TF 1 Switzerland | TF1Switzerland.ch |
 | `ch_y44rnxjazk` | TFX Switzerland | TFXSwitzerland.ch |
 | `ch_qpfdw165j4` | Time2Rlx | Time2Rlx.ch |
 | `ch_ngjghyj29q` | TV Oberwallis | TVOberwallis.ch |

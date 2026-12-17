@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-566 of 685 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+566 of 687 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -16,9 +16,11 @@
 | `ch_5ht5kjbsrx` | BW TV Alpha | BWTVAlpha.de |
 | `ch_mmpqxkrmnx` | BW TV Bravo | BWTVBravo.de |
 | `ch_y4259naydt` | Cira TV | CiraTV.de |
+| `ch_h3w7fzmacy` | CNBC DACH | CNBCDACH.de |
 | `ch_1jyg4kj1n7` | CroTV HD | CroTVHD.de |
 | `ch_00y2tqw68t` | Da Vinci Asia | DaVinciAsia.de |
 | `ch_2q9jbf70qd` | Deutschlands GayChat | DeutschlandsGayChat.de |
+| `ch_jtxa1pgfks` | DFB.TV | DFBTV.de |
 | `ch_02p0j6c2ja` | Eagle Cinema Aktion | EagleCinemaAktion.de |
 | `ch_zmqp3vq3yb` | Elbe Elster Fernsehen | ElbeElsterFernsehen.de |
 | `ch_x5z89n2ygr` | Elbekanal | Elbekanal.de |

@@ -1,6 +1,6 @@
 # Bolivia: channels without a logo
 
-111 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+112 of 241 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -19,7 +19,6 @@
 | `ch_mf78cx7mcd` | Asi es mi Pueblo TV | AsiesmiPuebloTV.bo |
 | `ch_8a5p7gghs8` | Asplur TV | AsplurTV.bo |
 | `ch_38d0jb7gtq` | Atesur | Atesur.bo |
-| `ch_yzx6vj9gjv` | AYNI TV | AYNITV.bo |
 | `ch_qc0mz7d6pk` | Benitv | Benitv.bo |
 | `ch_66gvh4gteq` | Bolivia Punto TV | BoliviaPuntoTV.bo |
 | `ch_ymzawjz1ak` | Bolivia Radio TV | BoliviaRadioTV.bo |

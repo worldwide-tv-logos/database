@@ -1,6 +1,6 @@
 # Poland: channels without a logo
 
-293 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+294 of 360 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -29,6 +29,8 @@
 | `ch_tqnd8kgyhw` | Mixtape TV | MixtapeTV.pl |
 | `ch_8sw940bx3j` | Moconomy | Moconomy.pl |
 | `ch_458vpte2nc` | Murator TV | MuratorTV.pl |
+| `ch_7r1capcm3f` | Music Gold | MusicGold.pl |
+| `ch_km28j41bxy` | Music TV PL | MusicTVPL.pl |
 | `ch_31afbmfnmp` | PanerexTV | PanerexTV.pl |
 | `ch_54xq6g9s56` | PinoTV | PinoTV.pl |
 | `ch_3k97d8qsrs` | Poradnik Zdrowie TV | PoradnikZdrowieTV.pl |
@@ -68,4 +70,3 @@
 | `ch_v5wm1scpx6` | VOD 204 | VOD204.pl |
 | `ch_a974bf215a` | wedotv Auta | wedotvAuta.pl |
 | `ch_dsy2cb7chs` | World Billiards | WorldBilliards.pl |
-| `ch_cgyta3fv2b` | Zee One | ZeeOne.pl |
