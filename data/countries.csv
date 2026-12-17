@@ -1,33 +1,33 @@
-code,name
-ar,Argentina
-at,Austria
-au,Australia
-be,Belgium
-bo,Bolivia
-br,Brazil
-ca,Canada
-ch,Switzerland
-cl,Chile
-co,Colombia
-de,Germany
-dz,Algeria
-ec,Ecuador
-es,Spain
-fr,France
-ie,Ireland
-it,Italy
-lu,Luxembourg
-ma,Morocco
-mx,Mexico
-nl,Netherlands
-nz,New Zealand
-pe,Peru
-pl,Poland
-pt,Portugal
-py,Paraguay
-sn,Senegal
-tn,Tunisia
-uk,United Kingdom
-us,United States
-uy,Uruguay
-ve,Venezuela
+code,name,languages
+ar,Argentina,es
+at,Austria,de
+au,Australia,en
+be,Belgium,"fr,nl,de"
+bo,Bolivia,es
+br,Brazil,pt-br
+ca,Canada,"en,fr"
+ch,Switzerland,"de,fr,it"
+cl,Chile,es
+co,Colombia,es
+de,Germany,de
+dz,Algeria,"ar,fr"
+ec,Ecuador,es
+es,Spain,es
+fr,France,fr
+ie,Ireland,en
+it,Italy,it
+lu,Luxembourg,"lb,fr,de"
+ma,Morocco,"ar,fr"
+mx,Mexico,es
+nl,Netherlands,nl
+nz,New Zealand,en
+pe,Peru,es
+pl,Poland,pl
+pt,Portugal,pt
+py,Paraguay,es
+sn,Senegal,fr
+tn,Tunisia,"ar,fr"
+uk,United Kingdom,en
+us,United States,"en,es"
+uy,Uruguay,es
+ve,Venezuela,es

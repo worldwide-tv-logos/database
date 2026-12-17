@@ -76,11 +76,12 @@ def channels_json(db: Database) -> dict:
 
 
 def categories_json(db: Database) -> dict:
-    """The categories in display order, each with what it holds and its name in each language (`en` always; a
-    language without a name shows the English one)."""
+    """The categories in display order, each with what it holds and its name in each language: every language of
+    data/category_labels.csv and of a followed country, written out (`pt-br` with the names of `pt` it does not
+    change). A language not listed shows the English name."""
+    languages = sorted({lang for _, lang in db.category_labels} | {x for langs in db.languages.values() for x in langs})
     return {'version': 1, 'categories': [
-        {'id': cid, 'description': description,
-         'labels': {lang: label for (c, lang), label in sorted(db.category_labels.items()) if c == cid}}
+        {'id': cid, 'description': description, 'labels': {lang: db.label(cid, lang) for lang in languages}}
         for cid, description in db.categories.items()]}
 
 

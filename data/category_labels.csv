@@ -1,13 +1,122 @@
 category,language,label
+adult,ar,للكبار
+adult,de,Erotik
 adult,en,Adult
+adult,es,Adultos
+adult,fr,Adulte
+adult,it,Adulti
+adult,lb,Erwuessener
+adult,nl,Volwassenen
+adult,pl,Dla dorosłych
+adult,pt,Adultos
+entertainment,ar,ترفيه
+entertainment,de,Unterhaltung
 entertainment,en,Entertainment
+entertainment,es,Entretenimiento
+entertainment,fr,Divertissement
+entertainment,it,Intrattenimento
+entertainment,lb,Ënnerhalung
+entertainment,nl,Entertainment
+entertainment,pl,Rozrywka
+entertainment,pt,Entretenimento
+general,ar,عامة
+general,de,Vollprogramm
 general,en,General
+general,es,Generalista
+general,fr,Généraliste
+general,it,Generalista
+general,lb,Generalist
+general,nl,Algemeen
+general,pl,Ogólnotematyczne
+general,pt,Generalista
+kids,ar,أطفال
+kids,de,Kinder
 kids,en,Kids
+kids,es,Infantil
+kids,fr,Jeunesse
+kids,it,Ragazzi
+kids,lb,Kanner
+kids,nl,Kinderen
+kids,pl,Dla dzieci
+kids,pt,Infantil
+knowledge,ar,وثائقية وثقافة
+knowledge,de,Wissen & Doku
 knowledge,en,Knowledge
+knowledge,es,Documentales y cultura
+knowledge,fr,Découverte & savoir
+knowledge,it,Cultura e documentari
+knowledge,lb,Wëssen & Dokumentatioun
+knowledge,nl,Documentaires & kennis
+knowledge,pl,Wiedza i dokument
+knowledge,pt,Documentários e cultura
+lifestyle,ar,أسلوب حياة
+lifestyle,de,Lifestyle
 lifestyle,en,Lifestyle
+lifestyle,es,Estilo de vida
+lifestyle,fr,Art de vivre
+lifestyle,it,Lifestyle
+lifestyle,lb,Lifestyle
+lifestyle,nl,Lifestyle
+lifestyle,pl,Lifestyle
+lifestyle,pt,Estilo de vida
+movies,ar,أفلام ومسلسلات
+movies,de,Filme & Serien
 movies,en,Movies & Series
+movies,es,Cine y series
+movies,fr,Cinéma & séries
+movies,it,Cinema e serie
+movies,lb,Filmer & Serien
+movies,nl,Films & series
+movies,pl,Filmy i seriale
+movies,pt,Filmes e séries
+music,ar,موسيقى
+music,de,Musik
 music,en,Music
+music,es,Música
+music,fr,Musique
+music,it,Musica
+music,lb,Musek
+music,nl,Muziek
+music,pl,Muzyka
+music,pt,Música
+news,ar,أخبار
+news,de,Nachrichten
 news,en,News
+news,es,Noticias
+news,fr,Information
+news,it,Informazione
+news,lb,Informatioun
+news,nl,Nieuws
+news,pl,Informacje
+news,pt,Notícias
+religion,ar,دينية
+religion,de,Religion
 religion,en,Religion
+religion,es,Religión
+religion,fr,Religion
+religion,it,Religione
+religion,lb,Relioun
+religion,nl,Religie
+religion,pl,Religia
+religion,pt,Religião
+shopping,ar,تسوق
+shopping,de,Teleshopping
 shopping,en,Shopping
+shopping,es,Teletienda
+shopping,fr,Téléachat
+shopping,it,Televendite
+shopping,lb,Teleshopping
+shopping,nl,Teleshopping
+shopping,pl,Telezakupy
+shopping,pt,Televendas
+sports,ar,رياضة
+sports,de,Sport
 sports,en,Sports
+sports,es,Deportes
+sports,fr,Sport
+sports,it,Sport
+sports,lb,Sport
+sports,nl,Sport
+sports,pl,Sport
+sports,pt,Desporto
+sports,pt-br,Esportes

@@ -425,7 +425,7 @@ IPTV_CATEGORIES = {
 # a channel with several iptv-org categories gets the most specific of ours (a kids' news channel is a kids' channel)
 CATEGORY_PRIORITY = ('adult', 'shopping', 'religion', 'kids', 'news', 'sports', 'music', 'movies', 'knowledge',
                      'lifestyle', 'entertainment', 'general')
-LANGUAGE_RE = re.compile(r'^[a-z]{2,3}$')
+LANGUAGE_RE = re.compile(r'^[a-z]{2,3}(-[a-z]{2})?$')     # ISO 639-1, or with a region where names differ (`pt-br`)
 TZ_COUNTRY = {'uk': 'GB'}                       # iptv-org's country code -> ISO 3166 (zone.tab)
 
 
@@ -512,15 +512,16 @@ def labels_problems(db: Database) -> list[str]:
         if cid not in db.categories:
             errors.append(f'data/category_labels.csv: `{cid}` is not a category of data/categories.csv')
         if not LANGUAGE_RE.match(lang):
-            errors.append(f'data/category_labels.csv: language `{lang}` must be an ISO 639-1 code (`fr`)')
+            errors.append(f'data/category_labels.csv: language `{lang}` must be an ISO 639-1 code (`fr`, `pt-br`)')
         if not label.strip():
             errors.append(f'data/category_labels.csv: `{cid}` has an empty name in `{lang}`')
     for cc, langs in sorted(db.languages.items()):
         for lang in langs:
             if not LANGUAGE_RE.match(lang):
-                errors.append(f'data/countries.csv {cc}: language `{lang}` must be an ISO 639-1 code (`fr`)')
+                errors.append(f'data/countries.csv {cc}: language `{lang}` must be an ISO 639-1 code (`fr`, `pt-br`)')
                 continue
-            missing = [cid for cid in db.categories if not db.category_labels.get((cid, lang), '').strip()]
+            missing = [cid for cid in db.categories                     # `pt-br` may take the names of `pt`
+                       if not any(db.category_labels.get((cid, x), '').strip() for x in {lang, lang.split('-')[0]})]
             if missing:
                 errors.append(f'data/countries.csv {cc}: no name in `{lang}` for {", ".join(missing)} '
                               '(data/category_labels.csv)')

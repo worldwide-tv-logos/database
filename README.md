@@ -42,7 +42,7 @@ heavy use.
 |---|---|
 | [`logos.json`](https://cdn.worldwide-tv.dev/database/logos.json) | every logo: `channel` (our ID), `slug`, `iptv` (its iptv-org ID), `country`, `parent` (an edition's channel), `variant`, `width`, `height`, `format`, `url`, `updated` |
 | [`channels.json`](https://cdn.worldwide-tv.dev/database/channels.json) | every channel: `id`, `slug`, `name`, `aliases`, `country`, `status`, `parent`, `timeshift` (a timeshift channel: the hours its `parent` is shifted by), `timezone` (IANA, `Europe/Paris`), `category` (a code of `categories.json`; an edition without one gives its channel's), `website`, `iptv`, `iptv_ids` (every iptv-org ID of the channel, former ones too), `wikidata`, `logo`, `logo_white` (an edition without a logo of its own gives its channel's, `logo_from`) |
-| [`categories.json`](https://cdn.worldwide-tv.dev/database/categories.json) | the 12 channel categories in display order: `id`, `description`, `labels` (the name in each language, `en` always: show the country's language, `languages` of `countries/<cc>.json`, else English) |
+| [`categories.json`](https://cdn.worldwide-tv.dev/database/categories.json) | the 12 channel categories in display order: `id`, `description`, `labels` (the name in each language: English and every language of a followed country, `pt-br` included; show the first of `languages` of `countries/<cc>.json` found there, else English) |
 
 Have the channel ID of your TV guide (`TF1+1.fr`)? Look it up in
 [`mapping.json`](https://cdn.worldwide-tv.dev/epg/mapping.json) of the epg repository. Static files, no key, updated every night. Details and examples: [API page](https://worldwide-tv.dev/docs/getting-started/api).
