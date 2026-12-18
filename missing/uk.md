@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-485 of 602 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+485 of 603 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -97,6 +97,7 @@
 | `ch_e3wx9rddv6` | National Geographic Middle East | NationalGeographicMiddleEast.uk |
 | `ch_2ka88bc5w9` | New Media TV | NewMediaTV.uk |
 | `ch_j97ry8yhay` | New Vision | NewVision.uk |
+| `ch_j9m524hm3m` | Nick Jr. Global | NickJrGlobal.uk |
 | `ch_fxh7vwf13j` | Nolly Africa | NollyAfrica.uk |
 | `ch_km3m59q5ay` | North Africa TV | NorthAfricaTV.uk |
 | `ch_v5d826r9nj` | Ocean News Network | OceanNewsNetwork.uk |
