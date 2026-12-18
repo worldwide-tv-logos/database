@@ -1947,7 +1947,7 @@ ch_t02dze437v,aqui-tv-wost.pr,Aqui TV WOST,,pr,active,ch_bpq3by22gg,,America/Pue
 ch_bpq3by22gg,aqui-tv.us,Aqui TV,,us,active,,,America/New_York,,https://hc2broadcasting.com/,2026-11-23,
 ch_p214k7ec4m,arabel.fr,AraBel,,fr,active,,,Europe/Paris,,https://www.arabel.fm/,2026-11-23,
 ch_vtp5c3agqw,arabi-tv-yecla.es,Arabi TV Yecla,Arabí TV,es,active,,,Europe/Madrid,general,https://www.arabitv.es/,2026-12-11,
-ch_x7ese6e6hm,arabi-tv.es,Arabi TV,Arabí TV,es,active,,,,,https://www.arabitv.es/,2026-11-23,
+ch_x7ese6e6hm,arabi-tv.es,Arabi TV,Arabí TV,es,active,,,Europe/Madrid,,https://www.arabitv.es/,2026-11-23,2026-12-18
 ch_kj5f69ssdh,arabica-tv.lb,Arabica TV,أرابيكا‎,lb,active,,,Asia/Beirut,music,https://www.arabicagroup.tv/,2026-11-23,
 ch_6erasvnvwj,arabtv.cl,ArabTV,,cl,active,,,America/Santiago,knowledge,https://www.arabtv.cl/,2026-11-24,
 ch_dn42ktg7vz,aradana-tv.in,Aradana TV,,in,active,,,Asia/Kolkata,religion,http://www.aradanatv.com/,2026-11-23,
@@ -2077,7 +2077,7 @@ ch_tmj0k1zv45,arte-belgique.be,Arte Belgique,,be,active,,,Europe/Brussels,,,2026
 ch_bzthvdw4ce,arte-investimenti.it,Arte Investimenti,,it,active,,,Europe/Rome,shopping,https://www.arteinvestimenti.it/,2026-11-23,
 ch_ryj127t7z1,arte-network-orler-canale-due.it,Arte Network Orler Canale Due,,it,active,,,Europe/Rome,knowledge,https://www.artenetwork.it/streamingtv/,2026-11-23,
 ch_frcg54d7dj,arte-network-orler-canale-uno.it,Arte Network Orler Canale Uno,Canale 123,it,active,,,Europe/Rome,knowledge,https://www.artenetwork.it/streamingtv/,2026-11-23,
-ch_j7v80jbyhv,arte.de,arte,arte Deutschland,de,active,,,Europe/Paris,entertainment,https://www.arte.tv/,2026-11-23,
+ch_j7v80jbyhv,arte.de,arte,arte Deutschland,de,active,,,Europe/Berlin,entertainment,https://www.arte.tv/,2026-11-23,2026-12-18
 ch_f4mf5x9knq,arte.fr,arte,,fr,active,,,Europe/Paris,entertainment,https://www.arte.tv/,2026-11-23,
 ch_rj7n9ge7j3,artflix-movie-classics.us,ARTFLIX Movie Classics,,us,active,,,America/New_York,movies,https://watch.plex.tv/live-tv/channel/artflix-movie-classics,2026-11-23,
 ch_rk436ezwj1,arti-tv.de,Arti TV,,de,active,,,Europe/Berlin,,https://artitv.tv/,2026-11-23,
@@ -2846,7 +2846,7 @@ ch_bdbxbwzdxe,beijing-satellite-tv.cn,Beijing Satellite TV,北京卫视,cn,activ
 ch_5fzcpcn6px,bein-4k.qa,beIN 4K,,qa,active,,,Asia/Qatar,,https://www.beinsports.com/en-mena/,2026-12-01,
 ch_a97qjwzpzp,bein-h-and-e.tr,beIN H&E,,tr,active,,,Europe/Istanbul,,http://www.digiturk.com.tr/home-and-entertainment,2026-11-23,
 ch_ygxddervga,bein-iz.tr,beIN IZ,beIN İZ,tr,active,,,Europe/Istanbul,,http://www.beiniz.com/,2026-11-23,
-ch_ce8t1g0r2g,bein-sports-1-australia.au,beIN Sports 1 Australia,,au,active,ch_wkk73b1zbc,,Asia/Qatar,,https://www.beinsports.com/en-au/,2026-11-26,
+ch_ce8t1g0r2g,bein-sports-1-australia.au,beIN Sports 1 Australia,,au,active,ch_wkk73b1zbc,,Australia/Sydney,,https://www.beinsports.com/en-au/,2026-11-26,2026-12-18
 ch_y686wefeh3,bein-sports-1-english.qa,beIN Sports 1 English,,qa,active,ch_wkk73b1zbc,,Asia/Qatar,,,2026-11-26,
 ch_zgzts4cf7m,bein-sports-1-france.fr,beIN Sports 1 France,beIN Sports 1,fr,active,ch_wkk73b1zbc,,Asia/Qatar,,https://www.beinsports.com/fr-fr/,2026-11-26,2026-11-26
 ch_wkk73b1zbc,bein-sports-1.qa,beIN Sports 1,,qa,active,,,Asia/Qatar,sports,http://www.beinsports.com/ar/,2026-11-23,
@@ -2854,7 +2854,7 @@ ch_86f2bp0dxv,bein-sports-2-australia.au,beIN Sports 2 Australia,,au,active,ch_p
 ch_vsc4qe0d2b,bein-sports-2-english.qa,beIN Sports 2 English,,qa,active,ch_p8a75h2adv,,Asia/Qatar,,,2026-11-26,
 ch_p9prt7mv54,bein-sports-2-france.fr,beIN Sports 2 France,beIN Sports 2,fr,active,ch_p8a75h2adv,,Asia/Qatar,,https://www.beinsports.com/fr-fr/,2026-11-26,2026-11-26
 ch_p8a75h2adv,bein-sports-2.qa,beIN Sports 2,,qa,active,,,Asia/Qatar,sports,http://www.beinsports.com/ar/,2026-11-23,
-ch_qg1hssgtac,bein-sports-3-australia.au,beIN Sports 3 Australia,,au,active,ch_6qja3ghwws,,Asia/Qatar,,https://www.beinsports.com/en-au/,2026-11-26,
+ch_qg1hssgtac,bein-sports-3-australia.au,beIN Sports 3 Australia,,au,active,ch_6qja3ghwws,,Australia/Sydney,,https://www.beinsports.com/en-au/,2026-11-26,2026-12-18
 ch_b9qrhvg92x,bein-sports-3-france.fr,beIN Sports 3 France,beIN Sports 3,fr,active,ch_6qja3ghwws,,Asia/Qatar,,https://www.beinsports.com/fr-fr/,2026-11-26,2026-11-26
 ch_j86vsbmwp9,bein-sports-3-turk.tr,beIN Sports 3 Turk,,tr,active,,,Europe/Istanbul,sports,,2026-11-23,
 ch_6qja3ghwws,bein-sports-3.qa,beIN Sports 3,,qa,active,,,Asia/Qatar,sports,http://www.beinsports.com/ar/,2026-11-23,
@@ -3968,7 +3968,7 @@ ch_bwm2zjc7pm,cadena-a-santa-cruz.bo,Cadena A Santa Cruz,,bo,active,ch_86ky09gkw
 ch_86ky09gkwf,cadena-a.bo,Cadena A,,bo,active,,,America/La_Paz,general,http://www.cadenaa.tv/,2026-11-23,
 ch_xme99zx4za,cadena-cover-s-clasicos.ar,Cadena Cover's Clasicos,Cadena Cover's Clásicos,ar,active,,,America/Argentina/Buenos_Aires,music,,2026-11-24,
 ch_mqbd1ykmdw,cadena-elite-granada.es,Cadena Elite Granada,Cadena Élite,es,active,,,Europe/Madrid,music,https://www.cadenaelite.es/,2026-12-11,
-ch_nzeaxq8nft,cadena-elite.es,Cadena Elite,Cadena Élite,es,active,,,,,https://www.cadenaelite.es/,2026-11-23,
+ch_nzeaxq8nft,cadena-elite.es,Cadena Elite,Cadena Élite,es,active,,,Europe/Madrid,,https://www.cadenaelite.es/,2026-11-23,2026-12-18
 ch_5q4hqjtqzn,cadena-salvacion.us,Cadena Salvacion,Cadena Salvación,us,active,,,America/New_York,religion,https://cadenasalvacion.com/,2026-11-23,
 ch_tdwtgq26nk,cadena-sur-multimedios.mx,Cadena Sur Multimedios,,mx,active,,,America/Mexico_City,general,http://cadenasurmultimedios.mx/site/,2026-11-24,
 ch_88bpy3fwac,cadena-tv.pe,Cadena TV,,pe,active,,,America/Lima,,http://www.cadenatv.com.pe/,2026-11-24,
@@ -4334,7 +4334,7 @@ ch_8czq7pf889,canal-41-tv-cable-color-caaguazu.py,Canal 41 TV Cable Color Caagua
 ch_hcbcabmvk9,canal-43-sudamericana.pe,Canal 43 Sudamericana,,pe,active,,,America/Lima,,,2026-11-24,
 ch_sq3h95r1hb,canal-44.mx,Canal 44,,mx,active,,,America/Mexico_City,,https://canal44.com/,2026-11-24,
 ch_7y5g57tyjz,canal-45-andujar.es,Canal 45 Andujar,,es,active,,,Europe/Madrid,general,https://www.canal45tv.com/,2026-12-11,
-ch_waswy1yjbk,canal-45.es,Canal 45,,es,active,,,,,https://www.canal45tv.com/,2026-11-23,
+ch_waswy1yjbk,canal-45.es,Canal 45,,es,active,,,Europe/Madrid,,https://www.canal45tv.com/,2026-11-23,2026-12-18
 ch_gtz4g2dad8,canal-47-tv.mx,Canal 47 TV,,mx,active,,,America/Mexico_City,general,,2026-11-23,
 ch_84ryght252,canal-48-masaya.ni,Canal 48 Masaya,,ni,active,,,America/Managua,general,,2026-11-23,
 ch_prj14t100m,canal-48-telesebaco.ni,Canal 48 Telesebaco,Canal 48 Telesébaco,ni,active,,,America/Managua,general,,2026-11-23,
@@ -4851,7 +4851,7 @@ ch_7kwa603ev2,canal4-tv.es,Canal4 TV,,es,active,,,Atlantic/Canary,general,https:
 ch_m9sb9xqbna,canal9-toliman.gt,Canal9 Toliman,Canal9 Tolimán,gt,active,,,America/Guatemala,,https://www.playgt.net/canal9gt,2026-11-23,
 ch_72zf2yfcmb,canalb.pe,CanalB,,pe,active,,,America/Lima,news,https://canalb.pe/,2026-11-24,
 ch_tq0eat29nz,canalcosta-huelva.es,CanalCosta Huelva,,es,active,,,Europe/Madrid,general,https://www.canalcostatv.es/,2026-12-11,
-ch_ajrp3er39d,canalcosta.es,CanalCosta,,es,active,,,,,https://www.canalcostatv.es/,2026-11-23,
+ch_ajrp3er39d,canalcosta.es,CanalCosta,,es,active,,,Europe/Madrid,,https://www.canalcostatv.es/,2026-11-23,2026-12-18
 ch_4g8e6p44cd,canale-162.it,Canale 162,,it,active,,,Europe/Rome,,,2026-11-23,
 ch_8w6w5yqk8s,canale-165.it,Canale 165,,it,active,,,Europe/Rome,,,2026-11-23,
 ch_j5a2ft78dj,canale-2-altamura.it,Canale 2 Altamura,,it,active,,,Europe/Rome,general,,2026-11-23,
@@ -5950,6 +5950,7 @@ ch_v7jtdfynw4,cincomas.es,CincoMas,,es,active,,,Europe/Madrid,general,https://ww
 ch_21sz47bjtx,cindie-tv.br,CINDIE TV,,br,active,,,America/Belem,movies,https://www.cindie.com/,2026-11-24,
 ch_ceev441wky,cine-666-by-pluto-tv.de,Cine 666 by Pluto TV,Ciné 666 by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-666-by-pluto-tv-fr/details,2026-11-23,
 ch_7vn377c391,cine-action-by-pluto-tv.de,Cine Action by Pluto TV,Ciné Action by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-action-by-pluto-tv-fr/details,2026-11-23,
+ch_k2xnmjvh5e,cine-action-by-pluto-tv.fr,Ciné Action by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv/fr,2026-12-18,
 ch_txk79db2r4,cine-adrenalina.us,Cine Adrenalina,,us,active,,,America/New_York,movies,https://pluto.tv/en/live-tv/cine-adrenalina,2026-11-23,
 ch_hn0gr7ns89,cine-amor.us,Cine Amor,Cine XOXO,us,active,,,America/New_York,movies,https://pluto.tv/live-tv/cine-amor/details,2026-11-23,
 ch_sj5h8ktr1m,cine-ar.ar,Cine.Ar,,ar,active,,,America/Argentina/Buenos_Aires,movies,http://tv.cine.ar/,2026-11-23,
@@ -5967,6 +5968,7 @@ ch_endjyh9g5a,cine-feel-good.es,Cine Feel Good,,es,active,,,Europe/Madrid,entert
 ch_9wmeytepkw,cine-friki.es,Cine Friki,,es,active,,,Europe/Madrid,movies,https://www.cinefriki.es/,2026-11-23,
 ch_zt3wh18egq,cine-hispano.us,Cine Hispano,,us,active,,,America/New_York,movies,https://www.latingroup.us/ch.html,2026-11-23,
 ch_qket57qfg7,cine-horreur-by-pluto-tv.de,Cine Horreur by Pluto TV,Ciné Horreur by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-horreur-by-pluto-tv-fr/details,2026-11-23,
+ch_s04np892kk,cine-horreur-by-pluto-tv.fr,Ciné Horreur by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv/fr,2026-12-18,
 ch_fkt9f72xt7,cine-jaja.us,Cine !!jaja!!,,us,active,,,America/New_York,movies,https://pluto.tv/en/live-tv/cine-jaja,2026-11-23,
 ch_h25x5z6g70,cine-latino.us,Cine Latino,,us,active,,,Europe/Madrid,movies,https://pluto.tv/en/live-tv/cine-latino-es,2026-11-23,
 ch_6rbkwn3n65,cine-magic.za,Cine Magic,,za,active,,,Africa/Johannesburg,movies,https://www.dstv.com/mzansimagic/en-za/channel/cine-magic,2026-11-23,
@@ -5996,9 +5998,11 @@ ch_b42hkqjp98,cine-premiere.us,Cine Premiere,,us,active,,,America/New_York,movie
 ch_eh5rqrk8tn,cine-premium.us,Cine Premium,,us,active,,,America/New_York,movies,https://www.latingroup.us/cp.html,2026-11-23,
 ch_ebrwvgab7s,cine-real.us,Cine Real,,us,active,,,America/New_York,,https://watch.plex.tv/live-tv/channel/cine-real,2026-11-23,
 ch_r9fk6vxv31,cine-retro-by-pluto-tv.de,Cine Retro by Pluto TV,Ciné Rétro by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-retro-by-pluto-tv-fr/details,2026-11-23,
+ch_x8xyw20x9h,cine-retro-by-pluto-tv.fr,Ciné Rétro by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv/fr,2026-12-18,
 ch_59s280vrn7,cine-romance-by-pluto-tv.de,Cine Romance by Pluto TV,Ciné Romance by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-romance-by-pluto-tv-fr/details,2026-11-23,
 ch_exgjzh7nac,cine-romantico.us,Cine Romantico,Cine Romántico,us,active,,,America/New_York,movies,https://cineromantico.com/,2026-11-23,
 ch_qwkwpetqmt,cine-sci-fi-by-pluto-tv.de,Cine Sci-Fi by Pluto TV,Ciné Sci-Fi by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-sci-fi-by-pluto-tv-fr/details,2026-11-23,
+ch_z5f57f7rwr,cine-sci-fi-by-pluto-tv.fr,Ciné Sci-Fi by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv/fr,2026-12-18,
 ch_yjb96tv6cx,cine-series.us,Cine Series,,us,active,,,America/New_York,movies,,2026-11-23,
 ch_22wvwsfd74,cine-sony.us,Cine Sony,,us,active,,,America/New_York,movies,https://www.cinesony.com/,2026-11-23,
 ch_c70cbz4edx,cine-sureno.us,Cine Sureno,Cine Sureño,us,active,,,America/New_York,movies,,2026-11-23,
@@ -7984,7 +7988,7 @@ ch_sz856xzxwa,dazn-3.uk,DAZN 3,DAZN Eleven 3;Eleven 3;Eleven Sports 3;Eleven Ext
 ch_t6bwxfetr2,dazn-4-portugal.pt,DAZN 4 Portugal,,pt,active,ch_xcga9xm37x,,Europe/Lisbon,,,2026-11-26,2026-12-18
 ch_ve6d3jp5zs,dazn-4-spain.es,DAZN 4 Spain,,es,active,ch_xcga9xm37x,,Europe/Madrid,,https://www.elevensports.pt/,2026-11-23,
 ch_xcga9xm37x,dazn-4.uk,DAZN 4,DAZN Eleven 4;Eleven 4;Eleven Sports 4,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
-ch_p3t23ctrmw,dazn-5-portugal.pt,DAZN 5 Portugal,,pt,active,ch_nfagj2mknq,,Europe/London,,,2026-11-26,
+ch_p3t23ctrmw,dazn-5-portugal.pt,DAZN 5 Portugal,,pt,active,ch_nfagj2mknq,,Europe/Lisbon,,,2026-11-26,2026-12-18
 ch_nfagj2mknq,dazn-5.uk,DAZN 5,DAZN Eleven 5;Eleven 5;Eleven Sports 5,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
 ch_tg53y937q9,dazn-6-portugal.pt,DAZN 6 Portugal,,pt,active,ch_dzd9y0b497,,Europe/London,,,2026-11-26,
 ch_dzd9y0b497,dazn-6.uk,DAZN 6,DAZN Eleven 6;Eleven 6;Eleven Sports 6,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
@@ -8001,7 +8005,7 @@ ch_z3mzeqm2m9,dazn-handball-x-pluto-tv.de,DAZN Handball x Pluto TV,,de,active,,,
 ch_fa3y99pvab,dazn-heldinnen-x-pluto-tv.de,DAZN Heldinnen x Pluto TV,,de,active,,,Europe/Berlin,sports,https://pluto.tv/live-tv/dazn-heldninnen-x-pluto-tv/details,2026-11-23,
 ch_3ym2sftmmc,dazn-laliga-2.es,DAZN LaLiga 2,,es,active,ch_wnz676cvwb,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_wnz676cvwb,dazn-laliga-2.uk,DAZN LaLiga 2,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
-ch_k6kz3dxa6a,dazn-laliga-3.es,DAZN LaLiga 3,,es,active,ch_e1mknwqev8,,Europe/London,,,2026-11-26,
+ch_k6kz3dxa6a,dazn-laliga-3.es,DAZN LaLiga 3,,es,active,ch_e1mknwqev8,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_e1mknwqev8,dazn-laliga-3.uk,DAZN LaLiga 3,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_kvxmdwn39d,dazn-laliga-4.es,DAZN LaLiga 4,,es,active,ch_0wfpwwjk29,,Europe/London,,,2026-11-26,
 ch_0wfpwwjk29,dazn-laliga-4.uk,DAZN LaLiga 4,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
@@ -9362,7 +9366,7 @@ ch_f3z9tgfgwh,estude-em-casa.br,Estude em casa,,br,active,,,America/Sao_Paulo,,h
 ch_m95ev5j306,estudio-5.us,Estudio 5,,us,active,,,America/New_York,,http://estudio5.tv/,2026-11-23,
 ch_yqd4paz6s7,estudio-tv.cl,Estudio TV,,cl,active,,,America/Santiago,,http://estudiotv.cl/,2026-11-24,
 ch_7jd6cfqgxh,estutele-madrid.es,EsTuTele Madrid,,es,active,,,Europe/Madrid,general,https://estutele.com/,2026-12-11,
-ch_mbrf8xensx,estutele.es,EsTuTele,,es,active,,,,,https://estutele.com/,2026-11-23,
+ch_mbrf8xensx,estutele.es,EsTuTele,,es,active,,,Europe/Madrid,,https://estutele.com/,2026-11-23,2026-12-18
 ch_6sncwx6w0w,estv-canal-peninsular.ec,ESTV Canal Peninsular,,ec,active,,,America/Guayaquil,general,https://www.estvymediosaliados.com/,2026-11-24,
 ch_njncdpvfpq,estv.hu,ESTV,,hu,active,,,Europe/Budapest,general,http://estv.hu/,2026-11-23,
 ch_fzvc5b5438,estylo-tv.do,EStylo TV,,do,active,,,America/Santo_Domingo,knowledge,https://canalesdominicanos.live/estylo-tv/,2026-11-23,
@@ -17075,7 +17079,7 @@ ch_wmct89q33x,mtv.in,MTV,,in,active,,,Asia/Kolkata,entertainment,http://www.mtvi
 ch_xbyt4dhtyc,mtv.it,MTV,MTV Next,it,active,,,Europe/Rome,entertainment,https://www.mtv.it/,2026-11-23,
 ch_bm9f4n7vrr,mtv.nl,MTV,,nl,active,,,Europe/Amsterdam,entertainment,https://www.mtv.nl/,2026-11-23,
 ch_sft1waffbr,mtv.pl,MTV,MTV Polska,pl,active,,,Europe/Warsaw,entertainment,http://www.mtv.pl/,2026-11-23,
-ch_r1dh16cfb6,mtv.pt,MTV,,pt,active,,,America/Toronto,entertainment,http://www.mtv.pt/,2026-11-23,
+ch_r1dh16cfb6,mtv.pt,MTV,,pt,active,,,Europe/Lisbon,entertainment,http://www.mtv.pt/,2026-11-23,2026-12-18
 ch_at7mg1gf1g,mtv.tw,MTV,,tw,active,,,Asia/Taipei,entertainment,http://www.mtv.com.tw/,2026-11-23,
 ch_qw468z3xkw,mtv.uk,MTV,,uk,active,,,Europe/London,entertainment,http://mtv.co.uk/,2026-11-23,
 ch_tkpsvyqqq5,mtv.us,MTV,,us,active,,,America/New_York,entertainment,http://www.mtv.com/,2026-11-23,
@@ -18239,7 +18243,7 @@ ch_hx7vrq77v2,nick-jr-too.ie,Nick Jr. Too,,ie,active,,,Europe/Dublin,kids,,2026-
 ch_qzpz62n0m5,nick-jr-too.uk,Nick Jr. Too,Nick Jr. Peppa;Nick Jr. 2,uk,active,,,Europe/London,kids,http://www.nickjr.co.uk/,2026-11-23,
 ch_yjr143vzza,nick-jr-west-hd.us,Nick Jr. West HD,,us,active,ch_mkmeatcnza,,America/Los_Angeles,,http://www.nickjr.com/,2026-11-23,
 ch_v591e5wsqr,nick-jr-west.us,Nick Jr. West,,us,active,ch_mkmeatcnza,,America/Los_Angeles,,http://www.nickjr.com/,2026-11-23,
-ch_y8xd01vhmz,nick-jr.au,Nick Jr.,,au,active,,,America/Toronto,kids,http://www.nickjr.com.au/,2026-11-24,
+ch_y8xd01vhmz,nick-jr.au,Nick Jr.,,au,active,,,Australia/Sydney,kids,http://www.nickjr.com.au/,2026-11-24,2026-12-18
 ch_q51j178vnd,nick-jr.be,Nick Jr.,,be,active,,,Europe/Brussels,kids,,2026-11-24,2026-12-17
 ch_1t77h5pqk4,nick-jr.cz,Nick Jr.,,cz,active,,,Europe/Prague,kids,http://www.nickelodeon.cz/,2026-11-23,
 ch_s8detkf52p,nick-jr.de,Nick Jr.,,de,active,,,Europe/Berlin,kids,http://www.nickjr.de/,2026-11-23,
@@ -24186,7 +24190,7 @@ ch_6c0dwyvwyx,showtime-showcase.us,Showtime Showcase,,us,active,,,America/New_Yo
 ch_vh00fmebnj,showtime-west.us,Showtime West,,us,active,ch_avgj03ny2f,,America/Los_Angeles,,https://www.sho.com/,2026-11-23,
 ch_p05fwdda0c,showtime-women-west.us,Showtime Women West,,us,active,ch_jq4703yax5,,America/Los_Angeles,,https://www.sho.com/,2026-11-23,
 ch_jq4703yax5,showtime-women.us,Showtime Women,,us,active,,,America/New_York,movies,https://www.sho.com/,2026-11-23,2026-12-17
-ch_avgj03ny2f,showtime.us,Showtime,,us,active,,,America/New_York,,https://www.sho.com/,2026-11-23,
+ch_avgj03ny2f,showtime.us,Showtime,,us,active,,,America/New_York,movies,https://www.sho.com/,2026-11-23,2026-12-18
 ch_fcza3180nq,showven-tv.ve,ShowVen TV,Corazón Llanero TV,ve,active,,,America/Caracas,music,https://corazonllanero.com/,2026-11-24,
 ch_bg1b7z1w44,shtv.us,SHTV,,us,active,,,America/Detroit,news,https://www.sterling-heights.net/228/Broadcast-Services-Division,2026-11-23,
 ch_ct7kmy9qvr,shubh-cinema-tv.in,Shubh Cinema TV,,in,active,,,Asia/Kolkata,movies,https://app.sanskargroup.in/,2026-11-23,
@@ -24303,7 +24307,7 @@ ch_px7qp2hwq5,sky-5.nz,Sky 5,,nz,active,,,Pacific/Auckland,,https://www.sky.co.n
 ch_ft6fz2sbew,sky-a.jp,Sky A,スカイＡ,jp,active,,,Asia/Tokyo,,http://www.sky-a.co.jp/,2026-11-23,
 ch_bb00qjd4xs,sky-adventure.it,Sky Adventure,,it,active,,,Europe/Rome,knowledge,,2026-11-23,
 ch_prz64mbt5j,sky-arena.nz,Sky Arena,,nz,active,,,Pacific/Auckland,,https://www.sky.co.nz/sky-arena,2026-11-24,
-ch_gykd0eqg3c,sky-arte.it,Sky Arte,,it,active,,,Europe/Rome,,https://arte.sky.it/,2026-11-23,
+ch_gykd0eqg3c,sky-arte.it,Sky Arte,,it,active,,,Europe/Rome,knowledge,https://arte.sky.it/,2026-11-23,2026-12-18
 ch_0ya2ey579a,sky-arts.ie,Sky Arts,,ie,active,,,Europe/Dublin,,,2026-11-23,
 ch_yh4dvtar0h,sky-arts.nz,Sky Arts,,nz,active,,,Pacific/Auckland,,http://www.sky.co.nz/sky-arts,2026-11-23,
 ch_qqbjqfytda,sky-arts.uk,Sky Arts,,uk,active,,,Europe/London,,https://www.sky.com/watch/channel/sky-arts,2026-11-23,
@@ -26275,7 +26279,7 @@ ch_9390pr27dj,tele-5.de,TELE 5,,de,active,,,Europe/Berlin,movies,https://www.tel
 ch_nm7vkvqehf,tele-50.cd,Tele 50,Télé 50,cd,active,,,Africa/Kinshasa,general,https://tele50.cd,2026-11-23,
 ch_7ehd53ybgm,tele-6.bo,TELE 6,,bo,active,,,America/La_Paz,general,https://tele6.tv.bo/,2026-11-24,
 ch_cgmyes6025,tele-7-bizkaia.es,Tele 7 Bizkaia,,es,active,,,Europe/Madrid,general,https://tele7.tv/,2026-12-11,
-ch_gnqcqm215d,tele-7.es,Tele 7,,es,active,,,,,https://tele7.tv/,2026-11-23,
+ch_gnqcqm215d,tele-7.es,Tele 7,,es,active,,,Europe/Madrid,,https://tele7.tv/,2026-11-23,2026-12-18
 ch_pxhqxaxbgs,tele-a-la-carte-1.ca,Tele a la carte 1,Télé à la carte 1,ca,active,,,America/Toronto,,http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/,2026-11-23,
 ch_1dw4hyyygh,tele-a-la-carte-2.ca,Tele a la carte 2,Télé à la carte 2,ca,active,,,America/Toronto,,http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/,2026-11-23,
 ch_btkten17rv,tele-a-la-carte-3.ca,Tele a la carte 3,Télé à la carte 3,ca,active,,,America/Toronto,,http://www.shawdirect.ca/francais/a-lhoraire/tele-a-la-carte/,2026-11-23,
