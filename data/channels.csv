@@ -401,7 +401,7 @@ ch_hx4ptvgs2y,4y.lv,4Y,TV XXI,lv,active,,,Europe/Riga,movies,http://www.tv21.lv/
 ch_dv025zwk05,5-building-britain.us,5 Building Britain,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-building-britain-gb,2026-11-23,
 ch_phq0hxeqa7,5-cops.us,5 Cops,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-cops-gb,2026-11-23,
 ch_tpg6rpj3ej,5-cruising-with-jane-mcdonald.us,5 Cruising with Jane McDonald,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-cruising-with-jane-mcdonald-gb,2026-11-23,
-ch_k8kzy7rq13,5-destination-britain.us,5 Destination Britain,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-destination-britain-gb,2026-11-23,
+ch_k8kzy7rq13,5-destination-britain.us,5 Destination Britain,,us,active,,,Europe/London,movies,https://pluto.tv/en/live-tv/5-destination-britain-gb,2026-11-23,2026-12-18
 ch_fgy28sznmy,5-gp-s.us,5 GP's,,us,active,,,Pacific/Auckland,lifestyle,https://pluto.tv/en/live-tv/5-gps-gb,2026-11-23,
 ch_w1pjxhsmx1,5-kanal.ua,5 Kanal,5 канал,ua,active,,,Europe/Kyiv,,,2026-11-26,2026-12-17
 ch_1ke0e55c0a,5-minut-tishiny.ru,5 minut tishiny,Пять минут тишины,ru,active,,,Europe/Moscow,movies,https://www.ntv.ru/serial/5_minut_tishiny,2026-11-23,
@@ -4585,7 +4585,7 @@ ch_0qa02ncvxz,canal-educacao.br,Canal Educacao,Canal Educação,br,active,,,Amer
 ch_e3xtc2a0zk,canal-education.sn,Canal Education,Canal Éducation,sn,active,,,Africa/Dakar,knowledge,https://canal.education.sn/,2026-11-23,
 ch_v9ajz9py4z,canal-educativo-2.cu,Canal Educativo 2,,cu,active,,,America/Havana,knowledge,https://www.tvcubana.icrt.cu/cartelera-de-la-tv-cubana/educativo-2,2026-11-23,
 ch_afhbh263jb,canal-educativo.cu,Canal Educativo,,cu,active,,,America/Havana,knowledge,http://www.tvcubana.icrt.cu/cartelera-de-la-tv-cubana/educativo,2026-11-23,
-ch_ehekqz3vbj,canal-extremadura-satelite.es,Canal Extremadura Satelite,Canal Extremadura Satélite;Canal Extremadura Sat,es,active,,,America/Merida,general,https://www.canalextremadura.es/,2026-11-23,
+ch_ehekqz3vbj,canal-extremadura-satelite.es,Canal Extremadura Satelite,Canal Extremadura Satélite;Canal Extremadura Sat,es,active,,,Europe/Madrid,general,https://www.canalextremadura.es/,2026-11-23,2026-12-18
 ch_x7bdcgqers,canal-extremadura.es,Canal Extremadura,Canal Extremadura Televisión,es,active,,,Europe/Madrid,general,http://www.canalextremadura.es/,2026-11-23,
 ch_4d1h8wmphp,canal-fbn.co,Canal FBN,,co,active,,,America/Bogota,entertainment,http://canalfbn.com/,2026-11-24,
 ch_pvkhqzxzwp,canal-fdr.br,Canal FDR,TV O Povo,br,active,,,America/Fortaleza,knowledge,https://fdr.org.br/canalfdr/,2026-11-23,
@@ -7981,7 +7981,7 @@ ch_6g1mcz4hxw,dazn-3-netherlands.nl,DAZN 3 Netherlands,,nl,active,ch_sz856xzxwa,
 ch_pcdxznfc24,dazn-3-portugal.pt,DAZN 3 Portugal,,pt,active,ch_sz856xzxwa,,Europe/Lisbon,,https://www.elevensports.pt/,2026-11-23,
 ch_5d2xnk6ax9,dazn-3-spain.es,DAZN 3 Spain,,es,active,ch_sz856xzxwa,,Europe/Madrid,,https://www.elevensports.pt/,2026-11-23,
 ch_sz856xzxwa,dazn-3.uk,DAZN 3,DAZN Eleven 3;Eleven 3;Eleven Sports 3;Eleven Extra,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
-ch_t6bwxfetr2,dazn-4-portugal.pt,DAZN 4 Portugal,,pt,active,ch_xcga9xm37x,,Europe/London,,,2026-11-26,
+ch_t6bwxfetr2,dazn-4-portugal.pt,DAZN 4 Portugal,,pt,active,ch_xcga9xm37x,,Europe/Lisbon,,,2026-11-26,2026-12-18
 ch_ve6d3jp5zs,dazn-4-spain.es,DAZN 4 Spain,,es,active,ch_xcga9xm37x,,Europe/Madrid,,https://www.elevensports.pt/,2026-11-23,
 ch_xcga9xm37x,dazn-4.uk,DAZN 4,DAZN Eleven 4;Eleven 4;Eleven Sports 4,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
 ch_p3t23ctrmw,dazn-5-portugal.pt,DAZN 5 Portugal,,pt,active,ch_nfagj2mknq,,Europe/London,,,2026-11-26,
@@ -7999,7 +7999,7 @@ ch_2jp244xcat,dazn-f1.uk,DAZN F1,,uk,active,,,Europe/London,sports,https://www.d
 ch_2qyzra8fw8,dazn-fast.de,DAZN FAST,,de,active,,,Europe/Berlin,sports,,2026-11-23,
 ch_z3mzeqm2m9,dazn-handball-x-pluto-tv.de,DAZN Handball x Pluto TV,,de,active,,,Europe/Berlin,sports,https://pluto.tv/live-tv/dazn-handball-x-pluto-tv-de/details,2026-11-23,
 ch_fa3y99pvab,dazn-heldinnen-x-pluto-tv.de,DAZN Heldinnen x Pluto TV,,de,active,,,Europe/Berlin,sports,https://pluto.tv/live-tv/dazn-heldninnen-x-pluto-tv/details,2026-11-23,
-ch_3ym2sftmmc,dazn-laliga-2.es,DAZN LaLiga 2,,es,active,ch_wnz676cvwb,,Europe/London,,,2026-11-26,
+ch_3ym2sftmmc,dazn-laliga-2.es,DAZN LaLiga 2,,es,active,ch_wnz676cvwb,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_wnz676cvwb,dazn-laliga-2.uk,DAZN LaLiga 2,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_k6kz3dxa6a,dazn-laliga-3.es,DAZN LaLiga 3,,es,active,ch_e1mknwqev8,,Europe/London,,,2026-11-26,
 ch_e1mknwqev8,dazn-laliga-3.uk,DAZN LaLiga 3,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
@@ -8007,7 +8007,7 @@ ch_kvxmdwn39d,dazn-laliga-4.es,DAZN LaLiga 4,,es,active,ch_0wfpwwjk29,,Europe/Lo
 ch_0wfpwwjk29,dazn-laliga-4.uk,DAZN LaLiga 4,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_q3nrff85r6,dazn-laliga-5.es,DAZN LaLiga 5,,es,active,ch_75vxyv11wx,,Europe/London,,,2026-11-26,
 ch_75vxyv11wx,dazn-laliga-5.uk,DAZN LaLiga 5,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
-ch_1wdnh2q8yb,dazn-laliga.es,DAZN LaLiga,,es,active,ch_at7fpxzx31,,Europe/London,,,2026-11-26,
+ch_1wdnh2q8yb,dazn-laliga.es,DAZN LaLiga,,es,active,ch_at7fpxzx31,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_at7fpxzx31,dazn-laliga.uk,DAZN LaLiga,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_med0ghyr9j,dazn-motogp.es,DAZN MotoGP,,es,active,,,Europe/Madrid,sports,,2026-11-24,2026-12-17
 ch_w9ckc37gqz,dazn-pro-league-1-belgium-hd.uk,DAZN Pro League 1 Belgium HD,,uk,active,ch_ff5qcxsd63,,Europe/London,,https://elevensports.be/,2026-11-23,
@@ -9276,7 +9276,7 @@ ch_grxsm2kqyq,espn-plus.us,ESPN+,,us,active,,,America/New_York,,,2026-11-27,2026
 ch_81g51n3atf,espn-premium.ar,ESPN Premium,Fox Sports Premium Argentina,ar,active,,,America/Argentina/Buenos_Aires,sports,http://espn.com.ar/,2026-11-23,
 ch_r8bmjychj0,espn-premium.cl,ESPN Premium,,cl,active,,,America/Santiago,sports,,2026-11-23,
 ch_r62t1es8q4,espn-uhd.nl,ESPN UHD,,nl,active,,,Europe/Amsterdam,sports,https://www.espn.nl/,2026-11-23,
-ch_33hyyz9p1c,espn.au,ESPN,,au,active,,,Europe/London,sports,http://www.espn.com.au/,2026-11-23,
+ch_33hyyz9p1c,espn.au,ESPN,,au,active,,,Australia/Sydney,sports,http://www.espn.com.au/,2026-11-23,2026-12-18
 ch_9jebec4qb3,espn.br,ESPN,ESPN Brasil,br,active,,,America/Sao_Paulo,sports,http://www.espn.com.br/,2026-11-24,
 ch_7f1h9yyfe4,espn.nl,ESPN,ESPN 1,nl,active,,,Europe/Amsterdam,sports,https://www.espn.nl/,2026-11-23,
 ch_fv5nkhyjdc,espn.us,ESPN,,us,active,,,America/New_York,sports,https://espn.com/,2026-11-23,
@@ -17068,7 +17068,7 @@ ch_7sgmv844mm,mtv-vl.be,MTV VL,,be,active,,,Europe/Brussels,entertainment,,2026-
 ch_mpxsw9zv8v,mtv-west.us,MTV West,,us,active,ch_tkpsvyqqq5,,America/Los_Angeles,,http://www.mtv.com/,2026-11-23,
 ch_v7mdwrxgd1,mtv.br,MTV,,br,active,,,America/Sao_Paulo,entertainment,https://www.mtv.com.br/,2026-11-24,
 ch_q8nmwwf2tz,mtv.de,MTV,MTV Germany;MTV DE,de,active,,,Europe/Berlin,entertainment,http://www.mtv.de/,2026-11-23,
-ch_1ckab2477z,mtv.es,MTV,MTV España,es,active,,,America/Toronto,entertainment,http://www.mtv.es/,2026-11-23,
+ch_1ckab2477z,mtv.es,MTV,MTV España,es,active,,,Europe/Madrid,entertainment,http://www.mtv.es/,2026-11-23,2026-12-18
 ch_z94g43k6pg,mtv.fr,MTV,,fr,active,,,Europe/Paris,entertainment,http://www.mtv.fr/,2026-11-23,
 ch_nzsvsq0bca,mtv.ie,MTV,MTV Ireland,ie,active,,,Europe/Dublin,entertainment,http://mtv.ie/,2026-11-24,
 ch_wmct89q33x,mtv.in,MTV,,in,active,,,Asia/Kolkata,entertainment,http://www.mtvindia.com/,2026-11-23,
@@ -17412,7 +17412,7 @@ ch_sj9yt16w1n,national-geographic.in,National Geographic,National Geographic Cha
 ch_z9h069dr30,national-geographic.mx,National Geographic,,mx,active,,,America/Mexico_City,knowledge,https://www.nationalgeographicla.com/,2026-11-24,
 ch_q4sexntwm3,national-geographic.nl,National Geographic,,nl,active,,,Europe/Amsterdam,knowledge,http://www.nationalgeographic.nl/,2026-11-23,
 ch_cv2916qk6t,national-geographic.pl,National Geographic,,pl,active,,,Europe/Warsaw,knowledge,http://www.natgeotv.com/pl,2026-11-23,
-ch_9z24akxwk2,national-geographic.pt,National Geographic,,pt,active,,,Europe/Madrid,knowledge,http://www.natgeo.pt/,2026-11-23,
+ch_9z24akxwk2,national-geographic.pt,National Geographic,,pt,active,,,Europe/Lisbon,knowledge,http://www.natgeo.pt/,2026-11-23,2026-12-18
 ch_19be4xg3ct,national-geographic.uk,National Geographic,National Geographic Channel;Nat Geo,uk,active,,,Europe/London,knowledge,http://natgeotv.com/uk,2026-11-23,
 ch_b3ayr36d3q,national-geographic.us,National Geographic,,us,active,,,America/New_York,knowledge,http://channel.nationalgeographic.com/,2026-11-23,
 ch_bc8gbpzvzy,national-iranian-congress-tv.us,National Iranian Congress TV,تلویزیون کنگره ملی ایرانیان,us,active,,,Asia/Tehran,news,https://iraniancongress.com,2026-11-23,
@@ -18283,7 +18283,7 @@ ch_9vr61p7gmb,nickelodeon-ukraine-pluto-tv.ua,Nickelodeon Ukraine Pluto TV,Ні�
 ch_rsbk16fz8d,nickelodeon-wallonia.be,Nickelodeon Wallonia,,be,active,,,Europe/Brussels,kids,http://fr.nickelodeon.be/,2026-11-23,
 ch_anz88hkn8h,nickelodeon-west-hd.us,Nickelodeon West HD,,us,active,ch_4mbptcc25t,,America/Los_Angeles,,http://www.nick.com/,2026-11-23,
 ch_vejqy94yrx,nickelodeon-west.us,Nickelodeon West,,us,active,ch_4mbptcc25t,,America/Los_Angeles,,http://www.nick.com/,2026-11-23,
-ch_bjgq7tt35m,nickelodeon.au,Nickelodeon,,au,active,,,America/Toronto,kids,http://www.nick.com.au/,2026-11-24,
+ch_bjgq7tt35m,nickelodeon.au,Nickelodeon,,au,active,,,Australia/Sydney,kids,http://www.nick.com.au/,2026-11-24,2026-12-18
 ch_psmjaqr9pc,nickelodeon.de,Nickelodeon,Nick Germany,de,active,,,Europe/Berlin,kids,http://www.nick.de/,2026-11-23,
 ch_cvcmedstby,nickelodeon.es,Nickelodeon,,es,active,,,Europe/Madrid,kids,http://www.nickelodeon.es/,2026-11-23,
 ch_cbj19tf6kj,nickelodeon.fr,Nickelodeon,Nickelodéon,fr,active,,,Europe/Paris,kids,http://www.nickelodeon.fr/,2026-11-23,
@@ -18841,7 +18841,7 @@ ch_rzt0r5xvb3,odesa-live.ua,Odesa.Live,GTV,ua,active,,,Europe/Kyiv,news,https://
 ch_bemkke6dzk,odisea-tv.cl,Odisea TV,,cl,active,,,America/Santiago,general,https://radioodisea.cl/,2026-11-24,
 ch_f9rfpk44qg,odisea.es,Odisea,,es,active,,,Europe/Madrid,knowledge,http://odisea.es/,2026-11-23,
 ch_mr1sc0prhf,odisha-tv.in,Odisha TV,ଓଡ଼ିଶା ଟିଭି;OTV,in,active,,,Asia/Kolkata,knowledge,https://odishatv.in/,2026-11-23,
-ch_z7a3m9jf3m,odisseia.pt,Odisseia,Canal Odisseia,pt,active,,,Europe/Madrid,knowledge,http://odisseia.pt/,2026-11-23,
+ch_z7a3m9jf3m,odisseia.pt,Odisseia,Canal Odisseia,pt,active,,,Europe/Lisbon,knowledge,http://odisseia.pt/,2026-11-23,2026-12-18
 ch_zpyc69snw9,odyssey.ca,Odyssey,,ca,active,,,America/Toronto,knowledge,http://odysseytv.ca/,2026-11-23,
 ch_q97mx9d1dj,oe24-tv.at,oe24.TV,,at,active,,,Europe/Vienna,news,https://www.oe24.at/,2026-11-23,
 ch_qpf5yn4mag,oeins.de,Oeins,,de,active,,,Europe/Berlin,music,https://oeins.de/,2026-11-23,
@@ -24843,7 +24843,7 @@ ch_x4v1btaqee,sovetskoe-kino.ru,Sovetskoe Kino,Советское Кино,ru,ac
 ch_1w79te292z,soweto-tv.za,Soweto TV,,za,active,,,Africa/Johannesburg,entertainment,https://www.sowetotv.co.za/,2026-11-23,
 ch_e4p9cq224g,soyuzny.ru,Soyuzny,Союзный,ru,active,,,Europe/Moscow,general,https://soyuzny.media/,2026-11-23,
 ch_fmqzs49yk8,sp-tv-online.py,SP TV Online,,py,active,,,America/Asuncion,general,,2026-11-23,
-ch_800163avws,space-alternate.ar,Space Alternate,,ar,active,ch_n58jfd4a1a,,America/New_York,,https://canalspacela.com/,2026-11-24,
+ch_800163avws,space-alternate.ar,Space Alternate,,ar,active,ch_n58jfd4a1a,,America/Argentina/Buenos_Aires,,https://canalspacela.com/,2026-11-24,2026-12-18
 ch_2pehrpwns4,space-brazil.br,Space Brazil,,br,active,ch_n58jfd4a1a,,America/Sao_Paulo,,https://canalspacela.com/,2026-11-24,
 ch_q0hx0hxnye,space-channel.us,Space Channel,,us,active,,,America/Chicago,knowledge,https://spacechannel.com/,2026-11-23,
 ch_hswd9crrft,space-city-home-network.us,Space City Home Network,,us,active,,,America/Chicago,sports,,2026-11-27,2026-12-17
@@ -24854,7 +24854,7 @@ ch_wtekn96659,space-science-now.us,Space Science Now,,us,active,,,America/New_Yo
 ch_x752mj15d7,space-shower-tv.jp,Space Shower TV,スペースシャワーＴＶ,jp,active,,,Asia/Tokyo,music,http://www.spaceshowertv.com/,2026-11-23,
 ch_n6cmvw2kk9,space-south.ar,Space South,,ar,active,ch_n58jfd4a1a,,America/New_York,,https://canalspacela.com/,2026-11-24,
 ch_g3ggevn16f,space-tv.az,Space TV,,az,active,,,Asia/Baku,general,https://spacetv.az/,2026-11-23,
-ch_n58jfd4a1a,space.ar,Space,,ar,active,,,America/New_York,,https://canalspacela.com/,2026-11-23,
+ch_n58jfd4a1a,space.ar,Space,,ar,active,,,America/Argentina/Buenos_Aires,,https://canalspacela.com/,2026-11-23,2026-12-18
 ch_jht9d1324n,spaco-8.us,SPACO 8,,us,active,,,America/New_York,general,https://shirleymedia.org/channel-8/,2026-11-23,
 ch_rpcpv6fs72,spaco-9.us,SPACO 9,,us,active,,,America/New_York,knowledge,https://shirleymedia.org/channel-9/,2026-11-23,
 ch_0c64re5drd,spaco-99.us,SPACO 99,,us,active,,,America/New_York,news,https://shirleymedia.org/channel-99/,2026-11-23,
@@ -27830,7 +27830,7 @@ ch_z0fgz8x7gc,tnt-sports-premium-argentina.ar,TNT Sports Premium Argentina,,ar,a
 ch_6k20c8ar38,tnt-sports-premium-argentinahd.ar,TNT Sports Premium ArgentinaHD,,ar,active,ch_b65bbszr3y,,America/Argentina/Buenos_Aires,,,2026-11-24,
 ch_b65bbszr3y,tnt-sports-premium.cl,TNT Sports Premium,,cl,active,,,America/Santiago,sports,,2026-11-23,
 ch_sdq6cj8jt3,tnt-sports-ultimate.uk,TNT Sports Ultimate,,uk,active,,,Europe/London,sports,https://sport.bt.com/,2026-11-23,
-ch_zff481z15t,tnt-sports.ar,TNT Sports,,ar,active,,,America/Santiago,sports,https://tntsports.com.ar/,2026-11-23,
+ch_zff481z15t,tnt-sports.ar,TNT Sports,,ar,active,,,America/Argentina/Buenos_Aires,sports,https://tntsports.com.ar/,2026-11-23,2026-12-18
 ch_bw4csb8vad,tnt-sports.br,TNT Sports,TNT Sports Brasil,br,active,,,America/Sao_Paulo,sports,https://tntsports.com.br/,2026-11-23,
 ch_prrvzxe39v,tnt-sports.cl,TNT Sports,CDF,cl,active,,,America/Santiago,sports,https://www.tntsports.cl/,2026-11-23,
 ch_zc3gwemnm7,tnt-sports.mx,TNT Sports,,mx,active,,,America/Mexico_City,sports,https://tntsports.com.mx/,2026-11-23,
