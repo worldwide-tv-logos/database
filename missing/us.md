@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1753 of 5034 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1753 of 5035 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -2086,6 +2086,7 @@
 | `ch_e9vw7rht15` | Pelis y Popcorn | PelisyPopcorn.us |
 | `ch_s3d4jhr8sp` | Penfield TV Government Access Channel | PenfieldTVGovernmentAccessChannel.us |
 | `ch_sexvqgsma9` | Pensacola Hagler-Mason Conference Room | PensacolaHaglerMasonConferenceRoom.us |
+| `ch_y8pz4fvnab` | Penthouse Passion |  |
 | `ch_vvr9d93f3w` | PeopleTV Atlanta | PeopleTVAtlanta.us |
 | `ch_vs6279bch0` | Peoria Channel 11 | PeoriaChannel11.us |
 | `ch_2r1x3cc7m2` | Persian Bazaar TV | PersianBazaarTV.us |

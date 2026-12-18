@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-307 of 508 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+310 of 508 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -59,9 +59,6 @@
 | `ch_s6vndscxg1` | Chavo TV | ChavoTV.co |
 | `ch_dmqv80ygce` | Citara TV | CitaraTV.co |
 | `ch_2ar3a3wwa6` | Claro Musica TV | ClaroMusicaTV.co |
-| `ch_a67dm6ndpv` | Claro Sports 1 | ClaroSports1.co |
-| `ch_eqawxext7j` | Claro Sports 2 | ClaroSports2.co |
-| `ch_6gfxxy2eh5` | Cliente Claro | ClienteClaro.co |
 | `ch_ykppsfwz23` | CMB Television | CMBTelevision.co |
 | `ch_xssg6ee51p` | CNC Boyaca | CNCBoyaca.co |
 | `ch_vc03bfxbns` | CNC HD Online | CNCHDOnline.co |
