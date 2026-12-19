@@ -5122,6 +5122,7 @@ ch_87esw2jahr,cbbc.ie,CBBC,,ie,active,,,Europe/Dublin,kids,,2026-11-23,
 ch_rc2nm34g3w,cbbc.uk,CBBC,,uk,active,,,Europe/London,kids,https://www.bbc.co.uk/tv/cbbc,2026-11-23,
 ch_c7ac6nk9bx,cbc-canal-8.py,CBC Canal 8,,py,active,,,America/Asuncion,general,,2026-11-23,
 ch_rh691tqa7d,cbc-kids.ca,CBC Kids,,ca,active,,,America/Toronto,kids,https://www.cbc.ca/kids/,2026-11-23,
+ch_5vmgne8tqq,cbc-news-explore.ca,CBC News Explore,,ca,active,,,America/Toronto,news,https://www.cbc.ca/news,2026-12-19,
 ch_82jens5v5e,cbc-news-network.ca,CBC News Network,,ca,active,,,America/Toronto,news,http://www.cbc.ca/programguide/daily/today/cbc_news_network/,2026-11-23,
 ch_e40h0e91nn,cbc-sofra.eg,CBC Sofra,سي بي سي سفرة,eg,active,,,Africa/Cairo,lifestyle,https://sofra.cbc-eg.com/,2026-11-23,
 ch_hzhwsh97mz,cbc-television-cbat-dt.ca,CBC Television CBAT-DT,,ca,active,ch_a4nzye3kte,,America/Moncton,,https://www.cbc.ca/television,2026-11-23,
@@ -15722,7 +15723,7 @@ ch_7r8dg35sjs,media-turk-tv.az,Media Turk TV,Media Türk TV,az,active,,,Asia/Bak
 ch_f04c6wd079,media-tv.it,Media TV,,it,active,,,Europe/Rome,general,https://www.media-tv.it/,2026-11-23,
 ch_j5xg7nna4j,media-tv.pe,Media TV,,pe,active,,,America/Lima,general,http://www.opencaster.com/mediatvperu,2026-11-23,
 ch_t7r49y9kye,media24.it,MEDIA24,,it,active,,,Europe/Rome,general,https://media24tv.it/,2026-11-23,
-ch_qezh0n3n58,mediaset-extra.it,Mediaset Extra,,it,active,,,Europe/Rome,,https://www.mediasetinfinity.mediaset.it/,2026-11-26,
+ch_qezh0n3n58,mediaset-extra.it,Mediaset Extra,,it,active,,,Europe/Rome,entertainment,https://www.mediasetinfinity.mediaset.it/,2026-11-26,2026-12-19
 ch_vahdbm9qcd,mediaset-italia-australia.au,Mediaset Italia Australia,,au,active,ch_eg4w291nqt,,Australia/Sydney,,https://mediasetitalia.com/,2026-11-23,
 ch_s099q26n5g,mediaset-italia-usa.us,Mediaset Italia USA,,us,active,ch_eg4w291nqt,,America/New_York,,https://mediasetitalia.com/,2026-11-23,
 ch_q0r5wpwg8h,mediaset-italia.be,Mediaset Italia,,be,active,,,Europe/Brussels,general,,2026-11-24,2026-12-17
