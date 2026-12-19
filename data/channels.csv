@@ -2850,7 +2850,7 @@ ch_ce8t1g0r2g,bein-sports-1-australia.au,beIN Sports 1 Australia,,au,active,ch_w
 ch_y686wefeh3,bein-sports-1-english.qa,beIN Sports 1 English,,qa,active,ch_wkk73b1zbc,,Asia/Qatar,,,2026-11-26,
 ch_zgzts4cf7m,bein-sports-1-france.fr,beIN Sports 1 France,beIN Sports 1,fr,active,ch_wkk73b1zbc,,Asia/Qatar,,https://www.beinsports.com/fr-fr/,2026-11-26,2026-11-26
 ch_wkk73b1zbc,bein-sports-1.qa,beIN Sports 1,,qa,active,,,Asia/Qatar,sports,http://www.beinsports.com/ar/,2026-11-23,
-ch_86f2bp0dxv,bein-sports-2-australia.au,beIN Sports 2 Australia,,au,active,ch_p8a75h2adv,,Asia/Qatar,,https://www.beinsports.com/en-au/,2026-11-26,
+ch_86f2bp0dxv,bein-sports-2-australia.au,beIN Sports 2 Australia,,au,active,ch_p8a75h2adv,,Australia/Sydney,,https://www.beinsports.com/en-au/,2026-11-26,2026-12-19
 ch_vsc4qe0d2b,bein-sports-2-english.qa,beIN Sports 2 English,,qa,active,ch_p8a75h2adv,,Asia/Qatar,,,2026-11-26,
 ch_p9prt7mv54,bein-sports-2-france.fr,beIN Sports 2 France,beIN Sports 2,fr,active,ch_p8a75h2adv,,Asia/Qatar,,https://www.beinsports.com/fr-fr/,2026-11-26,2026-11-26
 ch_p8a75h2adv,bein-sports-2.qa,beIN Sports 2,,qa,active,,,Asia/Qatar,sports,http://www.beinsports.com/ar/,2026-11-23,
@@ -7990,7 +7990,7 @@ ch_ve6d3jp5zs,dazn-4-spain.es,DAZN 4 Spain,,es,active,ch_xcga9xm37x,,Europe/Madr
 ch_xcga9xm37x,dazn-4.uk,DAZN 4,DAZN Eleven 4;Eleven 4;Eleven Sports 4,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
 ch_p3t23ctrmw,dazn-5-portugal.pt,DAZN 5 Portugal,,pt,active,ch_nfagj2mknq,,Europe/Lisbon,,,2026-11-26,2026-12-18
 ch_nfagj2mknq,dazn-5.uk,DAZN 5,DAZN Eleven 5;Eleven 5;Eleven Sports 5,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
-ch_tg53y937q9,dazn-6-portugal.pt,DAZN 6 Portugal,,pt,active,ch_dzd9y0b497,,Europe/London,,,2026-11-26,
+ch_tg53y937q9,dazn-6-portugal.pt,DAZN 6 Portugal,,pt,active,ch_dzd9y0b497,,Europe/Lisbon,,,2026-11-26,2026-12-19
 ch_dzd9y0b497,dazn-6.uk,DAZN 6,DAZN Eleven 6;Eleven 6;Eleven Sports 6,uk,active,,,Europe/London,sports,https://www.elevensports.pt/,2026-11-23,
 ch_w2ednkde2r,dazn-baloncesto-2.es,DAZN Baloncesto 2,,es,active,ch_dd4kykhdsh,,Europe/Madrid,,,2026-11-24,2026-12-17
 ch_n2w3xrk36c,dazn-baloncesto-3.es,DAZN Baloncesto 3,,es,active,ch_dd4kykhdsh,,Europe/Madrid,,,2026-11-24,2026-12-17
@@ -8007,7 +8007,7 @@ ch_3ym2sftmmc,dazn-laliga-2.es,DAZN LaLiga 2,,es,active,ch_wnz676cvwb,,Europe/Ma
 ch_wnz676cvwb,dazn-laliga-2.uk,DAZN LaLiga 2,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_k6kz3dxa6a,dazn-laliga-3.es,DAZN LaLiga 3,,es,active,ch_e1mknwqev8,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_e1mknwqev8,dazn-laliga-3.uk,DAZN LaLiga 3,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
-ch_kvxmdwn39d,dazn-laliga-4.es,DAZN LaLiga 4,,es,active,ch_0wfpwwjk29,,Europe/London,,,2026-11-26,
+ch_kvxmdwn39d,dazn-laliga-4.es,DAZN LaLiga 4,,es,active,ch_0wfpwwjk29,,Europe/Madrid,,,2026-11-26,2026-12-19
 ch_0wfpwwjk29,dazn-laliga-4.uk,DAZN LaLiga 4,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_q3nrff85r6,dazn-laliga-5.es,DAZN LaLiga 5,,es,active,ch_75vxyv11wx,,Europe/London,,,2026-11-26,
 ch_75vxyv11wx,dazn-laliga-5.uk,DAZN LaLiga 5,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
@@ -11047,7 +11047,7 @@ ch_x9psj103yn,global-television-network-cktn-tv.ca,Global Television Network CKT
 ch_s29y871zfx,global-television-network-ckws-dt.ca,Global Television Network CKWS-DT,,ca,active,ch_kkhpwybgc8,,America/Toronto,,https://www.globaltv.com/,2026-11-23,
 ch_h1mg1p8dfp,global-television-network-ckws-tv.ca,Global Television Network CKWS-TV,,ca,active,ch_kkhpwybgc8,,America/Toronto,,https://www.globaltv.com/,2026-11-23,
 ch_zs027psa3f,global-television-network-k36dk-d.ca,Global Television Network K36DK-D,,ca,active,ch_kkhpwybgc8,,America/Denver,,https://www.globaltv.com/,2026-11-23,
-ch_kkhpwybgc8,global-television-network.ca,Global Television Network,Global;Global TV,ca,active,,,America/Toronto,,https://www.globaltv.com/,2026-11-23,
+ch_kkhpwybgc8,global-television-network.ca,Global Television Network,Global;Global TV,ca,active,,,America/Toronto,general,https://www.globaltv.com/,2026-11-23,2026-12-19
 ch_tm9f2hh5hc,global-television.bd,Global Television,,bd,active,,,Asia/Dhaka,music,https://www.globaltvbd.com/,2026-11-23,
 ch_m3wx8bvqq3,global-television.co,Global Television,Global Televisión,co,active,,,America/Bogota,general,https://www.globaltv.com.co/,2026-11-24,
 ch_8abxkeseg6,global-trekker.sg,Global Trekker,,sg,active,,,Asia/Singapore,knowledge,https://www.globaltrekker.org/,2026-11-23,
@@ -21250,7 +21250,7 @@ ch_wf0y96wxb5,pongalo-novelaclub.us,Pongalo Novelaclub,,us,active,,,America/New_
 ch_7k5fnffraa,pop-92-3-fm.ve,Pop 92.3 FM,,ve,active,,,America/Caracas,music,https://supertrendy.net/pop-fm/,2026-11-24,
 ch_vj3m4nrd57,pop-au.au,Pop AU,,au,active,ch_y5kgaqbetv,,Australia/Sydney,,https://www.popfun.co.uk/,2026-11-23,
 ch_tgp1a3rq3q,pop-economy.it,Pop Economy,,it,active,,,Europe/Rome,news,https://www.popeconomy.tv/,2026-11-23,
-ch_e1dxt8y88t,pop-max.uk,Pop Max,,uk,active,,,Europe/London,,https://www.popmax.co.uk/,2026-11-23,
+ch_e1dxt8y88t,pop-max.uk,Pop Max,,uk,active,,,Europe/London,kids,https://www.popmax.co.uk/,2026-11-23,2026-12-19
 ch_tvka4sjxjb,pop-pakistan.pk,Pop Pakistan,,pk,active,,,Asia/Karachi,,,2026-11-23,
 ch_d379mxyp2q,pop-tv.si,POP TV,,si,active,,,Europe/Ljubljana,,https://pro-plus.si/,2026-11-23,
 ch_w0s7v5ddfb,pop-up.uk,Pop Up,,uk,active,,,Europe/London,kids,https://pop.co.uk/,2026-11-23,
@@ -24200,7 +24200,7 @@ ch_9tteqt7br3,siauliu-tv.lt,Siauliu TV,Šiaulių TV,lt,active,,,Europe/Vilnius,,
 ch_sgjyfp9zfd,sic-alta-definicao.pt,SIC Alta Definicao,SIC Alta Definição,pt,active,,,Europe/Lisbon,,https://opto.sic.pt/,2026-11-23,
 ch_5z8p386tjk,sic-caras.pt,SIC Caras,,pt,active,,,Europe/Lisbon,entertainment,https://siccaras.pt/,2026-11-23,2026-12-17
 ch_nvxgdayqr1,sic-internacional-africa.pt,SIC Internacional Africa,SIC Internacional África,pt,active,,,Europe/Lisbon,,https://www.sic.pt/internacional,2026-11-23,
-ch_bdcrh0b2yq,sic-internacional.pt,SIC Internacional,,pt,active,,,Europe/Lisbon,,https://www.sic.pt/internacional,2026-11-23,
+ch_bdcrh0b2yq,sic-internacional.pt,SIC Internacional,,pt,active,,,Europe/Lisbon,general,https://www.sic.pt/internacional,2026-11-23,2026-12-19
 ch_aye9w00wnh,sic-k.pt,SIC K,,pt,active,,,Europe/Lisbon,kids,https://sickapa.pt/,2026-11-23,2026-12-17
 ch_5630vvgqmq,sic-mulher.pt,SIC Mulher,,pt,active,,,Europe/Lisbon,lifestyle,https://sicmulher.pt/,2026-11-23,2026-12-17
 ch_je24n1zt2y,sic-noticias.pt,SIC Noticias,SIC Notícias,pt,active,,,Europe/Lisbon,news,https://sicnoticias.pt/,2026-11-23,
@@ -26685,7 +26685,7 @@ ch_2qh0k77k8x,telemusica-tv.co,Telemusica TV,Telemúsica TV,co,active,,,America/
 ch_r2pedp0fkq,telemusik-senegal.sn,TeleMusik Senegal,TeleMusik Sénégal,sn,active,,,Africa/Dakar,music,https://www.telemusik.tv/,2026-11-23,
 ch_nqcpxznaz2,telenantes.fr,Telenantes,Télénantes,fr,active,,,Europe/Paris,general,https://telenantes.ouest-france.fr/,2026-11-23,2026-12-17
 ch_9jkrrs2435,telenet-television.co,Telenet Television,Telenet Televisión,co,active,,,America/Bogota,entertainment,,2026-11-24,
-ch_458vengvvq,teleninos.ca,TeleNinos,TeleNiños,ca,active,,,America/Toronto,,http://teleninos.ca/,2026-11-23,
+ch_458vengvvq,teleninos.ca,TeleNinos,TeleNiños,ca,active,,,America/Toronto,kids,http://teleninos.ca/,2026-11-23,2026-12-19
 ch_29ks3kyfey,telenor-sports-13.no,Telenor Sports 13,,no,active,,,Europe/Oslo,sports,,2026-11-23,
 ch_h25p5m99z4,telenorba.it,Telenorba,,it,active,,,Europe/Rome,general,https://norbaonline.it/,2026-11-23,
 ch_fweze4phwx,telenord.ar,Telenord,,ar,active,,,America/Argentina/Cordoba,,https://www.telenord.com.ar/,2026-11-24,
@@ -27794,10 +27794,10 @@ ch_rnwt3aypcq,tnt-baltic.ee,TNT Baltic,,ee,active,ch_th4x7z0gaj,,Europe/Tallinn,
 ch_cxnqeqtd5v,tnt-cyprus.cy,TNT Cyprus,ТНТ Cyprus,cy,active,,,Asia/Nicosia,entertainment,,2026-11-23,
 ch_v0cx2bchyb,tnt-international.ru,TNT International,ТНТ International,ru,active,,,Europe/Moscow,entertainment,http://tnt-online.ru/,2026-11-23,
 ch_58maj0tepx,tnt-latin-america-argentina.ar,TNT Latin America Argentina,,ar,active,ch_s556n6pt60,,America/Argentina/Buenos_Aires,,http://www.tntla.com/,2026-11-23,
-ch_20rxtgmykk,tnt-latin-america-argentinahd.ar,TNT Latin America ArgentinaHD,,ar,active,ch_s556n6pt60,,America/New_York,,http://www.tntla.com/,2026-11-23,
+ch_20rxtgmykk,tnt-latin-america-argentinahd.ar,TNT Latin America ArgentinaHD,,ar,active,ch_s556n6pt60,,America/Argentina/Buenos_Aires,,http://www.tntla.com/,2026-11-23,2026-12-19
 ch_va6ajg6mgk,tnt-latin-america-brazil.br,TNT Latin America Brazil,,br,active,ch_s556n6pt60,,America/Sao_Paulo,,http://www.tntla.com/,2026-11-23,
 ch_6sz0v0zpqg,tnt-latin-america-chile.cl,TNT Latin America Chile,,cl,active,ch_s556n6pt60,,America/Santiago,,http://www.tntla.com/,2026-11-23,
-ch_qd5t2ph0ec,tnt-latin-america-chilehd.cl,TNT Latin America ChileHD,,cl,active,ch_s556n6pt60,,America/New_York,,http://www.tntla.com/,2026-11-23,
+ch_qd5t2ph0ec,tnt-latin-america-chilehd.cl,TNT Latin America ChileHD,,cl,active,ch_s556n6pt60,,America/Santiago,,http://www.tntla.com/,2026-11-23,2026-12-19
 ch_086mh5cjka,tnt-latin-america-colombia.co,TNT Latin America Colombia,,co,active,ch_s556n6pt60,,America/Bogota,,http://www.tntla.com/,2026-11-23,
 ch_sadvy2742z,tnt-latin-america-mexico.mx,TNT Latin America Mexico,,mx,active,ch_s556n6pt60,,America/Mexico_City,,http://www.tntla.com/,2026-11-23,
 ch_xyyf3s0hbt,tnt-latin-america-pacific.us,TNT Latin America Pacific,,us,active,ch_s556n6pt60,,America/New_York,,http://www.tntla.com/,2026-11-23,
@@ -27999,7 +27999,7 @@ ch_w52z290rk6,trace-xmas.uk,Trace Xmas,,uk,active,,,Europe/London,music,https://
 ch_0hxkfeymh4,trailer-park-boys-the-swearnet-show.us,Trailer Park Boys: The SwearNet Show,,us,active,,,America/New_York,,https://watch.plex.tv/live-tv/channel/trailer-park-boys-the-swearnet-show,2026-11-23,
 ch_nm11f6sde2,trailers-de.es,Trailers DE,,es,active,ch_8kkr2d3nmw,,Europe/Berlin,,https://lovetvchannels.com/en/our-channels/#trailers,2026-11-23,
 ch_k8wyt58aw6,trailers-fr.fr,Trailers FR,,fr,active,ch_8kkr2d3nmw,,Europe/Paris,,https://lovetvchannels.com/en/our-channels/#trailers,2026-11-23,
-ch_mx9nz3jex0,trailers-from-hell.us,Trailers From Hell,,us,active,,,America/New_York,,https://trailersfromhell.com/,2026-11-23,
+ch_mx9nz3jex0,trailers-from-hell.us,Trailers From Hell,,us,active,,,America/New_York,movies,https://trailersfromhell.com/,2026-11-23,2026-12-19
 ch_z9gjf8zz00,trailers-it.it,Trailers IT,,it,active,ch_8kkr2d3nmw,,Europe/Rome,,https://lovetvchannels.com/en/our-channels/#trailers,2026-11-23,
 ch_avbayeyqc5,trailers-uk.es,Trailers UK,,es,active,ch_8kkr2d3nmw,,Europe/London,,https://lovetvchannels.com/en/our-channels/#trailers,2026-11-23,
 ch_8kkr2d3nmw,trailers.es,Trailers,,es,active,,,Europe/Madrid,news,https://lovetvchannels.com/en/our-channels/#trailers,2026-11-23,
@@ -29151,7 +29151,7 @@ ch_dv0c03qypn,tv5-artigas.uy,TV5 Artigas,,uy,active,,,America/Montevideo,general
 ch_z0gq3bzw1r,tv5-kannada.in,TV5 Kannada,,in,active,,,Asia/Kolkata,news,https://tv5kannada.com/,2026-11-23,
 ch_bpxwemveta,tv5-linares.cl,TV5 Linares,,cl,active,,,America/Santiago,,https://www.tv5.cl/,2026-11-24,
 ch_wctswbv2cx,tv5-monde-usa.fr,TV5 Monde USA,TV5 Monde États-Unis,fr,active,,,Europe/Paris,general,http://usa.tv5monde.com/,2026-11-23,
-ch_vqyh5rr8vp,tv5-monde.fr,TV5 Monde,TV5,fr,active,,,Europe/Paris,,http://www.tv5monde.com/,2026-11-23,
+ch_vqyh5rr8vp,tv5-monde.fr,TV5 Monde,TV5,fr,active,,,Europe/Paris,general,http://www.tv5monde.com/,2026-11-23,2026-12-19
 ch_xcqbe8jfas,tv5-monteria.co,TV5 Monteria,TV5 Montería,co,active,,,America/Bogota,general,,2026-11-24,
 ch_eq7v2g94rb,tv5-news.in,TV5 News,,in,active,,,Asia/Kolkata,news,http://www.tv5news.in/,2026-11-23,
 ch_79pyev7cdp,tv5-quebec-canada.ca,TV5 Quebec Canada,TV5 Québec Canada;TV5;TV5 Québec,ca,active,,,America/Toronto,,http://tv5unis.ca/,2026-11-23,
