@@ -1,21 +1,25 @@
 # Canada: channels without a logo
 
-309 of 618 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+309 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_sbpmpqx9mj` | 5AAB TV | 5AABTV.ca |
 | `ch_368zc6bzhc` | Afghan Nobel Movies | AfghanNobelMovies.ca |
 | `ch_ta9eakfnvy` | Afghan Nobel TV | AfghanNobelTV.ca |
+| `ch_775z0mjmjs` | Afroglobal Television | AfroglobalTelevision.ca |
 | `ch_yfvd7p5015` | All TV | AllTV.ca |
 | `ch_w9m6d3zg7q` | AMG TV | AMGTV.ca |
 | `ch_etrfpyqyxg` | Apna Punjab TV | ApnaPunjabTV.ca |
 | `ch_1h5f2ddvya` | APTN Languages | APTNLanguages.ca |
 | `ch_cejdakq5a7` | Aquarium Channel English | AquariumChannelEnglish.ca |
 | `ch_ez1bphffhf` | Aquarium Channel French | AquariumChannelFrench.ca |
+| `ch_53gmg218e7` | ATN &TV | ATNTV.ca |
 | `ch_6402sb5w7f` | ATN Aapka Colors | ATNAapkaColors.ca |
 | `ch_hh9k5c5ky5` | ATN Aastha TV | ATNAasthaTV.ca |
+| `ch_fn0673g90j` | ATN ABP News | ATNABPNews.ca |
 | `ch_w4fmrrzxxb` | ATN ABP Sanjha | ATNABPSanjha.ca |
+| `ch_zvr3cghg83` | ATN Alpha Punjabi | ATNAlphaPunjabi.ca |
 | `ch_9d1gqzk0rj` | ATN ARY Digital | ATNARYDigital.ca |
 | `ch_kwfw2arrn7` | ATN ARY Musik | ATNARYMusik.ca |
 | `ch_523dkgtzsc` | ATN ARY News | ATNARYNews.ca |
@@ -23,6 +27,7 @@
 | `ch_97662qpaw2` | ATN B4U Movies | ATNB4UMovies.ca |
 | `ch_wcmjge6mry` | ATN B4U Music | ATNB4UMusic.ca |
 | `ch_8r48sw5001` | ATN B4U Plus | ATNB4UPlus.ca |
+| `ch_evem1zf5b6` | ATN Bangla | ATNBangla.ca |
 | `ch_5dan6rszhj` | ATN Brit Asia TV | ATNBritAsiaTV.ca |
 | `ch_cdhpev4k8g` | ATN Colors Bangla | ATNColorsBangla.ca |
 | `ch_5wt2d3wk4e` | ATN Colors Marathi | ATNColorsMarathi.ca |
@@ -37,6 +42,7 @@
 | `ch_h5faxajk7b` | ATN IBC Tamil | ATNIBCTamil.ca |
 | `ch_q9fpvzet5d` | ATN Jaya TV | ATNJayaTV.ca |
 | `ch_7d4m7q696j` | ATN Max 2 | ATNMax2.ca |
+| `ch_ehw5287caw` | ATN MTV India | ATNMTVIndia.ca |
 | `ch_b2rypwym02` | ATN News | ATNNews.ca |
 | `ch_b08bbkn1fk` | ATN News 18 | ATNNews18.ca |
 | `ch_m4g27pvndh` | ATN Punjabi 5 | ATNPunjabi5.ca |
@@ -46,9 +52,12 @@
 | `ch_212nb9r4wc` | ATN Set Max | ATNSetMax.ca |
 | `ch_tsx2hf95hq` | ATN Sikh Channel | ATNSikhChannel.ca |
 | `ch_5r99wg7hs6` | ATN Sony Aath | ATNSonyAath.ca |
+| `ch_byq0hw32ww` | ATN SVBC | ATNSVBC.ca |
 | `ch_2qk6y08kwv` | ATN Tamil Plus | ATNTamilPlus.ca |
 | `ch_qq8f2mwntq` | ATN Times Now | ATNTimesNow.ca |
 | `ch_sgmsp2h819` | ATN Urdu | ATNUrdu.ca |
+| `ch_0bfzfx72b4` | ATN Vijay TV | ATNVijayTV.ca |
+| `ch_r59xetmgvz` | ATN Zee Punjabi | ATNZeePunjabi.ca |
 | `ch_akftcsde7v` | ATN Zoom | ATNZoom.ca |
 | `ch_dnp4pfsvc1` | Ava TV | AvaTV.ca |
 | `ch_a6gm1m6v75` | Avis de recherche | Avisderecherche.ca |
@@ -69,6 +78,7 @@
 | `ch_cdc1xk9dyz` | Canal M | CanalM.ca |
 | `ch_3nq5at4gkt` | CanBangla TV | CanBanglaTV.ca |
 | `ch_fbe5xnzh8m` | CB24TV | CB24TV.ca |
+| `ch_5vmgne8tqq` | CBC News Explore |  |
 | `ch_72rnbtay24` | CBN | CBN.ca |
 | `ch_0qk4zcr4wf` | CBS Sports Network Canada | CBSSportsNetworkCanada.ca |
 | `ch_0yp025add9` | Channel Punjabi | ChannelPunjabi.ca |
@@ -82,6 +92,7 @@
 | `ch_e061cwcgdj` | CityNews Winnipeg | CityNewsWinnipeg.ca |
 | `ch_q51rh8h4s2` | Classical FM | ClassicalFM.ca |
 | `ch_jx662w4vpg` | Classique TV | ClassiqueTV.ca |
+| `ch_6c9ts4t58j` | Commonwealth Broadcasting Network | CommonwealthBroadcastingNetwork.ca |
 | `ch_0z0df2j0xe` | CTB TV | CTBTV.ca |
 | `ch_2x3c8nyb8e` | CTV 2 Alberta | CTV2Alberta.ca |
 | `ch_1jc2xtmqfb` | DesheBideshe TV | DesheBidesheTV.ca |
@@ -89,6 +100,7 @@
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |
 | `ch_eg731addy6` | GH Canada TV | GHCanadaTV.ca |
+| `ch_hfg14e3xz5` | Greek Music Channel | GreekMusicChannel.ca |
 | `ch_0671ntfdq4` | GTN Canada | GTNCanada.ca |
 | `ch_9w4f1e4ger` | GurSikh Sabha TV | GurSikhSabhaTV.ca |
 | `ch_c9gdt7qr0d` | Halla Bol! Kids TV | HallaBolKidsTV.ca |
@@ -126,6 +138,7 @@
 | `ch_8x13bez32d` | LTT TV | LTTTV.ca |
 | `ch_q9pkx83m4z` | Merit TV | MeritTV.ca |
 | `ch_p8m1ep3n2e` | Miracle Channel | MiracleChannel.ca |
+| `ch_w2azvthrc5` | Momo Kids | MomoKids.ca |
 | `ch_zsefqbyw05` | Montreal Greek TV | MontrealGreekTV.ca |
 | `ch_625qehx7dr` | NACTV | NACTV.ca |
 | `ch_cxb7vrkgtx` | Neepawa Access TV | NeepawaAccessTV.ca |
@@ -181,6 +194,7 @@
 | `ch_5gvz0gv0ec` | Shaw Pay Per View 8 | ShawPayPerView8.ca |
 | `ch_pwve7v0nw3` | Sikh Spiritual Centre Rexdale | SikhSpiritualCentreRexdale.ca |
 | `ch_27eq0pt43z` | Sohail TV | SohailTV.ca |
+| `ch_59w42wtnp1` | SportPlus | SportPlus.ca |
 | `ch_tstnwzjrvk` | Stingray All Day Party! | StingrayAllDayParty.ca |
 | `ch_eytshwevzw` | Stingray Alt Country Americana | StingrayAltCountryAmericana.ca |
 | `ch_6mzkkpv29d` | Stingray Alt Rock Classics | StingrayAltRockClassics.ca |
@@ -274,9 +288,12 @@
 | `ch_pxc5psfyhw` | TVA Sports 2 | TVASports2.ca |
 | `ch_ve111jkkba` | TVA Sports 3 | TVASports3.ca |
 | `ch_99j3bq1kqe` | TVC9 | TVC9.ca |
+| `ch_jjes59q651` | TVCB | TVCB.ca |
 | `ch_v8hj8r2sc1` | tvcTK | tvcTK.ca |
+| `ch_mytmkcx7mc` | TVME | TVME.ca |
 | `ch_k2v7v6y2yf` | Urdu TV Toronto | UrduTVToronto.ca |
 | `ch_fyb5f5fh4c` | Valemount Community TV | ValemountCommunityTV.ca |
+| `ch_ftqbrx7zbw` | Vanakkam TV | VanakkamTV.ca |
 | `ch_5vwx25kqg3` | VBS | VBS.ca |
 | `ch_963pmpzy2a` | Venus 0 | Venus0.ca |
 | `ch_1kej5xzxn0` | Venus 1 | Venus1.ca |

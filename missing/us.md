@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1753 of 5035 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1749 of 5044 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -147,6 +147,7 @@
 | `ch_rev4ex6ya4` | Amphibia | Amphibia.us |
 | `ch_2rhd244hrf` | Andover TV | AndoverTV.us |
 | `ch_1593qnngt5` | Andromeda | Andromeda.us |
+| `ch_kaaa6mgmr4` | Angels Broadcast Television | AngelsBroadcastTelevision.us |
 | `ch_57tbky6bmj` | Animax Eastern Europe | AnimaxEasternEurope.us |
 | `ch_mngfjnrvvn` | AOL Internet | AOLInternet.us |
 | `ch_w9ma0jts12` | AOTV | AOTV.us |
@@ -235,6 +236,7 @@
 | `ch_c2nfq0xss9` | Biz TV | BizTV.us |
 | `ch_phdxn4pk0r` | Blab TV | BlabTV.us |
 | `ch_d92q4ks966` | Bloomington TV | BloomingtonTV.us |
+| `ch_cw9a5fdctx` | Blossom TV | BlossomTV.us |
 | `ch_6kq0b3f9m4` | Bluegrass Music 4U | BluegrassMusic4U.us |
 | `ch_j1gth2hgqm` | BlueHighways TV | BlueHighwaysTV.us |
 | `ch_bea29xxntn` | BMC Gov TV | BMCGovTV.us |
@@ -256,6 +258,7 @@
 | `ch_2krbgtvynv` | BPTV | BPTV.us |
 | `ch_g5eq2sk2tn` | BPX TV Radio | BPXTVRadio.us |
 | `ch_b2ry9vaymd` | Brat TV | BratTV.us |
+| `ch_k7f69mv8b6` | BravesVision | BravesVision.us |
 | `ch_43kzqzqhph` | Brazi TV | BraziTV.us |
 | `ch_54gahspfw8` | Bremerton Kitsap Access Television | BremertonKitsapAccessTelevision.us |
 | `ch_4ajr8byzpn` | Brevard Government Access TV | BrevardGovernmentAccessTV.us |
@@ -482,6 +485,7 @@
 | `ch_c02b0x4cap` | Concert Channel | ConcertChannel.us |
 | `ch_9057jzev48` | Concho Sports Network | ConchoSportsNetwork.us |
 | `ch_0945zj7dv1` | Concord TV | ConcordTV.us |
+| `ch_bvgn6d4zn1` | Confess by Nosey | ConfessbyNosey.us |
 | `ch_v4rdnp194k` | Constance Meyer: Jueza en practicas | ConstanceMeyerJuezaenpracticas.us |
 | `ch_5bhkx24zqd` | Consulenze Illegali | ConsulenzeIllegali.us |
 | `ch_yzas6ygzrp` | CONtv Anime | CONtvAnime.us |
@@ -547,6 +551,7 @@
 | `ch_7cn5y12d2r` | Dallas TV 16 | DallasTV16.us |
 | `ch_tyanjhw21t` | Dallas TV 96 | DallasTV96.us |
 | `ch_vmg7kmddbf` | Dalsan TV | DalsanTV.us |
+| `ch_gey1qgymcs` | Danbi Christian TV | DanbiChristianTV.us |
 | `ch_k91sy800s7` | DanceStar TV | DanceStarTV.us |
 | `ch_75feegdhft` | Dancing Bear | DancingBear.us |
 | `ch_80gs3ftj43` | Dare To Dream Network | DareToDreamNetwork.us |
@@ -599,7 +604,6 @@
 | `ch_30bdv6fmw6` | Discovery Channel Middle East & Africa | DiscoveryChannelMiddleEastAfrica.us |
 | `ch_mahcvqvcmg` | Discovery Family Africa | DiscoveryFamilyAfrica.us |
 | `ch_ckycwv8z39` | Discovery Family Middle East | DiscoveryFamilyMiddleEast.us |
-| `ch_rhpmpjkcqe` | Discovery Science | DiscoveryScience.us |
 | `ch_g5svsa1vep` | Discovery Science Latin America | DiscoveryScienceLatinAmerica.us |
 | `ch_yxf8zpj409` | Dish Business TV | DishBusinessTV.us |
 | `ch_9bs132snng` | Dish scapes | Dishscapes.us |
@@ -720,6 +724,7 @@
 | `ch_60cmmhphb7` | Faith TV | FaithTV.us |
 | `ch_d5cvefabey` | Family Entertainment TV | FamilyEntertainmentTV.us |
 | `ch_66v52594pm` | Family Ties | FamilyTies.us |
+| `ch_r0hj2h1c7p` | Fanatiz 1 | Fanatiz1.us |
 | `ch_9vrwpbdm8y` | FanDuel Sports Network Detroit Extra | FanDuelSportsNetworkDetroitExtra.us |
 | `ch_83nzr7c23d` | FanDuel Sports Network Indiana Plus | FanDuelSportsNetworkIndianaPlus.us |
 | `ch_3c24by4rrr` | FanDuel Sports Network Midwest Central & Downstate Illinois | FanDuelSportsNetworkMidwestCentralDownstateIllinois.us |
@@ -858,6 +863,7 @@
 | `ch_n2m3z6yw6e` | GCTV Community Television | GCTVCommunityTelevision.us |
 | `ch_aqn12rgkxa` | GCTV2 | GCTV2.us |
 | `ch_kfpnfc8e2y` | Georgetown TV | GeorgetownTV.us |
+| `ch_zj44s3f2cy` | German Kino Plus | GermanKinoPlus.us |
 | `ch_0v3d5qaqwy` | Get.factual | Getfactual.us |
 | `ch_x6gc87bj5n` | GETV Education Television | GETVEducationTelevision.us |
 | `ch_0kwz67nv1p` | GGETV | GGETV.us |
@@ -1278,7 +1284,7 @@
 | `ch_gmebtxbstb` | KODF-LD 26.3 | KODFLD263.us |
 | `ch_sgzrbsd94x` | KODF-LD 26.6 | KODFLD266.us |
 | `ch_j3dqj0rbcb` | KOHC-CD 45.2 | KOHCCD452.us |
-| `ch_4nf5p808ns` | KONG |  |
+| `ch_4nf5p808ns` | KONG | KONG161.us |
 | `ch_cnff8fpq47` | KPAS | KPAS.us |
 | `ch_508tjazb9j` | KPAX-TV 8.2 | KPAXTV82.us |
 | `ch_sshdfetxmt` | KPDF-CD 41.1 | KPDFCD411.us |
@@ -1437,7 +1443,7 @@
 | `ch_6efge4pcbp` | Lifetime Movies | LifetimeMovies.us |
 | `ch_fjm0jf7w1v` | LifevisionTV | LifevisionTV.us |
 | `ch_yegsjd45ns` | Lincoln County TV | LincolnCountyTV.us |
-| `ch_6e27c35bnc` | Lionsgate Collection |  |
+| `ch_6e27c35bnc` | Lionsgate Collection | LionsgateCollection.us |
 | `ch_37t214t9a6` | LISD TV | LISDTV.us |
 | `ch_59gwyktdy7` | Little Saigon TV | LittleSaigonTV.us |
 | `ch_8tx7zk380f` | Little Stars Universe | LittleStarsUniverse.us |
@@ -1576,6 +1582,7 @@
 | `ch_08vgba4vnj` | Midpen Media Center Channel 30 | MidpenMediaCenterChannel30.us |
 | `ch_ns3dkneppz` | Midpen Media Center Channel 75 | MidpenMediaCenterChannel75.us |
 | `ch_dn0t8mtr42` | Mihan TV | MihanTV.us |
+| `ch_dc3ke3q5mh` | Military Makeover | MilitaryMakeover.us |
 | `ch_cr4df7n5hw` | Millennium TV 24 | MillenniumTV24.us |
 | `ch_zvav0qb3ja` | Millennium TV USA | MillenniumTVUSA.us |
 | `ch_07y7f1we2g` | Million Dollar Listing Vault |  |
@@ -1666,6 +1673,7 @@
 | `ch_resa9x2ktb` | Monroe Community Media Public Access Channel | MonroeCommunityMediaPublicAccessChannel.us |
 | `ch_rfv3y880xh` | Monster Movies | MonsterMovies.us |
 | `ch_8txbqz3sa4` | Montgomery Channel | MontgomeryChannel.us |
+| `ch_d5jj5hmedh` | Monumental Sports Network 2 | MonumentalSportsNetwork2.us |
 | `ch_ffgzb9gczp` | Moose Lake Public Access Television Channel 7 | MooseLakePublicAccessTelevisionChannel7.us |
 | `ch_29a6a4zbpp` | More Star Trek | MoreStarTrek.us |
 | `ch_zfhc6knedf` | More TV Drama | MoreTVDrama.us |
@@ -1845,10 +1853,8 @@
 | `ch_3mdj5gjak4` | NBC New York News |  |
 | `ch_c6za3yags5` | NBC Philadelphia News |  |
 | `ch_pz4cn67r9m` | NBC Sports Bay Area Plus | NBCSportsBayAreaPlus.us |
-| `ch_1e0awzghck` | NBC Sports Chicago Plus | NBCSportsChicagoPlus.us |
-| `ch_9b91m3970y` | NBC Sports Chicago Plus 2 | NBCSportsChicagoPlus2.us |
+| `ch_a3jmzc5v64` | NBC Sports California Plus | NBCSportsCaliforniaPlus.us |
 | `ch_dkbyhbynze` | NBC Sports Philadelphia Plus | NBCSportsPhiladelphiaPlus.us |
-| `ch_d5jj5hmedh` | NBC Sports Washington Plus | NBCSportsWashingtonPlus.us |
 | `ch_bn158bdead` | NBC True CRMZ | NBCTrueCRMZ.us |
 | `ch_gj4jxrqbrc` | NCAA Season Ticket 0 | NCAASeasonTicket0.us |
 | `ch_vbfejcqcd4` | NCAA Season Ticket 1 | NCAASeasonTicket1.us |
@@ -2451,6 +2457,7 @@
 | `ch_hbq7rp25rj` | Shop Bulldog TV | ShopBulldogTV.us |
 | `ch_d7fmzsvt0g` | ShopHQ | ShopHQ.us |
 | `ch_16ey9sr823` | ShopHQ Health | ShopHQHealth.us |
+| `ch_fqgkr4h4gw` | ShortsTV | ShortsTV.us |
 | `ch_f4rbcevp97` | Showtime at the Apollo | ShowtimeattheApollo.us |
 | `ch_w8nsdrtkvr` | Showtime Selects | ShowtimeSelects.us |
 | `ch_bg1b7z1w44` | SHTV | SHTV.us |
@@ -2917,6 +2924,7 @@
 | `ch_n28hq9tdbq` | Universal TV Latin America | UniversalTVLatinAmerica.us |
 | `ch_rdm90vqfp6` | UnXplained Zone |  |
 | `ch_rwq44zc59s` | Up Faith & Family | UpFaithFamily.us |
+| `ch_qf3565rmwt` | Urban Edge Network | UrbanEdgeNetwork.us |
 | `ch_p4nhk48hq0` | Urbana Public Television | UrbanaPublicTelevision.us |
 | `ch_1bvm7kghn3` | URBT TV | URBTTV.us |
 | `ch_66txgt402v` | Us Weekly TV | UsWeeklyTV.us |
@@ -2941,6 +2949,7 @@
 | `ch_gysteq0ycf` | Vevo True School Hip-Hop | VevoTrueSchoolHipHop.us |
 | `ch_28tdgrc8b8` | VGN TV | VGNTV.us |
 | `ch_6hcawgj6vn` | VH010 | VH010.us |
+| `ch_xbbvfysdzr` | VH010 Robot Music Television | VH010RobotMusicTelevision.us |
 | `ch_y16f69683v` | Viaje a las estrellas | Viajealasestrellas.us |
 | `ch_b2k55jq7x7` | Victor Valley TV | VictorValleyTV.us |
 | `ch_h1t7w3vyz2` | Victorious | Victorious.us |
@@ -2957,6 +2966,7 @@
 | `ch_rnxe5t996q` | VILLEtv | VILLEtv.us |
 | `ch_96fv0c6f62` | Vision Global TV | VisionGlobalTV.us |
 | `ch_hfkjddpbq4` | Vision TV | VisionTV.us |
+| `ch_908gcg7ahv` | Vme | Vme.us |
 | `ch_eynjp4zzfn` | Vme Kids | VmeKids.us |
 | `ch_wt3f7c2pnx` | VNBC TV | VNBCTV.us |
 | `ch_jjs4pmqq42` | VoA Deewa TV | VoADeewaTV.us |
@@ -3184,6 +3194,7 @@
 | `ch_6bshs7txmv` | WPMI-TV 44.1 | WPMITV441.us |
 | `ch_gv2ryam6dh` | WPPT 35.1 | WPPT351.us |
 | `ch_hexkqwmn3v` | WPS-TV | WPSTV.us |
+| `ch_xpb50sdc8a` | WPSG 57.1 | WPSG571.us |
 | `ch_p5f9repaqr` | WPSJ-CD 8.3 | WPSJCD83.us |
 | `ch_xyxhc2sgfy` | WPTV | WPTV.us |
 | `ch_styhz3qbyt` | WPVN-CD 24.1 | WPVNCD241.us |
@@ -3262,6 +3273,7 @@
 | `ch_8s1sczhrj8` | Xplore TV | XploreTV.us |
 | `ch_4r69p78qqm` | XTime Channel | XTimeChannel.us |
 | `ch_8299ty2mzn` | Y'a que la verite qui compte | Yaquelaveritequicompte.us |
+| `ch_h9smc1g5wf` | Yahoo Sports Network | YahooSportsNetwork.us |
 | `ch_pj2vfs63ha` | Yahweh Prophetic TV | YahwehPropheticTV.us |
 | `ch_f8fd2cfvtd` | YCSD-TV | YCSDTV.us |
 | `ch_sn27ke82x6` | Yes 2 | Yes2.us |
@@ -3283,6 +3295,7 @@
 | `ch_xrztw6xnba` | Zarin TV | ZarinTV.us |
 | `ch_acb8wc51za` | Zee TV USA | ZeeTVUSA.us |
 | `ch_jvkycyc7nh` | Zemed TV | ZemedTV.us |
+| `ch_f35cnyqxxr` | Zona TUDN | ZonaTUDN.us |
 | `ch_ehbv3pb75w` | Zoom News | ZoomNews.us |
 | `ch_nk72bc218h` | ZTV | ZTV.us |
 | `ch_gscnjq3m7d` | ZTV2 | ZTV2.us |

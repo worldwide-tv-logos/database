@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-485 of 603 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+481 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -26,6 +26,7 @@
 | `ch_yygywr8d6q` | BBC UHD 5 | BBCUHD5.uk |
 | `ch_fz36jcqzx1` | BEN Television | BENTelevision.uk |
 | `ch_13bv9w75e7` | Bible TV Global | BibleTVGlobal.uk |
+| `ch_3yej1z0fwt` | Blippi & Friends | BlippiFriends.uk |
 | `ch_2kcrnj7wea` | Brit Asia TV | BritAsiaTV.uk |
 | `ch_v9efdx5mbd` | Canaf54 TV | Canaf54TV.uk |
 | `ch_ah068rqn3a` | Cartoon Network MENA | CartoonNetworkMENA.uk |
@@ -51,6 +52,7 @@
 | `ch_76jpg7veza` | Docu People | DocuPeople.uk |
 | `ch_hbvp2cs8xw` | Docu Science | DocuScience.uk |
 | `ch_6acrc21v6d` | Docu Sport | DocuSport.uk |
+| `ch_c407exdqzm` | DP World Tour | DPWorldTour.uk |
 | `ch_1g69ybhzq1` | Dunya News UK | DunyaNewsUK.uk |
 | `ch_krje8ncxja` | English Club Global | EnglishClubGlobal.uk |
 | `ch_brtwz87xgj` | Euro Genc | EuroGenc.uk |
@@ -84,6 +86,7 @@
 | `ch_hrnbrek43x` | Miracle TV | MiracleTV.uk |
 | `ch_xj4z0yvxw6` | Morphle | Morphle.uk |
 | `ch_th88taa623` | Most Haunted | MostHaunted.uk |
+| `ch_0wv0ac9mnz` | MotoGP Channel | MotoGPChannel.uk |
 | `ch_hs19xt6sne` | Movies 24 + | Movies24Plus.uk |
 | `ch_4xbkgcty2z` | MTA1 World | MTA1World.uk |
 | `ch_43av1hvyrg` | MTA2 Europe | MTA2Europe.uk |
@@ -97,7 +100,6 @@
 | `ch_e3wx9rddv6` | National Geographic Middle East | NationalGeographicMiddleEast.uk |
 | `ch_2ka88bc5w9` | New Media TV | NewMediaTV.uk |
 | `ch_j97ry8yhay` | New Vision | NewVision.uk |
-| `ch_j9m524hm3m` | Nick Jr. Global | NickJrGlobal.uk |
 | `ch_fxh7vwf13j` | Nolly Africa | NollyAfrica.uk |
 | `ch_km3m59q5ay` | North Africa TV | NorthAfricaTV.uk |
 | `ch_v5d826r9nj` | Ocean News Network | OceanNewsNetwork.uk |
@@ -108,7 +110,6 @@
 | `ch_yk1t2e6kkg` | RTN Somali TV | RTNSomaliTV.uk |
 | `ch_14fxe1mjg0` | Setanta Sports | SetantaSports.uk |
 | `ch_bsabgbwx1x` | Shabelle TV | ShabelleTV.uk |
-| `ch_ce9gwrzgmp` | Shots! | Shots.uk |
 | `ch_b91zyza1nn` | Simaye Azadi | SimayeAzadi.uk |
 | `ch_jrxf078yf8` | Sky Sports Premier League ROI | SkySportsPremierLeagueROI.uk |
 | `ch_xv4exmt138` | Thane Direct | ThaneDirect.uk |

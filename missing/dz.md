@@ -1,9 +1,10 @@
 # Algeria: channels without a logo
 
-25 of 45 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+25 of 46 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
+| `ch_tyk0syq18e` | Al Baraka TV | AlBarakaTV.dz |
 | `ch_20fw0fcdh4` | AL24 News International | AL24NewsInternational.dz |
 | `ch_ebsgg9mxzw` | Alsir TV | AlsirTV.dz |
 | `ch_mjjvkdgrej` | Amou Yazid TV | AmouYazidTV.dz |

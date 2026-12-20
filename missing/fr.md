@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-418 of 588 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+418 of 595 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -42,13 +42,20 @@
 | `ch_3e4m1g7px3` | Canal+ Sports Myanmar | CanalPlusSportsMyanmar.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
+| `ch_k2xnmjvh5e` | Ciné Action by Pluto TV |  |
 | `ch_csbr5g1pxx` | Ciné by Pluto TV |  |
+| `ch_s04np892kk` | Ciné Horreur by Pluto TV |  |
+| `ch_x8xyw20x9h` | Ciné Rétro by Pluto TV |  |
+| `ch_z5f57f7rwr` | Ciné Sci-Fi by Pluto TV |  |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
 | `ch_3bds95ytc0` | Cuisines | Cuisines.fr |
 | `ch_08aj4v09h1` | D5Music | D5Music.fr |
 | `ch_0d97a870mh` | D5tv | D5tv.fr |
 | `ch_vdymz3pc9g` | DAZN Ringside |  |
 | `ch_empw9t49a1` | Demain TV | DemainTV.fr |
+| `ch_hwgs98ggsv` | eCLUTCH Acesss | eCLUTCHAcesss.fr |
+| `ch_hq80xr1q7a` | eCLUTCH Arabic | eCLUTCHArabic.fr |
+| `ch_dgwveh6tay` | eCLUTCH Live 1 | eCLUTCHLive1.fr |
 | `ch_hmbqx6eyhd` | EDAN | EDAN.fr |
 | `ch_31364ywcce` | Enquêtes de Choc |  |
 | `ch_ggt6ea4jhr` | Equidia Pro 1 | EquidiaPro1.fr |

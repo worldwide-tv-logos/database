@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-310 of 508 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+310 of 509 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -93,6 +93,7 @@
 | `ch_71hz21c8ax` | Girardot Television | GirardotTelevision.co |
 | `ch_6m4xjgddc8` | Guasca FM 88.9 | GuascaFM889.co |
 | `ch_pf4k7vfq0y` | Hits Channel | HitsChannel.co |
+| `ch_vsn0wa25r8` | Hogar TV | HogarTV.co |
 | `ch_7c0skk3m1b` | Honda TV Canal 6 | HondaTVCanal6.co |
 | `ch_w4ghs9m5kk` | Huila TV | HuilaTV.co |
 | `ch_x02e700kcd` | Humor Channel | HumorChannel.co |
