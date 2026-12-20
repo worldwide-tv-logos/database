@@ -23165,7 +23165,7 @@ ch_6wc5wg7xsp,rtd-4.dj,RTD 4,,dj,active,,,Africa/Djibouti,general,https://rtd.dj
 ch_b74nntap33,rtd-6.dj,RTD 6,,dj,active,,,Africa/Djibouti,movies,https://rtd.dj/,2026-11-23,
 ch_e93ms6vdbz,rtd-7.dj,RTD 7,,dj,active,,,Africa/Djibouti,general,https://rtd.dj/,2026-11-23,
 ch_xmpc0yt1kv,rte-news.ie,RTE News,RTÉ News,ie,active,,,Europe/Dublin,news,https://www.rte.ie/news/,2026-11-23,
-ch_1m08hy4rew,rte-one.ie,RTE One,RTÉ One;RTÉ 1;RTÉ;Telefís Éireann,ie,active,,,Europe/Dublin,,https://www.rte.ie/tv/,2026-11-23,
+ch_1m08hy4rew,rte-one.ie,RTE One,RTÉ One;RTÉ 1;RTÉ;Telefís Éireann,ie,active,,,Europe/Dublin,general,https://www.rte.ie/tv/,2026-11-23,2026-12-20
 ch_p7aabw8036,rte2.ie,RTE2,RTÉ2;RTÉ Two;N2;Network Two;Network 2;RTÉ 2,ie,active,,,Europe/Dublin,general,https://www.rte.ie/tv/,2026-11-23,2026-12-17
 ch_7mn2rbg65k,rtejr.ie,RTEjr,RTÉjr,ie,active,,,Europe/Dublin,kids,http://www.rte.ie/rtejr/,2026-11-24,2026-12-17
 ch_f5cqn9bcnm,rtg-int.ru,RTG int.,,ru,active,,,Europe/Moscow,knowledge,http://www.rtgtv.ru/channels/rtgint,2026-11-23,
@@ -24372,7 +24372,7 @@ ch_prz64mbt5j,sky-arena.nz,Sky Arena,,nz,active,,,Pacific/Auckland,,https://www.
 ch_gykd0eqg3c,sky-arte.it,Sky Arte,,it,active,,,Europe/Rome,knowledge,https://arte.sky.it/,2026-11-23,2026-12-18
 ch_0ya2ey579a,sky-arts.ie,Sky Arts,,ie,merged,ch_qqbjqfytda,,Europe/Dublin,,,2026-11-23,
 ch_yh4dvtar0h,sky-arts.nz,Sky Arts,,nz,active,,,Pacific/Auckland,,http://www.sky.co.nz/sky-arts,2026-11-23,
-ch_qqbjqfytda,sky-arts.uk,Sky Arts,,uk,active,,,Europe/London,,https://www.sky.com/watch/channel/sky-arts,2026-11-23,
+ch_qqbjqfytda,sky-arts.uk,Sky Arts,,uk,active,,,Europe/London,knowledge,https://www.sky.com/watch/channel/sky-arts,2026-11-23,2026-12-20
 ch_8s6ppv0tvp,sky-atlantic-maratone.it,Sky Atlantic Maratone,Sky Atlantic +1 HD,it,active,,,Europe/Rome,,http://skyatlantic.sky.it/,2026-11-23,
 ch_65ehpn3zcn,sky-atlantic.de,Sky Atlantic,,de,active,,,Europe/Berlin,movies,https://www.sky.de/,2026-11-23,2026-12-17
 ch_t17re49w6y,sky-atlantic.ie,Sky Atlantic,,ie,active,,,Europe/Dublin,,,2026-11-23,
