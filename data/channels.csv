@@ -398,9 +398,9 @@ ch_qdw77yktxw,4syte-tv.gh,4Syte TV,,gh,active,,,Africa/Accra,music,,2026-11-23,
 ch_cvjv4gc9zh,4tci.tc,4TCI,,tc,active,,,America/Grand_Turk,general,,2026-11-23,
 ch_pkc7dbp2xr,4tv-news.in,4TV News,,in,active,,,Asia/Kolkata,news,http://www.4tvhyd.com/,2026-11-23,
 ch_hx4ptvgs2y,4y.lv,4Y,TV XXI,lv,active,,,Europe/Riga,movies,http://www.tv21.lv/,2026-11-23,
-ch_dv025zwk05,5-building-britain.us,5 Building Britain,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-building-britain-gb,2026-11-23,
+ch_dv025zwk05,5-building-britain.us,5 Building Britain,,us,active,,,Europe/London,movies,https://pluto.tv/en/live-tv/5-building-britain-gb,2026-11-23,2026-12-20
 ch_phq0hxeqa7,5-cops.us,5 Cops,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-cops-gb,2026-11-23,
-ch_tpg6rpj3ej,5-cruising-with-jane-mcdonald.us,5 Cruising with Jane McDonald,,us,active,,,Pacific/Auckland,movies,https://pluto.tv/en/live-tv/5-cruising-with-jane-mcdonald-gb,2026-11-23,
+ch_tpg6rpj3ej,5-cruising-with-jane-mcdonald.us,5 Cruising with Jane McDonald,,us,active,,,Europe/London,movies,https://pluto.tv/en/live-tv/5-cruising-with-jane-mcdonald-gb,2026-11-23,2026-12-20
 ch_k8kzy7rq13,5-destination-britain.us,5 Destination Britain,,us,active,,,Europe/London,movies,https://pluto.tv/en/live-tv/5-destination-britain-gb,2026-11-23,2026-12-18
 ch_fgy28sznmy,5-gp-s.us,5 GP's,,us,active,,,Pacific/Auckland,lifestyle,https://pluto.tv/en/live-tv/5-gps-gb,2026-11-23,
 ch_w1pjxhsmx1,5-kanal.ua,5 Kanal,5 канал,ua,active,,,Europe/Kyiv,,,2026-11-26,2026-12-17
@@ -3294,7 +3294,7 @@ ch_g2ygj8j9qe,bnn-bloomberg.ca,BNN Bloomberg,BNN;Business News Network,ca,active
 ch_sz9d9wmrvs,bnn-ctv.us,BNN CTV,,us,active,,,America/New_York,general,https://guide.bnnmedia.org/CablecastPublicSite/watch/2?channel=2,2026-11-23,
 ch_w9t05ec7ss,bnn-news-and-information.us,BNN News & Information,,us,active,,,America/New_York,news,https://guide.bnnmedia.org/CablecastPublicSite/watch/1?channel=1,2026-11-23,
 ch_prf3vw1dc9,bnp-tv.bi,BNP TV,,bi,active,,,Africa/Bujumbura,general,https://bnpmedia.bi/,2026-11-23,
-ch_48hhswh9e7,bnr-nieuwsradio.nl,BNR Nieuwsradio,,nl,active,,,Europe/Amsterdam,,,2026-11-23,
+ch_48hhswh9e7,bnr-nieuwsradio.nl,BNR Nieuwsradio,,nl,active,,,Europe/Amsterdam,news,,2026-11-23,2026-12-20
 ch_w1859gw43e,bnt-1.bg,BNT 1,,bg,active,,,Europe/Sofia,general,https://bnt1.bnt.bg/,2026-11-23,
 ch_kxkp5qgdax,bnt-2.bg,BNT 2,,bg,active,,,Europe/Sofia,general,https://bnt2.bnt.bg/,2026-11-23,
 ch_aqcwf648ck,bnt-3.bg,BNT 3,,bg,active,,,Europe/Sofia,general,https://bnthd.bnt.bg/,2026-11-23,
@@ -5988,6 +5988,7 @@ ch_86f0g6pf8e,cine-aventura.us,Cine aventura,,us,active,,,America/Los_Angeles,en
 ch_yxk8xrb1f7,cine-by-pluto-tv.de,Cine by Pluto TV,Ciné by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-by-pluto-tv-fr/details,2026-11-23,
 ch_csbr5g1pxx,cine-by-pluto-tv.fr,Ciné by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv,2026-12-17,2026-12-17
 ch_b1xg46t52w,cine-catastrophe-by-pluto-tv.de,Cine Catastrophe by Pluto TV,Ciné Catastrophe by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-catastrophe-by-pluto-tv-fr/details,2026-11-23,
+ch_js24608y47,cine-charme-by-pluto-tv.fr,Ciné Charme by Pluto TV,,fr,active,,,Europe/Paris,adult,https://pluto.tv/fr,2026-12-20,
 ch_25dz5qw7v2,cine-club-tv.pe,Cine Club TV,,pe,active,,,America/Lima,movies,https://tecsatelperu.com/,2026-11-24,
 ch_rhyn78ggze,cine-d-asie-by-pluto-tv.de,Cine d'Asie by Pluto TV,Ciné d'Asie by Pluto TV,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/cine-dasie-by-pluto-tv-fr/details,2026-11-23,
 ch_qf8rs1hx8c,cine-en-espanol.us,Cine en espanol,Cine en español,us,active,,,America/Los_Angeles,entertainment,https://pluto.tv/live-tv/cine-en-espanol/details,2026-11-23,
@@ -20647,7 +20648,7 @@ ch_7ckgws048b,planetatv-90s.cl,PlanetaTV 90s,,cl,active,,,America/Santiago,kids,
 ch_8skgr4fzqc,planetatv-kids.cl,PlanetaTV Kids,,cl,active,,,America/Santiago,kids,https://planetatv.online/,2026-11-24,
 ch_20mbz5cygf,planetatv-movie.cl,PlanetaTV Movie,,cl,active,,,America/Santiago,movies,https://planetatv.online/,2026-11-24,
 ch_c5x0rr6gck,planetatv-music.cl,PlanetaTV Music,,cl,active,,,America/Santiago,music,https://planetatv.online/,2026-11-24,
-ch_x2p42n5rt6,planete-plus-aventure.fr,Planete+ Aventure,Planète+ Aventure;Planète+ A&E;Planète+ Action & Expérience;Planète+ A&E;Planète No Limit;Planète Choc;Planète Future;Planète Futur;Forum Planète,fr,active,,,Europe/Paris,,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,
+ch_x2p42n5rt6,planete-plus-aventure.fr,Planete+ Aventure,Planète+ Aventure;Planète+ A&E;Planète+ Action & Expérience;Planète+ A&E;Planète No Limit;Planète Choc;Planète Future;Planète Futur;Forum Planète,fr,active,,,Europe/Paris,knowledge,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,2026-12-20
 ch_f3fy0n6mdh,planete-plus-canada.ca,Planete+ Canada,Planète+ Canada;Planète+,ca,active,,,America/Toronto,knowledge,http://www.planetepluscanada.ca/,2026-11-23,
 ch_pa2nwa8cfb,planete-plus-crime.fr,Planete+ Crime,Planète+ Crime;Planète+ Crime+Investigation;Planète+ CI;Planète+ Justice;Planète Justice;Planète CI,fr,active,,,Europe/Paris,movies,https://www.canalplus.com/chaines/les-chaines-planete,2026-11-23,2026-12-07
 ch_57zv1wz06x,planete-plus.fr,Planete+,Planète+,fr,active,,,Europe/Paris,knowledge,http://planeteplus.com/,2026-11-23,2026-12-17
@@ -21211,7 +21212,7 @@ ch_25ercwbnnr,pluto-tv-vh1-plus.us,Pluto TV VH1+,,us,active,,,Europe/Rome,music,
 ch_s5vmn6d0va,pluto-tv-viagens.us,Pluto TV Viagens,,us,active,,,America/Sao_Paulo,lifestyle,https://pluto.tv/live-tv/pluto-tv-viagens/details,2026-11-23,
 ch_k52pkwke4h,pluto-tv-viaggi.de,Pluto TV Viaggi,,de,active,,,Europe/Rome,lifestyle,https://pluto.tv/live-tv/pluto-tv-viaggi-it/details,2026-11-23,
 ch_60ee4ghrr4,pluto-tv-viajes-spain.es,Pluto TV Viajes Spain,,es,active,ch_59vwe7983n,,Europe/Madrid,,,2026-11-23,
-ch_59vwe7983n,pluto-tv-viajes.us,Pluto TV Viajes,,us,active,,,America/New_York,,,2026-11-23,
+ch_59vwe7983n,pluto-tv-viajes.us,Pluto TV Viajes,,us,active,,,America/New_York,knowledge,,2026-11-23,2026-12-20
 ch_xk9frg1ear,pluto-tv-vida-real-latam.us,Pluto TV Vida Real LatAm,,us,active,ch_ea4f1965nh,,America/Los_Angeles,,https://pluto.tv/en/live-tv/pluto-tv-vida-real-ptv1,2026-11-23,
 ch_ea4f1965nh,pluto-tv-vida-real.us,Pluto TV Vida Real,,us,active,,,America/Sao_Paulo,knowledge,https://pluto.tv/en/live-tv/pluto-tv-vida-real-ptv1,2026-11-23,
 ch_q56xj4923e,pluto-tv-vintage.se,Pluto TV Vintage,,se,active,,,Europe/Helsinki,movies,https://pluto.tv/live-tv/pluto-tv-vintage-fi-ptv2/details,2026-11-23,
@@ -21303,7 +21304,7 @@ ch_fwv32gm3c9,polsat-sport-premium-2.pl,Polsat Sport Premium 2,,pl,active,,,Euro
 ch_s1e545a71t,polsat-viasat-explore.pl,Polsat Viasat Explore,,pl,active,,,Europe/Warsaw,knowledge,https://viasatexplore.pl/,2026-11-23,
 ch_pt16q0c3ap,polsat-viasat-history.pl,Polsat Viasat History,,pl,active,,,Europe/Warsaw,knowledge,https://viasathistory.pl/,2026-11-23,
 ch_jp1cpr8cej,polsat-viasat-nature.pl,Polsat Viasat Nature,,pl,active,,,Europe/Warsaw,knowledge,https://viasatnature.pl/,2026-11-23,
-ch_mbh36dxn4j,polsat-x.pl,Polsat X,,pl,active,,,Europe/Warsaw,,https://www.polsat.pl/,2026-11-23,
+ch_mbh36dxn4j,polsat-x.pl,Polsat X,,pl,active,,,Europe/Warsaw,entertainment,https://www.polsat.pl/,2026-11-23,2026-12-20
 ch_32tzhcstek,polsat.pl,Polsat,,pl,active,,,Europe/Warsaw,general,https://www.polsat.pl/,2026-11-23,
 ch_33970bt08p,polynesie-la-1ere.pf,Polynésie La 1ère,Polynésie 1re;Polynésie 1ère,pf,active,,,Pacific/Tahiti,,https://la1ere.franceinfo.fr/polynesie/,2026-12-15,2026-12-17
 ch_mn4md4ef4e,pomona-internet-streaming-channel.us,Pomona Internet Streaming Channel,,us,active,,,America/Los_Angeles,,https://www.pomonaca.gov/government/mayor-city-council/live-streaming,2026-11-23,
@@ -26538,6 +26539,7 @@ ch_1wfzrkrx7j,telefe-salta.ar,Telefe Salta,,ar,active,,,America/Argentina/Buenos
 ch_x2ncvzvvfp,telefe-santa-fe.ar,Telefe Santa Fe,,ar,active,,,America/Argentina/Cordoba,,http://santafe.mitelefe.com/,2026-11-23,
 ch_5cwr7dfq55,telefe-tucuman.ar,Telefe Tucuman,Telefe Tucumán,ar,active,,,America/Argentina/Buenos_Aires,,http://tucuman.telefe.com/,2026-11-23,
 ch_mrkecxjgdv,telefe.ar,Telefe,,ar,active,,,America/Argentina/Buenos_Aires,general,https://telefe.com/,2026-11-23,
+ch_nsv7sjarrh,telefilms-de-noel-by-pluto-tv.fr,Téléfilms de Noël by Pluto TV,,fr,active,,,Europe/Paris,movies,https://pluto.tv/fr,2026-12-20,
 ch_b487686xqc,telefoggia.it,Telefoggia,,it,active,,,Europe/Rome,,,2026-11-23,
 ch_d8m6hpzbzy,teleformula.mx,TeleFormula,TeleFórmula,mx,active,,,America/Mexico_City,,https://www.radioformula.com.mx/,2026-11-23,
 ch_j6x6b0sz69,telefriuli.it,Telefriuli,,it,active,,,Europe/Rome,,,2026-11-23,
@@ -27085,7 +27087,7 @@ ch_y44rnxjazk,tfx-switzerland.ch,TFX Switzerland,,ch,active,,,Europe/Zurich,,htt
 ch_ad2jmpye0t,tfx.fr,TFX,,fr,active,,,Europe/Paris,general,https://www.tf1.fr/tfx,2026-11-23,2026-12-17
 ch_9jbhd45s35,tg-junior.us,TG Junior,,us,active,,,America/New_York,kids,,2026-11-23,
 ch_mza5dfw9x0,tg-movies.us,TG Movies,,us,active,,,America/New_York,movies,https://www.toongoggles.com/linear/tg-movies-0,2026-11-23,
-ch_tx5zwqq9fc,tg-norba-24.it,TG Norba 24,,it,active,,,Europe/Rome,,http://www.norbaonline.it/,2026-11-23,
+ch_tx5zwqq9fc,tg-norba-24.it,TG Norba 24,,it,active,,,Europe/Rome,news,http://www.norbaonline.it/,2026-11-23,2026-12-20
 ch_vmydkcwwht,tg4.ie,TG4,Teilifís na Gaeilge (TnaG);Teilifís na Gaeltachta (Pirate),ie,active,,,Europe/Dublin,general,http://www.tg4.ie/,2026-11-23,2026-12-17
 ch_bb5s0wxthf,tg7.es,TG7,,es,active,,,Europe/Madrid,,https://www.granada.org/inet/tg7.nsf/byclave/endirecto,2026-11-23,
 ch_3p64ptttmg,tgcom24.it,TGCom24,,it,active,,,Europe/Rome,news,https://www.tgcom24.mediaset.it/,2026-11-23,
@@ -28180,6 +28182,7 @@ ch_zrr8700ja0,trt.ve,TRT,Televisora Regional del Táchira,ve,active,,,America/Ca
 ch_w9rrc2fzb2,tru.ar,TRU,Televisora Regional Unimar,ar,active,,,America/Argentina/Buenos_Aires,general,https://www.trutv.ar/,2026-11-24,
 ch_qs55151tvq,true-blue-tv.us,True Blue TV,,us,active,,,America/Chicago,news,https://www.mtsu.edu/truebluetv/stream/,2026-11-23,
 ch_gm0zqhmnzm,true-crime-by-pluto-tv.de,True Crime by Pluto TV,,de,active,,,Europe/Paris,movies,https://pluto.tv/live-tv/true-crime-by-pluto-tv-fr/details,2026-11-23,
+ch_x44nwjq7zk,true-crime-by-pluto-tv.fr,True Crime by Pluto TV,,fr,active,,,Europe/Paris,entertainment,https://pluto.tv/fr,2026-12-20,
 ch_57fqyv45mn,true-crime-fran-viaplay.se,True crime fran Viaplay,True crime från Viaplay,se,active,,,Europe/Stockholm,movies,https://pluto.tv/live-tv/true-crime-fran-viaplay-se/details,2026-11-23,
 ch_d3a9m27y9t,true-crime-network-k13pj-d.us,True Crime Network K13PJ-D,,us,active,ch_6gd0ys77jv,,America/Denver,,https://www.truecrimenetworktv.com/,2026-11-23,
 ch_qdc61bb221,true-crime-network-k23jd-d.us,True Crime Network K23JD-D,,us,active,ch_6gd0ys77jv,,America/Denver,,https://www.truecrimenetworktv.com/,2026-11-23,
@@ -29721,6 +29724,7 @@ ch_0qawtsbtrz,uebi-tv-online.ec,UEBI TV Online,,ec,active,,,America/Guayaquil,kn
 ch_qd6hw611z4,uelzechtkanal.lu,Uelzechtkanal,,lu,active,,,Europe/Luxembourg,general,,2026-11-23,
 ch_z5gg7k9f43,uestv.cl,UESTV,,cl,active,,,America/Santiago,,https://www.uestv.cl/en-vivo/,2026-11-24,
 ch_4bypcxxvd8,ufa-24.id,UFA 24,,id,active,,,Asia/Jakarta,,https://firanda.com/,2026-11-23,
+ch_4e5b8jpq18,ufc.us,UFC,,us,active,,,America/New_York,sports,https://www.ufc.com/,2026-12-20,
 ch_t7zqw5h5fj,ufrovision.cl,Ufrovision,Ufrovisión,cl,active,,,America/Santiago,,https://www.ufromedios.cl/ufrovision/,2026-11-23,
 ch_nm606cenbj,ugra-tv.ru,Ugra-TV,Югра-ТВ,ru,active,,,Europe/Moscow,,https://ugra-tv.ru/,2026-11-23,
 ch_58byaaneq9,ugtv.id,UGTV,,id,active,,,Asia/Jakarta,,https://ugtv.co.id/,2026-11-23,
