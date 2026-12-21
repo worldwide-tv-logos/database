@@ -4403,7 +4403,7 @@ ch_kg24rg6n8b,canal-55-telemorisco-tv.co,Canal 55 Telemorisco TV,,co,active,,,Am
 ch_ka3wr83hjy,canal-56-castellon.es,Canal 56 Castellon,,es,active,,,Europe/Madrid,general,https://canal56.com/,2026-12-11,
 ch_2st1mwcars,canal-56-flatel-tv.bo,Canal 56 Flatel TV,,bo,active,,,America/La_Paz,general,,2026-11-24,
 ch_z6b3r0q8m0,canal-56-quiero-tv.bo,Canal 56 Quiero TV,,bo,active,,,America/La_Paz,general,,2026-11-24,
-ch_g9prs5v724,canal-56.es,Canal 56,,es,active,,,,,https://canal56.com/,2026-11-23,
+ch_g9prs5v724,canal-56.es,Canal 56,,es,active,,,Europe/Madrid,,https://canal56.com/,2026-11-23,2026-12-21
 ch_dvv2tk04dp,canal-57-melipilla.cl,Canal 57 Melipilla,,cl,active,,,America/Santiago,,https://www.canal57.cl/,2026-11-23,
 ch_7hq09qddt7,canal-57.us,Canal 57,,us,active,,,America/New_York,general,https://canal57.com/,2026-11-23,
 ch_4arj93a27q,canal-58-el-salvador.sv,Canal 58 El Salvador,,sv,active,,,America/El_Salvador,general,https://www.iblups.com/canal58elsalvador,2026-11-23,
@@ -8046,7 +8046,7 @@ ch_k6kz3dxa6a,dazn-laliga-3.es,DAZN LaLiga 3,,es,active,ch_e1mknwqev8,,Europe/Ma
 ch_e1mknwqev8,dazn-laliga-3.uk,DAZN LaLiga 3,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_kvxmdwn39d,dazn-laliga-4.es,DAZN LaLiga 4,,es,active,ch_0wfpwwjk29,,Europe/Madrid,,,2026-11-26,2026-12-19
 ch_0wfpwwjk29,dazn-laliga-4.uk,DAZN LaLiga 4,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
-ch_q3nrff85r6,dazn-laliga-5.es,DAZN LaLiga 5,,es,active,ch_75vxyv11wx,,Europe/London,,,2026-11-26,
+ch_q3nrff85r6,dazn-laliga-5.es,DAZN LaLiga 5,,es,active,ch_75vxyv11wx,,Europe/Madrid,,,2026-11-26,2026-12-21
 ch_75vxyv11wx,dazn-laliga-5.uk,DAZN LaLiga 5,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
 ch_1wdnh2q8yb,dazn-laliga.es,DAZN LaLiga,,es,active,ch_at7fpxzx31,,Europe/Madrid,,,2026-11-26,2026-12-18
 ch_at7fpxzx31,dazn-laliga.uk,DAZN LaLiga,,uk,active,,,Europe/London,sports,https://www.dazn.com/es-ES/l/sports/,2026-11-23,
@@ -9749,13 +9749,13 @@ ch_5gd5erg2w1,fan.ru,FAN,,ru,active,,,Europe/Moscow,kids,http://signalomedia.ru/
 ch_r0hj2h1c7p,fanatiz-1.us,Fanatiz 1,,us,active,,,America/New_York,sports,,2026-12-20,
 ch_4vdbcmzdya,fanduel-racing.us,FanDuel Racing,TVG2;HRTV,us,active,,,America/New_York,sports,https://www.tvg.com/,2026-11-23,
 ch_9vrwpbdm8y,fanduel-sports-network-detroit-extra.us,FanDuel Sports Network Detroit Extra,Bally Sports Detroit Extra,us,active,,,America/New_York,sports,http://fanduelsportsNetworknetwork.com/detroit,2026-11-23,
-ch_80nwhp28fj,fanduel-sports-network-detroit.us,FanDuel Sports Network Detroit,Bally Sports Detroit;Fox Sports Detroit,us,closed,,,America/New_York,sports,http://fanduelsportsNetworknetwork.com/detroit,2026-11-23,
+ch_80nwhp28fj,fanduel-sports-network-detroit.us,FanDuel Sports Network Detroit,Bally Sports Detroit;Fox Sports Detroit,us,closed,,,America/New_York,sports,http://fanduelsportsNetworknetwork.com/detroit,2026-11-23,2026-12-21
 ch_wnb8px128g,fanduel-sports-network-florida-plus.us,FanDuel Sports Network Florida Plus,Bally Sports Florida Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
-ch_2e2ddx34xf,fanduel-sports-network-florida.us,FanDuel Sports Network Florida,Bally Sports Florida;Fox Sports Florida;SportsChannel Florida,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
+ch_2e2ddx34xf,fanduel-sports-network-florida.us,FanDuel Sports Network Florida,Bally Sports Florida;Fox Sports Florida;SportsChannel Florida,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,2026-12-21
 ch_83nzr7c23d,fanduel-sports-network-indiana-plus.us,FanDuel Sports Network Indiana Plus,Bally Sports Indiana Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/indiana/,2026-11-23,
-ch_q182en9n2p,fanduel-sports-network-indiana.us,FanDuel Sports Network Indiana,Bally Sports Indiana;Fox Sports Indiana,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/indiana/,2026-11-23,
+ch_q182en9n2p,fanduel-sports-network-indiana.us,FanDuel Sports Network Indiana,Bally Sports Indiana;Fox Sports Indiana,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/indiana/,2026-11-23,2026-12-21
 ch_eq8g4qdgjp,fanduel-sports-network-kansas-city-plus.us,FanDuel Sports Network Kansas City Plus,Bally Sports Kansas City Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/kansas-city/,2026-11-23,
-ch_z9sq9b77b0,fanduel-sports-network-kansas-city.us,FanDuel Sports Network Kansas City,Bally Sports Kansas City;Fox Sports Kansas City,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/kansas-city/,2026-11-23,
+ch_z9sq9b77b0,fanduel-sports-network-kansas-city.us,FanDuel Sports Network Kansas City,Bally Sports Kansas City;Fox Sports Kansas City,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/kansas-city/,2026-11-23,2026-12-21
 ch_3c24by4rrr,fanduel-sports-network-midwest-central-and-downstate-illinois.us,FanDuel Sports Network Midwest Central & Downstate Illinois,Bally Sports Midwest Central & Downstate Illinois,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
 ch_aj60gbvmxm,fanduel-sports-network-midwest-iowa.us,FanDuel Sports Network Midwest Iowa,Bally Sports Midwest Iowa,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
 ch_hqevjr0fqg,fanduel-sports-network-midwest-nebraska.us,FanDuel Sports Network Midwest Nebraska,Bally Sports Midwest Nebraska,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
@@ -9763,16 +9763,16 @@ ch_f42gx8kawr,fanduel-sports-network-midwest-plus.us,FanDuel Sports Network Midw
 ch_kk1x4t15nb,fanduel-sports-network-midwest-southeast-missouri.us,FanDuel Sports Network Midwest Southeast Missouri,Bally Sports Midwest Southeast Missouri,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
 ch_dmk5aax3cg,fanduel-sports-network-midwest-southwest-and-mid-missouri.us,FanDuel Sports Network Midwest Southwest & Mid-Missouri,Bally Sports Midwest Southwest & Mid-Missouri,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
 ch_20drqjd4z3,fanduel-sports-network-midwest-st-louis.us,FanDuel Sports Network Midwest St Louis,Bally Sports Midwest St Louis,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_hptdfmx728,fanduel-sports-network-midwest.us,FanDuel Sports Network Midwest,Bally Sports Midwest;Fox Sports Midwest;Prime Sports Midwest,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
+ch_hptdfmx728,fanduel-sports-network-midwest.us,FanDuel Sports Network Midwest,Bally Sports Midwest;Fox Sports Midwest;Prime Sports Midwest,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,2026-12-21
 ch_pg8bb95g8q,fanduel-sports-network-north-extra.us,FanDuel Sports Network North Extra,Bally Sports North Extra,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,
 ch_pz3dcdxgqt,fanduel-sports-network-north-plus.us,FanDuel Sports Network North Plus,Bally Sports North Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,
-ch_98mkpdg6zm,fanduel-sports-network-north.us,FanDuel Sports Network North,Bally Sports North;Fox Sports North;Midwest Sports Channel,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,
+ch_98mkpdg6zm,fanduel-sports-network-north.us,FanDuel Sports Network North,Bally Sports North;Fox Sports North;Midwest Sports Channel,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,2026-12-21
 ch_qywyw8q1rr,fanduel-sports-network-ohio-cincinnati.us,FanDuel Sports Network Ohio Cincinnati,Bally Sports Ohio Cincinnati,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
 ch_c3y961ghb3,fanduel-sports-network-ohio-cleveland.us,FanDuel Sports Network Ohio Cleveland,Bally Sports Ohio Cleveland,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
 ch_6pw1zjrgrb,fanduel-sports-network-ohio-plus.us,FanDuel Sports Network Ohio Plus,Bally Sports Ohio Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
-ch_5v6wh3s8es,fanduel-sports-network-ohio.us,FanDuel Sports Network Ohio,Bally Sports Ohio;Fox Sports Ohio;SportsChannel Ohio,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
+ch_5v6wh3s8es,fanduel-sports-network-ohio.us,FanDuel Sports Network Ohio,Bally Sports Ohio;Fox Sports Ohio;SportsChannel Ohio,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,2026-12-21
 ch_bs2s792f4h,fanduel-sports-network-oklahoma-plus.us,FanDuel Sports Network Oklahoma Plus,Bally Sports Oklahoma Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_a76jm6e9d4,fanduel-sports-network-oklahoma.us,FanDuel Sports Network Oklahoma,Bally Sports Oklahoma;Fox Sports Oklahoma,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
+ch_a76jm6e9d4,fanduel-sports-network-oklahoma.us,FanDuel Sports Network Oklahoma,Bally Sports Oklahoma;Fox Sports Oklahoma,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,2026-12-21
 ch_9qwdy3cj1v,fanduel-sports-network-socal-plus.us,FanDuel Sports Network SoCal Plus,Bally Sports SoCal Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
 ch_yr797w0y2j,fanduel-sports-network-socal.us,FanDuel Sports Network SoCal,Bally Sports SoCal;Prime Ticket;Fox Sports West 2,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
 ch_08ds7pj989,fanduel-sports-network-south-alabama.us,FanDuel Sports Network South Alabama,Bally Sports South Alabama,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
@@ -9783,7 +9783,7 @@ ch_mvbrq6q9nt,fanduel-sports-network-south-north-carolinas.us,FanDuel Sports Net
 ch_6b20171ar9,fanduel-sports-network-south-plus.us,FanDuel Sports Network South Plus,Bally Sports South Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_gf3zprt3t1,fanduel-sports-network-south-south-carolinas.us,FanDuel Sports Network South South Carolinas,Bally Sports South South Carolinas,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_cyjhzxdtd0,fanduel-sports-network-south-tennessee.us,FanDuel Sports Network South Tennessee,Bally Sports South Tennessee,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_hs1kf5jzrn,fanduel-sports-network-south.us,FanDuel Sports Network South,Bally Sports South;Fox Sports South;SportSouth,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
+ch_hs1kf5jzrn,fanduel-sports-network-south.us,FanDuel Sports Network South,Bally Sports South;Fox Sports South;SportSouth,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,2026-12-21
 ch_dy2s6c79q1,fanduel-sports-network-southeast-alabama.us,FanDuel Sports Network Southeast Alabama,Bally Sports Southeast Alabama,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_91j7yt3h8g,fanduel-sports-network-southeast-georgia.us,FanDuel Sports Network Southeast Georgia,Bally Sports Southeast Georgia,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_ara2q8sn4y,fanduel-sports-network-southeast-kentucky.us,FanDuel Sports Network Southeast Kentucky,Bally Sports Southeast Kentucky,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
@@ -9792,19 +9792,19 @@ ch_f0k8dxwdz5,fanduel-sports-network-southeast-north-carolina.us,FanDuel Sports 
 ch_9k1h1mnvem,fanduel-sports-network-southeast-plus.us,FanDuel Sports Network Southeast Plus,Bally Sports Southeast Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_nxd2bhfzq5,fanduel-sports-network-southeast-south-carolina.us,FanDuel Sports Network Southeast South Carolina,Bally Sports Southeast South Carolina,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
 ch_k0041r9zgr,fanduel-sports-network-southeast-tennessee.us,FanDuel Sports Network Southeast Tennessee,Bally Sports Southeast Tennessee,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_y2yhng45sy,fanduel-sports-network-southeast.us,FanDuel Sports Network Southeast,Bally Sports Southeast;Fox Sports Southeast;SportSouth;Turner South,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
+ch_y2yhng45sy,fanduel-sports-network-southeast.us,FanDuel Sports Network Southeast,Bally Sports Southeast;Fox Sports Southeast;SportSouth;Turner South,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,2026-12-21
 ch_3kb83tyxcf,fanduel-sports-network-southwest-arkansas.us,FanDuel Sports Network Southwest Arkansas,Bally Sports Southwest Arkansas,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
 ch_yf9gfvmdkn,fanduel-sports-network-southwest-dallas-fort-worth.us,FanDuel Sports Network Southwest/Dallas Fort Worth,Bally Sports Southwest/Dallas Fort Worth,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
 ch_g7sqzwgw2f,fanduel-sports-network-southwest-houston.us,FanDuel Sports Network Southwest Houston,Bally Sports Southwest Houston,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
 ch_ztsf96ezbv,fanduel-sports-network-southwest-plus.us,FanDuel Sports Network Southwest Plus,Bally Sports Southwest Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
 ch_d6gb5mqw7a,fanduel-sports-network-southwest-san-antonio.us,FanDuel Sports Network Southwest San Antonio,Bally Sports Southwest San Antonio,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_qcg7m6ck4h,fanduel-sports-network-southwest.us,FanDuel Sports Network Southwest,Bally Sports Southwest;Fox Sports Southwest;Prime Sports Southwest;Home Sports Entertainment,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
+ch_qcg7m6ck4h,fanduel-sports-network-southwest.us,FanDuel Sports Network Southwest,Bally Sports Southwest;Fox Sports Southwest;Prime Sports Southwest;Home Sports Entertainment,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,2026-12-21
 ch_ctezb1t6rw,fanduel-sports-network-sun-plus.us,FanDuel Sports Network Sun Plus,Bally Sports Sun Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
-ch_gf99pkdpqd,fanduel-sports-network-sun.us,FanDuel Sports Network Sun,Bally Sports Sun;Fox Sports Sun;Sun Sports;Sunshine Network,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
+ch_gf99pkdpqd,fanduel-sports-network-sun.us,FanDuel Sports Network Sun,Bally Sports Sun;Fox Sports Sun;Sun Sports;Sunshine Network,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,2026-12-21
 ch_p3rmjfypzj,fanduel-sports-network-west-plus.us,FanDuel Sports Network West Plus,Bally Sports West Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
 ch_schmecxc55,fanduel-sports-network-west.us,FanDuel Sports Network West,Bally Sports West;Fox Sports West;Prime Sports West;Prime Ticket,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
 ch_zdmfzj1hdr,fanduel-sports-network-wisconsin-plus.us,FanDuel Sports Network Wisconsin Plus,Bally Sports Wisconsin Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/wisconsin,2026-11-23,
-ch_5bfawx3hba,fanduel-sports-network-wisconsin.us,FanDuel Sports Network Wisconsin,Bally Sports Wisconsin;Fox Sports Wisconsin,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/wisconsin,2026-11-23,
+ch_5bfawx3hba,fanduel-sports-network-wisconsin.us,FanDuel Sports Network Wisconsin,Bally Sports Wisconsin;Fox Sports Wisconsin,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/wisconsin,2026-11-23,2026-12-21
 ch_1y72xd494k,fanduel-sports-network.us,FanDuel Sports Network,,us,active,,,America/New_York,sports,,2026-11-23,
 ch_d7a4acgqfd,fanduel-tv.us,FanDuel TV,TVG,us,active,,,America/New_York,sports,https://www.tvg.com/,2026-11-23,
 ch_jprhv9n2qs,fano-tv.it,Fano TV,,it,active,,,Europe/Rome,general,https://www.fanotv.it/,2026-11-23,
@@ -12801,7 +12801,7 @@ ch_6n1abhyjjm,imagen-tv.pe,Imagen TV,,pe,active,,,America/Lima,,,2026-11-23,
 ch_kzb6qp4dmm,imagen-uabc-tv.mx,Imagen UABC TV,,mx,active,,,America/Tijuana,knowledge,https://imagentv.uabc.mx/envivo,2026-11-24,
 ch_bkf2pdv3zb,iman-tv.us,Iman TV,,us,active,,,America/New_York,religion,https://iman-tv.com/,2026-11-23,
 ch_tax0mbksb3,imas-tv-ciudad-real.es,Imas TV Ciudad Real,Imás TV,es,active,,,Europe/Madrid,general,http://imastv.es/ver-imastv-en-directo,2026-12-11,
-ch_8seh1gnbn6,imas-tv.es,Imas TV,Imás TV,es,active,,,,,http://imastv.es/ver-imastv-en-directo,2026-11-23,
+ch_8seh1gnbn6,imas-tv.es,Imas TV,Imás TV,es,active,,,Europe/Madrid,,http://imastv.es/ver-imastv-en-directo,2026-11-23,2026-12-21
 ch_kffadv11mv,imc.id,IMC,Indonesia Movie Channel,id,active,,,Asia/Jakarta,movies,https://www.k-vision.tv/,2026-11-23,
 ch_hdxzr0r4dy,imearth.fr,IMEARTH,,fr,active,,,Europe/Paris,entertainment,https://www.imearth.tv/,2026-11-23,
 ch_5vk1kwxqms,imedi-tv.ge,Imedi TV,,ge,active,,,Asia/Tbilisi,general,https://www.imedi.ge/,2026-11-23,
