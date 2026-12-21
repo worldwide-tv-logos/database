@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1753 of 5046 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1740 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -2454,7 +2454,6 @@
 | `ch_hbq7rp25rj` | Shop Bulldog TV | ShopBulldogTV.us |
 | `ch_d7fmzsvt0g` | ShopHQ | ShopHQ.us |
 | `ch_16ey9sr823` | ShopHQ Health | ShopHQHealth.us |
-| `ch_fqgkr4h4gw` | ShortsTV | ShortsTV.us |
 | `ch_f4rbcevp97` | Showtime at the Apollo | ShowtimeattheApollo.us |
 | `ch_w8nsdrtkvr` | Showtime Selects | ShowtimeSelects.us |
 | `ch_bg1b7z1w44` | SHTV | SHTV.us |
@@ -2898,7 +2897,6 @@
 | `ch_5g32zycsah` | UCTV Education Channel | UCTVEducationChannel.us |
 | `ch_zt4ff5a4n7` | UCTV General Channel | UCTVGeneralChannel.us |
 | `ch_6bss3vsjcz` | UCTV Government Channel | UCTVGovernmentChannel.us |
-| `ch_4e5b8jpq18` | UFC |  |
 | `ch_a9qv8ax5k3` | ULFN | ULFN.us |
 | `ch_0681jj51w4` | Ultra Banda | UltraBanda.us |
 | `ch_xd5enf6hcb` | Ultra Cine | UltraCine.us |

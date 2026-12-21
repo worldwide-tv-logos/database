@@ -1,6 +1,6 @@
 # Switzerland: channels without a logo
 
-109 of 169 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+109 of 170 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -36,6 +36,7 @@
 | `ch_4zbynfjsj4` | Newcomer TV | NewcomerTV.ch |
 | `ch_77h0fhgw2q` | Radio 3i | Radio3i.ch |
 | `ch_tmvfrsrvcs` | Radio Pilatus TV | RadioPilatusTV.ch |
+| `ch_4qtpkrpnqp` | Radio Ticino Channel | RadioTicinoChannel.ch |
 | `ch_x737dmj7gc` | REGA-TV | REGATV.ch |
 | `ch_htx2zqqzbv` | RegioTVplus | RegioTVplus.ch |
 | `ch_5s4akjrvj7` | Rheinwelten TV | RheinweltenTV.ch |
