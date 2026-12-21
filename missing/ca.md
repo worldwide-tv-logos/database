@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-309 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+311 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -193,7 +193,6 @@
 | `ch_ak93537d7c` | Shaw Pay Per View 7 | ShawPayPerView7.ca |
 | `ch_5gvz0gv0ec` | Shaw Pay Per View 8 | ShawPayPerView8.ca |
 | `ch_pwve7v0nw3` | Sikh Spiritual Centre Rexdale | SikhSpiritualCentreRexdale.ca |
-| `ch_27eq0pt43z` | Sohail TV | SohailTV.ca |
 | `ch_59w42wtnp1` | SportPlus | SportPlus.ca |
 | `ch_tstnwzjrvk` | Stingray All Day Party! | StingrayAllDayParty.ca |
 | `ch_eytshwevzw` | Stingray Alt Country Americana | StingrayAltCountryAmericana.ca |
@@ -288,7 +287,6 @@
 | `ch_pxc5psfyhw` | TVA Sports 2 | TVASports2.ca |
 | `ch_ve111jkkba` | TVA Sports 3 | TVASports3.ca |
 | `ch_99j3bq1kqe` | TVC9 | TVC9.ca |
-| `ch_jjes59q651` | TVCB | TVCB.ca |
 | `ch_v8hj8r2sc1` | tvcTK | tvcTK.ca |
 | `ch_mytmkcx7mc` | TVME | TVME.ca |
 | `ch_k2v7v6y2yf` | Urdu TV Toronto | UrduTVToronto.ca |

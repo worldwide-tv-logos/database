@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1749 of 5044 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1753 of 5046 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -147,7 +147,6 @@
 | `ch_rev4ex6ya4` | Amphibia | Amphibia.us |
 | `ch_2rhd244hrf` | Andover TV | AndoverTV.us |
 | `ch_1593qnngt5` | Andromeda | Andromeda.us |
-| `ch_kaaa6mgmr4` | Angels Broadcast Television | AngelsBroadcastTelevision.us |
 | `ch_57tbky6bmj` | Animax Eastern Europe | AnimaxEasternEurope.us |
 | `ch_mngfjnrvvn` | AOL Internet | AOLInternet.us |
 | `ch_w9ma0jts12` | AOTV | AOTV.us |
@@ -472,10 +471,8 @@
 | `ch_p7gfmywkmm` | Comedia Made in Spain | ComediaMadeinSpain.us |
 | `ch_vabydd7hy0` | Comedy Central Animation | ComedyCentralAnimation.us |
 | `ch_n0ccpyfcsn` | Comedy Central en Espanol | ComedyCentralenEspanol.us |
-| `ch_q4x6gnpszv` | Comedy Central Latin America | ComedyCentralLatinAmerica.us |
 | `ch_ghvqc7p0a8` | Comedy Central Made in Germany | ComedyCentralMadeinGermany.us |
 | `ch_tspwhmqpmz` | Comedy Central Pluto TV | ComedyCentralPlutoTV.us |
-| `ch_2wrrpg7zyd` | Comedy.TV | ComedyTV.us |
 | `ch_06wdtnqe39` | Comfy TV | ComfyTV.us |
 | `ch_1fmy53wkgh` | Comm7 TV | Comm7TV.us |
 | `ch_6g5ek4apfq` | Community 12TV | Community12TV.us |
@@ -2548,6 +2545,7 @@
 | `ch_eftmde9y7j` | Star Fun +3 | StarFunPlus3.us |
 | `ch_b9x6xxrgw0` | Star Hits Brasil | StarHitsBrasil.us |
 | `ch_vxsezmbw8e` | Star Life Latin America | StarLifeLatinAmerica.us |
+| `ch_xxgd5a7ahv` | STAR RADIO SHOW TV | STARRADIOSHOWTV.us |
 | `ch_2wrp16g7ts` | Star Series +3 | StarSeriesPlus3.us |
 | `ch_xvtg4pdcba` | Stereo Always More Music | StereoAlwaysMoreMusic.us |
 | `ch_vdg6a1s5bv` | Stereo Siempre Mas Musica | StereoSiempreMasMusica.us |
@@ -2900,6 +2898,7 @@
 | `ch_5g32zycsah` | UCTV Education Channel | UCTVEducationChannel.us |
 | `ch_zt4ff5a4n7` | UCTV General Channel | UCTVGeneralChannel.us |
 | `ch_6bss3vsjcz` | UCTV Government Channel | UCTVGovernmentChannel.us |
+| `ch_4e5b8jpq18` | UFC |  |
 | `ch_a9qv8ax5k3` | ULFN | ULFN.us |
 | `ch_0681jj51w4` | Ultra Banda | UltraBanda.us |
 | `ch_xd5enf6hcb` | Ultra Cine | UltraCine.us |
@@ -2966,7 +2965,6 @@
 | `ch_rnxe5t996q` | VILLEtv | VILLEtv.us |
 | `ch_96fv0c6f62` | Vision Global TV | VisionGlobalTV.us |
 | `ch_hfkjddpbq4` | Vision TV | VisionTV.us |
-| `ch_908gcg7ahv` | Vme | Vme.us |
 | `ch_eynjp4zzfn` | Vme Kids | VmeKids.us |
 | `ch_wt3f7c2pnx` | VNBC TV | VNBCTV.us |
 | `ch_jjs4pmqq42` | VoA Deewa TV | VoADeewaTV.us |

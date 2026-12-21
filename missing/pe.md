@@ -1,12 +1,11 @@
 # Peru: channels without a logo
 
-169 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+170 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_tpx3500xgp` | 36 TV Huacho | 36TVHuacho.pe |
 | `ch_s4t1g4wpbc` | ABC Teleshow | ABCTeleshow.pe |
-| `ch_2dccgek66c` | Agro TV | AgroTV.pe |
 | `ch_j66e556s3r` | Alacocina TV | AlacocinaTV.pe |
 | `ch_v9assccr5j` | Albricias TV | AlbriciasTV.pe |
 | `ch_w8zdrydqrs` | Alto Nivel Radio | AltoNivelRadio.pe |

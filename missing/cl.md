@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-254 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+255 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -220,7 +220,6 @@
 | `ch_pkdsz127ep` | TV8 Concepcion | TV8Concepcion.cl |
 | `ch_zpq56rw4ra` | TVO Tocopilla | TVOTocopilla.cl |
 | `ch_92rjf13v3y` | TVR Canal 11 | TVRCanal11.cl |
-| `ch_vyfbx1syy4` | UATV | UATV.cl |
 | `ch_xxg6hq0fcg` | UMAGTV | UMAGTV.cl |
 | `ch_jy7yt455rg` | UMAGTV2 | UMAGTV2.cl |
 | `ch_tfjvyhame5` | Unetev | Unetev.cl |

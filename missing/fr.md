@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-418 of 595 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+422 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,7 +11,6 @@
 | `ch_mexx26be11` | A la une | Alaune.fr |
 | `ch_nancn2wnph` | AFP TV | AFPTV.fr |
 | `ch_cm7thd6sxf` | Africa Sports TV | AfricaSportsTV.fr |
-| `ch_4d39wqse5j` | Africanews English | AfricanewsEnglish.fr |
 | `ch_gvvjmey2z6` | Afro Novelas | AfroNovelas.fr |
 | `ch_bx2944f83n` | Al Rawda | AlRawda.fr |
 | `ch_wvwmjg73w6` | Al-Faydatou Tidjania TV | AlFaydatouTidjaniaTV.fr |
@@ -23,6 +22,7 @@
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
 | `ch_hy2x375g79` | Berbere Jeunesse | BerbereJeunesse.fr |
 | `ch_78y4qccw2b` | Berbere Music | BerbereMusic.fr |
+| `ch_4em65tb5h5` | Bravo | Bravo.fr |
 | `ch_nw6498xvb2` | Caillou | Caillou.fr |
 | `ch_veckb1ej8r` | Canal Gambsheim | CanalGambsheim.fr |
 | `ch_gtr27ex4er` | Canal+ Action Centre | CanalPlusActionCentre.fr |
@@ -44,6 +44,7 @@
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
 | `ch_k2xnmjvh5e` | Ciné Action by Pluto TV |  |
 | `ch_csbr5g1pxx` | Ciné by Pluto TV |  |
+| `ch_js24608y47` | Ciné Charme by Pluto TV |  |
 | `ch_s04np892kk` | Ciné Horreur by Pluto TV |  |
 | `ch_x8xyw20x9h` | Ciné Rétro by Pluto TV |  |
 | `ch_z5f57f7rwr` | Ciné Sci-Fi by Pluto TV |  |
@@ -54,8 +55,8 @@
 | `ch_vdymz3pc9g` | DAZN Ringside |  |
 | `ch_empw9t49a1` | Demain TV | DemainTV.fr |
 | `ch_hwgs98ggsv` | eCLUTCH Acesss | eCLUTCHAcesss.fr |
-| `ch_hq80xr1q7a` | eCLUTCH Arabic | eCLUTCHArabic.fr |
 | `ch_dgwveh6tay` | eCLUTCH Live 1 | eCLUTCHLive1.fr |
+| `ch_rw85mx9q5r` | eCLUTCH Live 2 | eCLUTCHLive2.fr |
 | `ch_hmbqx6eyhd` | EDAN | EDAN.fr |
 | `ch_31364ywcce` | Enquêtes de Choc |  |
 | `ch_ggt6ea4jhr` | Equidia Pro 1 | EquidiaPro1.fr |
@@ -152,13 +153,13 @@
 | `ch_jp59qaqgmf` | Sud1ere | Sud1ere.fr |
 | `ch_v31gfex1s9` | Tebeo TV | TebeoTV.fr |
 | `ch_f8ygq4xrc1` | Tele Bocal | TeleBocal.fr |
-| `ch_ejdvks1zqg` | TeleAntilles | TeleAntilles.fr |
 | `ch_r8fz6qak2k` | TeleToon Africa | TeleToonAfrica.fr |
 | `ch_bkdbkwa0f9` | TLVA | TLVA.fr |
 | `ch_y6h2j51v1k` | Top Action |  |
 | `ch_x8xpzvvvxq` | Trace Ivoire | TraceIvoire.fr |
 | `ch_ch7qj39ey5` | Trace Naija | TraceNaija.fr |
 | `ch_dmbschdckt` | Trotters TV | TrottersTV.fr |
+| `ch_x44nwjq7zk` | True Crime by Pluto TV |  |
 | `ch_ak50fp99b6` | TTN TV | TTNTV.fr |
 | `ch_n92k555ntb` | TV Alsace | TVAlsace.fr |
 | `ch_1bh0mqesr1` | TV Alsace International | TVAlsaceInternational.fr |
@@ -174,8 +175,8 @@
 | `ch_aq9dfk9hhv` | TV5Monde Maghreb-Orient | TV5MondeMaghrebOrient.fr |
 | `ch_c8szvsct7g` | TV5MONDE Voyage |  |
 | `ch_kktk307haf` | Télé Kréol |  |
+| `ch_nsv7sjarrh` | Téléfilms de Noël by Pluto TV |  |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
-| `ch_ddyg0yss08` | ViaOccitanie Toulouse | ViaOccitanieToulouse.fr |
 | `ch_zg4acsyj3a` | VOIE TV | VOIETV.fr |
 | `ch_nvmb43psve` | Vosges TV | VosgesTV.fr |
 | `ch_k0mk0vwkyd` | Wataaa TV | WataaaTV.fr |

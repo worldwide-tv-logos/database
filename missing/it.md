@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-353 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+355 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -137,10 +137,8 @@
 | `ch_skqf8nwsp3` | RTM TV | RTMTV.it |
 | `ch_vexgn42gwa` | RTTR Trento | RTTRTrento.it |
 | `ch_dbkfbaq7mw` | RTV Ilirida Music | RTVIliridaMusic.it |
-| `ch_3jbt4af7ga` | RTV38 | RTV38.it |
 | `ch_a3gd7wa8pv` | Sfera TV | SferaTV.it |
 | `ch_b8n079jmjy` | Sharing TV | SharingTV.it |
-| `ch_6b4ca7dbp1` | Sicilia TV | SiciliaTV.it |
 | `ch_wqpw6cc5r8` | Sisal TV 1 | SisalTV1.it |
 | `ch_6x13tgkt34` | Sisal TV 2 | SisalTV2.it |
 | `ch_qn79wtfj7a` | Sisal TV 3 | SisalTV3.it |

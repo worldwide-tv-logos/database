@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-481 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+484 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -52,7 +52,6 @@
 | `ch_76jpg7veza` | Docu People | DocuPeople.uk |
 | `ch_hbvp2cs8xw` | Docu Science | DocuScience.uk |
 | `ch_6acrc21v6d` | Docu Sport | DocuSport.uk |
-| `ch_c407exdqzm` | DP World Tour | DPWorldTour.uk |
 | `ch_1g69ybhzq1` | Dunya News UK | DunyaNewsUK.uk |
 | `ch_krje8ncxja` | English Club Global | EnglishClubGlobal.uk |
 | `ch_brtwz87xgj` | Euro Genc | EuroGenc.uk |
@@ -86,7 +85,6 @@
 | `ch_hrnbrek43x` | Miracle TV | MiracleTV.uk |
 | `ch_xj4z0yvxw6` | Morphle | Morphle.uk |
 | `ch_th88taa623` | Most Haunted | MostHaunted.uk |
-| `ch_0wv0ac9mnz` | MotoGP Channel | MotoGPChannel.uk |
 | `ch_hs19xt6sne` | Movies 24 + | Movies24Plus.uk |
 | `ch_4xbkgcty2z` | MTA1 World | MTA1World.uk |
 | `ch_43av1hvyrg` | MTA2 Europe | MTA2Europe.uk |
@@ -120,6 +118,5 @@
 | `ch_hhhs3ma10s` | Totalmusic 2000s | Totalmusic2000s.uk |
 | `ch_k2x2xraznz` | Venus TV | VenusTV.uk |
 | `ch_gpn1sb3f12` | Verite TV | VeriteTV.uk |
-| `ch_bd4rmfh5bg` | Vivid TV |  |
 | `ch_85vwg52jes` | Yanga! TV | YangaTV.uk |
 | `ch_2n8scbnbay` | Zee TV UK | ZeeTVUK.uk |

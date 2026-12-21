@@ -1,6 +1,6 @@
 # Senegal: channels without a logo
 
-23 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+24 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -59,7 +59,6 @@
 | `ch_0btbgd8fa3` | PULAAGU | PULAAGU.sn |
 | `ch_g0m4y3ygh2` | Radio Tele Fulbe | RadioTeleFulbe.sn |
 | `ch_71xjjkgfrn` | RDV TV | RDVTV.sn |
-| `ch_a25wrjk45n` | RFM | RFM.sn |
 | `ch_5b0rbgzvcj` | RTMD TV | RTMDTV.sn |
 | `ch_eeeq16zg6n` | Sangalkam TV | SangalkamTV.sn |
 | `ch_e8mmmh3v28` | Seneweb TV | SenewebTV.sn |

@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-136 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+137 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -62,7 +62,6 @@
 | `ch_3m1ngj4qgk` | Radio EXA 92.5 FM Quito | RadioEXA925FMQuito.ec |
 | `ch_fm1e9420k8` | Radio Fantastica 98.9 FM Tulcan | RadioFantastica989FMTulcan.ec |
 | `ch_eptyt5qznj` | Radio La Nueva 97.7 FM Tulcan | RadioLaNueva977FMTulcan.ec |
-| `ch_4avx9aqjyn` | Radio La Original TV | RadioLaOriginalTV.ec |
 | `ch_pzmq8376mt` | Radio Punto Rojo 89.7 FM Guayaquil | RadioPuntoRojo897FMGuayaquil.ec |
 | `ch_q3c58w56me` | RecTV | RecTV.ec |
 | `ch_9s7wqqfmdk` | Red TVE Ventanas | RedTVEVentanas.ec |

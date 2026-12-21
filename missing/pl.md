@@ -1,6 +1,6 @@
 # Poland: channels without a logo
 
-294 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+295 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -17,7 +17,6 @@
 | `ch_n3cfjsasex` | dlaCiebie.tv | dlaCiebietv.pl |
 | `ch_w9jnkdnzqd` | Dr G Medical Examiner | DrGMedicalExaminer.pl |
 | `ch_080wdq5pzy` | Eska Hity na Czasie | EskaHitynaCzasie.pl |
-| `ch_vxcyznfaew` | Eska Rock Dobrze Rockuje | EskaRockDobrzeRockuje.pl |
 | `ch_5hp9jq0d1v` | Eurosport 4 Polska | Eurosport4Polska.pl |
 | `ch_njtrqj00s2` | Gramy Dalej | GramyDalej.pl |
 | `ch_pn4yd7wq0b` | Hard Knocks Fighting Championship | HardKnocksFightingChampionship.pl |

@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-142 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+143 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -10,7 +10,6 @@
 | `ch_y072zcy0t4` | Aurora TV | AuroraTV.au |
 | `ch_pb49m4v4jp` | AUS Tamil TV | AUSTamilTV.au |
 | `ch_3g5hp1b9q0` | Australia Channel Sport | AustraliaChannelSport.au |
-| `ch_30cqmpqrs8` | Business TV | BusinessTV.au |
 | `ch_n9za6fxvzt` | CTB Perth | CTBPerth.au |
 | `ch_03s382mmzs` | CTB Perth Movies Channel | CTBPerthMoviesChannel.au |
 | `ch_1sgj2mdcn0` | Darwin TV | DarwinTV.au |

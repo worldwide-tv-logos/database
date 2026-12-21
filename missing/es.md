@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-406 of 679 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+407 of 679 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -161,7 +161,6 @@
 | `ch_0wntgjn4xh` | Mannersache TV | MannersacheTV.es |
 | `ch_bpyz3a80p4` | Mar TV | MarTV.es |
 | `ch_x990m9ph0n` | Mataro Televisio | MataroTelevisio.es |
-| `ch_hv9m3gxpfc` | MIXIA TV | MIXIATV.es |
 | `ch_7yqwk1wfbp` | Molahits TV | MolahitsTV.es |
 | `ch_1shjddr3e8` | Moto ADV |  |
 | `ch_3p304wy2wn` | Multideporte | Multideporte.es |

@@ -71,7 +71,6 @@
 | `ch_3zk1zy4spa` | Claro Cinema | ClaroCinema.mx |
 | `ch_t5j8xxjk47` | CNR Television | CNRTelevision.mx |
 | `ch_j88ebdpyzk` | Conecta TV | ConectaTV.mx |
-| `ch_fqwn8vvd53` | CorTV | CorTV.mx |
 | `ch_ah6w34jhse` | CreaLaTV | CreaLaTV.mx |
 | `ch_ndcnpdk9c6` | CV Directo | CVDirecto.mx |
 | `ch_ephdz2hb4z` | D99 TV | D99TV.mx |
@@ -168,6 +167,7 @@
 | `ch_z6qfg7ap93` | Sky Premiere 7 | SkyPremiere7.mx |
 | `ch_63rx94h2cn` | Sky Premiere 8 | SkyPremiere8.mx |
 | `ch_q5z16kn66z` | Sky Premiere 9 | SkyPremiere9.mx |
+| `ch_a6ecnrzxq1` | Sky Sports 1 | SkySports1.mx |
 | `ch_f3snjrhw37` | Sky Sports 16 | SkySports16.mx |
 | `ch_rdxvz1c282` | Sky Sports 2 | SkySports2.mx |
 | `ch_t1dhr0fhmj` | Sky Sports 21 | SkySports21.mx |

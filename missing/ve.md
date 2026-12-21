@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-105 of 196 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+107 of 196 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -49,8 +49,6 @@
 | `ch_0pn4chqesb` | Mas Network Television | MasNetworkTelevision.ve |
 | `ch_jm2br54qmp` | Mas Talk | MasTalk.ve |
 | `ch_s7p75m5kn2` | Maxima TV | MaximaTV.ve |
-| `ch_38bgwsmt9n` | MDA Television | MDATelevision.ve |
-| `ch_d83aefqdj7` | MovieFe | MovieFe.ve |
 | `ch_0fmn7ktamh` | Omega TV | OmegaTV.ve |
 | `ch_tbx8bvs3hh` | Optiradio FM | OptiradioFM.ve |
 | `ch_p4yksmv72t` | Oxigeno TV | OxigenoTV.ve |

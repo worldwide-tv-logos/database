@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-310 of 509 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+312 of 509 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -103,7 +103,6 @@
 | `ch_sv7p7ngg3v` | La Costena TV | LaCostenaTV.co |
 | `ch_v3tt8qkwey` | La Despechada TV | LaDespechadaTV.co |
 | `ch_bte9jf4xj8` | La Hermandad Salsera | LaHermandadSalsera.co |
-| `ch_089kgc6hhj` | La Kalle | LaKalle.co |
 | `ch_qc1hm62dpb` | La Popular Stereo TV | LaPopularStereoTV.co |
 | `ch_dp4rjfzpr9` | Latina Stereo 103.5 FM | LatinaStereo1035FM.co |
 | `ch_0bwq409jgj` | LCD Television | LCDTelevision.co |
@@ -125,7 +124,6 @@
 | `ch_289tdr1sg5` | Momento24 | Momento24.co |
 | `ch_cpv5yk3hj8` | MoniTV | MoniTV.co |
 | `ch_mcx6ws6vr7` | Montevision | Montevision.co |
-| `ch_evw50z6x1q` | Mundo Mas | MundoMas.co |
 | `ch_c3kcfjh730` | Nacion TV | NacionTV.co |
 | `ch_mrdgspkykn` | Negocios Ditu | NegociosDitu.co |
 | `ch_5w73q2he4g` | Neo TV | NeoTV.co |
