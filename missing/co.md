@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-312 of 509 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+312 of 510 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -160,6 +160,7 @@
 | `ch_0nqs1xm07r` | Son Corazon | SonCorazon.co |
 | `ch_cvkh4pdbd9` | Son Latino | SonLatino.co |
 | `ch_26qb4nhqkw` | Son Popular | SonPopular.co |
+| `ch_eeqbv8vkns` | Sony Channel | SonyChannel.co |
 | `ch_fjet29qstc` | Supia TV | SupiaTV.co |
 | `ch_05yrsp9rb1` | Survision TV | SurvisionTV.co |
 | `ch_gcscwctdt9` | Tamesis TeVe | TamesisTeVe.co |

@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-107 of 197 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+107 of 198 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -47,6 +47,7 @@
 | `ch_n9y4rms60q` | Kaina TV | KainaTV.ve |
 | `ch_5r4f75ag43` | Luz TV Internacional | LuzTVInternacional.ve |
 | `ch_4k246knxrw` | MagicaTV | MagicaTV.ve |
+| `ch_w8vqbzz3ve` | ManamoTV | ManamoTV.ve |
 | `ch_0pn4chqesb` | Mas Network Television | MasNetworkTelevision.ve |
 | `ch_jm2br54qmp` | Mas Talk | MasTalk.ve |
 | `ch_s7p75m5kn2` | Maxima TV | MaximaTV.ve |

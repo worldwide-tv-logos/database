@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-366 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+366 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -200,6 +200,7 @@
 | `ch_tykm29v7s7` | Rede NGT | RedeNGT.br |
 | `ch_07hm86cr9z` | Rede Premium TV | RedePremiumTV.br |
 | `ch_t0dzzsbdfs` | Rede RC | RedeRC.br |
+| `ch_mpc2dy4rr3` | REDE SBC | REDESBC.br |
 | `ch_kn8vmw20zw` | Rede Seculo 21 | RedeSeculo21.br |
 | `ch_zcrsnm8rnf` | Rede Seculo 21 Educa | RedeSeculo21Educa.br |
 | `ch_1m8x5aqjz5` | Rede SPTV | RedeSPTV.br |

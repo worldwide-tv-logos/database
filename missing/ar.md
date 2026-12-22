@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-269 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+269 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -9,6 +9,7 @@
 | `ch_azpybsrmpc` | Acequia TV | AcequiaTV.ar |
 | `ch_pxzf1n5m1x` | Agenda Necochense | AgendaNecochense.ar |
 | `ch_wq0z455stv` | Allegro HD | AllegroHD.ar |
+| `ch_3zc31fnpcg` | Animal Planet | AnimalPlanet.ar |
 | `ch_bzhqrrxx8t` | ANIMESTATION | ANIMESTATION.ar |
 | `ch_9h38fnb69k` | Antena 91 | Antena91.ar |
 | `ch_x01phpn2n1` | Astro Net | AstroNet.ar |
