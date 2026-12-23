@@ -9322,6 +9322,7 @@ ch_gbp0dkz4x9,iptv-org,MaghrebTV.be,import,2026-11-23
 ch_bn8p5gfgwp,iptv-org,Magic899.ph,import,2026-11-23
 ch_nkgnf35xw5,iptv-org,MagicaTv.ec,import,2026-11-23
 ch_4k246knxrw,iptv-org,MagicaTV.ve,import,2026-12-22
+ch_1vhs00e47b,iptv-org,MagicaTVKids.ve,import,2026-12-23
 ch_awgvcx393d,iptv-org,MagicPowerRadio.nl,import,2026-11-23
 ch_bsxapj1hpa,iptv-org,MagicShowcase.za,import,2026-11-23
 ch_4z6n4caewz,iptv-org,MagicTV.bg,import,2026-11-23
@@ -23805,7 +23806,11 @@ ch_5a08z9y6ge,iptv-org-feed,DisneyJrLatinAmerica.ar@NorthHD,import,2026-11-24
 ch_dmxrjj4a38,iptv-org-feed,DisneyJrLatinAmerica.ar@South,import,2026-11-24
 ch_66ndqg4av7,iptv-org-feed,DisneyJrLatinAmerica.ar@SouthHD,import,2026-11-24
 ch_2vpk4j4c56,iptv-org-feed,DisneyJunior.in@Digital,import,2026-11-23
+ch_eqddjcap2f,iptv-org-feed,DisneyJunior.us@HDEast,import,2026-12-23
+ch_whqyjf6873,iptv-org-feed,DisneyJunior.us@HDWest,import,2026-12-23
 ch_kadbcv6n6y,iptv-org-feed,DisneyJunior.us@West,import,2026-11-23
+ch_xhjar3nn2c,iptv-org-feed,DisneyXD.us@HDEast,import,2026-12-23
+ch_0sd6yd2rbn,iptv-org-feed,DisneyXD.us@HDWest,import,2026-12-23
 ch_qzegf71tk1,iptv-org-feed,DisneyXD.us@West,import,2026-11-23
 ch_188y7ehw8d,iptv-org-feed,DiyaTV.us@WACP,import,2026-11-23
 ch_azh3kkefxt,iptv-org-feed,DiyaTV.us@WSWFLD,import,2026-11-23
@@ -24644,8 +24649,12 @@ ch_009g5nwrs3,iptv-org-feed,GodsLearningChannel.us@KPCBDT,import,2026-11-23
 ch_766sy221re,iptv-org-feed,GodsLearningChannel.us@KPTBDT,import,2026-11-23
 ch_xpeqzm0eek,iptv-org-feed,GodsLearningChannel.us@KPTFDT,import,2026-11-23
 ch_gqcewm20cg,iptv-org-feed,GodsLearningChannel.us@KRPVDT,import,2026-11-23
+ch_nfwwaemsvv,iptv-org-feed,GODTV.uk@Africa,import,2026-12-23
+ch_hqm5xdq7x3,iptv-org-feed,GODTV.uk@Asia,import,2026-12-23
+ch_pjxaqvz3x4,iptv-org-feed,GODTV.uk@Australia,import,2026-12-23
 ch_7jtvnh47x7,iptv-org-feed,GODTV.uk@K11VZD,import,2026-11-23
 ch_eby0gqz7pz,iptv-org-feed,GODTV.uk@KAIL,import,2026-11-23
+ch_9ps1ckv3vv,iptv-org-feed,GODTV.uk@USA,import,2026-12-23
 ch_h3nq4dn2sa,iptv-org-feed,GODTV.uk@WWJX,import,2026-11-23
 ch_qxbxarde2c,iptv-org-feed,GoldenTV.us@KCNS,import,2026-11-23
 ch_znpy3bzxre,iptv-org-feed,GoldenTV.us@KEMOTV,import,2026-11-23
@@ -26985,10 +26994,12 @@ ch_wm493jvdr3,iptv-org-feed,Nashville.us@CA,import,2026-11-23
 ch_z2ygnpvrae,iptv-org-feed,NationalBlackTV.us@WUMNLD,import,2026-11-23
 ch_4fz3jbf1vr,iptv-org-feed,NationalGeographic.in@Digital,import,2026-11-23
 ch_7y8zzr1x5h,iptv-org-feed,NationalGeographic.us@HDEast,import,2026-11-23
+ch_1ddt5c0864,iptv-org-feed,NationalGeographic.us@HDWest,import,2026-12-23
 ch_9rabpy56sv,iptv-org-feed,NationalGeographic.us@West,import,2026-11-23
 ch_srg5bshpqw,iptv-org-feed,NationalGeographicLatinAmerica.us@South,import,2026-11-23
 ch_qd9sy11wzn,iptv-org-feed,NationalGeographicWild.in@Digital,import,2026-11-23
 ch_ajjtwxntw2,iptv-org-feed,NationalGeographicWild.us@HDEast,import,2026-11-23
+ch_3tc34ry7gk,iptv-org-feed,NationalGeographicWild.us@HDWest,import,2026-12-23
 ch_0fj7ga35fd,iptv-org-feed,NationalGeographicWild.us@West,import,2026-11-23
 ch_4khrcjj7nj,iptv-org-feed,NationalGeographicWildEurope.de@BulgariaHD,import,2026-11-23
 ch_552vn5d21j,iptv-org-feed,NatureTime.ca@AU,import,2026-11-23
@@ -28923,6 +28934,7 @@ ch_2dg0j5c7sk,iptv-org-feed,Rai3.it@Umbria,import,2026-11-23
 ch_9ne5eqdamr,iptv-org-feed,Rai3.it@ValledAosta,import,2026-11-23
 ch_89hm1nhjgy,iptv-org-feed,Rai3.it@Veneto,import,2026-11-23
 ch_8f9mp1e0p8,iptv-org-feed,RaiItalia.it@Asia,import,2026-11-23
+ch_kyf20mg5jh,iptv-org-feed,RaiItalia.it@AsiaAustralia,import,2026-12-23
 ch_wbqfmj19k7,iptv-org-feed,RaiItalia.it@Australia,import,2026-11-23
 ch_remctk00sh,iptv-org-feed,RaiItalia.it@NorthAmericas,import,2026-11-23
 ch_8gmy97kknz,iptv-org-feed,RaiItalia.it@SouthAmericas,import,2026-11-23

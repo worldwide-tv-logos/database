@@ -1,13 +1,12 @@
 # Mexico: channels without a logo
 
-246 of 513 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+247 of 513 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_72r40ja6pa` | 15TV | 15TV.mx |
 | `ch_deacgdtzpw` | Allende TV | AllendeTV.mx |
 | `ch_h3k7jt9e8k` | AMX Noticias | AMXNoticias.mx |
-| `ch_8kdp6187nb` | Animal Planet | AnimalPlanet.mx |
 | `ch_94z3mqwzxx` | Antena Lince UAdeO | AntenaLinceUAdeO.mx |
 | `ch_jeavsjxmh4` | Aprende en casa 3.2 | Aprendeencasa32.mx |
 | `ch_htecpp8y4c` | Aprende TV | AprendeTV.mx |

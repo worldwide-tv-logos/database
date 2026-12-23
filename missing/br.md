@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-366 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+365 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -134,6 +134,7 @@
 | `ch_qz5gw5gbxw` | Nature TV | NatureTV.br |
 | `ch_b6hrcybm56` | NickOnline | NickOnline.br |
 | `ch_ntvvkr9dtj` | NickOnline Bob Esponja | NickOnlineBobEsponja.br |
+| `ch_dtzshhg7pv` | NickToons Brasil | NickToonsBrasil.br |
 | `ch_wt9818cyc0` | Nova Era TV | NovaEraTV.br |
 | `ch_5p277zyvyw` | Nova TV Agrotour | NovaTVAgrotour.br |
 | `ch_kcw2yaees6` | NSC TV | NSCTV.br |
