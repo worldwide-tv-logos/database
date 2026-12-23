@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-255 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+256 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -136,7 +136,6 @@
 | `ch_6cycczpen3` | Origen TV | OrigenTV.cl |
 | `ch_seby6k0dhf` | Osorno TV | OsornoTV.cl |
 | `ch_eqghbd84m7` | Pandamax Channel | PandamaxChannel.cl |
-| `ch_tv8t1vj2d2` | Pichilemu TV | PichilemuTV.cl |
 | `ch_eamw7wpeyt` | Pintana TV | PintanaTV.cl |
 | `ch_8skgr4fzqc` | PlanetaTV Kids | PlanetaTVKids.cl |
 | `ch_20mbz5cygf` | PlanetaTV Movie | PlanetaTVMovie.cl |

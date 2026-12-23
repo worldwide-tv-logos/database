@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-270 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+271 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -61,7 +61,6 @@
 | `ch_vhcbz0r36y` | Canal 5 Airevision | Canal5Airevision.ar |
 | `ch_g6jpng7tbd` | Canal 5 Colon | Canal5Colon.ar |
 | `ch_s63cdhve0p` | Canal 5 Monte Caseros | Canal5MonteCaseros.ar |
-| `ch_geej4t94zz` | Canal 5 Quilmes | Canal5Quilmes.ar |
 | `ch_ymwhaafp58` | Canal 5 San Jose | Canal5SanJose.ar |
 | `ch_gzc6gfebs5` | Canal 5 Santa Fe | Canal5SantaFe.ar |
 | `ch_btw951szmh` | Canal 6 BBT Salto | Canal6BBTSalto.ar |

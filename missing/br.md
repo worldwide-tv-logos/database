@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-365 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+369 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -111,10 +111,6 @@
 | `ch_4bamhzcd6v` | IMPD TV Africa | IMPDTVAfrica.br |
 | `ch_d755kg587n` | IMPD TV Worldwide | IMPDTVWorldwide.br |
 | `ch_pt6mh3bc7s` | Imperial TV | ImperialTV.br |
-| `ch_t5r1fhfvrt` | InterTV Alto Litoral | InterTVAltoLitoral.br |
-| `ch_vwben8z497` | InterTV Costa Branca | InterTVCostaBranca.br |
-| `ch_re0ez8wwf8` | InterTV Grande Minas | InterTVGrandeMinas.br |
-| `ch_ze79vsc894` | InterTV Serra+Mar | InterTVSerraPlusMar.br |
 | `ch_65yw6wa7gh` | InterTV Vales de Minas Gerais | InterTVValesdeMinasGerais.br |
 | `ch_kt8cj6qsph` | Intratec TV | IntratecTV.br |
 | `ch_gq30rvtnp7` | ISTV | ISTV.br |

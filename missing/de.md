@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-567 of 687 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+568 of 687 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -40,7 +40,6 @@
 | `ch_y72kjvsjhk` | JenaTV | JenaTV.de |
 | `ch_pwp3b1fmxs` | Juwelo Schweiz | JuweloSchweiz.de |
 | `ch_w26g2yrhpx` | Kanal 13 | Kanal13.de |
-| `ch_a7m06mxz1m` | Kanal Avrupa | KanalAvrupa.de |
 | `ch_49jmy0g7xw` | KultKrimi | KultKrimi.de |
 | `ch_aetbmy4jg1` | KulturMD | KulturMD.de |
 | `ch_fp14rm9stz` | KW TV Wildau | KWTVWildau.de |
