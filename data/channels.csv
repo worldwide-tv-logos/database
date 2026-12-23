@@ -4709,7 +4709,7 @@ ch_maak2qv8br,canal-plus-extra-3.pl,Canal+ Extra 3,,pl,active,,,Europe/Warsaw,,,
 ch_8qzx1m89ys,canal-plus-extra-4.pl,Canal+ Extra 4,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_ycm4c1p6x1,canal-plus-extra-5.pl,Canal+ Extra 5,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_3rm6srhzt4,canal-plus-extra-6.pl,Canal+ Extra 6,,pl,active,,,Europe/Warsaw,,,2026-11-23,
-ch_9n9kd79fyd,canal-plus-extra-7.pl,Canal+ Extra 7,,pl,active,,,Europe/Warsaw,,,2026-11-23,
+ch_9n9kd79fyd,canal-plus-extra-7.pl,Canal+ Extra 7,,pl,active,,,Europe/Warsaw,sports,,2026-11-23,2026-12-23
 ch_y16eb1bedj,canal-plus-family-afrique.fr,Canal+ Family Afrique,,fr,active,,,Europe/Paris,entertainment,,2026-11-23,
 ch_nbsyjq7t1c,canal-plus-family-centre.fr,Canal+ Family Centre,,fr,active,,,Europe/Paris,entertainment,https://www.canalplus.com/,2026-11-23,
 ch_bb3z1b000c,canal-plus-family-ouest.fr,Canal+ Family Ouest,,fr,active,,,Europe/Paris,entertainment,https://www.canalplus.com/,2026-11-23,
@@ -18395,7 +18395,7 @@ ch_n7hxx8wncw,nicktoons-ca.ca,Nicktoons CA,,ca,active,ch_6tnd76c75m,,America/Tor
 ch_czt7vrfdge,nicktoons-scandinavia.nl,Nicktoons Scandinavia,,nl,active,,,Europe/Amsterdam,kids,https://www.nickelodeon.se/nicktoons,2026-11-23,
 ch_0zqhnt23sd,nicktoons-west.us,Nicktoons West,,us,active,ch_6tnd76c75m,,America/Los_Angeles,,http://nicktoons.nick.com/,2026-11-23,
 ch_ah63wvb8vq,nicktoons.au,NickToons,Nickelodeon NickToons,au,active,,,Australia/Sydney,kids,https://pluto.tv/live-tv/nicktoons-au/details,2026-11-23,
-ch_njrtgjny11,nicktoons.be,NickToons,,be,active,,,Europe/Brussels,,,2026-11-24,
+ch_njrtgjny11,nicktoons.be,NickToons,,be,active,,,Europe/Brussels,kids,,2026-11-24,2026-12-23
 ch_vkyj92fr4n,nicktoons.bg,Nicktoons,,bg,active,,,Europe/Sofia,kids,https://nicktoons.bg/,2026-11-23,
 ch_x0h3bx6hm2,nicktoons.ca,Nicktoons,,ca,active,,,America/Toronto,kids,,2026-11-23,
 ch_m3z4ztbp39,nicktoons.cz,Nicktoons,,cz,active,,,Europe/Prague,kids,https://www.nicktoons.cz/,2026-11-23,
@@ -23658,7 +23658,7 @@ ch_jj51tg708e,sat-1-austria.at,SAT.1 Austria,SAT.1 Österreich,at,active,,,Europ
 ch_3ccfgz2vm9,sat-1-emotions.de,SAT.1 emotions,,de,active,,,Europe/Berlin,movies,http://www.sat1emotions.de/,2026-11-23,2026-12-17
 ch_jdqc38t6rm,sat-1-gold-austria.at,SAT.1 Gold Austria,SAT.1 Gold Österreich,at,active,,,Europe/Vienna,,https://www.sat1gold.at/,2026-11-23,
 ch_9tvw4eyaq5,sat-1-gold-schweiz.ch,SAT.1 Gold Schweiz,,ch,active,,,Europe/Zurich,,https://www.sat1gold.ch/,2026-11-23,
-ch_s1bjkft1pg,sat-1-gold.de,SAT.1 Gold,,de,active,,,Europe/Berlin,,https://www.sat1gold.de/,2026-11-23,
+ch_s1bjkft1pg,sat-1-gold.de,SAT.1 Gold,,de,active,,,Europe/Berlin,entertainment,https://www.sat1gold.de/,2026-11-23,2026-12-23
 ch_t4gttcb949,sat-1-nrw.de,SAT.1 NRW,,de,active,,,Europe/Berlin,general,https://www.sat1nrw.de/,2026-11-23,2026-12-17
 ch_rsj917z9rx,sat-1-schweiz.ch,SAT.1 Schweiz,,ch,active,,,Europe/Zurich,,https://www.sat1.ch/,2026-11-23,
 ch_dnchbwt4rq,sat-1.de,SAT.1,,de,active,,,Europe/Berlin,,https://video.sat1.de/,2026-11-23,
@@ -27525,7 +27525,7 @@ ch_pjk020gvzj,the-greater-bay-satellite-tv.cn,The Greater Bay Satellite TV,大�
 ch_mxp9s3x6dt,the-grid.us,The Grid,,us,active,,,America/New_York,,https://watch.plex.tv/live-tv/channel/the-grid,2026-11-23,
 ch_6tvp0f2gtc,the-groton-channel.us,The Groton Channel,,us,active,,,America/New_York,general,https://www.thegrotonchannel.org/live.html,2026-11-23,
 ch_8mf8h107d0,the-guardian.uk,The Guardian,,uk,active,,,Europe/London,news,,2026-11-23,
-ch_rs4pdfvec6,the-hill-tv.us,The Hill TV,,us,active,,,America/New_York,,https://thehill.com/hilltv/,2026-11-23,
+ch_rs4pdfvec6,the-hill-tv.us,The Hill TV,,us,active,,,America/New_York,news,https://thehill.com/hilltv/,2026-11-23,2026-12-23
 ch_bhezx51115,the-hills-laguna-beach.us,The Hills / Laguna Beach,MTV The Hills / Laguna Beach,us,active,,,America/Los_Angeles,entertainment,https://pluto.tv/live-tv/the-hills-laguna-beach/details,2026-11-23,
 ch_b0wrphfysg,the-home-channel.za,The Home Channel,,za,active,,,Africa/Johannesburg,,https://www.thehomechannel.co.za/,2026-11-23,
 ch_06pbcx1mbw,the-israeli-network.il,The Israeli Network,Israel+,il,active,,,Asia/Jerusalem,,,2026-12-16,
