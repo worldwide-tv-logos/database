@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-357 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+357 of 625 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -47,6 +47,7 @@
 | `ch_c506vbe7qn` | CG Entertainment | CGEntertainment.it |
 | `ch_ae5gxcf4sf` | Channel 24 | Channel24.it |
 | `ch_ps4mc5vbpd` | Cinema Segreto | CinemaSegreto.it |
+| `ch_v1rbs4wsk8` | Club TV | ClubTV.it |
 | `ch_2157015qm1` | Corallo Sat | CoralloSat.it |
 | `ch_8ckyh78nkf` | Cusano Italia TV | CusanoItaliaTV.it |
 | `ch_55zczr1r53` | DellaTV | DellaTV.it |
