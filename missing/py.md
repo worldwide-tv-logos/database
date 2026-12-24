@@ -1,6 +1,6 @@
 # Paraguay: channels without a logo
 
-101 of 167 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+102 of 167 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -66,7 +66,6 @@
 | `ch_hf3ym9gp4j` | TVS Encarnacion | TVSEncarnacion.py |
 | `ch_t6v6bz1d14` | Union TV | UnionTV.py |
 | `ch_vxrbx03hrs` | UniRadio TV | UniRadioTV.py |
-| `ch_47azzkq22q` | Venus Media | VenusMedia.py |
 | `ch_8jm4y83t34` | Villa Elisa Radio TV | VillaElisaRadioTV.py |
 | `ch_zsb3vz8eew` | Xpress TV Paraguari | XpressTVParaguari.py |
 | `ch_jtg782yj5s` | Yaguaron Radio TV | YaguaronRadioTV.py |

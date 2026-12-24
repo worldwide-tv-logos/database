@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-137 of 228 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+138 of 229 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -25,6 +25,7 @@
 | `ch_mxcqsjvewg` | CineCable TV | CineCableTV.ec |
 | `ch_v9hrhph99e` | CONTV Guala | CONTVGuala.ec |
 | `ch_bvh007ne2g` | Digital TV | DigitalTV.ec |
+| `ch_4x10e67gmf` | Discovery Kids | DiscoveryKids.ec |
 | `ch_5txp8xfbyv` | Duran TV | DuranTV.ec |
 | `ch_rnp46r9q9e` | Ecua Stereo Radio TV | EcuaStereoRadioTV.ec |
 | `ch_w317cck07w` | Educa TV | EducaTV.ec |
@@ -65,7 +66,6 @@
 | `ch_pzmq8376mt` | Radio Punto Rojo 89.7 FM Guayaquil | RadioPuntoRojo897FMGuayaquil.ec |
 | `ch_q3c58w56me` | RecTV | RecTV.ec |
 | `ch_9s7wqqfmdk` | Red TVE Ventanas | RedTVEVentanas.ec |
-| `ch_bqv539fhmd` | RTRTV | RTRTV.ec |
 | `ch_xpnmktsyxk` | RTV Naranjal | RTVNaranjal.ec |
 | `ch_emxqafxe6p` | Sacha TV Canal 3 | SachaTVCanal3.ec |
 | `ch_rwbynneskq` | Saeta TV | SaetaTV.ec |

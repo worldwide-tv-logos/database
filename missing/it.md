@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-355 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+357 of 624 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -191,7 +191,6 @@
 | `ch_71qnexewth` | Tele A | TeleA.it |
 | `ch_bvdqy7f6m9` | Tele Abruzzo | TeleAbruzzo.it |
 | `ch_00wnegjm7j` | Tele Clusone | TeleClusone.it |
-| `ch_chqfnhdj3x` | Tele Liguria Sud | TeleLiguriaSud.it |
 | `ch_gcfsy2a59c` | Tele Moda | TeleModa.it |
 | `ch_wkcbccpqh5` | Tele One 16 | TeleOne16.it |
 | `ch_531wh41rrb` | Tele Pegaso Catania | TelePegasoCatania.it |
@@ -227,7 +226,6 @@
 | `ch_qadahzv6pg` | TeleRama | TeleRama.it |
 | `ch_6aadrd585j` | TeleReggio | TeleReggio.it |
 | `ch_rwm54f0x3m` | Teleromagna | Teleromagna.it |
-| `ch_5jw04w6pzf` | TeleSanDomenico | TeleSanDomenico.it |
 | `ch_rtct5xcqpb` | Telesirio Web TV | TelesirioWebTV.it |
 | `ch_4pd760bfvd` | Telestense | Telestense.it |
 | `ch_f2xdskmar6` | Telesud | Telesud.it |

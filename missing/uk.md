@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-484 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+486 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -35,9 +35,7 @@
 | `ch_as4zbaqwgt` | Cartoonito Nordic | CartoonitoNordic.uk |
 | `ch_cxdy09tj17` | Channel 7 TV | Channel7TV.uk |
 | `ch_445smffgma` | Channel Europe | ChannelEurope.uk |
-| `ch_z0aeepf7w6` | Channel S | ChannelS.uk |
 | `ch_qna5pycqrm` | Cinemachi Crime | CinemachiCrime.uk |
-| `ch_vjsednx064` | Crime + Investigation CEE | CrimePlusInvestigationCEE.uk |
 | `ch_75vxyv11wx` | DAZN LaLiga 5 | DAZNLaLiga5.uk |
 | `ch_yrdg7wd9b4` | DAZN Women's Football | DAZNWomensFootball.uk |
 | `ch_pjvjb3cg34` | Dennis and Gnasher | DennisandGnasher.uk |
