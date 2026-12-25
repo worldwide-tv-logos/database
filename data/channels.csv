@@ -2712,7 +2712,7 @@ ch_5zrdyn4d00,bbc-news-europe.uk,BBC News Europe,,uk,active,ch_bwvfnw3wy6,,Europ
 ch_zkvg46p78r,bbc-news-latin-america.uk,BBC News Latin America,,uk,active,ch_bwvfnw3wy6,,Europe/London,,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
 ch_t2tdnxr9x3,bbc-news-middle-east.uk,BBC News Middle East,,uk,active,ch_bwvfnw3wy6,,Europe/London,,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
 ch_0axg0ayn9v,bbc-news-north-america.uk,BBC News North America,,uk,active,ch_bwvfnw3wy6,,America/Toronto,,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
-ch_9pq87jccbj,bbc-news-pashto.uk,BBC News Pashto,BBC Afghan TV;BBC Pashto TV;BBC News Afghanistan,uk,active,,,Europe/London,,https://www.bbc.com/pashto,2026-11-23,
+ch_9pq87jccbj,bbc-news-pashto.uk,BBC News Pashto,BBC Afghan TV;BBC Pashto TV;BBC News Afghanistan,uk,active,,,Europe/London,news,https://www.bbc.com/pashto,2026-11-23,2026-12-25
 ch_2fc1q5psqr,bbc-news-south-asia.uk,BBC News South Asia,,uk,active,ch_bwvfnw3wy6,,Europe/London,,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
 ch_h8sbhqhnmd,bbc-news-uk-hd.uk,BBC News UK HD,,uk,active,ch_bwvfnw3wy6,,Europe/London,,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
 ch_bwvfnw3wy6,bbc-news.uk,BBC News,BBC World News,uk,active,,,Europe/London,news,https://www.bbc.co.uk/tv/bbcnews,2026-11-23,
@@ -16729,7 +16729,7 @@ ch_8bpv43sq8x,montana-pbs-kugf-tv.us,Montana PBS KUGF-TV,,us,active,ch_jqeqf0tqx
 ch_4q75xgpn5m,montana-pbs-kuhm-tv.us,Montana PBS KUHM-TV,,us,active,ch_jqeqf0tqx2,,America/Denver,,https://www.montanapbs.org/,2026-11-23,
 ch_977kqtwkn6,montana-pbs-kukl-tv.us,Montana PBS KUKL-TV,,us,active,ch_jqeqf0tqx2,,America/Denver,,https://www.montanapbs.org/,2026-11-23,
 ch_824f9ay657,montana-pbs-kusm-tv.us,Montana PBS KUSM-TV,,us,active,ch_jqeqf0tqx2,,America/Denver,,https://www.montanapbs.org/,2026-11-23,
-ch_jqeqf0tqx2,montana-pbs.us,Montana PBS,,us,active,,,America/Denver,,https://www.montanapbs.org/,2026-11-23,
+ch_jqeqf0tqx2,montana-pbs.us,Montana PBS,,us,active,,,America/Denver,general,https://www.montanapbs.org/,2026-11-23,2026-12-25
 ch_5m1epas2q4,monte-carlo-digital-television.fr,Monte Carlo Digital Television,,fr,active,,,Europe/Paris,lifestyle,,2026-11-23,
 ch_7hxcyfam1b,monte-maria.mx,Monte Maria,,mx,active,,,America/Mexico_City,religion,https://www.montemaria.mx/?lang=en,2026-11-24,
 ch_a4rkab8aph,monte-tv.ar,Monte TV,,ar,active,,,America/Argentina/Buenos_Aires,general,http://canalmontetv.com.ar/,2026-11-24,
@@ -21349,7 +21349,7 @@ ch_6fw6z0n8jb,pop-world-tv.es,POP World TV,,es,active,,,Europe/Madrid,music,http
 ch_y5kgaqbetv,pop.uk,Pop,,uk,active,,,Europe/London,,https://www.popfun.co.uk/,2026-11-23,
 ch_vnkev5paqx,pop.us,Pop,,us,active,,,America/New_York,entertainment,,2026-11-23,
 ch_ayf7xj7hq9,popcorn-central.mx,Popcorn Central,,mx,active,,,America/Mexico_City,movies,https://popcorncentraltv.com/,2026-11-24,
-ch_6eqy5k88np,popcornflix.us,Popcornflix,,us,active,,,America/New_York,,https://popcornflix.com/,2026-11-23,
+ch_6eqy5k88np,popcornflix.us,Popcornflix,,us,active,,,America/New_York,movies,https://popcornflix.com/,2026-11-23,2026-12-25
 ch_aqxr93k1tb,popstar-tv.us,Popstar! TV,,us,active,,,America/New_York,entertainment,,2026-11-23,
 ch_ss15zvrafs,popsugar-fitness.us,POPSUGAR Fitness,,us,active,,,America/New_York,,https://www.popsugar.com/fitness/,2026-11-23,
 ch_0a516cmd7a,popu-tv.py,Popu TV,,py,active,,,America/Asuncion,entertainment,https://www.gen.com.py/,2026-11-24,
@@ -24949,7 +24949,7 @@ ch_hswd9crrft,space-city-home-network.us,Space City Home Network,,us,active,,,Am
 ch_jpez232z36,space-coast-government-television.us,Space Coast Government Television,SCGTV,us,active,,,America/New_York,news,https://brevardfl.granicus.com/player/camera/2?publish_id=1,2026-11-23,
 ch_0dqyzg75sc,space-live-powered-by-sen.uk,Space Live powered by sen,Space Live,uk,active,,,Europe/London,knowledge,https://www.sen.com/live,2026-11-23,
 ch_dezrqvppr5,space-mexico.mx,Space Mexico,,mx,active,ch_n58jfd4a1a,,America/Mexico_City,,https://canalspacela.com/,2026-11-24,
-ch_wtekn96659,space-science-now.us,Space Science Now,,us,active,,,America/New_York,,https://watch.plex.tv/live-tv/channel/space-science-now-2,2026-11-23,
+ch_wtekn96659,space-science-now.us,Space Science Now,,us,active,,,America/New_York,knowledge,https://watch.plex.tv/live-tv/channel/space-science-now-2,2026-11-23,2026-12-25
 ch_x752mj15d7,space-shower-tv.jp,Space Shower TV,スペースシャワーＴＶ,jp,active,,,Asia/Tokyo,music,http://www.spaceshowertv.com/,2026-11-23,
 ch_n6cmvw2kk9,space-south.ar,Space South,,ar,active,ch_n58jfd4a1a,,America/Argentina/Buenos_Aires,,https://canalspacela.com/,2026-11-24,
 ch_g3ggevn16f,space-tv.az,Space TV,,az,active,,,Asia/Baku,general,https://spacetv.az/,2026-11-23,
