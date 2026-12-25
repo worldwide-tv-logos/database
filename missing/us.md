@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1740 of 5031 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1740 of 5034 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -990,6 +990,7 @@
 | `ch_6jqmfvnnqp` | Highland Village Television | HighlandVillageTelevision.us |
 | `ch_eadhears4z` | Hillsborough TV | HillsboroughTV.us |
 | `ch_m1v3xvzwdk` | HISD TV | HISDTV.us |
+| `ch_3mbfz8tjn9` | Historia en Espanol | HistoriaenEspanol.us |
 | `ch_hg0444kdvh` | History 2 Latin America | History2LatinAmerica.us |
 | `ch_46xmfx34b3` | History 2 Middle East | History2MiddleEast.us |
 | `ch_ypawa3p5df` | History 2 Nordic | History2Nordic.us |
@@ -2111,6 +2112,7 @@
 | `ch_ddjhvzmdrb` | Plano TV | PlanoTV.us |
 | `ch_8d90e1232w` | Play.Works | PlayWorks.us |
 | `ch_7vkvf8xj2n` | Pleasant Programming | PleasantProgramming.us |
+| `ch_t4avwar4pj` | Pleasant Programming – The Robot Meditation Channel | PleasantProgrammingTheRobotMeditationChannel.us |
 | `ch_03z77j2c32` | Plus Belle La Vie | PlusBelleLaVie.us |
 | `ch_qbtsr9ver2` | Pluto Classic Movie Westerns | PlutoClassicMovieWesterns.us |
 | `ch_4md1j9mgc1` | Pluto TV Action | PlutoTVAction.us |
@@ -2734,6 +2736,7 @@
 | `ch_5pchjktcmr` | The Filipino Channel North America | TheFilipinoChannelNorthAmerica.us |
 | `ch_64g3fw3x28` | The First TV | TheFirstTV.us |
 | `ch_b92wpmqe2r` | The Florida Channel | TheFloridaChannel.us |
+| `ch_kqmzdzv1cq` | The Indie Beat Television | TheIndieBeatTelevision.us |
 | `ch_dfhezmaqn3` | The Jamie Oliver Channel | TheJamieOliverChannel.us |
 | `ch_rksf2dcycn` | The Latin Zone TV | TheLatinZoneTV.us |
 | `ch_14q77xeba9` | The Loop | TheLoop.us |

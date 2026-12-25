@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-423 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+423 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -155,6 +155,7 @@
 | `ch_r8fz6qak2k` | TeleToon Africa | TeleToonAfrica.fr |
 | `ch_bkdbkwa0f9` | TLVA | TLVA.fr |
 | `ch_y6h2j51v1k` | Top Action |  |
+| `ch_a5tvrn6c1x` | Trace Christmas | TraceChristmas.fr |
 | `ch_x8xpzvvvxq` | Trace Ivoire | TraceIvoire.fr |
 | `ch_ch7qj39ey5` | Trace Naija | TraceNaija.fr |
 | `ch_dmbschdckt` | Trotters TV | TrottersTV.fr |
