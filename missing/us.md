@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1740 of 5034 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1740 of 5035 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -2657,6 +2657,7 @@
 | `ch_ebmn9e2vkz` | Super! Star | SuperStar.us |
 | `ch_bqpxv7kfyp` | Surf Now TV | SurfNowTV.us |
 | `ch_s6cj7xe14h` | Surf Roots TV | SurfRootsTV.us |
+| `ch_wwt8q1z9z5` | Surfer TV |  |
 | `ch_h7dxwjcp86` | Survivor | Survivor.us |
 | `ch_6ncc7kqqx1` | Swerve Sports | SwerveSports.us |
 | `ch_x2q7h37j32` | Sword and Shield | SwordandShield.us |
