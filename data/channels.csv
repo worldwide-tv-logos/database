@@ -2493,7 +2493,7 @@ ch_qf1h512s9q,azteca-internacional.mx,Azteca Internacional,,mx,active,,,America/
 ch_17qe3set49,azteca-uno.mx,Azteca Uno,,mx,active,,,America/Mexico_City,general,https://www.tvazteca.com/aztecauno,2026-11-24,
 ch_54d89favdn,azufral-canal-regional.co,Azufral Canal Regional,Canal Azufral Túquerres,co,active,,,America/Bogota,general,,2026-11-24,
 ch_91ammf9m8f,azzurra-tv.it,Azzurra TV,,it,active,,,Europe/Rome,general,,2026-11-23,
-ch_0bc31cd9tg,b-smart-tv.fr,B Smart TV,BSmart,fr,active,,,Europe/Paris,,https://www.bsmart.fr/,2026-11-23,2026-12-07
+ch_0bc31cd9tg,b-smart-tv.fr,B Smart TV,BSmart,fr,active,,,Europe/Paris,news,https://www.bsmart.fr/,2026-11-23,2026-12-27
 ch_brmf1v22jw,b1.ro,B1,,ro,active,,,Europe/Bucharest,news,https://b1.ro/,2026-11-23,
 ch_0hgetd29kc,b1.rs,B1,,rs,active,,,Europe/Belgrade,,,2026-11-23,
 ch_dyxjsf7p9j,b15-fresnillo.mx,B15 Fresnillo,Canal 15 Fresnillo,mx,active,,,America/Mexico_City,general,https://b15.com.mx/,2026-11-24,
@@ -3076,7 +3076,7 @@ ch_mf0ccpfmnt,bhtv35.us,BHTV35,,us,active,,,America/Los_Angeles,,https://www.bev
 ch_et1072kqey,bialogardzka-telewizja-kablowa.pl,Bialogardzka Telewizja Kablowa,BTK;Białogardzka Telewizja Kablowa,pl,active,,,Europe/Warsaw,entertainment,https://btk.bsmbialogard.pl/,2026-11-23,
 ch_k4dmhp7y84,bibel-tv-impuls.de,Bibel TV Impuls,,de,active,,,Europe/Berlin,,,2026-11-23,
 ch_ssab413c95,bibel-tv-musik.de,Bibel TV Musik,,de,active,,,Europe/Berlin,music,,2026-11-23,
-ch_b3bgyetx96,bibel-tv.de,Bibel TV,,de,active,,,Europe/Berlin,,https://www.bibeltv.de/,2026-11-23,
+ch_b3bgyetx96,bibel-tv.de,Bibel TV,,de,active,,,Europe/Berlin,religion,https://www.bibeltv.de/,2026-11-23,2026-12-27
 ch_01hj0vfnzb,bible-explorations.us,Bible Explorations,,us,active,,,America/New_York,religion,,2026-11-23,
 ch_13bv9w75e7,bible-tv-global.uk,Bible TV Global,,uk,active,,,Europe/London,religion,https://www.bibletvglobal.com/live/,2026-11-23,
 ch_631s3kf67y,bichri-tv.sn,Bichri TV,,sn,active,,,Africa/Dakar,religion,https://bichri.tv/,2026-11-23,
@@ -23251,7 +23251,7 @@ ch_dvpwqsv3vj,rtl-harom.hu,RTL Harom,RTL Három;Poén!;Prizma TV;RTL+,hu,active,
 ch_1fw1we5r23,rtl-hessen.de,RTL Hessen,,de,active,,,Europe/Berlin,,https://www.rtl.de/rtl-hessen/,2026-11-23,
 ch_7tfdh8kv7n,rtl-ketto.hu,RTL Ketto,RTL Kettő;RTL II,hu,active,,,Europe/Budapest,,https://rtl.hu,2026-11-23,
 ch_q42q0fjrje,rtl-kockica.hr,RTL Kockica,,hr,active,,,Europe/Zagreb,,https://www.rtl.hr/,2026-11-23,
-ch_82172emdqa,rtl-living.de,RTL Living,,de,active,,,Europe/Berlin,,https://www.rtl-living.de/,2026-11-23,
+ch_82172emdqa,rtl-living.de,RTL Living,,de,active,,,Europe/Berlin,lifestyle,https://www.rtl-living.de/,2026-11-23,2026-12-27
 ch_xv6yyyv2qr,rtl-living.hr,RTL Living,,hr,active,,,Europe/Zagreb,,https://www.rtl.hr/,2026-11-23,
 ch_k8eyztry5z,rtl-lounge.nl,RTL Lounge,,nl,active,,,Europe/Amsterdam,entertainment,https://rtl.nl/,2026-11-23,
 ch_9wqqxnbntm,rtl-nord-hamburg-and-schleswig-holstein.de,RTL Nord Hamburg & Schleswig-Holstein,RTL Hamburg & Schleswig-Holstein;RTL Hamburg and Schleswig-Holstein,de,active,,,Europe/Berlin,general,https://www.rtl.de/news/rtl-nord/,2026-11-23,2026-12-17
@@ -23500,7 +23500,7 @@ ch_md9bnf866k,s-plus.pt,S+,,pt,active,,,Europe/Lisbon,general,,2026-11-23,2026-1
 ch_wbxv4wfemr,s-w-a-t.us,S.W.A.T.,,us,active,,,America/Los_Angeles,movies,https://pluto.tv/live-tv/swat/details,2026-11-23,
 ch_h0znqrrvs4,s1-tv.it,S1 TV,Soverato Uno TV,it,active,,,Europe/Rome,general,https://www.soveratounotv.net/diretta-tv/,2026-11-23,
 ch_k76v2msaa0,s1.ch,S1,,ch,active,,,Europe/Zurich,,https://www.oneplus.ch/,2026-11-23,
-ch_chqmh9shk9,s4c.uk,S4C,,uk,active,,,Europe/London,,https://www.s4c.cymru/,2026-11-23,
+ch_chqmh9shk9,s4c.uk,S4C,,uk,active,,,Europe/London,general,https://www.s4c.cymru/,2026-11-23,2026-12-27
 ch_hphf8yea1p,saaba-tv.bf,Saaba TV,,bf,active,,,Africa/Ouagadougou,general,https://saabatv.net/,2026-11-23,
 ch_73t8j9yf4h,saale-info-tv.de,Saale Info TV,,de,active,,,Europe/Berlin,general,https://saaleinfo.tv/,2026-11-23,
 ch_w2x3qxx7wd,saam-tv.in,Saam TV,,in,active,,,Asia/Kolkata,,https://www.saamtv.com/,2026-11-23,
@@ -25777,7 +25777,7 @@ ch_h2fzp3gcvw,sttop-tv.ao,Sttop TV,,ao,active,,,Africa/Luanda,general,https://ww
 ch_w21nd60bcn,stubru.be,StuBru,Studio Brussel,be,active,,,Europe/Brussels,music,https://stubru.be/,2026-11-23,
 ch_rz8v3eeq8k,studio-100-hits.be,Studio 100 Hits,,be,active,,,Europe/Brussels,,https://studio100.com/be/nl/hits,2026-11-23,
 ch_j04q8g4yad,studio-100-puglia.it,Studio 100 Puglia,,it,active,,,Europe/Rome,,,2026-11-23,
-ch_7jstppmfky,studio-100-tv.be,Studio 100 TV,,be,active,,,Europe/Brussels,,https://studio100.com/be/nl/tv,2026-11-23,
+ch_7jstppmfky,studio-100-tv.be,Studio 100 TV,,be,active,,,Europe/Brussels,kids,https://studio100.com/be/nl/tv,2026-11-23,2026-12-27
 ch_2nhf5fnnzk,studio-47.de,Studio 47,,de,active,,,Europe/Berlin,,,2026-11-23,
 ch_rptev32m80,studio-519.us,Studio 519,,us,active,,,America/Denver,general,https://www.cabq.gov/artsculture/peg-access,2026-11-23,
 ch_1wgbbxm6k6,studio-7-tv.it,Studio 7 TV,,it,active,,,Europe/Rome,news,https://www.radiostudio7.net/tv,2026-11-23,
@@ -28072,7 +28072,7 @@ ch_p8svw46zzv,tpa-noticias.ao,TPA Noticias,TPA Notícias,ao,active,,,Africa/Luan
 ch_re3we6ty4r,tpa.es,TPA,,es,active,,,Europe/Madrid,,https://www.rtpa.es/,2026-11-23,
 ch_bf8qn2nppq,tpa1.ao,TPA1,TPA,ao,active,,,Africa/Luanda,general,https://tpaonline.ao/,2026-11-23,
 ch_01v20bq6wz,tpa2.ao,TPA2,,ao,active,,,Africa/Luanda,entertainment,https://tpaonline.ao/,2026-11-23,
-ch_dx81jha1fy,tpa7.es,TPA7,TPA,es,active,,,Europe/Madrid,,https://www.rtpa.es/,2026-11-23,
+ch_dx81jha1fy,tpa7.es,TPA7,TPA,es,active,,,Europe/Madrid,general,https://www.rtpa.es/,2026-11-23,2026-12-27
 ch_qnpmmrf9zk,tpa8.es,TPA8,Televisión del Principado de Asturias 2;TPA 2,es,active,,,Europe/Madrid,,https://www.rtpa.es/,2026-11-23,
 ch_8z6vsahe0j,tpa9-hd.es,TPA9 HD,TPA HD,es,active,,,Europe/Madrid,,https://www.rtpa.es/,2026-11-23,
 ch_9hp015ddpr,tpt-now.us,TPT NOW,,us,active,,,America/Chicago,news,https://discover.tpt.org/pages/tptnow,2026-11-23,
