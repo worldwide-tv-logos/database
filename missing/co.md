@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-313 of 511 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+313 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -54,6 +54,7 @@
 | `ch_c16pmwmx29` | Canal Zona D TV | CanalZonaDTV.co |
 | `ch_zkdkeprjy3` | Capsos TV | CapsosTV.co |
 | `ch_mwmpvf0xns` | Carare TV | CarareTV.co |
+| `ch_rt9beja422` | Cartoonito | Cartoonito.co |
 | `ch_dp8x0tcnjq` | CDB Radio y TV | CDBRadioyTV.co |
 | `ch_dtw2emem2c` | Champion TV | ChampionTV.co |
 | `ch_s6vndscxg1` | Chavo TV | ChavoTV.co |

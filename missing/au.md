@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-143 of 182 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+143 of 186 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -26,6 +26,9 @@
 | `ch_dyc8258f33` | MTV Retro | MTVRetro.au |
 | `ch_vjgp5awz6t` | Muntazar TV | MuntazarTV.au |
 | `ch_ng7m62as7n` | My Nepal TV | MyNepalTV.au |
+| `ch_dpstg20zdc` | News24 Online Livestream 1 | News24OnlineLivestream1.au |
+| `ch_67ckpbxjem` | News24 Online Livestream 2 | News24OnlineLivestream2.au |
+| `ch_dratm7cqjt` | News24 Online Livestream 3 | News24OnlineLivestream3.au |
 | `ch_hshhst2eaj` | Nick Jr Club | NickJrClub.au |
 | `ch_0h1n8q7nph` | Optus Sport 10 | OptusSport10.au |
 | `ch_h594g5jk1q` | Optus Sport 11 | OptusSport11.au |
@@ -38,6 +41,7 @@
 | `ch_7s5e88wfcx` | Sky News Extra 2 | SkyNewsExtra2.au |
 | `ch_rdss77tp2h` | Sky News Extra 3 | SkyNewsExtra3.au |
 | `ch_rsc2ad7t27` | Snowy Mountains Television | SnowyMountainsTelevision.au |
+| `ch_368x7dswz6` | Tennis+ |  |
 | `ch_f6h7p5hzpt` | ticker Docos | tickerDocos.au |
 | `ch_aqc7hyxmj5` | TLC | TLC.au |
 | `ch_8f9nhcg1be` | TVSN Beauty | TVSNBeauty.au |

@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-486 of 600 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+486 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -38,6 +38,7 @@
 | `ch_qna5pycqrm` | Cinemachi Crime | CinemachiCrime.uk |
 | `ch_75vxyv11wx` | DAZN LaLiga 5 | DAZNLaLiga5.uk |
 | `ch_yrdg7wd9b4` | DAZN Women's Football | DAZNWomensFootball.uk |
+| `ch_gp3eb43xxs` | DEM TV | DEMTV.uk |
 | `ch_pjvjb3cg34` | Dennis and Gnasher | DennisandGnasher.uk |
 | `ch_7w216f8c5r` | Direct Store TV | DirectStoreTV.uk |
 | `ch_rk45zym43f` | Discovery Channel Europe | DiscoveryChannelEurope.uk |
