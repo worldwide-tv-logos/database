@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-247 of 513 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+252 of 514 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -126,7 +126,6 @@
 | `ch_rktxdjmdw8` | Nayarit Comunica | NayaritComunica.mx |
 | `ch_5c5xgcxqwh` | No Name TV | NoNameTV.mx |
 | `ch_dff5vnmemb` | NuestraVision | NuestraVision.mx |
-| `ch_2qc07fdk03` | Nueve TV | NueveTV.mx |
 | `ch_40w1zx8vfv` | Ola Grupera | OlaGrupera.mx |
 | `ch_gaqdejqqpc` | OnC.2 | OnC2.mx |
 | `ch_jtf3rcr5e1` | Panico | Panico.mx |
@@ -136,7 +135,6 @@
 | `ch_mxbjgspdde` | Quiero TV | QuieroTV.mx |
 | `ch_15vekjpcgy` | Radar TV 71 | RadarTV71.mx |
 | `ch_pfrbxbbk30` | Radio y Television Budokan | RadioyTelevisionBudokan.mx |
-| `ch_wfdww7edxy` | Radio y Television Crisol de la Alegria | RadioyTelevisionCrisoldelaAlegria.mx |
 | `ch_tv3tmr22cg` | Raly TV | RalyTV.mx |
 | `ch_vzz4kzy38p` | RCG TV | RCGTV.mx |
 | `ch_avjve9yhqc` | RCG TV 2 | RCGTV2.mx |
@@ -217,6 +215,7 @@
 | `ch_16tepe8jed` | Television Altena | TelevisionAltena.mx |
 | `ch_3acjpy64ej` | Tlnovelas Latin America | TlnovelasLatinAmerica.mx |
 | `ch_f1jaxpqhg9` | Tlnovelas Mexico | TlnovelasMexico.mx |
+| `ch_h4j5d48kth` | TNT Novelas | TNTNovelas.mx |
 | `ch_cv9793t7qr` | Transmedia Television Morelia | TransmediaTelevisionMorelia.mx |
 | `ch_9g36d2c86e` | TRC TV | TRCTV.mx |
 | `ch_r86p4ctqzv` | TV Cuatro 4.1 | TVCuatro41.mx |
@@ -230,7 +229,6 @@
 | `ch_k7s74f34ce` | TV Mar Puerto Vallarta | TVMarPuertoVallarta.mx |
 | `ch_65sbhvtg4a` | TV Mexiquense | TVMexiquense.mx |
 | `ch_e0msj31sc5` | TV UAT | TVUAT.mx |
-| `ch_y85t26zqd7` | TV UJED | TVUJED.mx |
 | `ch_aq7h7wk15p` | TVC | TVC.mx |
 | `ch_gvg01pwhp4` | TVC Deportes 2 | TVCDeportes2.mx |
 | `ch_njr2arvkph` | TVeo Canal | TVeoCanal.mx |
@@ -245,7 +243,6 @@
 | `ch_wb1znc713z` | Vextremo | Vextremo.mx |
 | `ch_z4q81tex99` | ViBE TV | ViBETV.mx |
 | `ch_mqdqne8jny` | Vibra TV | VibraTV.mx |
-| `ch_0qxq1xjw84` | Video Rola | VideoRola.mx |
 | `ch_b4afwtztj6` | Vision Television | VisionTelevision.mx |
 | `ch_nxe8xkfjv5` | ViX Cine Club | ViXCineClub.mx |
 | `ch_r355tjh7h7` | ViX Familia | ViXFamilia.mx |
@@ -256,7 +253,6 @@
 | `ch_xbvrdcht3c` | World TV | WorldTV.mx |
 | `ch_grj8xb1mx1` | WOWmx.TV | WOWmxTV.mx |
 | `ch_xehq8fcrsw` | XEFB-TDT | XEFBTDT.mx |
-| `ch_jtbqs9dpxh` | XEFE-TDT | XEFETDT.mx |
 | `ch_h1bgszkknj` | XETV-TDT2 | XETVTDT2.mx |
 | `ch_e70y1cgp5d` | XEWT-TDT | XEWTTDT.mx |
 | `ch_r7k3sryaa4` | XHBZC-TDT | XHBZCTDT.mx |

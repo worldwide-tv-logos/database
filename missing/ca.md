@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-311 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+315 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -11,7 +11,6 @@
 | `ch_yfvd7p5015` | All TV | AllTV.ca |
 | `ch_w9m6d3zg7q` | AMG TV | AMGTV.ca |
 | `ch_etrfpyqyxg` | Apna Punjab TV | ApnaPunjabTV.ca |
-| `ch_1h5f2ddvya` | APTN Languages | APTNLanguages.ca |
 | `ch_cejdakq5a7` | Aquarium Channel English | AquariumChannelEnglish.ca |
 | `ch_ez1bphffhf` | Aquarium Channel French | AquariumChannelFrench.ca |
 | `ch_53gmg218e7` | ATN &TV | ATNTV.ca |
@@ -161,14 +160,12 @@
 | `ch_anaqjwcwa7` | Ontario Parliamentary Network | OntarioParliamentaryNetwork.ca |
 | `ch_vr85mv7mgt` | Players TV | PlayersTV.ca |
 | `ch_68s9tshcmc` | Plymouth Rock TV | PlymouthRockTV.ca |
-| `ch_kdp44awgx5` | Prime Asia TV | PrimeAsiaTV.ca |
 | `ch_26jc3a724n` | Prime Canada TV | PrimeCanadaTV.ca |
 | `ch_1n33apap9g` | PTC Punjabi Canada | PTCPunjabiCanada.ca |
 | `ch_zy7yg6hygf` | Quo Vadis TV | QuoVadisTV.ca |
 | `ch_0wxt794hdy` | Radio Tele Evangile Sans Limite | RadioTeleEvangileSansLimite.ca |
 | `ch_9tead323p3` | Ramgarhi ABC | RamgarhiABC.ca |
 | `ch_31eqa4tctb` | Rawal TV | RawalTV.ca |
-| `ch_gghz3s4bn8` | RFD-TV Canada | RFDTVCanada.ca |
 | `ch_p1076pt9ex` | Saisons Canada | SaisonsCanada.ca |
 | `ch_17k698te4z` | Sanjha Punjab | SanjhaPunjab.ca |
 | `ch_vvbqn1p8pt` | Sardari TV | SardariTV.ca |
@@ -272,7 +269,6 @@
 | `ch_rdw3var2p4` | Tele a la carte 5 | Telealacarte5.ca |
 | `ch_86asmm1bms` | Tele a la carte 6 | Telealacarte6.ca |
 | `ch_9ard5fvt62` | Tele Culturelle Medias | TeleCulturelleMedias.ca |
-| `ch_r2pbceat9f` | Telebimbi | Telebimbi.ca |
 | `ch_t9dgcmf8r4` | Telile TV | TelileTV.ca |
 | `ch_xg6q0md4ra` | The Channel TV | TheChannelTV.ca |
 | `ch_6h9jpy77mn` | The Cowboy Channel Canada | TheCowboyChannelCanada.ca |

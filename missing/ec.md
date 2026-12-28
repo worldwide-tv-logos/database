@@ -1,6 +1,6 @@
 # Ecuador: channels without a logo
 
-139 of 229 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+140 of 229 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -42,7 +42,6 @@
 | `ch_q91wy0x0b4` | Manglar TV | ManglarTV.ec |
 | `ch_8mqwtmvzt8` | Maxivision Canal 8 | MaxivisionCanal8.ec |
 | `ch_qv65kern4a` | Multicanal | Multicanal.ec |
-| `ch_6n99tc0pb4` | Multicanal Catamayo | MulticanalCatamayo.ec |
 | `ch_axrj313dmh` | OKTV | OKTV.ec |
 | `ch_nbk4cgacg2` | Palmita Radio TV | PalmitaRadioTV.ec |
 | `ch_9p5a8thwwn` | Panorama TV Canal 41 | PanoramaTVCanal41.ec |

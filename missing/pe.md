@@ -1,6 +1,6 @@
 # Peru: channels without a logo
 
-170 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+171 of 420 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -253,4 +253,3 @@
 | `ch_yah8djbs7h` | X TV Chachapoyas | XTVChachapoyas.pe |
 | `ch_800864yj15` | Yumi Television | YumiTelevision.pe |
 | `ch_vwpphvwyr0` | Yurimaguas TV | YurimaguasTV.pe |
-| `ch_hv4av46bak` | Yurivision | Yurivision.pe |

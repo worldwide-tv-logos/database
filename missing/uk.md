@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-486 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+488 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -16,7 +16,6 @@
 | `ch_2nvaph1am5` | Afrobeat TV Entertainment | AfrobeatTVEntertainment.uk |
 | `ch_rwq4jmbady` | Ahwazna | Ahwazna.uk |
 | `ch_hktdeswj4q` | Al Mustakillah | AlMustakillah.uk |
-| `ch_5hja87vx75` | Anand TV | AnandTV.uk |
 | `ch_1bgr34ra6m` | Asena TV | AsenaTV.uk |
 | `ch_v3wkqteh32` | AstraMarket | AstraMarket.uk |
 | `ch_y0nbe1xg3f` | ATN Bangla UK | ATNBanglaUK.uk |
@@ -27,7 +26,6 @@
 | `ch_fz36jcqzx1` | BEN Television | BENTelevision.uk |
 | `ch_13bv9w75e7` | Bible TV Global | BibleTVGlobal.uk |
 | `ch_3yej1z0fwt` | Blippi & Friends | BlippiFriends.uk |
-| `ch_2kcrnj7wea` | Brit Asia TV | BritAsiaTV.uk |
 | `ch_v9efdx5mbd` | Canaf54 TV | Canaf54TV.uk |
 | `ch_ah068rqn3a` | Cartoon Network MENA | CartoonNetworkMENA.uk |
 | `ch_nscerkp12y` | Cartoon Network Western Europe | CartoonNetworkWesternEurope.uk |

@@ -1,6 +1,6 @@
 # Bolivia: channels without a logo
 
-112 of 242 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+113 of 242 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -12,7 +12,6 @@
 | `ch_1nt9h5dsq2` | Agro TV | AgroTV.bo |
 | `ch_rjbfh8ka88` | Aiquilena Radio y Television | AiquilenaRadioyTelevision.bo |
 | `ch_ywh38stem1` | Alegria TV | AlegriaTV.bo |
-| `ch_8131zhvzy2` | AMC | AMC.bo |
 | `ch_an5f670pmg` | America TV Gigavision Tarija | AmericaTVGigavisionTarija.bo |
 | `ch_7y7vz42c7x` | Amitel TV | AmitelTV.bo |
 | `ch_kgb58cmzye` | ANTv | ANTv.bo |

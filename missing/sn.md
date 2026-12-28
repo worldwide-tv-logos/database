@@ -1,6 +1,6 @@
 # Senegal: channels without a logo
 
-24 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+25 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -37,7 +37,6 @@
 | `ch_ezfggjf29x` | Gelongal Channel | GelongalChannel.sn |
 | `ch_th0ypxdtqq` | GMS TV | GMSTV.sn |
 | `ch_ex8wr1jt93` | Grand Yoff TV | GrandYoffTV.sn |
-| `ch_arqv9hg2vh` | GTV | GTV.sn |
 | `ch_0mggb8mapf` | Istikhama TV | IstikhamaTV.sn |
 | `ch_gbpx5nkx69` | ITV | ITV.sn |
 | `ch_p1ef60ypaw` | Keur Ndanane TV | KeurNdananeTV.sn |

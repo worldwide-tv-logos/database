@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-271 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+273 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -65,7 +65,6 @@
 | `ch_gzc6gfebs5` | Canal 5 Santa Fe | Canal5SantaFe.ar |
 | `ch_btw951szmh` | Canal 6 BBT Salto | Canal6BBTSalto.ar |
 | `ch_chkn6693b6` | Canal 6 Cooperativo Freyre | Canal6CooperativoFreyre.ar |
-| `ch_w1j5pabej6` | Canal 6 de Video Cable Concordia | Canal6deVideoCableConcordia.ar |
 | `ch_bjm0tj20tq` | Canal 6 Libertador | Canal6Libertador.ar |
 | `ch_3vnyfj9j8w` | Canal 6 Moreno | Canal6Moreno.ar |
 | `ch_tb88bdv1r7` | Canal 6 Posadas | Canal6Posadas.ar |
@@ -82,7 +81,6 @@
 | `ch_1pzqa22ht0` | Canal 9 La Costa | Canal9LaCosta.ar |
 | `ch_d9typtcn7c` | Canal 9 Proa Centro | Canal9ProaCentro.ar |
 | `ch_9bpe5vecag` | Canal 9 Rio Cuarto | Canal9RioCuarto.ar |
-| `ch_fc1pz1z5me` | Canal 9 Santa Cruz | Canal9SantaCruz.ar |
 | `ch_qn2bzqpqjd` | Canal 907 FM | Canal907FM.ar |
 | `ch_t2er0r6seq` | Canal 99 Miramar | Canal99Miramar.ar |
 | `ch_y7kpjkjwx4` | Canal A | CanalA.ar |

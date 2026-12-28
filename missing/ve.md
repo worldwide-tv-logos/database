@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-107 of 199 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+109 of 199 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -20,7 +20,6 @@
 | `ch_f7t430ffkr` | Cantina TV | CantinaTV.ve |
 | `ch_6qgvjy1c7k` | Chivacoa TV Internacional | ChivacoaTVInternacional.ve |
 | `ch_yeqva6vzjf` | Colonesa Television | ColonesaTelevision.ve |
-| `ch_xe4kwtp63q` | ConCiencia TV | ConCienciaTV.ve |
 | `ch_w1bmbdbm3b` | Conectados TV en Linea | ConectadosTVenLinea.ve |
 | `ch_rme5z5kanb` | Conexion TV | ConexionTV.ve |
 | `ch_x9hb67n9ak` | ConexionTV.ve | ConexionTVve.ve |
@@ -45,7 +44,6 @@
 | `ch_5y5na3b6kj` | Italianissimo | Italianissimo.ve |
 | `ch_jf1vc61v1a` | IVC Internacional | IVCInternacional.ve |
 | `ch_n9y4rms60q` | Kaina TV | KainaTV.ve |
-| `ch_5r4f75ag43` | Luz TV Internacional | LuzTVInternacional.ve |
 | `ch_4k246knxrw` | MagicaTV | MagicaTV.ve |
 | `ch_1vhs00e47b` | MagicaTVKids | MagicaTVKids.ve |
 | `ch_w8vqbzz3ve` | ManamoTV | ManamoTV.ve |

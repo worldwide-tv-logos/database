@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1740 of 5035 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1740 of 5039 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -185,6 +185,7 @@
 | `ch_pk2fb489t1` | Bangla Channel | BanglaChannel.us |
 | `ch_6hre69cvk5` | Banning CityTV | BanningCityTV.us |
 | `ch_zz261drq16` | Barkat TV | BarkatTV.us |
+| `ch_n55tkbjqr4` | Bassmaster |  |
 | `ch_620qrj2kak` | Battery Pop XUMO | BatteryPopXUMO.us |
 | `ch_2m93hs17t1` | BATV Batavia | BATVBatavia.us |
 | `ch_a6kehbj034` | BATV Educational Channel | BATVEducationalChannel.us |
@@ -1775,6 +1776,7 @@
 | `ch_d31zbcynqk` | MyEncinitasTV | MyEncinitasTV.us |
 | `ch_g5m0aqcd75` | Mystery Science Theater 3000 | MysteryScienceTheater3000.us |
 | `ch_wye4pckhwt` | Mystery TV | MysteryTV.us |
+| `ch_sy5zg12gzp` | Mythical 24/7 |  |
 | `ch_mcg2zqkyfq` | Mythos | Mythos.us |
 | `ch_tq1bayt6hd` | MyTime Movie Network East | MyTimeMovieNetworkEast.us |
 | `ch_1yk3q8g552` | MYTV26 | MYTV26.us |
@@ -1885,6 +1887,7 @@
 | `ch_45nx0f4da9` | News Channel Nebraska | NewsChannelNebraska.us |
 | `ch_ndvsj7r2a2` | News of the World | NewsoftheWorld.us |
 | `ch_cee69525tt` | News12 Brooklyn | News12Brooklyn.us |
+| `ch_g8w93591hz` | News12 Connecticut | News12Connecticut.us |
 | `ch_wxjxkbv0tj` | News12 Hudson Valley | News12HudsonValley.us |
 | `ch_gx43xt9bhy` | News12+ Hudson Valley | News12PlusHudsonValley.us |
 | `ch_0hpz57a2yc` | News12+ New Jersey | News12PlusNewJersey.us |
@@ -3177,6 +3180,7 @@
 | `ch_d5gz9ds3n1` | World Channel | WorldChannel.us |
 | `ch_a9j7mhh7qv` | World Harvest TV | WorldHarvestTV.us |
 | `ch_wtsb0mx9gg` | World Poker Tour | WorldPokerTour.us |
+| `ch_6vanxyadsh` | World Surf League 24/7 |  |
 | `ch_2xeeayfvgj` | WOTF-TV 26.1 | WOTFTV261.us |
 | `ch_p514rb9xx3` | WOTM-LD 19.1 | WOTMLD191.us |
 | `ch_8msev5rq2d` | Wow Now Kids | WowNowKids.us |

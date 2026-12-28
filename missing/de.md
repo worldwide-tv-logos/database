@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-568 of 687 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+568 of 688 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,6 +8,7 @@
 | `ch_1gzd101r7t` | 17:30 SAT.1 REGIONAL Hamburg & Schleswig-Holstein | 1730SAT1REGIONALHamburgSchleswigHolstein.de |
 | `ch_wnffbcyxjx` | 17:30 SAT.1 REGIONAL Lower Saxony & Bremen | 1730SAT1REGIONALLowerSaxonyBremen.de |
 | `ch_xnd1tgm58p` | Adventure Earth | AdventureEarth.de |
+| `ch_aqtzv8bs0v` | AKIBA ANIME | AKIBAANIME.de |
 | `ch_5zrqfz7pw2` | Altenburg TV | AltenburgTV.de |
 | `ch_srbc7jbrqr` | ANIMAL KINGDOM | ANIMALKINGDOM.de |
 | `ch_rk436ezwj1` | Arti TV | ArtiTV.de |
