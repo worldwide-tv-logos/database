@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1740 of 5039 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1741 of 5039 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -185,7 +185,6 @@
 | `ch_pk2fb489t1` | Bangla Channel | BanglaChannel.us |
 | `ch_6hre69cvk5` | Banning CityTV | BanningCityTV.us |
 | `ch_zz261drq16` | Barkat TV | BarkatTV.us |
-| `ch_n55tkbjqr4` | Bassmaster |  |
 | `ch_620qrj2kak` | Battery Pop XUMO | BatteryPopXUMO.us |
 | `ch_2m93hs17t1` | BATV Batavia | BATVBatavia.us |
 | `ch_a6kehbj034` | BATV Educational Channel | BATVEducationalChannel.us |

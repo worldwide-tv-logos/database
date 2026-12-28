@@ -1,6 +1,6 @@
 # Mexico: channels without a logo
 
-252 of 514 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+253 of 514 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -215,7 +215,6 @@
 | `ch_16tepe8jed` | Television Altena | TelevisionAltena.mx |
 | `ch_3acjpy64ej` | Tlnovelas Latin America | TlnovelasLatinAmerica.mx |
 | `ch_f1jaxpqhg9` | Tlnovelas Mexico | TlnovelasMexico.mx |
-| `ch_h4j5d48kth` | TNT Novelas | TNTNovelas.mx |
 | `ch_cv9793t7qr` | Transmedia Television Morelia | TransmediaTelevisionMorelia.mx |
 | `ch_9g36d2c86e` | TRC TV | TRCTV.mx |
 | `ch_r86p4ctqzv` | TV Cuatro 4.1 | TVCuatro41.mx |
