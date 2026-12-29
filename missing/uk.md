@@ -1,6 +1,6 @@
 # United Kingdom: channels without a logo
 
-488 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+488 of 603 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -77,6 +77,7 @@
 | `ch_3y8q0e6qtv` | Kanal Hayat International | KanalHayatInternational.uk |
 | `ch_1jvydg11hg` | LCBN TV | LCBNTV.uk |
 | `ch_402ym9s6hs` | LuaLua TV | LuaLuaTV.uk |
+| `ch_x8fkcdy938` | Man City 24/7 |  |
 | `ch_nqj6mqsjvp` | Manchester TV | ManchesterTV.uk |
 | `ch_83snr7vq9q` | MATV Channel | MATVChannel.uk |
 | `ch_hrnbrek43x` | Miracle TV | MiracleTV.uk |
@@ -107,6 +108,7 @@
 | `ch_bsabgbwx1x` | Shabelle TV | ShabelleTV.uk |
 | `ch_b91zyza1nn` | Simaye Azadi | SimayeAzadi.uk |
 | `ch_jrxf078yf8` | Sky Sports Premier League ROI | SkySportsPremierLeagueROI.uk |
+| `ch_tf2rjmpghn` | Tennis TV |  |
 | `ch_xv4exmt138` | Thane Direct | ThaneDirect.uk |
 | `ch_kqcxmfs0ec` | That's 20th Century | Thats20thCentury.uk |
 | `ch_9e99w6eshx` | That's Classics | ThatsClassics.uk |

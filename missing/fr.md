@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-423 of 601 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+423 of 604 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -17,6 +17,7 @@
 | `ch_2pj3w8ad19` | Alerte Cobra |  |
 | `ch_9qcv5asd5v` | AnimationVideoPhoto WebTV | AnimationVideoPhotoWebTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
+| `ch_2chsjg4syj` | Avatar |  |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
 | `ch_8y3jx5nsmz` | BAZIK TV Hot | BAZIKTVHot.fr |
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
@@ -41,6 +42,7 @@
 | `ch_3e4m1g7px3` | Canal+ Sports Myanmar | CanalPlusSportsMyanmar.fr |
 | `ch_q48wdhbsn2` | CDirect | CDirect.fr |
 | `ch_16ps4rd5dx` | Central TV | CentralTV.fr |
+| `ch_f7by9yzt33` | Charlotte aux Fraises |  |
 | `ch_k2xnmjvh5e` | Ciné Action by Pluto TV |  |
 | `ch_csbr5g1pxx` | Ciné by Pluto TV |  |
 | `ch_js24608y47` | Ciné Charme by Pluto TV |  |
@@ -80,6 +82,7 @@
 | `ch_eq5fzj96nq` | Generations TV | GenerationsTV.fr |
 | `ch_bz6qjhy3ee` | Geneve Region Television | GeneveRegionTelevision.fr |
 | `ch_6d5jpd75vt` | Grand Geneve TV | GrandGeneveTV.fr |
+| `ch_hcntpbfdek` | Génération Sitcoms |  |
 | `ch_axdftxen2e` | HLIVE | HLIVE.fr |
 | `ch_zf0arpkhsz` | HolyGod TV | HolyGodTV.fr |
 | `ch_age9027nsh` | Homicide TV |  |

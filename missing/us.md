@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1741 of 5041 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1742 of 5042 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -231,6 +231,7 @@
 | `ch_cn11gv9k75` | Big Ten Network Overflow 1 | BigTenNetworkOverflow1.us |
 | `ch_scs5w8pdsf` | Big Ten Network Overflow 4 | BigTenNetworkOverflow4.us |
 | `ch_w5thj9djmc` | Big Time Rush | BigTimeRush.us |
+| `ch_rdpm92nn3n` | Billboard Español TV |  |
 | `ch_b5q4vep67k` | BiswaBangla 24 | BiswaBangla24.us |
 | `ch_c2nfq0xss9` | Biz TV | BizTV.us |
 | `ch_phdxn4pk0r` | Blab TV | BlabTV.us |
@@ -2788,7 +2789,6 @@
 | `ch_x4nx0a4hfv` | TNC-TV | TNCTV.us |
 | `ch_rerdeqym92` | TNC-TV-ED | TNCTVED.us |
 | `ch_s556n6pt60` | TNT Latin America | TNTLatinAmerica.us |
-| `ch_6nqz5xahn8` | TNT Novelas Latin America | TNTNovelasLatinAmerica.us |
 | `ch_vnqc503gd5` | TODAY TV | TODAYTV.us |
 | `ch_5mntqwysdd` | Toku | Toku.us |
 | `ch_x701pmm9j7` | TokuSHOUTsu | TokuSHOUTsu.us |

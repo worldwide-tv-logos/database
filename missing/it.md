@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-357 of 625 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+357 of 627 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -82,6 +82,7 @@
 | `ch_y3nh7njywp` | Love in Venice | LoveinVenice.it |
 | `ch_gd2p6xdyd5` | Lucania Channel | LucaniaChannel.it |
 | `ch_w11n907wbr` | Maria Vision Italia | MariaVisionItalia.it |
+| `ch_xzcfqe1gr9` | Match Music | MatchMusic.it |
 | `ch_f04c6wd079` | Media TV | MediaTV.it |
 | `ch_t7r49y9kye` | MEDIA24 | MEDIA24.it |
 | `ch_ynh4cygtwx` | MediaText | MediaText.it |
@@ -91,6 +92,7 @@
 | `ch_457rcb0cxb` | Mondo Kids | MondoKids.it |
 | `ch_rjeypvkppz` | Motor TV | MotorTV.it |
 | `ch_yxpr86f0ya` | NewSignal | NewSignal.it |
+| `ch_1r5fq70dby` | NoKepTV | NoKepTV.it |
 | `ch_h65yyxs9eb` | NSL | NSL.it |
 | `ch_cb7v28gy8n` | NTN | NTN.it |
 | `ch_8wvqwqd5nt` | Nuova TV 1 | NuovaTV1.it |
