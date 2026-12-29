@@ -1,6 +1,6 @@
 # Venezuela: channels without a logo
 
-109 of 199 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+109 of 200 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -71,6 +71,7 @@
 | `ch_kgfxc2agkp` | Televisora Falcon | TelevisoraFalcon.ve |
 | `ch_9n2zgw15rh` | Tic Television | TicTelevision.ve |
 | `ch_t1zwn5h968` | TNO Radio | TNORadio.ve |
+| `ch_wzds704pm9` | TNT | TNT.ve |
 | `ch_5qxc115dw8` | Torococo TV | TorococoTV.ve |
 | `ch_zrr8700ja0` | TRT | TRT.ve |
 | `ch_6c15w261j0` | TRV | TRV.ve |

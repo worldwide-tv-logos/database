@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-568 of 688 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+568 of 689 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -40,6 +40,7 @@
 | `ch_bv9g7jshk6` | Health TV | HealthTV.de |
 | `ch_y72kjvsjhk` | JenaTV | JenaTV.de |
 | `ch_pwp3b1fmxs` | Juwelo Schweiz | JuweloSchweiz.de |
+| `ch_jd4km6jj99` | K-TV English | KTVEnglish.de |
 | `ch_w26g2yrhpx` | Kanal 13 | Kanal13.de |
 | `ch_49jmy0g7xw` | KultKrimi | KultKrimi.de |
 | `ch_aetbmy4jg1` | KulturMD | KulturMD.de |

@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1741 of 5039 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1741 of 5041 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -461,6 +461,7 @@
 | `ch_dpyga9hf42` | CMT Pluto TV | CMTPlutoTV.us |
 | `ch_fkrrbh1121` | CNBC Marathon | CNBCMarathon.us |
 | `ch_rakdsef8vg` | CNJN | CNJN.us |
+| `ch_awfnc5xg3h` | CNN Headlines International | CNNHeadlinesInternational.us |
 | `ch_y5raea7xyr` | CNN RePlay | CNNRePlay.us |
 | `ch_ech6bwh8ry` | COA-TV | COATV.us |
 | `ch_cnexs5vqan` | CobbTV | CobbTV.us |
@@ -2787,6 +2788,7 @@
 | `ch_x4nx0a4hfv` | TNC-TV | TNCTV.us |
 | `ch_rerdeqym92` | TNC-TV-ED | TNCTVED.us |
 | `ch_s556n6pt60` | TNT Latin America | TNTLatinAmerica.us |
+| `ch_6nqz5xahn8` | TNT Novelas Latin America | TNTNovelasLatinAmerica.us |
 | `ch_vnqc503gd5` | TODAY TV | TODAYTV.us |
 | `ch_5mntqwysdd` | Toku | Toku.us |
 | `ch_x701pmm9j7` | TokuSHOUTsu | TokuSHOUTsu.us |

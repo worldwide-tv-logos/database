@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-273 of 483 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+273 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -140,7 +140,6 @@
 | `ch_90k960xeve` | Milenio TV | MilenioTV.ar |
 | `ch_md7wd0b6xn` | Milenium TV | MileniumTV.ar |
 | `ch_a4rkab8aph` | Monte TV | MonteTV.ar |
-| `ch_jysyxnrgxv` | Much | Much.ar |
 | `ch_j6xzjdqfqf` | Neo TV | NeoTV.ar |
 | `ch_ezcqnqwtqt` | Neox TV | NeoxTV.ar |
 | `ch_j9vas2yr4j` | NG Federal | NGFederal.ar |
