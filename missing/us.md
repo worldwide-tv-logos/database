@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1742 of 5042 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1743 of 5045 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -231,7 +231,6 @@
 | `ch_cn11gv9k75` | Big Ten Network Overflow 1 | BigTenNetworkOverflow1.us |
 | `ch_scs5w8pdsf` | Big Ten Network Overflow 4 | BigTenNetworkOverflow4.us |
 | `ch_w5thj9djmc` | Big Time Rush | BigTimeRush.us |
-| `ch_rdpm92nn3n` | Billboard Español TV |  |
 | `ch_b5q4vep67k` | BiswaBangla 24 | BiswaBangla24.us |
 | `ch_c2nfq0xss9` | Biz TV | BizTV.us |
 | `ch_phdxn4pk0r` | Blab TV | BlabTV.us |
@@ -604,6 +603,7 @@
 | `ch_mahcvqvcmg` | Discovery Family Africa | DiscoveryFamilyAfrica.us |
 | `ch_ckycwv8z39` | Discovery Family Middle East | DiscoveryFamilyMiddleEast.us |
 | `ch_g5svsa1vep` | Discovery Science Latin America | DiscoveryScienceLatinAmerica.us |
+| `ch_jpkv1r5sye` | Discovery Turbo TV | DiscoveryTurboTV.us |
 | `ch_yxf8zpj409` | Dish Business TV | DishBusinessTV.us |
 | `ch_9bs132snng` | Dish scapes | Dishscapes.us |
 | `ch_bd5qqvzqr9` | Dish Studio | DishStudio.us |
@@ -738,8 +738,10 @@
 | `ch_57h6m9n9zm` | FanDuel Sports Network South Georgia | FanDuelSportsNetworkSouthGeorgia.us |
 | `ch_7x4ck4w6px` | FanDuel Sports Network South Kentucky | FanDuelSportsNetworkSouthKentucky.us |
 | `ch_pc0te7kg7s` | FanDuel Sports Network South Mississippi | FanDuelSportsNetworkSouthMississippi.us |
+| `ch_y4ab54xt53` | FanDuel Sports Network South North Carolina | FanDuelSportsNetworkSouthNorthCarolina.us |
 | `ch_mvbrq6q9nt` | FanDuel Sports Network South North Carolinas | FanDuelSportsNetworkSouthNorthCarolinas.us |
 | `ch_6b20171ar9` | FanDuel Sports Network South Plus | FanDuelSportsNetworkSouthPlus.us |
+| `ch_g3v8d01y2k` | FanDuel Sports Network South South Carolina | FanDuelSportsNetworkSouthSouthCarolina.us |
 | `ch_gf3zprt3t1` | FanDuel Sports Network South South Carolinas | FanDuelSportsNetworkSouthSouthCarolinas.us |
 | `ch_dy2s6c79q1` | FanDuel Sports Network Southeast Alabama | FanDuelSportsNetworkSoutheastAlabama.us |
 | `ch_91j7yt3h8g` | FanDuel Sports Network Southeast Georgia | FanDuelSportsNetworkSoutheastGeorgia.us |
@@ -759,7 +761,6 @@
 | `ch_sspx7psmdy` | Faribault Community Television | FaribaultCommunityTelevision.us |
 | `ch_s22jaazjme` | Farmers Branch TV | FarmersBranchTV.us |
 | `ch_q7vwsn1e8t` | Farsi TV | FarsiTV.us |
-| `ch_jpkv1r5sye` | Fast TV | FastTV.us |
 | `ch_2rkdrvtzgr` | FATV Education Channel | FATVEducationChannel.us |
 | `ch_dh7r2pbp29` | FATV Government Channel | FATVGovernmentChannel.us |
 | `ch_2rtmzdfx8b` | Fauquier County Public Schools | FauquierCountyPublicSchools.us |
@@ -2416,7 +2417,7 @@
 | `ch_j4xe1v3a04` | Sci-Fi 4U | SciFi4U.us |
 | `ch_rgt4d4tpnb` | Scotch Plains TV | ScotchPlainsTV.us |
 | `ch_h5yxgt7btr` | Scottsdale Channel 11 | ScottsdaleChannel11.us |
-| `ch_0b8gt5hvgv` | Screambox TV |  |
+| `ch_0b8gt5hvgv` | Screambox TV | ScreamboxTV.us |
 | `ch_ghaapgpjng` | Screamfest | Screamfest.us |
 | `ch_td6w2px1h1` | Screen Dreams | ScreenDreams.us |
 | `ch_6km19zd5pj` | ScreenPix Action | ScreenPixAction.us |
@@ -3007,6 +3008,7 @@
 | `ch_w8ywzbq7m4` | Walpole Education Channel | WalpoleEducationChannel.us |
 | `ch_7w895e7xzh` | Walpole Media TV | WalpoleMediaTV.us |
 | `ch_qsmahg3w7c` | WAMI-DT 69.2 | WAMIDT692.us |
+| `ch_afq53fzdw2` | WANF 46.1 | WANF461.us |
 | `ch_7077cr2s6r` | WANN-CD 32.1 | WANNCD321.us |
 | `ch_hnapz7fn4y` | Wanted: Dead or Alive | WantedDeadorAlive.us |
 | `ch_b4mqxydbq7` | Warner TV Asia | WarnerTVAsia.us |

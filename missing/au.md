@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-143 of 186 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+143 of 187 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -36,6 +36,7 @@
 | `ch_z028zj2hyy` | Optus Sport 7 | OptusSport7.au |
 | `ch_ssmwaq071j` | Optus Sport 8 | OptusSport8.au |
 | `ch_7pc919cg6a` | Optus Sport 9 | OptusSport9.au |
+| `ch_9tdyv7g95g` | Real Emergency |  |
 | `ch_w8480p317f` | RTV | RTV.au |
 | `ch_r6jbna6hc1` | SKI TV | SKITV.au |
 | `ch_7s5e88wfcx` | Sky News Extra 2 | SkyNewsExtra2.au |

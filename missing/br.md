@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-368 of 801 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+368 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -128,6 +128,7 @@
 | `ch_jh2x4mtmvg` | Modo Viagem | ModoViagem.br |
 | `ch_tqecsesshk` | MyTime Movie Network | MyTimeMovieNetwork.br |
 | `ch_qz5gw5gbxw` | Nature TV | NatureTV.br |
+| `ch_sp0gzbgjjq` | NERY TV | NERYTV.br |
 | `ch_b6hrcybm56` | NickOnline | NickOnline.br |
 | `ch_ntvvkr9dtj` | NickOnline Bob Esponja | NickOnlineBobEsponja.br |
 | `ch_dtzshhg7pv` | NickToons Brasil | NickToonsBrasil.br |

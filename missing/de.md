@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-568 of 689 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+568 of 690 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -36,6 +36,7 @@
 | `ch_1s4zngz4j9` | German Tote TV | GermanToteTV.de |
 | `ch_a1stqxkcw6` | Gluck Auf! TV | GluckAufTV.de |
 | `ch_dqnx14sb4a` | GustrowTV | GustrowTV.de |
+| `ch_2dg58h8y7z` | H2O & Friends |  |
 | `ch_5w8dnbztb5` | Handystar 2 | Handystar2.de |
 | `ch_bv9g7jshk6` | Health TV | HealthTV.de |
 | `ch_y72kjvsjhk` | JenaTV | JenaTV.de |

@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-423 of 604 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+423 of 605 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -88,6 +88,7 @@
 | `ch_age9027nsh` | Homicide TV |  |
 | `ch_2y2d3v71v3` | Horyaal 24 TV | Horyaal24TV.fr |
 | `ch_0m78gn3t0e` | Hotbird 4K1 | Hotbird4K1.fr |
+| `ch_1zm0a4ky26` | House of Creators |  |
 | `ch_04s1hgtvsj` | Humanity | Humanity.fr |
 | `ch_cv13xmfh80` | Investigation by Pluto TV |  |
 | `ch_9f8brd5bwn` | Iran Nama | IranNama.fr |

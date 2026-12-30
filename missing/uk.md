@@ -1,12 +1,13 @@
 # United Kingdom: channels without a logo
 
-488 of 603 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+489 of 604 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
 | `ch_400bmtf0ec` | 570 Barcelona | 570Barcelona.uk |
 | `ch_4acsgfyws7` | 570 League 1 | 570League1.uk |
 | `ch_6jr8629s88` | 570 Premier league | 570Premierleague.uk |
+| `ch_6ynvh68b3t` | 5Drama | 5Drama.uk |
 | `ch_qa2gcpcn3h` | 8 Out Of 10 Cats | 8OutOf10Cats.uk |
 | `ch_fqcvktvpe6` | 92 News UK | 92NewsUK.uk |
 | `ch_dtvevwsv0s` | A+ Kids TV | APlusKidsTV.uk |
@@ -108,7 +109,6 @@
 | `ch_bsabgbwx1x` | Shabelle TV | ShabelleTV.uk |
 | `ch_b91zyza1nn` | Simaye Azadi | SimayeAzadi.uk |
 | `ch_jrxf078yf8` | Sky Sports Premier League ROI | SkySportsPremierLeagueROI.uk |
-| `ch_tf2rjmpghn` | Tennis TV |  |
 | `ch_xv4exmt138` | Thane Direct | ThaneDirect.uk |
 | `ch_kqcxmfs0ec` | That's 20th Century | Thats20thCentury.uk |
 | `ch_9e99w6eshx` | That's Classics | ThatsClassics.uk |
