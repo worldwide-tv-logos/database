@@ -1,6 +1,6 @@
 # Brazil: channels without a logo
 
-368 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+372 of 802 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -150,15 +150,11 @@
 | `ch_ds74ezz9e7` | PFC Internacional | PFCInternacional.br |
 | `ch_4s02y9q5ka` | Plena TV | PlenaTV.br |
 | `ch_jwrs206jyg` | Polishop 2 | Polishop2.br |
-| `ch_kds5pem4s2` | Premiere Clubes | PremiereClubes.br |
-| `ch_qpvb0d187m` | Premiere FC 1 | PremiereFC1.br |
-| `ch_f0mj88kc4w` | Premiere FC 2 | PremiereFC2.br |
 | `ch_0f52wv7sjt` | Premiere FC 24h | PremiereFC24h.br |
 | `ch_4xvjs85h8g` | Premiere FC 3 | PremiereFC3.br |
 | `ch_hw2j4561vm` | Premiere FC 4 | PremiereFC4.br |
 | `ch_jw4za2rssa` | Premiere FC 5 | PremiereFC5.br |
 | `ch_gy5cx0egqv` | Premiere FC 6 | PremiereFC6.br |
-| `ch_k6x2c479c9` | Premiere FC 7 | PremiereFC7.br |
 | `ch_2f35x28bzb` | Premiere FC 8 | PremiereFC8.br |
 | `ch_cgvswsjder` | Premiere FC 9 | PremiereFC9.br |
 | `ch_nqe7aebh5r` | Primer TV | PrimerTV.br |

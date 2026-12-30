@@ -1,6 +1,6 @@
 # Algeria: channels without a logo
 
-26 of 46 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+27 of 46 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -10,7 +10,6 @@
 | `ch_wqwq81480z` | Bahia TV | BahiaTV.dz |
 | `ch_72gtyqe593` | El Hayat TV | ElHayatTV.dz |
 | `ch_yz51r7h2cr` | El Hidhab TV | ElHidhabTV.dz |
-| `ch_nzv3882m89` | El-Heddaf TV | ElHeddafTV.dz |
 | `ch_yqx9r19cmm` | Elikhbaria TV | ElikhbariaTV.dz |
 | `ch_m8h093jpjc` | Eliktisadia El Oula TV | EliktisadiaElOulaTV.dz |
 | `ch_z4bj3xtjkv` | Essalam TV | EssalamTV.dz |

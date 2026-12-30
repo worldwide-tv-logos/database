@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-423 of 605 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+423 of 608 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -18,6 +18,7 @@
 | `ch_9qcv5asd5v` | AnimationVideoPhoto WebTV | AnimationVideoPhotoWebTV.fr |
 | `ch_t1f2af42kf` | Atelier des chefs | Atelierdeschefs.fr |
 | `ch_2chsjg4syj` | Avatar |  |
+| `ch_b04py1xmh6` | Barbie & Friends |  |
 | `ch_tne49r8a96` | BAZIK TV | BAZIKTV.fr |
 | `ch_8y3jx5nsmz` | BAZIK TV Hot | BAZIKTVHot.fr |
 | `ch_ty65v1gva3` | BAZIK TV Rumba | BAZIKTVRumba.fr |
@@ -100,6 +101,7 @@
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
 | `ch_9qabywb8bw` | Lyon Capitale TV | LyonCapitaleTV.fr |
+| `ch_q76eg4dmw1` | Mattel Junior |  |
 | `ch_96cf30t9xk` | Melody d'Afrique | MelodydAfrique.fr |
 | `ch_47njtkvxwj` | MOTUS La Chaîne |  |
 | `ch_5hhqhaeqs2` | Movies Central | MoviesCentral.fr |
@@ -148,6 +150,7 @@
 | `ch_x70v5590pz` | Radio Frontieres | RadioFrontieres.fr |
 | `ch_s8apcnjhc8` | Radio Karaoke | RadioKaraoke.fr |
 | `ch_nzzhk6261h` | Reveil TV SAT | ReveilTVSAT.fr |
+| `ch_6z31z4fnh2` | RMC J'irai dormir chez vous |  |
 | `ch_6v9gh02y82` | RTVHF | RTVHF.fr |
 | `ch_by4p9h7swq` | RugbyZone.TV | RugbyZoneTV.fr |
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
