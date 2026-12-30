@@ -4713,7 +4713,7 @@ ch_h9tghmqcp5,canal-plus-elles-ouest.fr,Canal+ Elles Ouest,,fr,active,,,Europe/P
 ch_z6mx0y7450,canal-plus-en-clair.fr,Canal+ en clair,,fr,active,ch_vrnr6p9aj5,,Europe/Paris,,https://www.canalplus.com/,2026-11-23,
 ch_fmyxncyq8a,canal-plus-extra-1.pl,Canal+ Extra 1,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_y473zfvj6p,canal-plus-extra-2.pl,Canal+ Extra 2,,pl,active,,,Europe/Warsaw,,,2026-11-23,
-ch_maak2qv8br,canal-plus-extra-3.pl,Canal+ Extra 3,,pl,active,,,Europe/Warsaw,,,2026-11-23,
+ch_maak2qv8br,canal-plus-extra-3.pl,Canal+ Extra 3,,pl,active,,,Europe/Warsaw,sports,,2026-11-23,2026-12-30
 ch_8qzx1m89ys,canal-plus-extra-4.pl,Canal+ Extra 4,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_ycm4c1p6x1,canal-plus-extra-5.pl,Canal+ Extra 5,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_3rm6srhzt4,canal-plus-extra-6.pl,Canal+ Extra 6,,pl,active,,,Europe/Warsaw,,,2026-11-23,
@@ -6065,7 +6065,7 @@ ch_mxcqsjvewg,cinecable-tv.ec,CineCable TV,,ec,active,,,America/Guayaquil,genera
 ch_becgpx57f4,cinecanal-brazil.br,Cinecanal Brazil,,br,active,ch_mmc4yg8y9p,,America/Sao_Paulo,,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,
 ch_zd84w8e4vs,cinecanal-mexico.mx,Cinecanal Mexico,,mx,active,ch_mmc4yg8y9p,,America/Mexico_City,,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,
 ch_f59537xnpw,cinecanal-pacific.us,Cinecanal Pacific,,us,active,ch_mmc4yg8y9p,,America/Santiago,,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,
-ch_m3ay9dtx3t,cinecanal-south.us,Cinecanal South,,us,active,ch_mmc4yg8y9p,,America/Santiago,,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,
+ch_m3ay9dtx3t,cinecanal-south.us,Cinecanal South,,us,active,ch_mmc4yg8y9p,,America/Santiago,,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,2026-12-30
 ch_mmc4yg8y9p,cinecanal.us,Cinecanal,,us,active,,,America/Santiago,movies,https://foxplay.com/ar/brandingchannel/98d445b15e5f4d3ab92fdc1e84bbc45e,2026-11-23,
 ch_t5x6kappct,cineclick.us,CineClick,,us,active,,,America/New_York,movies,https://www.cineclickchannel.com/,2026-11-23,
 ch_s66waa5de6,cinelatino.mx,CineLatino,,mx,active,,,America/Mexico_City,movies,http://www.cinelatino.com/,2026-11-23,
@@ -6438,7 +6438,7 @@ ch_awfnc5xg3h,cnn-headlines-international.us,CNN Headlines International,,us,act
 ch_8yh91rn7fr,cnn-headlines-new-zealand.nz,CNN Headlines New Zealand,,nz,active,ch_m3hxhg814y,,Pacific/Auckland,,https://edition.cnn.com/videos/fast/cnn-headlines,2026-12-28,
 ch_m3hxhg814y,cnn-headlines.us,CNN Headlines,,us,active,,,America/New_York,news,https://edition.cnn.com/videos/fast/cnn-headlines,2026-11-23,
 ch_qh8meer1ad,cnn-indonesia.id,CNN Indonesia,,id,active,,,Asia/Jakarta,news,https://www.cnnindonesia.com/,2026-11-23,
-ch_57crttaw16,cnn-international-asia-pacific.us,CNN International Asia Pacific,,us,active,ch_afekry602a,,Europe/London,,https://edition.cnn.com/,2026-11-23,
+ch_57crttaw16,cnn-international-asia-pacific.us,CNN International Asia Pacific,,us,active,ch_afekry602a,,Asia/Hong_Kong,,https://edition.cnn.com/,2026-11-23,2026-12-30
 ch_m9vb7hebr4,cnn-international-latin-america.us,CNN International Latin America,,us,active,ch_afekry602a,,America/New_York,,https://edition.cnn.com/,2026-11-23,
 ch_1gc8ztdgkw,cnn-international-mena-hd.us,CNN International MENA HD,,us,active,ch_afekry602a,,America/New_York,,https://edition.cnn.com/,2026-11-23,
 ch_d4vax9s7rx,cnn-international-mena.us,CNN International MENA,,us,active,ch_afekry602a,,America/New_York,,https://edition.cnn.com/,2026-11-23,
@@ -8289,7 +8289,7 @@ ch_90ypt1k4h7,delta-tv-tukole.ug,Delta TV Tukole,Delta TV,ug,active,,,Africa/Kam
 ch_c28ky93z63,delta-tv-usa.am,Delta TV USA,,am,active,,,Asia/Yerevan,,http://www.deltatv.am/channel/Delta%20TV%20USA,2026-11-23,
 ch_yhygp3mrn1,delta-tv.am,Delta TV,,am,active,,,Asia/Yerevan,news,http://www.deltatv.am/channel/%D4%B4%D5%A5%D5%AC%D5%BF%D5%A1-TV,2026-11-23,
 ch_2k5ta1qped,delta-tv.bo,Delta TV,,bo,active,,,America/La_Paz,general,https://institutodeltabolivia.org/delta-tv/,2026-11-23,
-ch_wpfcx7nrs9,delta-tv.nl,Delta TV,,nl,active,,,Europe/Amsterdam,,https://www.delta.nl/,2026-11-23,
+ch_wpfcx7nrs9,delta-tv.nl,Delta TV,,nl,active,,,Europe/Amsterdam,general,https://www.delta.nl/,2026-11-23,2026-12-30
 ch_r4rw4mrdqc,deltatv.pe,DeltaTV,,pe,active,,,America/Lima,,https://deltatelevisionpacayzapa.blogspot.com/,2026-11-24,
 ch_62hb5bfcwf,deltona-tv.us,Deltona TV,,us,active,,,America/New_York,news,https://www.deltonafl.gov/communication-public-information/pages/deltona-tv-live-stream,2026-11-23,
 ch_yb8v47s0eb,deluxe-139.it,Deluxe 139,,it,active,,,Europe/Rome,,,2026-11-23,
@@ -9313,11 +9313,11 @@ ch_9v7rw4meww,espn-2-latin-america-central-america.us,ESPN 2 Latin America Centr
 ch_51g3886fbn,espn-2-latin-america-chile.cl,ESPN 2 Latin America Chile,,cl,active,ch_hybx7x5zbz,,America/Santiago,,https://espn.com/,2026-11-23,
 ch_b5attc2bw4,espn-2-latin-america-colombia.co,ESPN 2 Latin America Colombia,,co,active,ch_hybx7x5zbz,,America/Bogota,,https://espn.com/,2026-11-23,
 ch_1qzdnxm07t,espn-2-latin-america-mexico.mx,ESPN 2 Latin America Mexico,,mx,active,ch_hybx7x5zbz,,America/Mexico_City,,https://espn.com/,2026-11-23,
-ch_hybx7x5zbz,espn-2-latin-america.us,ESPN 2 Latin America,,us,active,,,America/Argentina/Buenos_Aires,sports,https://espn.com/,2026-11-23,
+ch_hybx7x5zbz,espn-2-latin-america.us,ESPN 2 Latin America,,us,active,,,America/Argentina/Buenos_Aires,sports,https://espn.com/,2026-11-23,2026-12-30
 ch_rnfcyjrsa5,espn-2.nl,ESPN 2,,nl,active,,,Europe/Amsterdam,sports,https://www.espn.nl/,2026-11-23,
 ch_gan0xn364a,espn-2.us,ESPN 2,,us,active,,,America/New_York,sports,https://espn.com/,2026-11-23,
 ch_7qgec0ftq7,espn-3-latin-america-argentina.ar,ESPN 3 Latin America Argentina,,ar,active,ch_802ywdwc3w,,America/Argentina/Buenos_Aires,,http://espn.com/,2026-11-23,
-ch_756ggrpvx8,espn-3-latin-america-north.us,ESPN 3 Latin America North,,us,active,ch_802ywdwc3w,,Europe/London,,http://espn.com/,2026-11-23,
+ch_756ggrpvx8,espn-3-latin-america-north.us,ESPN 3 Latin America North,,us,active,ch_802ywdwc3w,,America/Mexico_City,,http://espn.com/,2026-11-23,2026-12-30
 ch_802ywdwc3w,espn-3-latin-america.us,ESPN 3 Latin America,ESPN 3 Sur;ESPN Norte,us,active,,,Europe/London,sports,http://espn.com/,2026-11-23,
 ch_afxr4m2aw9,espn-3.br,ESPN 3,ESPN 3 Brasil,br,active,,,America/Sao_Paulo,sports,http://www.espn.com.br/,2026-11-23,
 ch_w95ahfs524,espn-3.nl,ESPN 3,,nl,active,,,Europe/Amsterdam,sports,https://www.espn.nl/,2026-11-23,
@@ -13851,7 +13851,7 @@ ch_kt4hvzhc0f,jurnal-tv.md,Jurnal TV,,md,active,,,Europe/Chisinau,news,http://ww
 ch_q8c9d9hyhc,jus-hindi.us,Jus Hindi,,us,active,,,America/New_York,knowledge,https://www.jusbroadcasting.org/about-us.html,2026-11-23,
 ch_c8vatr5fsa,jus-one.us,Jus One,,us,active,,,America/New_York,knowledge,https://www.jusbroadcasting.org/about-us.html,2026-11-23,
 ch_52hwj4dv2k,jus-punjabi.us,Jus Punjabi,,us,active,,,America/New_York,knowledge,https://www.jusbroadcasting.org/about-us.html,2026-11-23,
-ch_aar2t9n3gw,just-cooking.de,Just Cooking,,de,active,,,Europe/Berlin,,https://www.justcooking.tv/,2026-11-26,2026-12-17
+ch_aar2t9n3gw,just-cooking.de,Just Cooking,,de,active,,,Europe/Berlin,lifestyle,https://www.justcooking.tv/,2026-11-26,2026-12-30
 ch_e5eyfywhnj,just-for-laughs-gags.us,Just for Laughs Gags,,us,active,,,America/New_York,entertainment,,2026-11-23,
 ch_4ajecfgp9s,just-for-laughs-italy.it,Just for Laughs Italy,,it,active,ch_wey4947r99,,Europe/Rome,,https://pluto.tv/en/live-tv/just-for-laughs-gb,2026-11-23,
 ch_6yxgx0b5sy,just-for-laughs-spain.es,Just for Laughs Spain,,es,active,ch_wey4947r99,,Europe/Madrid,,https://pluto.tv/en/live-tv/just-for-laughs-gb,2026-11-23,
@@ -21985,7 +21985,7 @@ ch_82h4h0htjj,qwest-tv.fr,Qwest TV,,fr,active,,,Europe/Paris,music,https://www.q
 ch_jgdsc29y7q,r-kanal-plus.si,R kanal +,,si,active,,,Europe/Ljubljana,general,https://www.rkanal.si/,2026-11-23,
 ch_y5x6nhmw1j,r-oi-tv.yt,R-OI-TV,,yt,active,,,Indian/Mayotte,music,https://www.roitv.fr/,2026-11-23,
 ch_k65cbmghr5,r-plus-gold.in,R Plus Gold,,in,active,,,Asia/Kolkata,,https://rplus.in/,2026-11-23,
-ch_d3nztspj05,r101-tv.it,R101 TV,,it,active,,,Europe/Rome,,,2026-11-23,
+ch_d3nztspj05,r101-tv.it,R101 TV,,it,active,,,Europe/Rome,music,,2026-11-23,2026-12-30
 ch_00zxqhh28s,r2tv.ng,R2TV,Royal Roots TV,ng,active,,,Africa/Lagos,entertainment,,2026-11-23,
 ch_xfs01yk6ds,r8dio-tv.se,r8Dio TV,,se,active,,,Europe/Copenhagen,entertainment,https://pluto.tv/live-tv/r8dio-tv/details,2026-11-23,
 ch_59xksc7jf9,r9.at,R9,R9 TV Austria,at,active,,,Europe/Vienna,general,https://www.r-9.at/,2026-11-23,2026-12-17
@@ -22113,7 +22113,7 @@ ch_wads7jdv8h,radio-la-kalle-96-9-fm-bogota.co,Radio La Kalle 96.9 FM Bogota,La 
 ch_jyq2ax1856,radio-la-mega-97-3-fm.bo,Radio La Mega 97.3 FM,,bo,active,,,America/La_Paz,music,https://lamega973fm.com/,2026-11-23,
 ch_eptyt5qznj,radio-la-nueva-97-7-fm-tulcan.ec,Radio La Nueva 97.7 FM Tulcan,La Nueva Radio TV 97.7;Nueva Radio FM 97.7,ec,active,,,America/Guayaquil,entertainment,http://www.lanuevaradiotv.com/,2026-12-11,
 ch_4avx9aqjyn,radio-la-original-tv.ec,Radio La Original TV,,ec,active,,,America/Guayaquil,general,https://www.laoriginaltvradio.com/,2026-11-24,
-ch_54fp6wq8ff,radio-la-sabrosura.cl,Radio La Sabrosura,,cl,active,,,America/Santiago,,http://www.radiolasabrosura.com/,2026-11-23,
+ch_54fp6wq8ff,radio-la-sabrosura.cl,Radio La Sabrosura,,cl,active,,,America/Santiago,music,http://www.radiolasabrosura.com/,2026-11-23,2026-12-30
 ch_4xn5s9ps4m,radio-la-senal.cl,Radio La Senal,,cl,active,,,America/Santiago,general,,2026-11-24,
 ch_2yd45zb8rr,radio-la-serena-tv.cl,Radio La Serena TV,,cl,active,,,America/Santiago,music,https://radioserena.cl/,2026-11-24,
 ch_44m7s1gpb8,radio-las-nieves.cl,Radio Las Nieves,,cl,active,,,America/Santiago,general,,2026-11-24,
@@ -22506,7 +22506,7 @@ ch_vfeef6rwge,real-tv.az,Real TV,,az,active,,,Asia/Baku,general,https://www.real
 ch_fe68q9fwhz,real-tv.lr,Real TV,,lr,active,,,Africa/Monrovia,entertainment,,2026-11-23,
 ch_drva1dwy50,real-tv.tt,Real TV,,tt,active,,,America/Port_of_Spain,entertainment,https://real-tv.live/,2026-11-23,
 ch_r25y14hg51,real-vision.us,Real Vision,,us,active,,,America/New_York,news,,2026-11-23,
-ch_6cdrth9f9k,real-wild.uk,Real Wild,,uk,active,,,America/New_York,,https://www.littledotstudios.com/en-us/channels,2026-11-23,
+ch_6cdrth9f9k,real-wild.uk,Real Wild,,uk,active,,,America/New_York,knowledge,https://www.littledotstudios.com/en-us/channels,2026-11-23,2026-12-30
 ch_t6881cnhra,real.us,Real,,us,active,,,America/New_York,,http://www.ten.com/,2026-11-23,
 ch_04ann9wqfv,realitatea-plus.ro,Realitatea Plus,,ro,active,,,Europe/Bucharest,,https://www.realitatea.net/,2026-11-23,
 ch_v0qv2r7pn0,realitatea-sportiva.ro,Realitatea Sportiva,,ro,active,,,Europe/Bucharest,sports,https://www.realitateasportiva.net/,2026-11-23,
@@ -23163,7 +23163,7 @@ ch_ezjv8k7j9c,rogers-tv-ottawa.ca,Rogers tv Ottawa,,ca,active,,,America/Toronto,
 ch_jbxa6aare8,rok-2.uk,ROK 2,,uk,active,,,Europe/London,,http://www.rokchannels.tv/rok2/,2026-11-23,
 ch_ng01q3hjzq,rok-gh.uk,ROK GH,,uk,active,,,Europe/London,,http://www.rokchannels.tv/rokgh/,2026-11-23,
 ch_fvryrb28t8,rok-uk.uk,ROK UK,,uk,active,,,Europe/London,,http://www.rokchannels.tv/rokuk/,2026-11-23,
-ch_s7xcrk0h7k,rok.uk,ROK,,uk,active,,,Europe/London,,http://www.rokchannels.tv/rok/,2026-11-23,
+ch_s7xcrk0h7k,rok.uk,ROK,,uk,active,,,Europe/London,movies,http://www.rokchannels.tv/rok/,2026-11-23,2026-12-30
 ch_j4d0x691qx,roma-tv-82.it,Roma TV 82,,it,active,,,Europe/Rome,general,https://www.grupposciscione.it/,2026-11-23,
 ch_hjaj2f77xv,romance-por-movistar-plus-plus.es,Romance por Movistar Plus+,M+ Romance,es,active,,,Europe/Madrid,,https://www.movistarplus.es/,2026-11-26,2026-12-17
 ch_xcvgh1syaa,romance-tv.de,Romance TV,,de,active,,,Europe/Berlin,movies,https://www.romance-tv.de/,2026-11-23,2026-12-17
@@ -23188,6 +23188,7 @@ ch_dw4m45dkrt,rosebowl.in,Rosebowl,,in,active,,,Asia/Kolkata,music,,2026-11-23,
 ch_zrz0z1wvkd,roskilde-tv.dk,Roskilde TV,,dk,active,,,Europe/Copenhagen,general,https://roskildetv.dk/,2026-11-23,
 ch_bxrrhfdsj3,rossini-tv.it,Rossini TV,,it,active,,,Europe/Rome,general,https://www.rossinitv.it/,2026-11-23,
 ch_abe79xnm13,rossiya-1-vainah.ru,Rossiya 1 Vainah,,ru,active,,,Europe/Moscow,general,https://gtrkvainah.tv/live/,2026-11-23,
+ch_fcj6cx56d4,rotana-aflam-plus.sa,Rotana Aflam+,,sa,active,,,Asia/Riyadh,movies,https://www.rotana.net,2026-12-30,
 ch_h0gfwty53q,rotana-classic.sa,Rotana Classic,,sa,active,,,Asia/Riyadh,movies,https://rotana.net/,2026-11-23,
 ch_rf17c6sfrz,rotana-comedy.sa,Rotana Comedy,,sa,active,,,Asia/Riyadh,movies,,2026-11-27,2026-12-17
 ch_v3v0v8hzd8,rotana-khalijia.sa,Rotana Khalijia,Rotana Khalijea;Rotana Khalijiah,sa,active,,,Asia/Riyadh,music,https://rotana.net/,2026-11-23,
@@ -23294,7 +23295,7 @@ ch_ywyvxee7s8,rtl-otthon.hu,RTL Otthon,,hu,active,,,Europe/Budapest,entertainmen
 ch_0wbvf7srvr,rtl-passion.de,RTL Passion,,de,active,,,Europe/Berlin,movies,http://www.rtlpassion.de/,2026-11-23,2026-12-17
 ch_7ffr7xc72e,rtl-passion.hr,RTL Passion,,hr,active,,,Europe/Zagreb,,https://www.rtl.hr/,2026-11-23,
 ch_tsfqmx4fcd,rtl-plug.be,RTL Plug,Plug RTL,be,active,,,Europe/Brussels,,https://www.rtlplay.be/plug,2026-11-23,
-ch_ccz2m4hmda,rtl-super.de,RTL Super,Super RTL,de,active,,,Europe/Berlin,,https://www.superrtl.de/,2026-11-23,
+ch_ccz2m4hmda,rtl-super.de,RTL Super,Super RTL,de,active,,,Europe/Berlin,kids,https://www.superrtl.de/,2026-11-23,2026-12-30
 ch_hd8t0ec946,rtl-tele-letzebuerg.lu,RTL Tele Letzebuerg,,lu,active,,,Europe/Luxembourg,general,https://www.rtl.lu/tele,2026-11-24,
 ch_rk1gjpssy6,rtl-telekids.nl,RTL Telekids,,nl,active,,,Europe/Amsterdam,kids,https://www.rtl.nl/,2026-11-23,
 ch_vcb7fs6r26,rtl-tvi.be,RTL-TVI,,be,active,,,Europe/Brussels,general,http://www.rtl.be/tv/rtltvi,2026-11-23,2026-12-17
@@ -23491,7 +23492,7 @@ ch_dm5kz8d403,runtime-romance.es,Runtime Romance,,es,active,,,Europe/Madrid,ente
 ch_dsebwv9tkn,runtime-series.es,Runtime Series,,es,active,,,Europe/Madrid,entertainment,https://www.runtime.tv/linear/runtime-series,2026-11-23,
 ch_4f40qrs7k0,runtime-thriller.es,Runtime Thriller,Runtime Thriller/Terror,es,active,,,Europe/Madrid,entertainment,https://www.runtime.tv/linear/runtime-thriller,2026-11-23,
 ch_v5n3h43736,runtime.us,Runtime,,us,active,,,America/New_York,movies,https://www.runtime.tv/,2026-11-23,
-ch_gybgjmhvr0,runway-tv.us,Runway TV,,us,active,,,America/New_York,,,2026-11-23,
+ch_gybgjmhvr0,runway-tv.us,Runway TV,,us,active,,,America/New_York,lifestyle,,2026-11-23,2026-12-30
 ch_f7s8y1jd2w,rupasi-bangla.in,Rupasi Bangla,,in,active,,,Asia/Kolkata,entertainment,https://www.ruposhibangla.in/,2026-11-23,
 ch_jqc3yzwhr6,rupavahini.lk,Rupavahini,,lk,active,,,Asia/Colombo,,http://www.rupavahini.lk/,2026-11-23,
 ch_jya06a7528,rus-tv.ni,RUS TV,,ni,active,,,America/Managua,general,https://radiouraccansiuna.com/,2026-11-23,
@@ -23625,7 +23626,7 @@ ch_fes4r663dc,salto-ade.nl,Salto ADE,,nl,active,,,Europe/Amsterdam,,,2026-11-23,
 ch_dg6whzpcrh,salto-brasa-music.nl,Salto Brasa Music,,nl,active,,,Europe/Amsterdam,music,,2026-11-23,
 ch_ah7n7hp9gm,salto-tv.py,Salto TV,Canal 7 TV Cable,py,active,,,America/Asuncion,general,,2026-11-23,
 ch_375tfa1sqb,salud-tv.mx,Salud TV,,mx,active,,,America/Mexico_City,,,2026-11-24,
-ch_rvv9aws5h4,salve-tv.de,Salve TV,,de,active,,,Europe/Berlin,,http://www.salve.tv/,2026-11-23,
+ch_rvv9aws5h4,salve-tv.de,Salve TV,,de,active,,,Europe/Berlin,religion,http://www.salve.tv/,2026-11-23,2026-12-30
 ch_057w1ywccf,salyam.ru,Salyam,,ru,active,,,Europe/Moscow,,https://bash.news/salyam,2026-11-23,
 ch_514g652cv3,sam-and-cat.us,Sam & Cat,,us,active,,,Europe/Berlin,,https://pluto.tv/en/live-tv/sam-and-cat-de,2026-11-23,
 ch_rkk59kb1p7,sam-education-channel.us,SAM Education Channel,,us,active,,,America/New_York,knowledge,http://71.126.253.179:8087/Cablecast/Public/Live.aspx?ChannelID=2,2026-11-23,
@@ -23708,7 +23709,7 @@ ch_43kz9m8wp2,saskatchewan-legislative-network.ca,Saskatchewan Legislative Netwo
 ch_jj51tg708e,sat-1-austria.at,SAT.1 Austria,,at,active,,,Europe/Vienna,,https://www.sat1.at/,2026-11-23,
 ch_3ccfgz2vm9,sat-1-emotions.de,SAT.1 emotions,,de,active,,,Europe/Berlin,movies,http://www.sat1emotions.de/,2026-11-23,2026-12-17
 ch_jdqc38t6rm,sat-1-gold-austria.at,SAT.1 Gold Austria,,at,active,,,Europe/Vienna,,https://www.sat1gold.at/,2026-11-23,
-ch_9tvw4eyaq5,sat-1-gold-schweiz.ch,SAT.1 Gold Schweiz,,ch,active,,,Europe/Zurich,,https://www.sat1gold.ch/,2026-11-23,
+ch_9tvw4eyaq5,sat-1-gold-schweiz.ch,SAT.1 Gold Schweiz,,ch,active,,,Europe/Zurich,entertainment,https://www.sat1gold.ch/,2026-11-23,2026-12-30
 ch_s1bjkft1pg,sat-1-gold.de,SAT.1 Gold,,de,active,,,Europe/Berlin,entertainment,https://www.sat1gold.de/,2026-11-23,2026-12-23
 ch_t4gttcb949,sat-1-nrw.de,SAT.1 NRW,,de,active,,,Europe/Berlin,general,https://www.sat1nrw.de/,2026-11-23,2026-12-17
 ch_rsj917z9rx,sat-1-schweiz.ch,SAT.1 Schweiz,,ch,active,,,Europe/Zurich,,https://www.sat1.ch/,2026-11-23,
@@ -24121,7 +24122,7 @@ ch_ak93537d7c,shaw-pay-per-view-7.ca,Shaw Pay Per View 7,,ca,active,,,America/To
 ch_5gvz0gv0ec,shaw-pay-per-view-8.ca,Shaw Pay Per View 8,,ca,active,,,America/Toronto,,https://www.shaw.ca/television/channels/pay-per-view/,2026-11-23,
 ch_c95y5ta2xj,shctv15.us,SHCTV15,,us,active,,,America/New_York,,https://shctv15.com/,2026-11-23,
 ch_phz4bbtxvd,shef.ru,Shef,,ru,active,,,Europe/Moscow,movies,https://www.ntv.ru/serial/Shef,2026-11-23,
-ch_qpm6721836,sheffield-live-tv.uk,Sheffield Live TV,,uk,active,,,Europe/London,,https://web.sheffieldlive.org/tv/,2026-11-23,
+ch_qpm6721836,sheffield-live-tv.uk,Sheffield Live TV,,uk,active,,,Europe/London,general,https://web.sheffieldlive.org/tv/,2026-11-23,2026-12-30
 ch_kdhrpfw7t6,shekinah-fm.us,Shekinah FM,,us,active,,,America/New_York,,https://tabernacleofglory.net/,2026-11-23,
 ch_vbfyv6b6yq,shekinah-tv.in,Shekinah TV,,in,active,,,Asia/Kolkata,,http://www.shekinahchannel.tv/,2026-11-23,
 ch_b7fhzaayn7,shemaroo-bollywood-us.us,Shemaroo Bollywood US,,us,active,ch_0gf0p76bv3,,America/New_York,,https://watch.plex.tv/live-tv/channel/shemaroo-bollywood,2026-11-23,
@@ -25042,7 +25043,7 @@ ch_ya31w6cn5j,spektrum.hu,Spektrum,,hu,active,,,Europe/Budapest,knowledge,https:
 ch_h7fvqc6gz2,sperantatv.ro,SperantaTV,,ro,active,,,Europe/Bucharest,religion,http://www.sperantatv.ro/,2026-11-23,
 ch_x0t9ah1cjh,spice-tv.ng,Spice TV,,ng,active,,,Africa/Lagos,,https://myspice.tv/,2026-11-23,
 ch_ckgz129epc,spiegel-geschichte.de,Spiegel Geschichte,,de,active,,,Europe/Berlin,knowledge,http://www.spiegel-geschichte.tv/,2026-11-23,2026-12-17
-ch_zpztxax79g,spiegel-tv.de,Spiegel TV,,de,active,,,Europe/Berlin,,,2026-11-23,
+ch_zpztxax79g,spiegel-tv.de,Spiegel TV,,de,active,,,Europe/Berlin,knowledge,,2026-11-23,2026-12-30
 ch_5yj5fc2y4x,spike-aventura.us,Spike Aventura,,us,active,,,America/New_York,,,2026-11-23,
 ch_5y1dznsxw2,spike-extremo.us,Spike !extremo!,Spike ¡extremo!,us,active,,,America/New_York,,https://pluto.tv/en/live-tv/spike-extremo,2026-11-23,
 ch_3xmchc6nbp,spike-outdoors.us,Spike Outdoors,,us,active,,,America/New_York,sports,https://pluto.tv/en/live-tv/spike-outdoors,2026-11-23,
@@ -27955,13 +27956,13 @@ ch_sadvy2742z,tnt-latin-america-mexico.mx,TNT Latin America Mexico,,mx,active,ch
 ch_xyyf3s0hbt,tnt-latin-america-pacific.us,TNT Latin America Pacific,,us,active,ch_s556n6pt60,,America/New_York,,http://www.tntla.com/,2026-11-23,
 ch_22mk6p0ta6,tnt-latin-america-south.us,TNT Latin America South,,us,active,ch_s556n6pt60,,America/New_York,,http://www.tntla.com/,2026-11-23,
 ch_s556n6pt60,tnt-latin-america.us,TNT Latin America,,us,active,,,America/New_York,entertainment,http://www.tntla.com/,2026-11-23,
-ch_baze7bqwne,tnt-novelas-brazil.br,TNT Novelas Brazil,,br,active,ch_k52edsf3qd,,America/Argentina/Buenos_Aires,,,2026-11-23,
+ch_baze7bqwne,tnt-novelas-brazil.br,TNT Novelas Brazil,,br,active,ch_k52edsf3qd,,America/Sao_Paulo,,,2026-11-23,2026-12-30
 ch_ep5da3kvsq,tnt-novelas-colombia.co,TNT Novelas Colombia,,co,active,ch_k52edsf3qd,,America/Bogota,,,2026-11-23,
 ch_7wtcd1vwf3,tnt-novelas-colombiahd.co,TNT Novelas ColombiaHD,,co,active,ch_k52edsf3qd,,America/Bogota,,,2026-11-23,
 ch_0ak1veank9,tnt-novelas-latin-america-brazil.br,TNT Novelas Latin America Brazil,,br,active,ch_6nqz5xahn8,,America/Sao_Paulo,,,2026-12-29,
 ch_ma0vtgsf0s,tnt-novelas-latin-america-south.us,TNT Novelas Latin America South,,us,active,ch_6nqz5xahn8,,America/Argentina/Buenos_Aires,,,2026-12-29,
 ch_6nqz5xahn8,tnt-novelas-latin-america.us,TNT Novelas Latin America,,us,active,,,America/Argentina/Buenos_Aires,movies,,2026-12-29,
-ch_s4rrkdmtrt,tnt-novelas-south.us,TNT Novelas South,,us,active,ch_k52edsf3qd,,America/Argentina/Buenos_Aires,,,2026-12-28,
+ch_s4rrkdmtrt,tnt-novelas-south.us,TNT Novelas South,,us,active,ch_k52edsf3qd,,America/Argentina/Buenos_Aires,,,2026-12-28,2026-12-30
 ch_h4j5d48kth,tnt-novelas.mx,TNT Novelas,,mx,active,,,America/Mexico_City,movies,,2026-12-28,
 ch_k52edsf3qd,tnt-novelas.us,TNT Novelas,,us,active,,,America/Argentina/Buenos_Aires,movies,,2026-11-23,
 ch_njzbkbr6mj,tnt-series-latin-america-brazil.br,TNT Series Latin America Brazil,,br,active,ch_ck99a7vg5g,,America/Sao_Paulo,,http://www.tntgo.tv/,2026-11-23,
@@ -28110,7 +28111,7 @@ ch_6nzgnnp9a6,township-of-marlboro.us,Township of Marlboro,,us,active,,,America/
 ch_fvdeahv6mn,toxic-folk.rs,Toxic Folk,,rs,active,,,Europe/Belgrade,,https://toxictv.rs/,2026-11-23,
 ch_xjpp0h4sc2,toxic-tv.rs,Toxic TV,,rs,active,,,Europe/Belgrade,,https://toxictv.rs/,2026-11-23,
 ch_p8svw46zzv,tpa-noticias.ao,TPA Noticias,,ao,active,,,Africa/Luanda,news,https://tpaonline.ao/,2026-11-23,
-ch_re3we6ty4r,tpa.es,TPA,,es,active,,,Europe/Madrid,,https://www.rtpa.es/,2026-11-23,
+ch_re3we6ty4r,tpa.es,TPA,,es,active,,,Europe/Madrid,general,https://www.rtpa.es/,2026-11-23,2026-12-30
 ch_bf8qn2nppq,tpa1.ao,TPA1,TPA,ao,active,,,Africa/Luanda,general,https://tpaonline.ao/,2026-11-23,
 ch_01v20bq6wz,tpa2.ao,TPA2,,ao,active,,,Africa/Luanda,entertainment,https://tpaonline.ao/,2026-11-23,
 ch_dx81jha1fy,tpa7.es,TPA7,TPA,es,active,,,Europe/Madrid,general,https://www.rtpa.es/,2026-11-23,2026-12-27
@@ -28401,7 +28402,7 @@ ch_hbyt4r4239,true-crime-network-wxtv-dt.us,True Crime Network WXTV-DT,,us,activ
 ch_66d2njebq1,true-crime-network-wztv.us,True Crime Network WZTV,,us,active,ch_6gd0ys77jv,,America/Chicago,,https://www.truecrimenetworktv.com/,2026-11-23,
 ch_bkenf1f55m,true-crime-network-wzzm.us,True Crime Network WZZM,,us,active,ch_6gd0ys77jv,,America/Detroit,,https://www.truecrimenetworktv.com/,2026-11-23,
 ch_6gd0ys77jv,true-crime-network.us,True Crime Network,,us,active,,,America/New_York,movies,https://www.truecrimenetworktv.com/,2026-11-23,
-ch_kpv3kxa8vc,true-crime-now.us,True Crime Now,,us,active,,,America/New_York,,https://watch.plex.tv/live-tv/channel/true-crime-now,2026-11-23,
+ch_kpv3kxa8vc,true-crime-now.us,True Crime Now,,us,active,,,America/New_York,knowledge,https://watch.plex.tv/live-tv/channel/true-crime-now,2026-11-23,2026-12-30
 ch_sy2ek47qqk,true-crime-plus-1.uk,True Crime +1,,uk,active,ch_0184gjyb6h,1,Europe/London,,,2026-12-10,
 ch_3nknm4vjqd,true-crime-xtra.uk,True Crime Xtra,,uk,active,,,Europe/London,movies,https://www.truecrimextra-tv.co.uk/,2026-11-23,
 ch_0184gjyb6h,true-crime.uk,True Crime,,uk,active,,,Europe/London,movies,https://www.truecrime-tv.co.uk/,2026-11-23,
@@ -28777,7 +28778,7 @@ ch_r55qxcsty6,tv-globo-internacional-europa.br,TV Globo Internacional Europa,,br
 ch_ad9vvmez9z,tv-globo-minas.br,TV Globo Minas,,br,active,,,America/Sao_Paulo,,http://redeglobo.globo.com/globominas/,2026-11-24,
 ch_jtz71qph2d,tv-globo-nordeste.br,TV Globo Nordeste,,br,active,,,America/Sao_Paulo,,http://redeglobo.globo.com/globonordeste/,2026-11-24,
 ch_tj9rn2jrt4,tv-globo-rio-de-janeiro.br,TV Globo Rio de Janeiro,,br,active,,,America/Sao_Paulo,,http://redeglobo.globo.com/rio,2026-11-24,
-ch_xvgtf57wrb,tv-globo-sao-paulo.br,TV Globo Sao Paulo,ZYB 850;Rede Globo SP;TV Globo Paulista;TV Paulista;ZYE 88,br,active,,,America/Sao_Paulo,,http://redeglobo.globo.com/sao-paulo,2026-11-23,
+ch_xvgtf57wrb,tv-globo-sao-paulo.br,TV Globo Sao Paulo,ZYB 850;Rede Globo SP;TV Globo Paulista;TV Paulista;ZYE 88,br,active,,,America/Sao_Paulo,general,http://redeglobo.globo.com/sao-paulo,2026-11-23,2026-12-30
 ch_wkz2j3bdd6,tv-goiania-band.br,TV Goiania Band,,br,active,,,America/Sao_Paulo,,https://tvgoiania.com.br/,2026-11-24,
 ch_wb5tat7xwp,tv-golfo-uraba.co,TV Golfo Uraba,,co,active,,,America/Bogota,entertainment,https://tvgolfouraba.com,2026-11-24,
 ch_t5npe554yv,tv-golija.rs,TV Golija,,rs,active,,,Europe/Belgrade,general,https://golijatv.rs/,2026-11-23,
@@ -29088,7 +29089,7 @@ ch_ev139z1a8f,tv-sehara.si,TV Sehara,,si,active,,,Europe/Ljubljana,music,,2026-1
 ch_9sw39mkqse,tv-sei.it,TV Sei,TV6,it,active,,,Europe/Rome,,https://www.tvsei.it/,2026-11-23,
 ch_n1agyad516,tv-selva.co,TV Selva,,co,active,,,America/Bogota,general,,2026-11-23,
 ch_zrh1d6t8qh,tv-senado.br,TV Senado,,br,active,,,America/Sao_Paulo,news,https://www12.senado.leg.br/tv#/,2026-11-23,2026-12-17
-ch_qk7ymgd6er,tv-senado.cl,TV Senado,,cl,active,,,America/Santiago,,https://www.senado.cl/,2026-11-23,
+ch_qk7ymgd6er,tv-senado.cl,TV Senado,,cl,active,,,America/Santiago,news,https://www.senado.cl/,2026-11-23,2026-12-30
 ch_r9cazc51ma,tv-sensacion.pe,TV Sensacion,,pe,active,,,America/Lima,,https://tvsensacionperu.com/,2026-11-24,
 ch_k3kfv9ejwh,tv-sergipe.br,TV Sergipe,,br,active,,,America/Sao_Paulo,,https://g1.globo.com/se/sergipe/,2026-11-24,
 ch_20tq1nagad,tv-series.br,TV Series,,br,active,,,America/Sao_Paulo,movies,,2026-11-23,
@@ -29770,7 +29771,7 @@ ch_y30tx63s5k,u-and-drama.uk,U&Drama,Drama;Blighty;UKTV People,uk,active,,,Europ
 ch_qqzbvfkhwq,u-and-eden.uk,U&Eden,Eden;UKTV Documentary,uk,active,,,Europe/London,sports,https://u.co.uk/,2026-11-23,
 ch_excer0pb06,u-and-gold.uk,U&Gold,Gold;G.O.L.D.;UKTV Gold;UK Gold,uk,active,,,Europe/London,entertainment,https://u.co.uk/,2026-11-23,
 ch_qm461nw71q,u-and-w-plus-1.uk,U&W +1,,uk,active,ch_b0x5a2jc6s,1,Europe/London,,,2026-12-10,
-ch_b0x5a2jc6s,u-and-w.uk,U&W,W;Watch;UKTV Style +2;UKTV Bright Ideas;UK Bright Ideas,uk,active,,,Europe/London,,https://u.co.uk/channel/w,2026-11-23,
+ch_b0x5a2jc6s,u-and-w.uk,U&W,W;Watch;UKTV Style +2;UKTV Bright Ideas;UK Bright Ideas,uk,active,,,Europe/London,entertainment,https://u.co.uk/channel/w,2026-11-23,2026-12-30
 ch_c1fptwzvgq,u-and-yesterday-plus-1.uk,U&Yesterday +1,,uk,active,ch_ng2gdpfbrx,1,Europe/London,,,2026-12-10,
 ch_ng2gdpfbrx,u-and-yesterday.uk,U&Yesterday,Yesterday;UKTV History;UK History,uk,active,,,Europe/London,,https://u.co.uk/channel/yesterday,2026-11-23,
 ch_fc3hw0zmw8,u-los-lagos-tv.cl,U Los Lagos TV,,cl,active,,,America/Santiago,,http://medios.ulagos.cl/,2026-11-24,
@@ -31139,7 +31140,7 @@ ch_fsfemmqj9k,wir24-tv.de,Wir24 TV,,de,active,,,Europe/Berlin,general,https://wi
 ch_brbkbcvja4,wire-cd-33-1.us,WIRE-CD 33.1,WIRE D1,us,active,,,America/New_York,,,2026-11-23,
 ch_h5nxtspr4f,wire-cd-33-2.us,WIRE-CD 33.2,WIRE D2,us,active,,,America/New_York,,,2026-11-23,
 ch_wbr0ap1jyn,wire-cd-33-3.us,WIRE-CD 33.3,WIRE D3,us,active,,,America/New_York,,,2026-11-23,
-ch_m0msa8gnbq,wired.us,Wired,,us,active,,,America/New_York,,,2026-11-23,
+ch_m0msa8gnbq,wired.us,Wired,,us,active,,,America/New_York,entertainment,,2026-11-23,2026-12-30
 ch_fdz9b4hrj8,wired2fishtv.us,Wired2FishTV,Wired2Fish,us,active,,,America/New_York,,https://www.wired2fish.com/w2f-tv,2026-11-23,
 ch_7ehm75n15c,wirp-ld-27-5.us,WIRP-LD 27.5,WIRP-LD,us,active,,,America/New_York,,,2026-11-23,
 ch_bm14ycdtyc,wisal-hausa-tv.uk,Wisal Hausa TV,,uk,active,,,Europe/London,,https://wisalhausa.tv,2026-11-23,
