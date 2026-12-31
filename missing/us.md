@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1732 of 5037 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1750 of 5037 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -790,23 +790,6 @@
 | `ch_gxw93j9z15` | Forever Kids | ForeverKids.us |
 | `ch_x5867n3md0` | Fort Worth ISD EdTV | FortWorthISDEdTV.us |
 | `ch_g9jz85vm04` | Fort Worth TV Municipal Channel | FortWorthTVMunicipalChannel.us |
-| `ch_c8pe2atgze` | FOX 10 Local Phoenix | FOX10LocalPhoenix.us |
-| `ch_0jf18mx5f4` | FOX 11 Local Los Angeles | FOX11LocalLosAngeles.us |
-| `ch_wb94f78xhg` | FOX 13 Local Seattle | FOX13LocalSeattle.us |
-| `ch_r81kh9v0kj` | FOX 13 Local Tampa Bay | FOX13LocalTampaBay.us |
-| `ch_wwe6vh8pwf` | FOX 2 Local Detroit | FOX2LocalDetroit.us |
-| `ch_dp15jzbbaa` | FOX 2 Local San Francisco | FOX2LocalSanFrancisco.us |
-| `ch_a7fn4zsksa` | FOX 26 Local Houston | FOX26LocalHouston.us |
-| `ch_8g03cfqpy7` | FOX 29 Local Philadelphia | FOX29LocalPhiladelphia.us |
-| `ch_mcw5jxjgsx` | FOX 32 Local Chicago | FOX32LocalChicago.us |
-| `ch_mrqepjzam8` | FOX 35 Local Orlando | FOX35LocalOrlando.us |
-| `ch_45ndntss79` | FOX 4 Local Dallas-Fort Worth | FOX4LocalDallasFortWorth.us |
-| `ch_xz80eb6c14` | FOX 5 Local Atlanta | FOX5LocalAtlanta.us |
-| `ch_39jm7v55te` | FOX 5 Local New York | FOX5LocalNewYork.us |
-| `ch_64yqknh00y` | FOX 5 Local Washington DC | FOX5LocalWashingtonDC.us |
-| `ch_ta5h7t4j1j` | FOX 6 Local Milwaukee | FOX6LocalMilwaukee.us |
-| `ch_wxtj93cpqt` | FOX 7 Local Austin | FOX7LocalAustin.us |
-| `ch_4mvd2t6abj` | FOX 9 Local Minneapolis | FOX9LocalMinneapolis.us |
 | `ch_xqsc6fk4ph` | Fox News International | FoxNewsInternational.us |
 | `ch_9yb6zgh9bk` | Fox News Radio | FoxNewsRadio.us |
 | `ch_qcmq5jvx6f` | Fox Soccer Plus Alternate | FoxSoccerPlusAlternate.us |
@@ -2307,7 +2290,6 @@
 | `ch_1ftfdv5tez` | Rahway TV 34 | RahwayTV34.us |
 | `ch_t2hn4hza5d` | Rainbow Ruby | RainbowRuby.us |
 | `ch_ya85b7wrps` | Rainbow Squad | RainbowSquad.us |
-| `ch_fpa9e34xma` | Rangers Sports Network | RangersSportsNetwork.us |
 | `ch_qvd8nj22ew` | Raymond TV | RaymondTV.us |
 | `ch_cc01yafhea` | RCTV | RCTV.us |
 | `ch_nb7eqqtkgk` | RCTV Education Channel | RCTVEducationChannel.us |

@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-316 of 648 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+314 of 648 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -178,6 +178,8 @@
 | `ch_0wxt794hdy` | Radio Tele Evangile Sans Limite | RadioTeleEvangileSansLimite.ca |
 | `ch_9tead323p3` | Ramgarhi ABC | RamgarhiABC.ca |
 | `ch_31eqa4tctb` | Rawal TV | RawalTV.ca |
+| `ch_195f3ex350` | Rogers tv London |  |
+| `ch_ezjv8k7j9c` | Rogers tv Ottawa |  |
 | `ch_p1076pt9ex` | Saisons Canada | SaisonsCanada.ca |
 | `ch_17k698te4z` | Sanjha Punjab | SanjhaPunjab.ca |
 | `ch_vvbqn1p8pt` | Sardari TV | SardariTV.ca |
