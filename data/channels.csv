@@ -600,7 +600,6 @@ ch_b7emfbtnwv,a2i-naija.sn,A2i Naija,,sn,active,,,Africa/Dakar,knowledge,https:/
 ch_ma0r7jrnc6,a2i-religion.sn,A2i Religion,,sn,active,,,Africa/Dakar,religion,https://www.a2itv.net/,2026-11-23,
 ch_v6ewhzas0c,a2i-tv.it,A2i TV,,it,active,,,Europe/Rome,general,https://a2itv.com/,2026-11-23,
 ch_ktz8pfjvyr,a3.it,A3,Antenna Tre,it,active,,,Europe/Rome,news,https://antennatre.medianordest.it/live/,2026-11-23,
-ch_tj784j5py0,a7tv.ro,A7TV,,ro,closed,,,Europe/Bucharest,general,https://www.a7tv.ro/,2026-11-23,
 ch_ytbhm1e23f,aabc-tv.us,AABC TV,Armenian American Broadcasting Corporation TV,us,active,,,America/Phoenix,general,https://www.aabc.tv/,2026-11-23,
 ch_03bac4s6kt,aadinath-tv.in,Aadinath TV,,in,active,,,Asia/Kolkata,religion,https://aadinathtv.com/,2026-11-23,
 ch_52vzpx8kex,aaj-tak.in,Aaj Tak,,in,active,,,Asia/Kolkata,news,https://www.aajtak.in/livetv,2026-11-23,
@@ -1663,7 +1662,7 @@ ch_bf3akr8cf0,anewz-tv.az,AnewZ TV,,az,active,,,Asia/Baku,news,https://anewz.tv/
 ch_5g0ww0ekvt,angel-tv.in,Angel TV,,in,active,,,Asia/Kolkata,religion,https://www.angeltv.org,2026-11-23,
 ch_wf32adfhjx,angela-anaconda.us,Angela Anaconda,,us,active,,,Europe/Paris,kids,https://pluto.tv/en/live-tv/angela-anaconda-fr,2026-11-23,
 ch_jk56xyzpzp,angeles-television.co,Angeles Television,,co,active,,,America/Bogota,general,https://angelestelevision.com/,2026-11-24,
-ch_kaaa6mgmr4,angels-broadcast-television.us,Angels Broadcast Television,ABTV;Angels TV,us,active,,,America/Los_Angeles,sports,,2026-12-20,
+ch_kaaa6mgmr4,angels-broadcast-television.us,Angels Broadcast Television,ABTV;Angels TV;Angels.TV,us,active,,,America/Los_Angeles,sports,https://www.mlb.com/angels/,2026-12-20,
 ch_5s1t4gx017,angelus-tv.ro,Angelus TV,,ro,active,,,Europe/Bucharest,religion,https://angelustv.ro/,2026-11-23,
 ch_jg1141xa9x,anger-management-channel.us,Anger Management Channel,Anger Management,us,active,,,America/New_York,movies,https://lionsgatechannels.com/channel/anger-management,2026-11-23,
 ch_7jmys3f2gr,angers-tele.fr,Angers Tele,,fr,active,,,Europe/Paris,general,https://angerstele.fr/,2026-11-23,
@@ -6224,6 +6223,8 @@ ch_5nfdk6sxhk,city-tv.ba,City TV,,ba,active,,,Europe/Sarajevo,general,,2026-11-2
 ch_4mzsp3xpg7,city-tv.bg,City TV,,bg,active,,,Europe/Sofia,music,https://www.city.bg/,2026-11-23,
 ch_py2qcdd0qp,citychannel-dubuque.us,CityChannel Dubuque,,us,active,,,America/Chicago,news,https://www.cityofdubuque.org/446/Video,2026-11-23,
 ch_hs60tvj4pf,citylink.us,CityLink,,us,active,,,America/Chicago,general,https://www.siouxfalls.org/live,2026-11-23,
+ch_kzkyc7ftd8,citynews-24-7-west.ca,CityNews 24/7 West,,ca,active,ch_5ecv9n986p,,America/Vancouver,,https://citynews.ca/,2026-12-31,
+ch_5ecv9n986p,citynews-24-7.ca,CityNews 24/7,,ca,active,,,America/Toronto,news,https://citynews.ca/,2026-12-31,
 ch_rtzbzemjzf,citynews-calgary.ca,CityNews Calgary,,ca,active,,,America/Edmonton,news,https://calgary.citynews.ca/video/,2026-11-23,
 ch_arqr3yexss,citynews-edmonton.ca,CityNews Edmonton,,ca,active,,,America/Edmonton,news,https://edmonton.citynews.ca/video/,2026-11-23,
 ch_bpcrj15bsv,citynews-toronto.ca,CityNews Toronto,,ca,active,,,America/Toronto,news,https://toronto.citynews.ca/video/,2026-11-23,
@@ -8349,6 +8350,7 @@ ch_dmxpfvz58z,detroit-channel-10.us,Detroit Channel 10,,us,active,,,America/Detr
 ch_1dmp3krh6s,detroit-channel-21.us,Detroit Channel 21,,us,active,,,America/Detroit,general,http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=3,2026-11-23,
 ch_f24kdckdbx,detroit-channel-22.us,Detroit Channel 22,,us,active,,,America/Detroit,knowledge,http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=2,2026-11-23,
 ch_8281y37kkz,detroit-channel-68.us,Detroit Channel 68,,us,active,,,America/Detroit,general,http://reflect-detroit-vod.cablecast.tv/CablecastPublicSite/?channel=4,2026-11-23,
+ch_w7km874scc,detroit-sportsnet.us,Detroit SportsNet,DSN;Detroit Sports Network,us,active,,,America/Detroit,sports,https://www.mlb.com/tigers/watch,2026-12-31,
 ch_qaaxebrkg3,detvora-plus.ru,Detvora+,DetvoraPlus,ru,active,,,Europe/Moscow,kids,https://smotret-tv.org/ru/channel/detvora-plus,2026-11-23,
 ch_2q9jbf70qd,deutschlands-gaychat.de,Deutschlands GayChat,,de,active,,,Europe/Berlin,lifestyle,,2026-11-23,
 ch_gt9vt3c370,dexary.uy,Dexary,,uy,active,,,America/Montevideo,sports,,2026-11-24,
@@ -9772,66 +9774,66 @@ ch_mampgpbqhn,famypanc-tv.es,Famypanc TV,,es,active,,,Europe/Madrid,news,,2026-1
 ch_5gd5erg2w1,fan.ru,FAN,,ru,active,,,Europe/Moscow,kids,http://signalomedia.ru/,2026-11-23,
 ch_r0hj2h1c7p,fanatiz-1.us,Fanatiz 1,,us,active,,,America/New_York,sports,,2026-12-20,
 ch_4vdbcmzdya,fanduel-racing.us,FanDuel Racing,TVG2;HRTV,us,active,,,America/New_York,sports,https://www.tvg.com/,2026-11-23,
-ch_9vrwpbdm8y,fanduel-sports-network-detroit-extra.us,FanDuel Sports Network Detroit Extra,Bally Sports Detroit Extra,us,active,,,America/New_York,sports,http://fanduelsportsNetworknetwork.com/detroit,2026-11-23,
+ch_9vrwpbdm8y,fanduel-sports-network-detroit-extra.us,FanDuel Sports Network Detroit Extra,Bally Sports Detroit Extra,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/detroit,2026-11-23,
 ch_80nwhp28fj,fanduel-sports-network-detroit.us,FanDuel Sports Network Detroit,Bally Sports Detroit;Fox Sports Detroit,us,closed,,,America/New_York,sports,http://fanduelsportsNetworknetwork.com/detroit,2026-11-23,2026-12-21
-ch_wnb8px128g,fanduel-sports-network-florida-plus.us,FanDuel Sports Network Florida Plus,Bally Sports Florida Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
+ch_wnb8px128g,fanduel-sports-network-florida-plus.us,FanDuel Sports Network Florida Plus,Bally Sports Florida Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/florida-sun/,2026-11-23,
 ch_2e2ddx34xf,fanduel-sports-network-florida.us,FanDuel Sports Network Florida,Bally Sports Florida;Fox Sports Florida;SportsChannel Florida,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,2026-12-21
-ch_83nzr7c23d,fanduel-sports-network-indiana-plus.us,FanDuel Sports Network Indiana Plus,Bally Sports Indiana Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/indiana/,2026-11-23,
+ch_83nzr7c23d,fanduel-sports-network-indiana-plus.us,FanDuel Sports Network Indiana Plus,Bally Sports Indiana Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/indiana/,2026-11-23,
 ch_q182en9n2p,fanduel-sports-network-indiana.us,FanDuel Sports Network Indiana,Bally Sports Indiana;Fox Sports Indiana,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/indiana/,2026-11-23,2026-12-21
-ch_eq8g4qdgjp,fanduel-sports-network-kansas-city-plus.us,FanDuel Sports Network Kansas City Plus,Bally Sports Kansas City Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/kansas-city/,2026-11-23,
+ch_eq8g4qdgjp,fanduel-sports-network-kansas-city-plus.us,FanDuel Sports Network Kansas City Plus,Bally Sports Kansas City Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/kansas-city/,2026-11-23,
 ch_z9sq9b77b0,fanduel-sports-network-kansas-city.us,FanDuel Sports Network Kansas City,Bally Sports Kansas City;Fox Sports Kansas City,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/kansas-city/,2026-11-23,2026-12-21
-ch_3c24by4rrr,fanduel-sports-network-midwest-central-and-downstate-illinois.us,FanDuel Sports Network Midwest Central & Downstate Illinois,Bally Sports Midwest Central & Downstate Illinois,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_aj60gbvmxm,fanduel-sports-network-midwest-iowa.us,FanDuel Sports Network Midwest Iowa,Bally Sports Midwest Iowa,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_hqevjr0fqg,fanduel-sports-network-midwest-nebraska.us,FanDuel Sports Network Midwest Nebraska,Bally Sports Midwest Nebraska,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_f42gx8kawr,fanduel-sports-network-midwest-plus.us,FanDuel Sports Network Midwest Plus,Bally Sports Midwest Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_kk1x4t15nb,fanduel-sports-network-midwest-southeast-missouri.us,FanDuel Sports Network Midwest Southeast Missouri,Bally Sports Midwest Southeast Missouri,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_dmk5aax3cg,fanduel-sports-network-midwest-southwest-and-mid-missouri.us,FanDuel Sports Network Midwest Southwest & Mid-Missouri,Bally Sports Midwest Southwest & Mid-Missouri,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
-ch_20drqjd4z3,fanduel-sports-network-midwest-st-louis.us,FanDuel Sports Network Midwest St Louis,Bally Sports Midwest St Louis,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,
+ch_3c24by4rrr,fanduel-sports-network-midwest-central-and-downstate-illinois.us,FanDuel Sports Network Midwest Central & Downstate Illinois,Bally Sports Midwest Central & Downstate Illinois,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_aj60gbvmxm,fanduel-sports-network-midwest-iowa.us,FanDuel Sports Network Midwest Iowa,Bally Sports Midwest Iowa,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_hqevjr0fqg,fanduel-sports-network-midwest-nebraska.us,FanDuel Sports Network Midwest Nebraska,Bally Sports Midwest Nebraska,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_f42gx8kawr,fanduel-sports-network-midwest-plus.us,FanDuel Sports Network Midwest Plus,Bally Sports Midwest Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_kk1x4t15nb,fanduel-sports-network-midwest-southeast-missouri.us,FanDuel Sports Network Midwest Southeast Missouri,Bally Sports Midwest Southeast Missouri,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_dmk5aax3cg,fanduel-sports-network-midwest-southwest-and-mid-missouri.us,FanDuel Sports Network Midwest Southwest & Mid-Missouri,Bally Sports Midwest Southwest & Mid-Missouri,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
+ch_20drqjd4z3,fanduel-sports-network-midwest-st-louis.us,FanDuel Sports Network Midwest St Louis,Bally Sports Midwest St Louis,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/midwest/,2026-11-23,
 ch_hptdfmx728,fanduel-sports-network-midwest.us,FanDuel Sports Network Midwest,Bally Sports Midwest;Fox Sports Midwest;Prime Sports Midwest,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/midwest/,2026-11-23,2026-12-21
-ch_pg8bb95g8q,fanduel-sports-network-north-extra.us,FanDuel Sports Network North Extra,Bally Sports North Extra,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,
-ch_pz3dcdxgqt,fanduel-sports-network-north-plus.us,FanDuel Sports Network North Plus,Bally Sports North Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,
+ch_pg8bb95g8q,fanduel-sports-network-north-extra.us,FanDuel Sports Network North Extra,Bally Sports North Extra,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/north,2026-11-23,
+ch_pz3dcdxgqt,fanduel-sports-network-north-plus.us,FanDuel Sports Network North Plus,Bally Sports North Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/north,2026-11-23,
 ch_98mkpdg6zm,fanduel-sports-network-north.us,FanDuel Sports Network North,Bally Sports North;Fox Sports North;Midwest Sports Channel,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/north,2026-11-23,2026-12-21
-ch_qywyw8q1rr,fanduel-sports-network-ohio-cincinnati.us,FanDuel Sports Network Ohio Cincinnati,Bally Sports Ohio Cincinnati,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
-ch_c3y961ghb3,fanduel-sports-network-ohio-cleveland.us,FanDuel Sports Network Ohio Cleveland,Bally Sports Ohio Cleveland,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
-ch_6pw1zjrgrb,fanduel-sports-network-ohio-plus.us,FanDuel Sports Network Ohio Plus,Bally Sports Ohio Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,
+ch_qywyw8q1rr,fanduel-sports-network-ohio-cincinnati.us,FanDuel Sports Network Ohio Cincinnati,Bally Sports Ohio Cincinnati,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/ohio-greatlakes,2026-11-23,
+ch_c3y961ghb3,fanduel-sports-network-ohio-cleveland.us,FanDuel Sports Network Ohio Cleveland,Bally Sports Ohio Cleveland,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/ohio-greatlakes,2026-11-23,
+ch_6pw1zjrgrb,fanduel-sports-network-ohio-plus.us,FanDuel Sports Network Ohio Plus,Bally Sports Ohio Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/ohio-greatlakes,2026-11-23,
 ch_5v6wh3s8es,fanduel-sports-network-ohio.us,FanDuel Sports Network Ohio,Bally Sports Ohio;Fox Sports Ohio;SportsChannel Ohio,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/ohio-greatlakes,2026-11-23,2026-12-21
-ch_bs2s792f4h,fanduel-sports-network-oklahoma-plus.us,FanDuel Sports Network Oklahoma Plus,Bally Sports Oklahoma Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
+ch_bs2s792f4h,fanduel-sports-network-oklahoma-plus.us,FanDuel Sports Network Oklahoma Plus,Bally Sports Oklahoma Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
 ch_a76jm6e9d4,fanduel-sports-network-oklahoma.us,FanDuel Sports Network Oklahoma,Bally Sports Oklahoma;Fox Sports Oklahoma,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,2026-12-21
-ch_9qwdy3cj1v,fanduel-sports-network-socal-plus.us,FanDuel Sports Network SoCal Plus,Bally Sports SoCal Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
+ch_9qwdy3cj1v,fanduel-sports-network-socal-plus.us,FanDuel Sports Network SoCal Plus,Bally Sports SoCal Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/west-socal/,2026-11-23,
 ch_yr797w0y2j,fanduel-sports-network-socal.us,FanDuel Sports Network SoCal,Bally Sports SoCal;Prime Ticket;Fox Sports West 2,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,2026-12-22
-ch_08ds7pj989,fanduel-sports-network-south-alabama.us,FanDuel Sports Network South Alabama,Bally Sports South Alabama,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_57h6m9n9zm,fanduel-sports-network-south-georgia.us,FanDuel Sports Network South Georgia,Bally Sports South Georgia,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_7x4ck4w6px,fanduel-sports-network-south-kentucky.us,FanDuel Sports Network South Kentucky,Bally Sports South Kentucky,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_pc0te7kg7s,fanduel-sports-network-south-mississippi.us,FanDuel Sports Network South Mississippi,Bally Sports South Mississippi,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_y4ab54xt53,fanduel-sports-network-south-north-carolina.us,FanDuel Sports Network South North Carolina,Bally Sports South North Carolina,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-12-30,
+ch_08ds7pj989,fanduel-sports-network-south-alabama.us,FanDuel Sports Network South Alabama,Bally Sports South Alabama,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_57h6m9n9zm,fanduel-sports-network-south-georgia.us,FanDuel Sports Network South Georgia,Bally Sports South Georgia,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_7x4ck4w6px,fanduel-sports-network-south-kentucky.us,FanDuel Sports Network South Kentucky,Bally Sports South Kentucky,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_pc0te7kg7s,fanduel-sports-network-south-mississippi.us,FanDuel Sports Network South Mississippi,Bally Sports South Mississippi,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_y4ab54xt53,fanduel-sports-network-south-north-carolina.us,FanDuel Sports Network South North Carolina,Bally Sports South North Carolina,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-12-30,
 ch_mvbrq6q9nt,fanduel-sports-network-south-north-carolinas.us,FanDuel Sports Network South North Carolinas,Bally Sports South North Carolinas,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_6b20171ar9,fanduel-sports-network-south-plus.us,FanDuel Sports Network South Plus,Bally Sports South Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_g3v8d01y2k,fanduel-sports-network-south-south-carolina.us,FanDuel Sports Network South South Carolina,Bally Sports South South Carolina,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-12-30,
+ch_6b20171ar9,fanduel-sports-network-south-plus.us,FanDuel Sports Network South Plus,Bally Sports South Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_g3v8d01y2k,fanduel-sports-network-south-south-carolina.us,FanDuel Sports Network South South Carolina,Bally Sports South South Carolina,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-12-30,
 ch_gf3zprt3t1,fanduel-sports-network-south-south-carolinas.us,FanDuel Sports Network South South Carolinas,Bally Sports South South Carolinas,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_cyjhzxdtd0,fanduel-sports-network-south-tennessee.us,FanDuel Sports Network South Tennessee,Bally Sports South Tennessee,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
+ch_cyjhzxdtd0,fanduel-sports-network-south-tennessee.us,FanDuel Sports Network South Tennessee,Bally Sports South Tennessee,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
 ch_hs1kf5jzrn,fanduel-sports-network-south.us,FanDuel Sports Network South,Bally Sports South;Fox Sports South;SportSouth,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,2026-12-21
-ch_dy2s6c79q1,fanduel-sports-network-southeast-alabama.us,FanDuel Sports Network Southeast Alabama,Bally Sports Southeast Alabama,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_91j7yt3h8g,fanduel-sports-network-southeast-georgia.us,FanDuel Sports Network Southeast Georgia,Bally Sports Southeast Georgia,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_ara2q8sn4y,fanduel-sports-network-southeast-kentucky.us,FanDuel Sports Network Southeast Kentucky,Bally Sports Southeast Kentucky,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_dre7sv15te,fanduel-sports-network-southeast-mississippi.us,FanDuel Sports Network Southeast Mississippi,Bally Sports Southeast Mississippi,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_f0k8dxwdz5,fanduel-sports-network-southeast-north-carolina.us,FanDuel Sports Network Southeast North Carolina,Bally Sports Southeast North Carolina,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_9k1h1mnvem,fanduel-sports-network-southeast-plus.us,FanDuel Sports Network Southeast Plus,Bally Sports Southeast Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_nxd2bhfzq5,fanduel-sports-network-southeast-south-carolina.us,FanDuel Sports Network Southeast South Carolina,Bally Sports Southeast South Carolina,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
-ch_k0041r9zgr,fanduel-sports-network-southeast-tennessee.us,FanDuel Sports Network Southeast Tennessee,Bally Sports Southeast Tennessee,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,
+ch_dy2s6c79q1,fanduel-sports-network-southeast-alabama.us,FanDuel Sports Network Southeast Alabama,Bally Sports Southeast Alabama,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_91j7yt3h8g,fanduel-sports-network-southeast-georgia.us,FanDuel Sports Network Southeast Georgia,Bally Sports Southeast Georgia,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_ara2q8sn4y,fanduel-sports-network-southeast-kentucky.us,FanDuel Sports Network Southeast Kentucky,Bally Sports Southeast Kentucky,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_dre7sv15te,fanduel-sports-network-southeast-mississippi.us,FanDuel Sports Network Southeast Mississippi,Bally Sports Southeast Mississippi,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_f0k8dxwdz5,fanduel-sports-network-southeast-north-carolina.us,FanDuel Sports Network Southeast North Carolina,Bally Sports Southeast North Carolina,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_9k1h1mnvem,fanduel-sports-network-southeast-plus.us,FanDuel Sports Network Southeast Plus,Bally Sports Southeast Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_nxd2bhfzq5,fanduel-sports-network-southeast-south-carolina.us,FanDuel Sports Network Southeast South Carolina,Bally Sports Southeast South Carolina,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
+ch_k0041r9zgr,fanduel-sports-network-southeast-tennessee.us,FanDuel Sports Network Southeast Tennessee,Bally Sports Southeast Tennessee,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/south/,2026-11-23,
 ch_y2yhng45sy,fanduel-sports-network-southeast.us,FanDuel Sports Network Southeast,Bally Sports Southeast;Fox Sports Southeast;SportSouth;Turner South,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/south/,2026-11-23,2026-12-21
-ch_3kb83tyxcf,fanduel-sports-network-southwest-arkansas.us,FanDuel Sports Network Southwest Arkansas,Bally Sports Southwest Arkansas,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_yf9gfvmdkn,fanduel-sports-network-southwest-dallas-fort-worth.us,FanDuel Sports Network Southwest/Dallas Fort Worth,Bally Sports Southwest/Dallas Fort Worth,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_g7sqzwgw2f,fanduel-sports-network-southwest-houston.us,FanDuel Sports Network Southwest Houston,Bally Sports Southwest Houston,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_ztsf96ezbv,fanduel-sports-network-southwest-plus.us,FanDuel Sports Network Southwest Plus,Bally Sports Southwest Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
-ch_d6gb5mqw7a,fanduel-sports-network-southwest-san-antonio.us,FanDuel Sports Network Southwest San Antonio,Bally Sports Southwest San Antonio,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,
+ch_3kb83tyxcf,fanduel-sports-network-southwest-arkansas.us,FanDuel Sports Network Southwest Arkansas,Bally Sports Southwest Arkansas,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
+ch_yf9gfvmdkn,fanduel-sports-network-southwest-dallas-fort-worth.us,FanDuel Sports Network Southwest/Dallas Fort Worth,Bally Sports Southwest/Dallas Fort Worth,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
+ch_g7sqzwgw2f,fanduel-sports-network-southwest-houston.us,FanDuel Sports Network Southwest Houston,Bally Sports Southwest Houston,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
+ch_ztsf96ezbv,fanduel-sports-network-southwest-plus.us,FanDuel Sports Network Southwest Plus,Bally Sports Southwest Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
+ch_d6gb5mqw7a,fanduel-sports-network-southwest-san-antonio.us,FanDuel Sports Network Southwest San Antonio,Bally Sports Southwest San Antonio,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/southwest/,2026-11-23,
 ch_qcg7m6ck4h,fanduel-sports-network-southwest.us,FanDuel Sports Network Southwest,Bally Sports Southwest;Fox Sports Southwest;Prime Sports Southwest;Home Sports Entertainment,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/southwest/,2026-11-23,2026-12-21
-ch_ctezb1t6rw,fanduel-sports-network-sun-plus.us,FanDuel Sports Network Sun Plus,Bally Sports Sun Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,
+ch_ctezb1t6rw,fanduel-sports-network-sun-plus.us,FanDuel Sports Network Sun Plus,Bally Sports Sun Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/florida-sun/,2026-11-23,
 ch_gf99pkdpqd,fanduel-sports-network-sun.us,FanDuel Sports Network Sun,Bally Sports Sun;Fox Sports Sun;Sun Sports;Sunshine Network,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/florida-sun/,2026-11-23,2026-12-21
-ch_p3rmjfypzj,fanduel-sports-network-west-plus.us,FanDuel Sports Network West Plus,Bally Sports West Plus,us,active,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,
-ch_schmecxc55,fanduel-sports-network-west.us,FanDuel Sports Network West,Bally Sports West;Fox Sports West;Prime Sports West;Prime Ticket,us,closed,,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,2026-12-22
-ch_zdmfzj1hdr,fanduel-sports-network-wisconsin-plus.us,FanDuel Sports Network Wisconsin Plus,Bally Sports Wisconsin Plus,us,active,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/wisconsin,2026-11-23,
+ch_p3rmjfypzj,fanduel-sports-network-west-plus.us,FanDuel Sports Network West Plus,Bally Sports West Plus,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/west-socal/,2026-11-23,
+ch_schmecxc55,fanduel-sports-network-west.us,FanDuel Sports Network West,Bally Sports West;Fox Sports West;Prime Sports West;Prime Ticket,us,merged,ch_kaaa6mgmr4,,America/New_York,sports,https://fanduelsportsNetworknetwork.com/west-socal/,2026-11-23,2026-12-22
+ch_zdmfzj1hdr,fanduel-sports-network-wisconsin-plus.us,FanDuel Sports Network Wisconsin Plus,Bally Sports Wisconsin Plus,us,closed,,,America/Chicago,sports,https://fanduelsportsnetwork.com/wisconsin,2026-11-23,
 ch_5bfawx3hba,fanduel-sports-network-wisconsin.us,FanDuel Sports Network Wisconsin,Bally Sports Wisconsin;Fox Sports Wisconsin,us,closed,,,America/Chicago,sports,https://fanduelsportsNetworknetwork.com/wisconsin,2026-11-23,2026-12-21
-ch_1y72xd494k,fanduel-sports-network.us,FanDuel Sports Network,,us,active,,,America/New_York,sports,,2026-11-23,
+ch_1y72xd494k,fanduel-sports-network.us,FanDuel Sports Network,,us,closed,,,America/New_York,sports,https://fanduelsportsnetwork.com/,2026-11-23,
 ch_d7a4acgqfd,fanduel-tv.us,FanDuel TV,TVG,us,active,,,America/New_York,sports,https://www.tvg.com/,2026-11-23,
 ch_jprhv9n2qs,fano-tv.it,Fano TV,,it,active,,,Europe/Rome,general,https://www.fanotv.it/,2026-11-23,
 ch_jsw9c696m3,fantazzy-tv.bg,Fantazzy TV,,bg,active,,,Europe/Sofia,,https://fantazzy.tv/,2026-11-23,
@@ -10228,6 +10230,23 @@ ch_2r78ezhgx5,fortaleza-tv.cl,Fortaleza TV,,cl,active,,,America/Santiago,religio
 ch_49nqsh54z0,fortis-tv.ng,Fortis TV,,ng,active,,,Africa/Lagos,general,https://fortistv.com/,2026-11-23,
 ch_maggnkymy3,fortuna-tv.ve,Fortuna TV,,ve,active,,,America/Caracas,general,https://linktr.ee/tufortunatv,2026-11-24,
 ch_c1hssgmyj1,fournisseurs-de-jesus-travelling-tv.cd,Fournisseurs de Jesus Travelling TV,,cd,active,,,Africa/Kinshasa,religion,,2026-11-23,
+ch_c8pe2atgze,fox-10-local-phoenix.us,FOX 10 Local Phoenix,,us,active,,,America/Phoenix,news,https://www.fox10phoenix.com/,2026-12-31,
+ch_0jf18mx5f4,fox-11-local-los-angeles.us,FOX 11 Local Los Angeles,,us,active,,,America/Los_Angeles,news,https://www.foxla.com/,2026-12-31,
+ch_wb94f78xhg,fox-13-local-seattle.us,FOX 13 Local Seattle,,us,active,,,America/Los_Angeles,news,https://www.fox13seattle.com/,2026-12-31,
+ch_r81kh9v0kj,fox-13-local-tampa-bay.us,FOX 13 Local Tampa Bay,,us,active,,,America/New_York,news,https://www.fox13news.com/,2026-12-31,
+ch_wwe6vh8pwf,fox-2-local-detroit.us,FOX 2 Local Detroit,,us,active,,,America/Detroit,news,https://www.fox2detroit.com/,2026-12-31,
+ch_dp15jzbbaa,fox-2-local-san-francisco.us,FOX 2 Local San Francisco,FOX 2 Local Bay Area;FOX 2 KTVU Local,us,active,,,America/Los_Angeles,news,https://www.ktvu.com/,2026-12-31,
+ch_a7fn4zsksa,fox-26-local-houston.us,FOX 26 Local Houston,,us,active,,,America/Chicago,news,https://www.fox26houston.com/,2026-12-31,
+ch_8g03cfqpy7,fox-29-local-philadelphia.us,FOX 29 Local Philadelphia,,us,active,,,America/New_York,news,https://www.fox29.com/,2026-12-31,
+ch_mcw5jxjgsx,fox-32-local-chicago.us,FOX 32 Local Chicago,,us,active,,,America/Chicago,news,https://www.fox32chicago.com/,2026-12-31,
+ch_mrqepjzam8,fox-35-local-orlando.us,FOX 35 Local Orlando,,us,active,,,America/New_York,news,https://www.fox35orlando.com/,2026-12-31,
+ch_45ndntss79,fox-4-local-dallas-fort-worth.us,FOX 4 Local Dallas-Fort Worth,FOX 4 Local Dallas | Fort Worth;FOX 4 Local Dallas/Ft. Worth,us,active,,,America/Chicago,news,https://www.fox4news.com/,2026-12-31,
+ch_xz80eb6c14,fox-5-local-atlanta.us,FOX 5 Local Atlanta,,us,active,,,America/New_York,news,https://www.fox5atlanta.com/,2026-12-31,
+ch_39jm7v55te,fox-5-local-new-york.us,FOX 5 Local New York,,us,active,,,America/New_York,news,https://www.fox5ny.com/,2026-12-31,
+ch_64yqknh00y,fox-5-local-washington-dc.us,FOX 5 Local Washington DC,FOX 5 Local Washington D.C.,us,active,,,America/New_York,news,https://www.fox5dc.com/,2026-12-31,
+ch_ta5h7t4j1j,fox-6-local-milwaukee.us,FOX 6 Local Milwaukee,,us,active,,,America/Chicago,news,https://www.fox6now.com/,2026-12-31,
+ch_wxtj93cpqt,fox-7-local-austin.us,FOX 7 Local Austin,,us,active,,,America/Chicago,news,https://www.fox7austin.com/,2026-12-31,
+ch_4mvd2t6abj,fox-9-local-minneapolis.us,FOX 9 Local Minneapolis,FOX 9 Local Minnesota,us,active,,,America/Chicago,news,https://www.fox9.com/,2026-12-31,
 ch_gb828f6w1k,fox-action-movies-mena.hk,Fox Action Movies MENA,,hk,merged,ch_z2ay7dx5n1,,,,,2026-11-23,
 ch_h7ga41thsg,fox-box-web.br,Fox Box Web,,br,active,,,America/Campo_Grande,kids,https://foxboxweb.github.io/FoxBoxWeb/,2026-11-24,
 ch_w4mjmw32jv,fox-business-network.us,Fox Business Network,Fox Business,us,active,,,America/New_York,news,https://www.foxbusiness.com/,2026-11-23,
@@ -11086,6 +11105,18 @@ ch_0jm3fa1cgw,global-mall-tv-kxla.us,Global Mall TV KXLA,,us,active,ch_377kktrcq
 ch_377kktrcqt,global-mall-tv.us,Global Mall TV,,us,active,,,America/New_York,shopping,https://www.globalmalltv.com/,2026-11-23,
 ch_b9st2g3jnd,global-media-tv.mx,Global Media TV,,mx,active,,,America/Mexico_City,news,https://www.globalmedia.mx/,2026-11-24,
 ch_z20wfknd3q,global-news-bc1.ca,Global News: BC1,,ca,active,,,America/Toronto,news,http://globalnews.ca/bc/program/bc-1/,2026-11-23,
+ch_v7g2k6fe10,global-news-calgary.ca,Global News Calgary,,ca,active,,,America/Edmonton,news,https://globalnews.ca/calgary/,2026-12-31,
+ch_290v2ypdnf,global-news-edmonton.ca,Global News Edmonton,,ca,active,,,America/Edmonton,news,https://globalnews.ca/edmonton/,2026-12-31,
+ch_5xt9aatpfz,global-news-halifax.ca,Global News Halifax,,ca,active,,,America/Halifax,news,https://globalnews.ca/halifax/,2026-12-31,
+ch_mn2kry88dx,global-news-kingston.ca,Global News Kingston,,ca,active,,,America/Toronto,news,https://globalnews.ca/kingston/,2026-12-31,
+ch_0h7rx79gtv,global-news-lethbridge.ca,Global News Lethbridge,,ca,active,,,America/Edmonton,news,https://globalnews.ca/lethbridge/,2026-12-31,
+ch_feg2tzr9kr,global-news-montreal.ca,Global News Montreal,,ca,active,,,America/Toronto,news,https://globalnews.ca/montreal/,2026-12-31,
+ch_nfhjvfwmjn,global-news-okanagan.ca,Global News Okanagan,,ca,active,,,America/Vancouver,news,https://globalnews.ca/okanagan/,2026-12-31,
+ch_bmhadf7j8j,global-news-peterborough.ca,Global News Peterborough,,ca,active,,,America/Toronto,news,https://globalnews.ca/peterborough/,2026-12-31,
+ch_8rmndz0t9j,global-news-regina.ca,Global News Regina,,ca,active,,,America/Regina,news,https://globalnews.ca/regina/,2026-12-31,
+ch_c3nd34s0fc,global-news-saskatoon.ca,Global News Saskatoon,,ca,active,,,America/Regina,news,https://globalnews.ca/saskatoon/,2026-12-31,
+ch_299zeq6y1f,global-news-toronto.ca,Global News Toronto,,ca,active,,,America/Toronto,news,https://globalnews.ca/toronto/,2026-12-31,
+ch_ag5zr4e332,global-news-winnipeg.ca,Global News Winnipeg,,ca,active,,,America/Winnipeg,news,https://globalnews.ca/winnipeg/,2026-12-31,
 ch_ckrds2xnkm,global-news.ca,Global News,,ca,active,,,America/Toronto,news,https://globalnews.ca/,2026-11-23,
 ch_azmkmt7rvq,global-news.tw,Global News,,tw,active,,,Asia/Taipei,news,http://www.asiadigital.com.tw/archives/category/globalnews,2026-11-23,
 ch_xpxftyc17k,global-punjab.in,Global Punjab,,in,active,,,Asia/Kolkata,news,,2026-11-23,
@@ -13909,6 +13940,7 @@ ch_jwedvq791r,k5-ksix-tv.us,K5 KSIX-TV,,us,active,ch_dkrcjhz6gb,,Pacific/Honolul
 ch_dkrcjhz6gb,k5.us,K5,,us,active,,,America/New_York,,https://www.hawaiinewsnow.com/k5/,2026-11-23,
 ch_ntk77c4qhs,kaap-ld-30-5.us,KAAP-LD 30.5,,us,active,,,America/Los_Angeles,knowledge,,2026-11-23,
 ch_6tnrc43dqd,kabaret-tv.pl,Kabaret TV,,pl,active,,,Europe/Warsaw,entertainment,https://kabarettv.pl/,2026-11-23,
+ch_p60kp39yjh,kabc-dt1-24-7-news.us,KABC-DT1 24/7 News,ABC7 Los Angeles 24/7;Eyewitness News Los Angeles 24/7,us,active,,,America/Los_Angeles,news,https://abc7.com/,2026-12-31,
 ch_wnsamwsm6t,kabel-eins-austria.at,kabel eins Austria,,at,active,,,Europe/Vienna,entertainment,http://www.kabeleins.at/,2026-11-23,
 ch_2asv76p4wm,kabel-eins-classics.de,kabel eins Classics,,de,active,,,Europe/Berlin,entertainment,https://www.kabeleinsclassics.de/,2026-11-23,
 ch_43bnb4hzbz,kabel-eins-doku-austria.at,kabel eins Doku Austria,,at,active,,,Europe/Vienna,knowledge,https://www.kabeleinsdoku.at/,2026-11-23,
@@ -14132,6 +14164,7 @@ ch_mjqpxykqb9,kfms-ld-47-5.us,KFMS-LD 47.5,KFMS-LD,us,active,,,America/Los_Angel
 ch_16hfafmjzj,kfn-tv.kr,KFN TV,,kr,active,,,Asia/Seoul,news,http://tv.dema.mil.kr/web/tv/main.do,2026-11-23,
 ch_sxswejb012,kfol-cd-30-1.us,KFOL-CD 30.1,HTV;HTV 10;HTV10HD,us,active,,,America/Chicago,general,https://www.htv10.tv/,2026-11-23,
 ch_t9es7m0jaw,kfon-tv.us,KFON TV,,us,active,,,America/Los_Angeles,general,https://watchkfon.fontana.org/CablecastPublicSite/?channel=1,2026-11-23,
+ch_teg4bfxcfw,kfsn-dt1-24-7-news.us,KFSN-DT1 24/7 News,ABC30 Fresno 24/7,us,active,,,America/Los_Angeles,news,https://abc30.com/,2026-12-31,
 ch_xm08pf6jyx,kftv-dt-21-4.us,KFTV-DT 21.4,Confess,us,active,,,America/Los_Angeles,entertainment,,2026-11-23,
 ch_29bvdawwe7,kfty-ld-45-1.us,KFTY-LD 45.1,KFTY-LD,us,active,,,America/Los_Angeles,shopping,https://transition.fcc.gov/fcc-bin/tvq?facid=182644,2026-11-23,
 ch_0fs3ye9rft,kg9blu.us,KG9Blu,,us,active,,,America/New_York,entertainment,,2026-11-23,
@@ -14437,6 +14470,7 @@ ch_wg670tdx4v,ktoo-360tv.us,KTOO 360TV,,us,active,,,America/New_York,,https://ww
 ch_ndh2e0n6ey,ktop.us,KTOP,,us,active,,,America/Los_Angeles,news,https://oakland.granicus.com/player/camera/2,2026-11-23,
 ch_2ea2kx9rez,ktou-ld-22-1.us,KTOU-LD 22.1,KTOU-LD,us,active,,,America/Chicago,religion,https://enterpriseefiling.fcc.gov/dataentry/public/tv/publicFacilityDetails.html?facilityId=28186,2026-11-23,
 ch_mfgvteq6rm,ktps-tv.us,KTPS-TV,,us,active,,,America/Chicago,knowledge,https://www.topekapublicschools.net/departments/communications/ktps-tv,2026-11-23,
+ch_xk97d83mt0,ktrk-dt1-24-7-news.us,KTRK-DT1 24/7 News,ABC13 Houston 24/7,us,active,,,America/Chicago,news,https://abc13.com/,2026-12-31,
 ch_rphvzs4t31,ktsf-26-1.us,KTSF 26.1,KTSF 26;KTSF-DT,us,active,,,America/Los_Angeles,general,https://www.ktsf.com/,2026-11-23,
 ch_2mb0nds0wh,ktsf-26-5.us,KTSF 26.5,Vietoday;Vietday,us,active,,,America/Los_Angeles,news,,2026-11-23,
 ch_hvzcxzymds,ktsf-26-6.us,KTSF 26.6,VSTV,us,active,,,America/Los_Angeles,shopping,https://www.ktsf.com/,2026-11-23,
@@ -17607,14 +17641,19 @@ ch_fv1zez1y2h,nba-tv-international.us,NBA TV International,,us,active,,,America/
 ch_jrz5f7rpsh,nba-tv-latin-america.us,NBA TV Latin America,,us,active,,,America/New_York,sports,http://www.nba.com/nba_tv/,2026-11-23,
 ch_rfkygw81hy,nba-tv-philippines.ph,NBA TV Philippines,NBA Premium TV,ph,active,,,Asia/Manila,sports,https://cignal.tv/channels/190/nba-tv-philippines,2026-11-23,
 ch_bgzr2kjt72,nba-tv.us,NBA TV,,us,active,,,America/New_York,sports,http://www.nba.com/nba_tv/,2026-11-23,
+ch_1d13yjxe50,nbc-4-washington-news.us,NBC 4 Washington News,NBC Washington News;WRC 24/7 News,us,active,,,America/New_York,news,https://www.nbcwashington.com/,2026-12-31,
+ch_g6gp5b9d2x,nbc-5-dallas-fort-worth-news.us,NBC 5 Dallas-Fort Worth News,NBC DFW News;NBC 5 DFW News;KXAS 24/7 News,us,active,,,America/Chicago,news,https://www.nbcdfw.com/,2026-12-31,
+ch_t488484rnt,nbc-7-san-diego-news.us,NBC 7 San Diego News,NBC San Diego News;KNSD 24/7 News,us,active,,,America/Los_Angeles,news,https://www.nbcsandiego.com/,2026-12-31,
 ch_4n5h66z1n9,nbc-american-crimes-khrr.us,NBC American Crimes KHRR,,us,active,ch_zzmgx3k2k9,,America/Phoenix,,,2026-11-23,
 ch_gpbem59zg2,nbc-american-crimes-klkw-ld.us,NBC American Crimes KLKW-LD,,us,active,ch_zzmgx3k2k9,,America/Chicago,,,2026-11-23,
 ch_dratg05cb0,nbc-american-crimes-knkc-ld.us,NBC American Crimes KNKC-LD,,us,active,ch_zzmgx3k2k9,,America/Chicago,,,2026-11-23,
 ch_zzmgx3k2k9,nbc-american-crimes.us,NBC American Crimes,,us,active,,,America/New_York,,,2026-11-23,
-ch_c8nx1aexd9,nbc-boston-news.us,NBC Boston News,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_ceje2c546k,nbc-bay-area-news.us,NBC Bay Area News,NBC SF Bay Area News;KNTV 24/7 News,us,active,,,America/Los_Angeles,news,https://www.nbcbayarea.com/,2026-12-31,
+ch_c8nx1aexd9,nbc-boston-news.us,NBC Boston News,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
 ch_nbm4evr03v,nbc-central.us,NBC Central,,us,active,ch_0m3atq6rdb,,America/Chicago,,http://www.nbc.com/,2026-11-23,
-ch_an1yrgem3e,nbc-chicago-news.us,NBC Chicago News,,us,active,,,America/Chicago,,,2026-11-27,2026-12-17
+ch_an1yrgem3e,nbc-chicago-news.us,NBC Chicago News,,us,active,,,America/Chicago,news,,2026-11-27,2026-12-17
 ch_xjkrw5vm8w,nbc-comedy-vault.us,NBC Comedy Vault,,us,active,,,America/New_York,entertainment,,2026-11-23,
+ch_8an3ecjbfc,nbc-connecticut-news.us,NBC Connecticut News,NBC 30 Connecticut News;WVIT 24/7 News,us,active,,,America/New_York,news,https://www.nbcconnecticut.com/,2026-12-31,
 ch_xz718ejdjb,nbc-ethiopia.et,NBC Ethiopia,,et,active,,,Africa/Addis_Ababa,general,https://nbcethiopia.com/,2026-11-23,
 ch_sfmerapsz1,nbc-k06ae-d.us,NBC K06AE-D,,us,active,ch_0m3atq6rdb,,America/Phoenix,,http://www.nbc.com/,2026-11-23,
 ch_5s5kjnx6rw,nbc-k13ha-d.us,NBC K13HA-D,,us,active,ch_0m3atq6rdb,,America/Boise,,http://www.nbc.com/,2026-11-23,
@@ -17776,13 +17815,13 @@ ch_s6b6x8csny,nbc-kyma-dt.us,NBC KYMA-DT,,us,active,ch_0m3atq6rdb,,America/Phoen
 ch_yt1hwjcmwz,nbc-kyma.us,NBC KYMA,,us,active,ch_0m3atq6rdb,,America/New_York,,,2026-11-27,
 ch_j5yby376we,nbc-kyou-tv.us,NBC KYOU-TV,,us,active,ch_0m3atq6rdb,,America/Chicago,,http://www.nbc.com/,2026-11-23,
 ch_48v5511d3f,nbc-kytv.us,NBC KYTV,,us,active,ch_0m3atq6rdb,,America/Chicago,,,2026-11-27,
-ch_qjt3e3x1rq,nbc-los-angeles-news.us,NBC Los Angeles News,,us,active,,,America/Los_Angeles,,,2026-11-27,2026-12-17
+ch_qjt3e3x1rq,nbc-los-angeles-news.us,NBC Los Angeles News,,us,active,,,America/Los_Angeles,news,,2026-11-27,2026-12-17
 ch_xv9jzzr0jq,nbc-lx-home.us,NBC LX Home,,us,active,,,America/New_York,lifestyle,https://www.lx.com/,2026-11-23,
 ch_eqja9mysaq,nbc-mountain.us,NBC Mountain,,us,active,ch_0m3atq6rdb,,America/Denver,,http://www.nbc.com/,2026-11-23,
-ch_3mdj5gjak4,nbc-new-york-news.us,NBC New York News,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_3mdj5gjak4,nbc-new-york-news.us,NBC New York News,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
 ch_znff7prqkh,nbc-news-now.us,NBC News NOW,,us,active,,,America/New_York,news,https://www.nbcnews.com/now,2026-11-23,
-ch_c6za3yags5,nbc-philadelphia-news.us,NBC Philadelphia News,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_dagd8fcrp8,nbc-south-florida-news.us,NBC South Florida News,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_c6za3yags5,nbc-philadelphia-news.us,NBC Philadelphia News,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_dagd8fcrp8,nbc-south-florida-news.us,NBC South Florida News,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
 ch_pz4cn67r9m,nbc-sports-bay-area-plus.us,NBC Sports Bay Area Plus,,us,active,,,America/New_York,sports,https://www.nbcsports.com/bayarea/,2026-11-23,
 ch_g2bw93v55h,nbc-sports-bay-area.us,NBC Sports Bay Area,,us,active,,,America/New_York,sports,https://www.nbcsports.com/bayarea/,2026-11-23,
 ch_qfqhhenzjd,nbc-sports-boston.us,NBC Sports Boston,,us,active,,,America/New_York,sports,https://www.nbcsports.com/boston/,2026-11-23,
@@ -22403,6 +22442,7 @@ ch_25f2cjpmd4,ran-tv-israel.il,Ran TV Israel,,il,active,,,Asia/Jerusalem,enterta
 ch_k4zgex4b8f,ran1.de,RAN1,,de,active,,,Europe/Berlin,,https://www.ran1.de/,2026-11-23,
 ch_xx8vm0vvry,ranchenato-tv.co,Ranchenato TV,,co,active,,,America/Bogota,music,,2026-11-23,
 ch_3azxvxkzkx,rang.in,Rang,,in,active,,,Asia/Kolkata,,https://www.rangtv.org/,2026-11-23,
+ch_fpa9e34xma,rangers-sports-network.us,Rangers Sports Network,RSN,us,active,,,America/Chicago,sports,https://www.mlb.com/rangers/the-club/tv-radio/rangers-sports-network,2026-12-31,
 ch_c6zyqq89j4,rapha-channel-tv.za,Rapha Channel TV,,za,active,,,Africa/Johannesburg,religion,http://raphachannel.tv/,2026-11-23,
 ch_t26qtfqp7y,rapsodia-tv.ro,Rapsodia TV,,ro,active,,,Europe/Bucharest,,https://www.rapsodiatv.ro/,2026-11-23,
 ch_s019tp056g,rapti-darpan-tv.np,Rapti Darpan TV,,np,active,,,Asia/Kathmandu,general,,2026-11-23,
@@ -23460,11 +23500,16 @@ ch_hw8k0dymfh,rtv.ec,RTV,,ec,active,,,America/Guayaquil,general,https://www.rtvc
 ch_3jbt4af7ga,rtv38.it,RTV38,,it,active,,,Europe/Rome,general,http://www.rtv38.com/wordpress/,2026-11-23,
 ch_8bbw5jh55n,rtvc-cardedeu.es,RTVC Cardedeu,,es,active,,,Europe/Madrid,general,https://www.rtvc.cat/tele/,2026-11-23,
 ch_kag8t20f0n,rtvc.es,RTVC,,es,active,,,Europe/Madrid,general,http://www.rtvc.es/,2026-11-23,
+ch_q0dz4ahbbg,rtve-cocina.es,RTVE Cocina,,es,active,,,Europe/Madrid,lifestyle,,2026-12-31,
+ch_zjar4txcjf,rtve-la-moderna.es,RTVE La Moderna,,es,active,,,Europe/Madrid,entertainment,,2026-12-31,
+ch_8y497x6bex,rtve-la-promesa.es,RTVE La Promesa,,es,active,,,Europe/Madrid,entertainment,,2026-12-31,
 ch_vnfvp5cnm0,rtve-la-revuelta.es,RTVE La Revuelta,,es,active,,,Europe/Madrid,entertainment,https://www.rtve.es/play/videos/la-revuelta/,2026-11-23,
 ch_vt8crc38he,rtve-play-event-1.es,RTVE Play event 1,,es,active,,,Europe/Madrid,news,,2026-11-23,
 ch_zqvm0tzdr4,rtve-play-event-2.es,RTVE Play event 2,,es,active,,,Europe/Madrid,news,,2026-11-23,
 ch_j0xg36xf28,rtve-play-event-3.es,RTVE Play event 3,,es,active,,,Europe/Madrid,news,,2026-11-23,
 ch_4gw0ehp2gp,rtve-play-event-4.es,RTVE Play event 4,,es,active,,,Europe/Madrid,news,,2026-11-23,
+ch_sfd0mv6hkv,rtve-saber-y-ganar.es,RTVE Saber y Ganar,,es,active,,,Europe/Madrid,entertainment,,2026-12-31,
+ch_e9xatybk4t,rtve-somos-cine.es,RTVE Somos Cine,,es,active,,,Europe/Madrid,movies,,2026-12-31,
 ch_kba46cbrb9,rtvecc.cd,RTVECC,,cd,active,,,Africa/Kinshasa,religion,https://rtvecc.cd/,2026-11-23,
 ch_6v9gh02y82,rtvhf.fr,RTVHF,,fr,active,,,Europe/Paris,music,https://www.rtvhf.com/,2026-11-23,
 ch_mzrx4x2q20,rtvi-retro.ru,RTVi Retro,,ru,active,,,Europe/Moscow,general,,2026-11-23,
@@ -23698,6 +23743,7 @@ ch_5c3ee61vtj,sanur-tv.kz,SANUR TV,,kz,active,,,Asia/Almaty,general,https://sanu
 ch_mystm9a85z,sapa-tv-government-education-channel.us,SAPA TV Government/Education Channel,,us,active,,,America/New_York,news,https://www.sapatv.org/,2026-11-23,
 ch_3ej0s7vrkm,sapa-tv-public-channel.us,SAPA TV Public Channel,,us,active,,,America/New_York,general,https://www.sapatv.org/,2026-11-23,
 ch_6k5v818zgd,saphire.ru,Saphire,,ru,active,,,Europe/Moscow,movies,https://saphire.tv/,2026-11-23,
+ch_tj784j5py0,sapte-tv.ro,Sapte TV,7TV,ro,active,,,Europe/Bucharest,general,https://saptetv.ro/,2026-11-23,
 ch_gysq12vkjq,sarafan.ru,Sarafan,,ru,active,,,Europe/Moscow,,http://sarafan-tv.ru/,2026-11-23,
 ch_hzbexrbwhr,sarance-vision.ec,Sarance Vision,,ec,active,,,America/Guayaquil,general,,2026-11-24,
 ch_cvve5rvsxj,sarasota-county-tv.us,Sarasota County TV,,us,active,,,America/New_York,general,https://www.scgov.net/,2026-11-23,
@@ -25011,21 +25057,26 @@ ch_4wd5sb9tav,speak-mpls-channel-17.us,SPEAK MPLS Channel 17,,us,active,,,Americ
 ch_s6qxcft2xw,speak-mpls-channel-75.us,SPEAK MPLS Channel 75,,us,active,,,America/Chicago,general,https://www.speakmpls.com/channels/channel-75,2026-11-23,
 ch_gxvpjvrge5,spectrum-bay-news-9.us,Spectrum Bay News 9,,us,active,,,America/New_York,news,https://www.baynews9.com,2026-11-23,
 ch_g8kavr8vqc,spectrum-news-1-austin.us,Spectrum News 1 Austin,,us,active,,,America/Chicago,news,,2026-11-27,2026-12-17
-ch_xap2n5ved9,spectrum-news-1-buffalo.us,Spectrum News 1 Buffalo,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_1a8xn17yag,spectrum-news-1-capital-region.us,Spectrum News 1 Capital Region,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_253dx1eybj,spectrum-news-1-central-ny.us,Spectrum News 1 Central NY,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_xap2n5ved9,spectrum-news-1-buffalo.us,Spectrum News 1 Buffalo,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_1a8xn17yag,spectrum-news-1-capital-region.us,Spectrum News 1 Capital Region,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_253dx1eybj,spectrum-news-1-central-ny.us,Spectrum News 1 Central NY,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_07chpw83tg,spectrum-news-1-dallas-fort-worth.us,Spectrum News 1 Dallas-Fort Worth,Spectrum News 1 DFW;Spectrum News 1 Dallas,us,active,,,America/Chicago,news,https://spectrumlocalnews.com/tx/dallas-fort-worth,2026-12-31,
+ch_12qxxwydaf,spectrum-news-1-el-paso.us,Spectrum News 1 El Paso,,us,active,,,America/Denver,news,https://spectrumlocalnews.com/tx/south-texas-el-paso,2026-12-31,
 ch_tkmvgpdb78,spectrum-news-1-hudson-valley.us,Spectrum News 1 Hudson Valley,,us,active,,,America/New_York,news,,2026-11-27,2026-12-26
-ch_mdpkn3ye91,spectrum-news-1-kansas-city.us,Spectrum News 1 Kansas City,,us,active,,,America/Chicago,,,2026-11-27,2026-12-17
-ch_vbx6vjvd92,spectrum-news-1-kentucky.us,Spectrum News 1 Kentucky,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_ss0xjtwvv3,spectrum-news-1-massachusetts.us,Spectrum News 1 Massachusetts,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_mdpkn3ye91,spectrum-news-1-kansas-city.us,Spectrum News 1 Kansas City,,us,active,,,America/Chicago,news,,2026-11-27,2026-12-17
+ch_vbx6vjvd92,spectrum-news-1-kentucky.us,Spectrum News 1 Kentucky,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_ss0xjtwvv3,spectrum-news-1-massachusetts.us,Spectrum News 1 Massachusetts,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
 ch_j616mft0jq,spectrum-news-1-north-carolina.us,Spectrum News 1 North Carolina,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
-ch_7wp0ba45t6,spectrum-news-1-ohio.us,Spectrum News 1 Ohio,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_5f3rx6knfa,spectrum-news-1-rochester.us,Spectrum News 1 Rochester,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
-ch_74q430ndag,spectrum-news-1-socal.us,Spectrum News 1 SoCal,,us,active,,,America/Los_Angeles,,,2026-11-27,2026-12-17
+ch_7wp0ba45t6,spectrum-news-1-ohio.us,Spectrum News 1 Ohio,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_5f3rx6knfa,spectrum-news-1-rochester.us,Spectrum News 1 Rochester,,us,active,,,America/New_York,news,,2026-11-27,2026-12-17
+ch_he6j23bh4m,spectrum-news-1-san-antonio.us,Spectrum News 1 San Antonio,Spectrum News San Antonio,us,active,,,America/Chicago,news,https://spectrumlocalnews.com/tx/san-antonio,2026-12-31,
+ch_74q430ndag,spectrum-news-1-socal.us,Spectrum News 1 SoCal,,us,active,,,America/Los_Angeles,news,,2026-11-27,2026-12-17
 ch_4ev1q7q0r4,spectrum-news-1-southern-tier.us,Spectrum News 1 Southern Tier,,us,active,,,America/New_York,,,2026-11-27,2026-12-17
+ch_ht02q1hrxt,spectrum-news-1-wisconsin.us,Spectrum News 1 Wisconsin,,us,active,,,America/Chicago,news,https://spectrumnews1.com/wi/milwaukee,2026-12-31,
 ch_0xjw838v70,spectrum-news-13.us,Spectrum News 13,,us,active,,,America/New_York,news,https://www.mynews13.com,2026-11-23,
 ch_9d6ewnpg05,spectrum-news-ny1.us,Spectrum News NY1,,us,active,,,America/New_York,news,https://www.ny1.com/nyc/all-boroughs,2026-11-23,
-ch_4awawwg9ch,spectrum-news-st-louis.us,Spectrum News St. Louis,,us,active,,,America/Chicago,,,2026-11-27,2026-12-17
+ch_c3xy7pf06e,spectrum-news-plus.us,Spectrum News+,,us,active,,,America/New_York,news,https://spectrumlocalnews.com/,2026-12-31,
+ch_4awawwg9ch,spectrum-news-st-louis.us,Spectrum News St. Louis,,us,active,,,America/Chicago,news,,2026-11-27,2026-12-17
 ch_myd396wnm1,spectrum-oc16.us,Spectrum OC16,,us,active,,,America/New_York,,,2026-11-23,
 ch_dyvg799hv4,spectrum-sportsnet-la.us,Spectrum SportsNet LA,SportsNet LA,us,active,,,America/New_York,sports,,2026-11-23,
 ch_z5s1h9a6jg,spectrum-sportsnet.us,Spectrum SportsNet,,us,active,,,America/New_York,sports,http://www.spectrumsportsnet.com/,2026-11-23,
@@ -30794,6 +30845,7 @@ ch_vd1c25y9h6,w50dp-d2.us,W50DP-D2,,us,active,,,America/New_York,,,2026-11-23,
 ch_syhjga91m3,w9-switzerland.ch,W9 Switzerland,,ch,active,,,Europe/Zurich,movies,https://www.6play.fr/w9,2026-11-23,2026-12-17
 ch_7wg595n323,w9.fr,W9,,fr,active,,,Europe/Paris,entertainment,https://www.6play.fr/w9,2026-11-23,
 ch_4wfa4g74f4,waay-tv-31-6.us,WAAY-TV 31.6,MORE,us,active,,,America/Chicago,,,2026-11-23,
+ch_6nhcdgav1s,wabc-dt1-24-7-news.us,WABC-DT1 24/7 News,ABC7 New York 24/7;Eyewitness News New York 24/7,us,active,,,America/New_York,news,https://abc7ny.com/,2026-12-31,
 ch_cnrexraafz,wabm-68-3.us,WABM 68.3,James Spann 24/7 Weather;Weather,us,active,,,America/Chicago,,,2026-11-23,
 ch_2bk0tx88sh,wachauer-fernsehen.at,Wachauer Fernsehen,,at,active,,,Europe/Vienna,general,https://www.wachauer-fernsehen.at/,2026-11-23,
 ch_g8tth9g86c,wack-tv.tt,Wack TV,,tt,active,,,America/Port_of_Spain,music,https://wack.tv/,2026-11-23,
@@ -31418,6 +31470,7 @@ ch_hexkqwmn3v,wps-tv.us,WPS-TV,,us,active,,,America/Chicago,knowledge,https://ww
 ch_xpb50sdc8a,wpsg-57-1.us,WPSG 57.1,Philly 57;WPSG-TV;WPSG,us,active,,,America/New_York,entertainment,,2026-12-20,
 ch_p5f9repaqr,wpsj-cd-8-3.us,WPSJ-CD 8.3,WPSJ-CD,us,active,,,America/New_York,,,2026-11-23,
 ch_xyxhc2sgfy,wptv.us,WPTV,,us,active,,,America/New_York,news,https://www.westportct.gov/government/departments-a-z/office-of-information-technology/wptv,2026-11-23,
+ch_pagzkcse6q,wpvi-dt1-24-7-news.us,WPVI-DT1 24/7 News,6abc Philadelphia 24/7;6abc Action News 24/7,us,active,,,America/New_York,news,https://6abc.com/,2026-12-31,
 ch_styhz3qbyt,wpvn-cd-24-1.us,WPVN-CD 24.1,WIN TV;WPVN-CD,us,active,,,America/Chicago,,,2026-11-23,
 ch_hmx0nfeq5w,wpvn-cd-24-2.us,WPVN-CD 24.2,WPVN-CD,us,active,,,America/Chicago,,https://www.getafteritmedia.com/heartland,2026-11-23,
 ch_9wxn2z3qze,wpvn-cd-24-3.us,WPVN-CD 24.3,Swaag TV;WPVN-CD,us,active,,,America/Chicago,,https://www.swaagtv.net/,2026-11-23,
@@ -31470,6 +31523,7 @@ ch_sx185b7nab,wtv-public-channel.us,WTV Public Channel,,us,active,,,America/New_
 ch_fdpd5vyyvt,wtv.be,WTV,,be,active,,,Europe/Brussels,,https://www.focus-wtv.be/,2026-11-23,
 ch_1jeq5jcrn0,wtv.de,WTV,,de,active,,,Europe/Berlin,,https://www.wettintv.de/,2026-11-23,
 ch_jamq78d6n6,wtv.pe,Wtv,,pe,active,,,America/Lima,general,https://www.wtvperu.com/,2026-11-24,
+ch_epjpjqfr83,wtvd-dt1-24-7-news.us,WTVD-DT1 24/7 News,ABC11 North Carolina 24/7,us,active,,,America/New_York,news,https://abc11.com/,2026-12-31,
 ch_ctfhfn8pvk,wtve-51-2.us,WTVE 51.2,INFO,us,active,,,America/New_York,,,2026-11-23,
 ch_43te1qkahy,wtvr-tv-6-3.us,WTVR-TV 6.3,6 XTRA;CBS6XTR,us,active,,,America/New_York,general,https://www.wtvr.com/,2026-11-23,
 ch_k7sfd3m3en,wtvz-tv-33-2.us,WTVZ-TV 33.2,,us,active,,,America/New_York,,,2026-11-23,
@@ -31866,6 +31920,7 @@ ch_pnhr3x6xwj,zee-zest.in,Zee Zest,,in,active,,,Asia/Kolkata,lifestyle,https://w
 ch_9a7mwsggqk,zeleve-tv.pe,Zeleve TV,,pe,active,,,America/Lima,general,https://zelevesuperradio.com.pe/,2026-11-24,
 ch_k0egwz1st8,zelig.it,Zelig,,it,active,,,Europe/Rome,,https://www.areazelig.it/,2026-11-23,
 ch_jvkycyc7nh,zemed-tv.us,Zemed TV,,us,active,,,Africa/Addis_Ababa,general,https://zemedtv.com/,2026-11-23,
+ch_xx6advm798,zen-th.fr,zen!th,zenith,fr,active,,,Europe/Paris,entertainment,https://znth.tv,2026-12-31,
 ch_pnmvpsqzh4,zenebutik.hu,Zenebutik,,hu,active,,,Europe/Budapest,,https://tv2play.hu/zenebutik,2026-11-23,
 ch_wdsafxdjhv,zenith.fr,zenith,,fr,active,,,Europe/Paris,knowledge,https://www.znth.tv,2026-11-23,
 ch_yc3wkwn3br,zenlife-by-stingray.ca,ZenLIFE by Stingray,,ca,active,,,America/Toronto,entertainment,https://stingray.com/consumer/products/zen-life/,2026-11-23,
@@ -31886,6 +31941,7 @@ ch_x93vwda9wk,ziggo-sport-5.nl,Ziggo Sport 5,Ziggo Sport Docu,nl,active,,,Europe
 ch_3hd99f6eqp,ziggo-sport-6.nl,Ziggo Sport 6,Ziggo Sport Golf,nl,active,,,Europe/Amsterdam,sports,https://www.ziggosport.nl/,2026-11-23,
 ch_p6bv1re9ks,ziggo-sport-extra.nl,Ziggo Sport Extra,,nl,active,,,Europe/Amsterdam,sports,https://www.ziggosport.nl/,2026-11-23,
 ch_x51ykxjkse,ziggo-sport.nl,Ziggo Sport,Ziggo Sport 1,nl,active,,,Europe/Amsterdam,sports,https://www.ziggosport.nl/,2026-11-23,
+ch_3274qx3jk6,zikatv.fr,ZikaTV,ZikaMansleTV,fr,active,,,Europe/Paris,music,https://tv.zikamansle.fr,2026-12-31,
 ch_fz5etzpgyd,zing-home.in,Zing Home,,in,active,,,Asia/Kolkata,,,2026-11-23,
 ch_8m1tyepte2,zing.in,Zing!,,in,active,,,Asia/Kolkata,music,http://www.zingtv.in/,2026-11-23,
 ch_5dgsr2tm7w,zing.uk,Zing!,,uk,active,,,Europe/London,,https://zingtv.co.uk,2026-11-23,

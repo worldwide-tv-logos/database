@@ -1,6 +1,6 @@
 # Poland: channels without a logo
 
-295 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+296 of 358 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -55,7 +55,6 @@
 | `ch_zf6q7cn3ec` | TV Orion | TVOrion.pl |
 | `ch_vrhr0pk9x4` | TV Republika Plus | TVRepublikaPlus.pl |
 | `ch_y6dk5c3zdf` | TV.Ropczyce | TVRopczyce.pl |
-| `ch_3jatm7jbxq` | TVC Super | TVCSuper.pl |
 | `ch_q92mq6jwxv` | TVMN | TVMN.pl |
 | `ch_3k03n55fd2` | TVT Zgorzelec | TVTZgorzelec.pl |
 | `ch_6gxrgbtjtg` | V90 | V90.pl |

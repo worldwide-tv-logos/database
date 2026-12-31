@@ -1,6 +1,6 @@
 # Spain: channels without a logo
 
-407 of 679 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+407 of 684 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -206,9 +206,14 @@
 | `ch_ddjrt867zm` | RTV Eume | RTVEume.es |
 | `ch_h18wy3654j` | RTV Manilva | RTVManilva.es |
 | `ch_cw763v07s1` | RTV Tarifa | RTVTarifa.es |
+| `ch_q0dz4ahbbg` | RTVE Cocina | RTVECocina.es |
+| `ch_zjar4txcjf` | RTVE La Moderna | RTVELaModerna.es |
+| `ch_8y497x6bex` | RTVE La Promesa | RTVELaPromesa.es |
 | `ch_vt8crc38he` | RTVE Play event 1 | RTVEPlayevent1.es |
 | `ch_j0xg36xf28` | RTVE Play event 3 | RTVEPlayevent3.es |
 | `ch_4gw0ehp2gp` | RTVE Play event 4 | RTVEPlayevent4.es |
+| `ch_sfd0mv6hkv` | RTVE Saber y Ganar | RTVESaberyGanar.es |
+| `ch_e9xatybk4t` | RTVE Somos Cine | RTVESomosCine.es |
 | `ch_yswnyypak3` | Sal Television | SalTelevision.es |
 | `ch_xyetxp9hba` | Sal Television Cadiz | SalTelevisionCadiz.es |
 | `ch_248sj79n2m` | Sophia TV | SophiaTV.es |

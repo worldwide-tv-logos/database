@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-423 of 608 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+423 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -189,3 +189,5 @@
 | `ch_k0mk0vwkyd` | Wataaa TV | WataaaTV.fr |
 | `ch_vkc5qsf23y` | XilamTV | XilamTV.fr |
 | `ch_5xzekrpkat` | XXL |  |
+| `ch_xx6advm798` | zen!th | zenth.fr |
+| `ch_3274qx3jk6` | ZikaTV | ZikaTV.fr |

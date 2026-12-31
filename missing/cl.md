@@ -1,6 +1,6 @@
 # Chile: channels without a logo
 
-256 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+258 of 493 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -165,7 +165,6 @@
 | `ch_1kqf45h95g` | Radio Popular TV | RadioPopularTV.cl |
 | `ch_wpez20bbw7` | Radio Q | RadioQ.cl |
 | `ch_a1z1btbj2e` | Radio Rancagua FM | RadioRancaguaFM.cl |
-| `ch_8v5957ya29` | RADIO REBUENA | RADIOREBUENA.cl |
 | `ch_rw9cr31yjr` | Radio Ritmo FM | RadioRitmoFM.cl |
 | `ch_q0prh3bvxc` | Radio Tributo Valentina | RadioTributoValentina.cl |
 | `ch_d1zhyfypdf` | Radio Uniem | RadioUniem.cl |
@@ -175,7 +174,6 @@
 | `ch_rms9yt4dkv` | RDO Television | RDOTelevision.cl |
 | `ch_j1xrrw8zq8` | RealPro Online | RealProOnline.cl |
 | `ch_77v6qskgbe` | Red de Fe TV | ReddeFeTV.cl |
-| `ch_axrcd8zvvn` | Red Vision Television | RedVisionTelevision.cl |
 | `ch_vgse0jyes8` | RedConectados Medios | RedConectadosMedios.cl |
 | `ch_d2btq9pcr6` | Restaurando Vidas Internacional | RestaurandoVidasInternacional.cl |
 | `ch_1wejqn0x39` | Retromusica Television | RetromusicaTelevision.cl |

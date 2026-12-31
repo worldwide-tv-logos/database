@@ -1,6 +1,6 @@
 # Australia: channels without a logo
 
-143 of 187 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+144 of 187 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -44,7 +44,6 @@
 | `ch_rsc2ad7t27` | Snowy Mountains Television | SnowyMountainsTelevision.au |
 | `ch_368x7dswz6` | Tennis+ |  |
 | `ch_f6h7p5hzpt` | ticker Docos | tickerDocos.au |
-| `ch_aqc7hyxmj5` | TLC | TLC.au |
 | `ch_8f9nhcg1be` | TVSN Beauty | TVSNBeauty.au |
 | `ch_p050rv6g57` | TVSN Jewellery | TVSNJewellery.au |
 | `ch_tprnww34ma` | TVSN Style | TVSNStyle.au |

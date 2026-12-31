@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1743 of 5045 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1732 of 5037 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -592,6 +592,7 @@
 | `ch_1dmp3krh6s` | Detroit Channel 21 | DetroitChannel21.us |
 | `ch_f24kdckdbx` | Detroit Channel 22 | DetroitChannel22.us |
 | `ch_8281y37kkz` | Detroit Channel 68 | DetroitChannel68.us |
+| `ch_w7km874scc` | Detroit SportsNet | DetroitSportsNet.us |
 | `ch_v3cnvth9b9` | Dick Cavett | DickCavett.us |
 | `ch_2gx63ex5ht` | Didar Global TV | DidarGlobalTV.us |
 | `ch_mt2fyf8psr` | Didgah TV | DidgahTV.us |
@@ -724,40 +725,8 @@
 | `ch_d5cvefabey` | Family Entertainment TV | FamilyEntertainmentTV.us |
 | `ch_66v52594pm` | Family Ties | FamilyTies.us |
 | `ch_r0hj2h1c7p` | Fanatiz 1 | Fanatiz1.us |
-| `ch_9vrwpbdm8y` | FanDuel Sports Network Detroit Extra | FanDuelSportsNetworkDetroitExtra.us |
-| `ch_83nzr7c23d` | FanDuel Sports Network Indiana Plus | FanDuelSportsNetworkIndianaPlus.us |
-| `ch_3c24by4rrr` | FanDuel Sports Network Midwest Central & Downstate Illinois | FanDuelSportsNetworkMidwestCentralDownstateIllinois.us |
-| `ch_aj60gbvmxm` | FanDuel Sports Network Midwest Iowa | FanDuelSportsNetworkMidwestIowa.us |
-| `ch_hqevjr0fqg` | FanDuel Sports Network Midwest Nebraska | FanDuelSportsNetworkMidwestNebraska.us |
-| `ch_kk1x4t15nb` | FanDuel Sports Network Midwest Southeast Missouri | FanDuelSportsNetworkMidwestSoutheastMissouri.us |
-| `ch_dmk5aax3cg` | FanDuel Sports Network Midwest Southwest & Mid-Missouri | FanDuelSportsNetworkMidwestSouthwestMidMissouri.us |
-| `ch_20drqjd4z3` | FanDuel Sports Network Midwest St Louis | FanDuelSportsNetworkMidwestStLouis.us |
-| `ch_qywyw8q1rr` | FanDuel Sports Network Ohio Cincinnati | FanDuelSportsNetworkOhioCincinnati.us |
-| `ch_6pw1zjrgrb` | FanDuel Sports Network Ohio Plus | FanDuelSportsNetworkOhioPlus.us |
-| `ch_08ds7pj989` | FanDuel Sports Network South Alabama | FanDuelSportsNetworkSouthAlabama.us |
-| `ch_57h6m9n9zm` | FanDuel Sports Network South Georgia | FanDuelSportsNetworkSouthGeorgia.us |
-| `ch_7x4ck4w6px` | FanDuel Sports Network South Kentucky | FanDuelSportsNetworkSouthKentucky.us |
-| `ch_pc0te7kg7s` | FanDuel Sports Network South Mississippi | FanDuelSportsNetworkSouthMississippi.us |
-| `ch_y4ab54xt53` | FanDuel Sports Network South North Carolina | FanDuelSportsNetworkSouthNorthCarolina.us |
 | `ch_mvbrq6q9nt` | FanDuel Sports Network South North Carolinas | FanDuelSportsNetworkSouthNorthCarolinas.us |
-| `ch_6b20171ar9` | FanDuel Sports Network South Plus | FanDuelSportsNetworkSouthPlus.us |
-| `ch_g3v8d01y2k` | FanDuel Sports Network South South Carolina | FanDuelSportsNetworkSouthSouthCarolina.us |
 | `ch_gf3zprt3t1` | FanDuel Sports Network South South Carolinas | FanDuelSportsNetworkSouthSouthCarolinas.us |
-| `ch_dy2s6c79q1` | FanDuel Sports Network Southeast Alabama | FanDuelSportsNetworkSoutheastAlabama.us |
-| `ch_91j7yt3h8g` | FanDuel Sports Network Southeast Georgia | FanDuelSportsNetworkSoutheastGeorgia.us |
-| `ch_ara2q8sn4y` | FanDuel Sports Network Southeast Kentucky | FanDuelSportsNetworkSoutheastKentucky.us |
-| `ch_dre7sv15te` | FanDuel Sports Network Southeast Mississippi | FanDuelSportsNetworkSoutheastMississippi.us |
-| `ch_f0k8dxwdz5` | FanDuel Sports Network Southeast North Carolina | FanDuelSportsNetworkSoutheastNorthCarolina.us |
-| `ch_9k1h1mnvem` | FanDuel Sports Network Southeast Plus | FanDuelSportsNetworkSoutheastPlus.us |
-| `ch_nxd2bhfzq5` | FanDuel Sports Network Southeast South Carolina | FanDuelSportsNetworkSoutheastSouthCarolina.us |
-| `ch_k0041r9zgr` | FanDuel Sports Network Southeast Tennessee | FanDuelSportsNetworkSoutheastTennessee.us |
-| `ch_3kb83tyxcf` | FanDuel Sports Network Southwest Arkansas | FanDuelSportsNetworkSouthwestArkansas.us |
-| `ch_g7sqzwgw2f` | FanDuel Sports Network Southwest Houston | FanDuelSportsNetworkSouthwestHouston.us |
-| `ch_ztsf96ezbv` | FanDuel Sports Network Southwest Plus | FanDuelSportsNetworkSouthwestPlus.us |
-| `ch_d6gb5mqw7a` | FanDuel Sports Network Southwest San Antonio | FanDuelSportsNetworkSouthwestSanAntonio.us |
-| `ch_yf9gfvmdkn` | FanDuel Sports Network Southwest/Dallas Fort Worth | FanDuelSportsNetworkSouthwestDallasFortWorth.us |
-| `ch_p3rmjfypzj` | FanDuel Sports Network West Plus | FanDuelSportsNetworkWestPlus.us |
-| `ch_zdmfzj1hdr` | FanDuel Sports Network Wisconsin Plus | FanDuelSportsNetworkWisconsinPlus.us |
 | `ch_sspx7psmdy` | Faribault Community Television | FaribaultCommunityTelevision.us |
 | `ch_s22jaazjme` | Farmers Branch TV | FarmersBranchTV.us |
 | `ch_q7vwsn1e8t` | Farsi TV | FarsiTV.us |
@@ -821,6 +790,23 @@
 | `ch_gxw93j9z15` | Forever Kids | ForeverKids.us |
 | `ch_x5867n3md0` | Fort Worth ISD EdTV | FortWorthISDEdTV.us |
 | `ch_g9jz85vm04` | Fort Worth TV Municipal Channel | FortWorthTVMunicipalChannel.us |
+| `ch_c8pe2atgze` | FOX 10 Local Phoenix | FOX10LocalPhoenix.us |
+| `ch_0jf18mx5f4` | FOX 11 Local Los Angeles | FOX11LocalLosAngeles.us |
+| `ch_wb94f78xhg` | FOX 13 Local Seattle | FOX13LocalSeattle.us |
+| `ch_r81kh9v0kj` | FOX 13 Local Tampa Bay | FOX13LocalTampaBay.us |
+| `ch_wwe6vh8pwf` | FOX 2 Local Detroit | FOX2LocalDetroit.us |
+| `ch_dp15jzbbaa` | FOX 2 Local San Francisco | FOX2LocalSanFrancisco.us |
+| `ch_a7fn4zsksa` | FOX 26 Local Houston | FOX26LocalHouston.us |
+| `ch_8g03cfqpy7` | FOX 29 Local Philadelphia | FOX29LocalPhiladelphia.us |
+| `ch_mcw5jxjgsx` | FOX 32 Local Chicago | FOX32LocalChicago.us |
+| `ch_mrqepjzam8` | FOX 35 Local Orlando | FOX35LocalOrlando.us |
+| `ch_45ndntss79` | FOX 4 Local Dallas-Fort Worth | FOX4LocalDallasFortWorth.us |
+| `ch_xz80eb6c14` | FOX 5 Local Atlanta | FOX5LocalAtlanta.us |
+| `ch_39jm7v55te` | FOX 5 Local New York | FOX5LocalNewYork.us |
+| `ch_64yqknh00y` | FOX 5 Local Washington DC | FOX5LocalWashingtonDC.us |
+| `ch_ta5h7t4j1j` | FOX 6 Local Milwaukee | FOX6LocalMilwaukee.us |
+| `ch_wxtj93cpqt` | FOX 7 Local Austin | FOX7LocalAustin.us |
+| `ch_4mvd2t6abj` | FOX 9 Local Minneapolis | FOX9LocalMinneapolis.us |
 | `ch_xqsc6fk4ph` | Fox News International | FoxNewsInternational.us |
 | `ch_9yb6zgh9bk` | Fox News Radio | FoxNewsRadio.us |
 | `ch_qcmq5jvx6f` | Fox Soccer Plus Alternate | FoxSoccerPlusAlternate.us |
@@ -1144,6 +1130,7 @@
 | `ch_mrf9ppc2vy` | K47DF-D1 | K47DFD1.us |
 | `ch_06wx54hs5r` | K47KJ-D3 | K47KJD3.us |
 | `ch_ntk77c4qhs` | KAAP-LD 30.5 | KAAPLD305.us |
+| `ch_p60kp39yjh` | KABC-DT1 24/7 News | KABCDT1247News.us |
 | `ch_gcp4kyyg5v` | kabillion | kabillion.us |
 | `ch_akm8gc0xr8` | KAHC-LD 43.6 | KAHCLD436.us |
 | `ch_wsy50c88ra` | KALO TV | KALOTV.us |
@@ -1194,6 +1181,7 @@
 | `ch_mjqpxykqb9` | KFMS-LD 47.5 | KFMSLD475.us |
 | `ch_sxswejb012` | KFOL-CD 30.1 | KFOLCD301.us |
 | `ch_t9es7m0jaw` | KFON TV | KFONTV.us |
+| `ch_teg4bfxcfw` | KFSN-DT1 24/7 News | KFSNDT1247News.us |
 | `ch_xm08pf6jyx` | KFTV-DT 21.4 | KFTVDT214.us |
 | `ch_29bvdawwe7` | KFTY-LD 45.1 | KFTYLD451.us |
 | `ch_wwpveje8tw` | KGBS-CD 19.2 | KGBSCD192.us |
@@ -1330,6 +1318,7 @@
 | `ch_ndh2e0n6ey` | KTOP | KTOP.us |
 | `ch_2ea2kx9rez` | KTOU-LD 22.1 | KTOULD221.us |
 | `ch_mfgvteq6rm` | KTPS-TV | KTPSTV.us |
+| `ch_xk97d83mt0` | KTRK-DT1 24/7 News | KTRKDT1247News.us |
 | `ch_2mb0nds0wh` | KTSF 26.5 | KTSF265.us |
 | `ch_hvzcxzymds` | KTSF 26.6 | KTSF266.us |
 | `ch_znhjx576gh` | KTTA-LD 8.1 | KTTALD81.us |
@@ -1849,11 +1838,16 @@
 | `ch_qm7my0krvf` | NBA League Pass 8 | NBALeaguePass8.us |
 | `ch_matvr4688s` | NBA League Pass 9 | NBALeaguePass9.us |
 | `ch_jrz5f7rpsh` | NBA TV Latin America | NBATVLatinAmerica.us |
+| `ch_1d13yjxe50` | NBC 4 Washington News | NBC4WashingtonNews.us |
+| `ch_g6gp5b9d2x` | NBC 5 Dallas-Fort Worth News | NBC5DallasFortWorthNews.us |
+| `ch_t488484rnt` | NBC 7 San Diego News | NBC7SanDiegoNews.us |
 | `ch_zzmgx3k2k9` | NBC American Crimes | NBCAmericanCrimes.us |
-| `ch_c8nx1aexd9` | NBC Boston News |  |
-| `ch_qjt3e3x1rq` | NBC Los Angeles News |  |
-| `ch_3mdj5gjak4` | NBC New York News |  |
-| `ch_c6za3yags5` | NBC Philadelphia News |  |
+| `ch_ceje2c546k` | NBC Bay Area News | NBCBayAreaNews.us |
+| `ch_c8nx1aexd9` | NBC Boston News | NBC10BostonNews.us |
+| `ch_8an3ecjbfc` | NBC Connecticut News | NBCConnecticutNews.us |
+| `ch_qjt3e3x1rq` | NBC Los Angeles News | NBC4LosAngelesNews.us |
+| `ch_3mdj5gjak4` | NBC New York News | NBC4NewYorkNews.us |
+| `ch_c6za3yags5` | NBC Philadelphia News | NBC10PhiladelphiaNews.us |
 | `ch_pz4cn67r9m` | NBC Sports Bay Area Plus | NBCSportsBayAreaPlus.us |
 | `ch_a3jmzc5v64` | NBC Sports California Plus | NBCSportsCaliforniaPlus.us |
 | `ch_dkbyhbynze` | NBC Sports Philadelphia Plus | NBCSportsPhiladelphiaPlus.us |
@@ -2313,6 +2307,7 @@
 | `ch_1ftfdv5tez` | Rahway TV 34 | RahwayTV34.us |
 | `ch_t2hn4hza5d` | Rainbow Ruby | RainbowRuby.us |
 | `ch_ya85b7wrps` | Rainbow Squad | RainbowSquad.us |
+| `ch_fpa9e34xma` | Rangers Sports Network | RangersSportsNetwork.us |
 | `ch_qvd8nj22ew` | Raymond TV | RaymondTV.us |
 | `ch_cc01yafhea` | RCTV | RCTV.us |
 | `ch_nb7eqqtkgk` | RCTV Education Channel | RCTVEducationChannel.us |
@@ -2518,13 +2513,18 @@
 | `ch_4sdatybxsx` | SPEAK MPLS Channel 16 | SPEAKMPLSChannel16.us |
 | `ch_4wd5sb9tav` | SPEAK MPLS Channel 17 | SPEAKMPLSChannel17.us |
 | `ch_s6qxcft2xw` | SPEAK MPLS Channel 75 | SPEAKMPLSChannel75.us |
-| `ch_g8kavr8vqc` | Spectrum News 1 Austin |  |
-| `ch_xap2n5ved9` | Spectrum News 1 Buffalo |  |
-| `ch_mdpkn3ye91` | Spectrum News 1 Kansas City |  |
-| `ch_ss0xjtwvv3` | Spectrum News 1 Massachusetts |  |
-| `ch_7wp0ba45t6` | Spectrum News 1 Ohio |  |
-| `ch_74q430ndag` | Spectrum News 1 SoCal |  |
+| `ch_g8kavr8vqc` | Spectrum News 1 Austin | SpectrumNews1Austin.us |
+| `ch_xap2n5ved9` | Spectrum News 1 Buffalo | SpectrumNews1Buffalo.us |
+| `ch_07chpw83tg` | Spectrum News 1 Dallas-Fort Worth | SpectrumNews1DallasFortWorth.us |
+| `ch_12qxxwydaf` | Spectrum News 1 El Paso | SpectrumNews1ElPaso.us |
+| `ch_mdpkn3ye91` | Spectrum News 1 Kansas City | SpectrumNews1KansasCity.us |
+| `ch_ss0xjtwvv3` | Spectrum News 1 Massachusetts | SpectrumNews1Massachusetts.us |
+| `ch_7wp0ba45t6` | Spectrum News 1 Ohio | SpectrumNews1Ohio.us |
+| `ch_he6j23bh4m` | Spectrum News 1 San Antonio | SpectrumNews1SanAntonio.us |
+| `ch_74q430ndag` | Spectrum News 1 SoCal | SpectrumNews1SouthernCalifornia.us |
+| `ch_ht02q1hrxt` | Spectrum News 1 Wisconsin | SpectrumNews1Wisconsin.us |
 | `ch_0xjw838v70` | Spectrum News 13 | SpectrumNews13.us |
+| `ch_c3xy7pf06e` | Spectrum News+ | SpectrumNewsPlus.us |
 | `ch_myd396wnm1` | Spectrum OC16 | SpectrumOC16.us |
 | `ch_f9sj88382h` | Speed Sport 1 |  |
 | `ch_5y1dznsxw2` | Spike !extremo! | Spikeextremo.us |
@@ -2997,6 +2997,7 @@
 | `ch_1ntrfs74xh` | W36DO-D3 | W36DOD3.us |
 | `ch_vd1c25y9h6` | W50DP-D2 | W50DPD2.us |
 | `ch_4wfa4g74f4` | WAAY-TV 31.6 | WAAYTV316.us |
+| `ch_6nhcdgav1s` | WABC-DT1 24/7 News | WABCDT1247News.us |
 | `ch_cnz0c18wn8` | WACX 55.10 | WACX5510.us |
 | `ch_ccx59709kf` | WACX 55.11 | WACX5511.us |
 | `ch_6c019xwzn5` | WACX 55.7 | WACX557.us |
@@ -3204,6 +3205,7 @@
 | `ch_xpb50sdc8a` | WPSG 57.1 | WPSG571.us |
 | `ch_p5f9repaqr` | WPSJ-CD 8.3 | WPSJCD83.us |
 | `ch_xyxhc2sgfy` | WPTV | WPTV.us |
+| `ch_pagzkcse6q` | WPVI-DT1 24/7 News | WPVIDT1247News.us |
 | `ch_styhz3qbyt` | WPVN-CD 24.1 | WPVNCD241.us |
 | `ch_hmx0nfeq5w` | WPVN-CD 24.2 | WPVNCD242.us |
 | `ch_9wxn2z3qze` | WPVN-CD 24.3 | WPVNCD243.us |
@@ -3237,6 +3239,7 @@
 | `ch_41nx67h5ag` | WTV Education Channel | WTVEducationChannel.us |
 | `ch_y97v8t7sjt` | WTV Government Channel | WTVGovernmentChannel.us |
 | `ch_sx185b7nab` | WTV Public Channel | WTVPublicChannel.us |
+| `ch_epjpjqfr83` | WTVD-DT1 24/7 News | WTVDDT1247News.us |
 | `ch_ctfhfn8pvk` | WTVE 51.2 | WTVE512.us |
 | `ch_43te1qkahy` | WTVR-TV 6.3 | WTVRTV63.us |
 | `ch_k7sfd3m3en` | WTVZ-TV 33.2 | WTVZTV332.us |

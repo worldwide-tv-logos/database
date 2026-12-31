@@ -1,6 +1,6 @@
 # Canada: channels without a logo
 
-315 of 635 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+316 of 648 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -8,7 +8,6 @@
 | `ch_368zc6bzhc` | Afghan Nobel Movies | AfghanNobelMovies.ca |
 | `ch_ta9eakfnvy` | Afghan Nobel TV | AfghanNobelTV.ca |
 | `ch_775z0mjmjs` | Afroglobal Television | AfroglobalTelevision.ca |
-| `ch_yfvd7p5015` | All TV | AllTV.ca |
 | `ch_w9m6d3zg7q` | AMG TV | AMGTV.ca |
 | `ch_etrfpyqyxg` | Apna Punjab TV | ApnaPunjabTV.ca |
 | `ch_cejdakq5a7` | Aquarium Channel English | AquariumChannelEnglish.ca |
@@ -85,6 +84,7 @@
 | `ch_wp273gv637` | CHAT-TV | CHATTV.ca |
 | `ch_053087wr24` | CHCO-TV | CHCOTV.ca |
 | `ch_mm7bge88wz` | CIIT-DT | CIITDT.ca |
+| `ch_5ecv9n986p` | CityNews 24/7 | CityNews247.ca |
 | `ch_arqr3yexss` | CityNews Edmonton | CityNewsEdmonton.ca |
 | `ch_bpcrj15bsv` | CityNews Toronto | CityNewsToronto.ca |
 | `ch_gf0ng6ke8w` | CityNews Vancouver | CityNewsVancouver.ca |
@@ -99,6 +99,18 @@
 | `ch_x680q147dv` | Erfan Halgheh TV | ErfanHalghehTV.ca |
 | `ch_vp0ahmbhz5` | Fairchild TV 1 | FairchildTV1.ca |
 | `ch_eg731addy6` | GH Canada TV | GHCanadaTV.ca |
+| `ch_v7g2k6fe10` | Global News Calgary | GlobalNewsCalgary.ca |
+| `ch_290v2ypdnf` | Global News Edmonton | GlobalNewsEdmonton.ca |
+| `ch_5xt9aatpfz` | Global News Halifax | GlobalNewsHalifax.ca |
+| `ch_mn2kry88dx` | Global News Kingston | GlobalNewsKingston.ca |
+| `ch_0h7rx79gtv` | Global News Lethbridge | GlobalNewsLethbridge.ca |
+| `ch_feg2tzr9kr` | Global News Montreal | GlobalNewsMontreal.ca |
+| `ch_nfhjvfwmjn` | Global News Okanagan | GlobalNewsOkanagan.ca |
+| `ch_bmhadf7j8j` | Global News Peterborough | GlobalNewsPeterborough.ca |
+| `ch_8rmndz0t9j` | Global News Regina | GlobalNewsRegina.ca |
+| `ch_c3nd34s0fc` | Global News Saskatoon | GlobalNewsSaskatoon.ca |
+| `ch_299zeq6y1f` | Global News Toronto | GlobalNewsToronto.ca |
+| `ch_ag5zr4e332` | Global News Winnipeg | GlobalNewsWinnipeg.ca |
 | `ch_hfg14e3xz5` | Greek Music Channel | GreekMusicChannel.ca |
 | `ch_0671ntfdq4` | GTN Canada | GTNCanada.ca |
 | `ch_9w4f1e4ger` | GurSikh Sabha TV | GurSikhSabhaTV.ca |

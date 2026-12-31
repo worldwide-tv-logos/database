@@ -1,6 +1,6 @@
 # Italy: channels without a logo
 
-357 of 627 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+359 of 627 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -234,7 +234,6 @@
 | `ch_f2xdskmar6` | Telesud | Telesud.it |
 | `ch_0wfbqc6c7y` | TeleTerni | TeleTerni.it |
 | `ch_sj423jkdew` | TeleTusciaSabina 2000 | TeleTusciaSabina2000.it |
-| `ch_jw3f93scb8` | Teleuniverso | Teleuniverso.it |
 | `ch_jbtwawb1xp` | TeleVideo Agrigento | TeleVideoAgrigento.it |
 | `ch_1y6qynxams` | Tevere TV | TevereTV.it |
 | `ch_6xvxfne8w7` | The Map Report TV | TheMapReportTV.it |
@@ -247,7 +246,6 @@
 | `ch_cthm6eh8w0` | TRC Modena | TRCModena.it |
 | `ch_mgb9yrz9xd` | Tremedia TV | TremediaTV.it |
 | `ch_vhhgpdygvy` | TRG Media | TRGMedia.it |
-| `ch_69q0pt8cdp` | TSN Lecco | TSNLecco.it |
 | `ch_75ddxm6g10` | TT2 Teletutto | TT2Teletutto.it |
 | `ch_4z8mb3gnht` | TT24 Teletutto | TT24Teletutto.it |
 | `ch_5thjm8vy3f` | TV Campane 1 | TVCampane1.it |

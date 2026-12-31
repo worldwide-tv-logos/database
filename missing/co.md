@@ -1,6 +1,6 @@
 # Colombia: channels without a logo
 
-315 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+316 of 512 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -67,7 +67,6 @@
 | `ch_rdnb1f2z59` | CNC Palmira | CNCPalmira.co |
 | `ch_49mv7g1n9w` | CNC Pasto | CNCPasto.co |
 | `ch_zggqj8csqq` | CNC Pereira | CNCPereira.co |
-| `ch_tvygb27sqs` | CNC Santa Rosa | CNCSantaRosa.co |
 | `ch_nz6f5v5mzm` | Colombia Extremo Television | ColombiaExtremoTelevision.co |
 | `ch_kddtb3t15k` | Comuna 13 Television | Comuna13Television.co |
 | `ch_2c1pbcxj10` | Contacto Oriente | ContactoOriente.co |

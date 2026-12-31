@@ -1,6 +1,6 @@
 # Argentina: channels without a logo
 
-273 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+274 of 482 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -142,7 +142,6 @@
 | `ch_a4rkab8aph` | Monte TV | MonteTV.ar |
 | `ch_j6xzjdqfqf` | Neo TV | NeoTV.ar |
 | `ch_ezcqnqwtqt` | Neox TV | NeoxTV.ar |
-| `ch_j9vas2yr4j` | NG Federal | NGFederal.ar |
 | `ch_xz00xwzgnq` | OneRadio TV | OneRadioTV.ar |
 | `ch_fzvj3dcxdr` | Patagonia TV | PatagoniaTV.ar |
 | `ch_3qpssyabpx` | Pinamar TV | PinamarTV.ar |

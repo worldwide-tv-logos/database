@@ -1,6 +1,6 @@
 # Senegal: channels without a logo
 
-25 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+26 of 102 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -77,7 +77,6 @@
 | `ch_qrbmrmshpw` | Touba TV | ToubaTV.sn |
 | `ch_z7ggmb1063` | TVS Saloum | TVSSaloum.sn |
 | `ch_ww2902f69z` | Urban Africa TV | UrbanAfricaTV.sn |
-| `ch_qzctfsvpyc` | Wassa TV | WassaTV.sn |
 | `ch_e2ycfzsn0j` | WF1 TV | WF1TV.sn |
 | `ch_dyws4f7jt5` | Yakaar TV | YakaarTV.sn |
 | `ch_xs77ma3zt0` | Yegle TV | YegleTV.sn |
