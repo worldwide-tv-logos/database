@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-424 of 610 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+424 of 614 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -9,6 +9,7 @@
 | `ch_tfz6bdrtrt` | 4 Turk | 4Turk.fr |
 | `ch_b2kh7k2a28` | 4Kurd | 4Kurd.fr |
 | `ch_mexx26be11` | A la une | Alaune.fr |
+| `ch_9jt0hvnref` | Adjugé, vendu ! |  |
 | `ch_nancn2wnph` | AFP TV | AFPTV.fr |
 | `ch_cm7thd6sxf` | Africa Sports TV | AfricaSportsTV.fr |
 | `ch_gvvjmey2z6` | Afro Novelas | AfroNovelas.fr |
@@ -51,11 +52,13 @@
 | `ch_x8xyw20x9h` | Ciné Rétro by Pluto TV |  |
 | `ch_z5f57f7rwr` | Ciné Sci-Fi by Pluto TV |  |
 | `ch_enzmb4x1z2` | Clique TV | CliqueTV.fr |
+| `ch_3gzyd6v15n` | Coeur Océan |  |
 | `ch_3bds95ytc0` | Cuisines | Cuisines.fr |
 | `ch_08aj4v09h1` | D5Music | D5Music.fr |
 | `ch_0d97a870mh` | D5tv | D5tv.fr |
 | `ch_vdymz3pc9g` | DAZN Ringside |  |
 | `ch_empw9t49a1` | Demain TV | DemainTV.fr |
+| `ch_9ggrgnfrw0` | Digimon Adventure |  |
 | `ch_hwgs98ggsv` | eCLUTCH Acesss | eCLUTCHAcesss.fr |
 | `ch_dgwveh6tay` | eCLUTCH Live 1 | eCLUTCHLive1.fr |
 | `ch_rw85mx9q5r` | eCLUTCH Live 2 | eCLUTCHLive2.fr |
@@ -190,3 +193,4 @@
 | `ch_vkc5qsf23y` | XilamTV | XilamTV.fr |
 | `ch_5xzekrpkat` | XXL |  |
 | `ch_xx6advm798` | zen!th | zenth.fr |
+| `ch_veajy0a1ac` | Zenith | Zenith.fr |

@@ -1,6 +1,6 @@
 # Germany: channels without a logo
 
-568 of 690 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+567 of 691 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -42,6 +42,7 @@
 | `ch_y72kjvsjhk` | JenaTV | JenaTV.de |
 | `ch_pwp3b1fmxs` | Juwelo Schweiz | JuweloSchweiz.de |
 | `ch_jd4km6jj99` | K-TV English | KTVEnglish.de |
+| `ch_nydgrw95np` | kabel eins AD Filme | kabeleinsADFilme.de |
 | `ch_w26g2yrhpx` | Kanal 13 | Kanal13.de |
 | `ch_49jmy0g7xw` | KultKrimi | KultKrimi.de |
 | `ch_aetbmy4jg1` | KulturMD | KulturMD.de |
@@ -98,6 +99,7 @@
 | `ch_gbc1rb6ykj` | Sachsen Eins | SachsenEins.de |
 | `ch_zygjxxje7w` | Santhora Short Film | SanthoraShortFilm.de |
 | `ch_gsawxb9d1r` | Santhora TV | SanthoraTV.de |
+| `ch_f36y1wmjk8` | Sat.1 AD Filme | Sat1ADFilme.de |
 | `ch_najkjkb4pw` | SchwarzRotGoldTV | SchwarzRotGoldTV.de |
 | `ch_2wjjvpwtna` | Seenluft24 | Seenluft24.de |
 | `ch_j6mjncrk11` | Shop 24 Direct | Shop24Direct.de |

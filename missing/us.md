@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1750 of 5037 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1750 of 5038 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -2290,6 +2290,7 @@
 | `ch_1ftfdv5tez` | Rahway TV 34 | RahwayTV34.us |
 | `ch_t2hn4hza5d` | Rainbow Ruby | RainbowRuby.us |
 | `ch_ya85b7wrps` | Rainbow Squad | RainbowSquad.us |
+| `ch_abhrjfxzms` | RAINPORT | RAINPORT.us |
 | `ch_qvd8nj22ew` | Raymond TV | RaymondTV.us |
 | `ch_cc01yafhea` | RCTV | RCTV.us |
 | `ch_nb7eqqtkgk` | RCTV Education Channel | RCTVEducationChannel.us |
