@@ -133,7 +133,7 @@ ch_3qgn7454vd,2tv.lt,2TV,,lt,active,,,Europe/Vilnius,music,https://lnk.lt/tiesio
 ch_wzdy14y72g,2x2.pl,2x2,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_064vszpp2v,2x2.ru,2x2,,ru,active,,,Europe/Moscow,entertainment,https://2x2tv.ru/,2026-11-23,
 ch_j5vq5jrva4,3-plus.al,3 Plus,,al,active,,,Europe/Tirane,movies,http://www.tring.al/,2026-11-23,
-ch_bd2hwv35qb,3-plus.ch,3+,,ch,active,,,Europe/Zurich,,https://www.oneplus.ch/,2026-11-23,
+ch_bd2hwv35qb,3-plus.ch,3+,,ch,active,,,Europe/Zurich,entertainment,https://www.oneplus.ch/,2026-11-23,2027-01-01
 ch_7tt54hjshh,3-tamil-tv.au,3 Tamil TV,,au,active,,,Australia/Sydney,entertainment,https://threetamil.tv/,2026-11-23,
 ch_1x3xdz6t07,30a-darcizzle-offshore.us,30A Darcizzle Offshore,,us,active,,,America/New_York,sports,https://channelstore.roku.com/en-ca/details/1b2681ea44d80b53d4af1e7fa103eb2c/darcizzle-offshore,2026-11-23,
 ch_yyvqn0bfyt,30a-georgia-hollywood-review.us,30A Georgia Hollywood Review,,us,active,,,America/New_York,news,https://30a-tv.com/30a/georgia-hollywood-review-tv/,2026-11-23,
@@ -9492,6 +9492,7 @@ ch_mnxnrmz2ff,euro-cinema-2.rs,Euro Cinema 2,,rs,active,,,Europe/Belgrade,movies
 ch_v0cpjh8mn7,euro-d.tr,Euro D,,tr,active,,,Europe/Istanbul,general,http://eurod.kanald.com.tr/,2026-11-23,
 ch_brtwz87xgj,euro-genc.uk,Euro Genc,,uk,active,,,Europe/London,news,https://www.eurogenctv.com/,2026-11-23,
 ch_st45rmetrs,euro-indie-music-chart-tv.it,Euro Indie Music Chart TV,,it,active,,,Europe/Rome,music,https://euroindiemusic.info/,2026-11-23,
+ch_mcsfqtg5cn,euro-star.tr,Euro Star,,tr,active,ch_z56x5yr0tt,,Europe/Istanbul,general,https://eurostartv.com.tr,2027-01-01,
 ch_pvad4zv25z,euro-tv.it,Euro TV,,it,active,,,Europe/Rome,,,2026-11-23,
 ch_0j8t0eh4k8,euroal-tv.de,EuroAl TV,,de,active,,,Europe/Berlin,,,2026-11-23,
 ch_9q40pn01qz,eurochannel.uk,Eurochannel,,uk,active,,,Europe/London,general,http://www.eurochannel.com/,2026-11-23,
@@ -9740,6 +9741,7 @@ ch_mew4fsn11m,fairs-tv.dz,Fairs TV,,dz,active,,,Africa/Algiers,general,,2026-11-
 ch_3mnzwz1nc2,fairtv-education-channel.us,FairTV Education Channel,,us,active,,,America/New_York,knowledge,https://www.fairfieldct.org/fairtv/education,2026-11-23,
 ch_kram27f4x1,fairtv-government.us,FairTV Government,,us,active,,,America/New_York,news,https://www.fairfieldct.org/fairtv/government,2026-11-23,
 ch_vhj1ab8rzb,fairuz.sa,Fairuz,,sa,active,,,Asia/Riyadh,music,,2026-11-23,
+ch_03p5k8f4xv,faites-entrer-l-accuse.fr,Faites entrer l'accusé,,fr,active,,,Europe/Paris,knowledge,,2027-01-01,
 ch_ca849a4536,faith-tv-khdt-ld.us,Faith TV KHDT-LD,,us,active,ch_60cmmhphb7,,America/Denver,,https://myfaith.tv/,2026-11-23,
 ch_hft8gfqa40,faith-tv-wrzb-ld.us,Faith TV WRZB-LD,,us,active,ch_60cmmhphb7,,America/New_York,,https://myfaith.tv/,2026-11-23,
 ch_60cmmhphb7,faith-tv.us,Faith TV,,us,active,,,America/New_York,religion,https://myfaith.tv/,2026-11-23,
@@ -21703,7 +21705,7 @@ ch_91kekx8nek,puissance-tv.fr,Puissance TV,,fr,active,,,Europe/Paris,general,htt
 ch_6v48qjpsf5,pukas-tv.lt,Pukas-TV,,lt,active,,,Europe/Vilnius,general,https://pukas.lt/,2026-11-23,
 ch_qynqaaah1e,pula-tv.do,Pula TV,,do,active,,,America/Santo_Domingo,entertainment,https://www.vivalivetv.com/channel/pula-tv,2026-11-23,
 ch_0btbgd8fa3,pulaagu.sn,PULAAGU,,sn,active,,,Africa/Dakar,movies,,2026-11-23,
-ch_1ncx7crfm0,puls-2.pl,Puls 2,,pl,active,,,Europe/Warsaw,,https://puls2.pl/,2026-11-23,
+ch_1ncx7crfm0,puls-2.pl,Puls 2,,pl,active,,,Europe/Warsaw,entertainment,https://puls2.pl/,2026-11-23,2027-01-01
 ch_9exppfybt4,puls-24.at,Puls 24,,at,active,,,Europe/Vienna,,https://www.puls4.com/Puls24,2026-11-23,
 ch_f0h6k1ewr2,puls-4.at,Puls 4,PULS tv,at,active,,,Europe/Vienna,general,https://www.puls4.com/,2026-11-23,2026-12-17
 ch_jzgce5ata7,puls-acht.ch,Puls Acht,,ch,active,,,Europe/Zurich,,https://www.puls8.ch/,2026-11-23,
@@ -22356,7 +22358,7 @@ ch_wbqfmj19k7,rai-italia-australia.it,Rai Italia Australia,,it,active,ch_m0c4jqq
 ch_remctk00sh,rai-italia-north-americas.it,Rai Italia North Americas,,it,active,ch_m0c4jqqk2p,,Europe/Rome,,http://www.raitalia.it/,2026-11-23,
 ch_8gmy97kknz,rai-italia-south-americas.it,Rai Italia South Americas,,it,active,ch_m0c4jqqk2p,,Europe/Rome,,http://www.raitalia.it/,2026-11-23,
 ch_m0c4jqqk2p,rai-italia.it,Rai Italia,,it,active,,,Europe/Rome,general,http://www.raitalia.it/,2026-11-23,
-ch_qte511wjq4,rai-ladinia.it,Rai Ladinia,,it,active,,,Europe/Rome,,http://www.railadinia.rai.it/la/index.php,2026-11-23,
+ch_qte511wjq4,rai-ladinia.it,Rai Ladinia,,it,active,,,Europe/Rome,general,http://www.railadinia.rai.it/la/index.php,2026-11-23,2027-01-01
 ch_3cn9h514yk,rai-movie.it,Rai Movie,RaiSat Cinema;RaiSat Cinema World,it,active,,,Europe/Rome,movies,http://www.rai.it/raimovie/,2026-11-23,
 ch_7d5rn24whc,rai-news-24.it,Rai News 24,Rai News,it,active,,,Europe/Rome,news,https://www.rainews.it/,2026-11-23,
 ch_56fcjvraq6,rai-premium.it,Rai Premium,Rai Sat Prem1um;Rai Sat Fiction,it,active,,,Europe/Rome,movies,http://www.rai.it/raipremium/,2026-11-23,2026-12-17
@@ -24878,6 +24880,7 @@ ch_h9hwct6t2a,sobrenatural-tv.pt,Sobrenatural TV,,pt,active,,,Europe/Lisbon,reli
 ch_hvswt17fd7,soccer-channel.id,Soccer Channel,,id,active,,,Asia/Jakarta,,https://www.mncchannels.com/micro/Soccer-Channel,2026-11-23,
 ch_4f5dswkygq,sochi24.ru,Sochi24,,ru,active,,,Europe/Moscow,news,https://sochi24.tv,2026-11-23,
 ch_wq4zddat0f,social-and-cultural-television.kp,Social and Cultural Television,Social Cultural Television,kp,active,,,Asia/Pyongyang,lifestyle,,2026-11-23,
+ch_hbyw4x4jx2,soda.fr,Soda,,fr,active,,,Europe/Paris,entertainment,,2027-01-01,
 ch_cx9z01ve2x,sodere-tv.us,Sodere TV,,us,active,,,America/New_York,,https://www.sodere.com/,2026-11-23,
 ch_ay9xs3dp4z,sofy-tv.ch,Sofy TV,,ch,active,,,Europe/Zurich,movies,https://sofy.tv/,2026-11-23,
 ch_27eq0pt43z,sohail-tv.ca,Sohail TV,,ca,active,,,America/Toronto,general,https://sohailtv.com/,2026-11-23,
@@ -29642,7 +29645,7 @@ ch_xms7k14cq6,tvp-3-opole.pl,TVP 3 Opole,,pl,active,,,Europe/Warsaw,,,2026-11-23
 ch_eb3e4gs4yk,tvp-3-poznan.pl,TVP 3 Poznan,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_whqh5wj6jq,tvp-3-rzeszow.pl,TVP 3 Rzeszow,,pl,active,,,Europe/Warsaw,,,2026-11-23,
 ch_zcenkyj7p9,tvp-3-szczecin.pl,TVP 3 Szczecin,,pl,active,,,Europe/Warsaw,,,2026-11-23,
-ch_m9t2fcy696,tvp-3-warszawa.pl,TVP 3 Warszawa,,pl,active,,,Europe/Warsaw,,http://warszawa.tvp.pl/,2026-11-23,
+ch_m9t2fcy696,tvp-3-warszawa.pl,TVP 3 Warszawa,,pl,active,,,Europe/Warsaw,general,http://warszawa.tvp.pl/,2026-11-23,2027-01-01
 ch_f03mk56817,tvp-3-wroclaw.pl,TVP 3 Wroclaw,,pl,active,,,Europe/Warsaw,general,,2026-11-23,2026-12-26
 ch_btbzsj8fkn,tvp-abc-2.pl,TVP ABC 2,,pl,active,,,Europe/Warsaw,kids,https://www.tvp.pl/program-tv/abc2,2026-11-23,
 ch_p907vz4mq3,tvp-abc.pl,TVP ABC,,pl,active,,,Europe/Warsaw,kids,https://abc.tvp.pl/,2026-11-23,
