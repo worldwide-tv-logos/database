@@ -1,6 +1,6 @@
 # United States: channels without a logo
 
-1750 of 5038 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+1750 of 5040 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -2909,7 +2909,9 @@
 | `ch_c6t5yk4t4n` | Uncion TV | UncionTV.us |
 | `ch_gg4q4nfb9c` | Undercover Boss Global | UndercoverBossGlobal.us |
 | `ch_3q36v6gqsm` | Unidad de investigacion | Unidaddeinvestigacion.us |
+| `ch_y4p3gc4h8k` | Universal Action | UniversalAction.us |
 | `ch_hb0v4vft1c` | Universal Living Faith Network | UniversalLivingFaithNetwork.us |
+| `ch_ye1vb0ekcf` | Universal Monsters | UniversalMonsters.us |
 | `ch_n28hq9tdbq` | Universal TV Latin America | UniversalTVLatinAmerica.us |
 | `ch_rdm90vqfp6` | UnXplained Zone |  |
 | `ch_rwq44zc59s` | Up Faith & Family | UpFaithFamily.us |

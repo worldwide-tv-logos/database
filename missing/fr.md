@@ -1,6 +1,6 @@
 # France: channels without a logo
 
-424 of 614 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
+424 of 619 channels have a logo here (editions not counted: they use their channel's logo). To add one, use the [logo form](../../../issues/new?template=01_logos_add.yml).
 
 | Channel ID | Name | iptv-org ID |
 |---|---|---|
@@ -70,6 +70,7 @@
 | `ch_93b7bwmc5a` | Euronews Russian | EuronewsRussian.fr |
 | `ch_8kxmf9s8rj` | Evandis Gospel TV | EvandisGospelTV.fr |
 | `ch_kqq4j7gdjq` | Evangile TV | EvangileTV.fr |
+| `ch_03p5k8f4xv` | Faites entrer l'accusé |  |
 | `ch_ckcsdkb823` | FashionTV Asia | FashionTVAsia.fr |
 | `ch_ggksy2n7sb` | FashionTV Czech&Slovak | FashionTVCzechSlovak.fr |
 | `ch_g1q7dcxadt` | FashionTV F-Men | FashionTVFMen.fr |
@@ -100,6 +101,7 @@
 | `ch_nn17hmxfns` | L'Esprit Sorcier TV | LEspritSorcierTV.fr |
 | `ch_wz30hhmqp0` | La Chaine 32 | LaChaine32.fr |
 | `ch_3ka0kwpjny` | La Chaine FreeTV | LaChaineFreeTV.fr |
+| `ch_f1jcqgah71` | Les Anges |  |
 | `ch_41yq3r5wcs` | Les Marseillais 24/24 |  |
 | `ch_d4y5f2y94d` | Loupe | Loupe.fr |
 | `ch_q8dyandbm3` | Ludikids | Ludikids.fr |
@@ -145,6 +147,7 @@
 | `ch_e6chrx3q8w` | Pluto TV Comédies Cultes |  |
 | `ch_psw95cn4z3` | Pluto TV Cuisine |  |
 | `ch_3p8kqw9csb` | Pluto TV Girls Club |  |
+| `ch_ewxrswc5xn` | Pluto TV Snooker 900 |  |
 | `ch_ng5c7bjy3p` | Premium Sports LIVE | PremiumSportsLIVE.fr |
 | `ch_m8vbaac9tn` | Pretty TV | PrettyTV.fr |
 | `ch_p214dmp7zk` | Proximus TV RegInfo | ProximusTVRegInfo.fr |
@@ -159,6 +162,7 @@
 | `ch_1qv1jcfgxf` | Sanbox Realities | SanboxRealities.fr |
 | `ch_4ymctnbqty` | Short Films TV | ShortFilmsTV.fr |
 | `ch_7mr9mpxje0` | Sikka TV | SikkaTV.fr |
+| `ch_hbyw4x4jx2` | Soda |  |
 | `ch_jp59qaqgmf` | Sud1ere | Sud1ere.fr |
 | `ch_v31gfex1s9` | Tebeo TV | TebeoTV.fr |
 | `ch_f8ygq4xrc1` | Tele Bocal | TeleBocal.fr |
@@ -186,6 +190,7 @@
 | `ch_c8szvsct7g` | TV5MONDE Voyage |  |
 | `ch_kktk307haf` | Télé Kréol |  |
 | `ch_nsv7sjarrh` | Téléfilms de Noël by Pluto TV |  |
+| `ch_sfa0pt9zh5` | Un gars, une fille |  |
 | `ch_dg5m17bhw6` | ViaOccitanie Pays Catalan | ViaOccitaniePaysCatalan.fr |
 | `ch_zg4acsyj3a` | VOIE TV | VOIETV.fr |
 | `ch_nvmb43psve` | Vosges TV | VosgesTV.fr |
