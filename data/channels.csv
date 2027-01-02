@@ -3574,7 +3574,7 @@ ch_js9n9htydh,bravo-tv.ar,Bravo TV,,ar,active,,,America/Argentina/Buenos_Aires,g
 ch_z7709ffdg6,bravo-tv.hr,Bravo! TV,,hr,active,,,Europe/Zagreb,music,https://bravo.hr/bravotv/,2026-11-23,
 ch_kwp5dt65yv,bravo-west.us,Bravo West,,us,active,ch_yg6hdzbbez,,America/Los_Angeles,,https://www.bravotv.com/,2026-11-23,
 ch_x163h8vhnq,bravo.ca,Bravo,,ca,active,,,America/Toronto,lifestyle,https://citytvplus.ca/brands/bravo,2026-11-23,
-ch_4em65tb5h5,bravo.fr,Bravo,,fr,active,,,Europe/Paris,,,2026-12-21,
+ch_4em65tb5h5,bravo.fr,Bravo,,fr,active,,,Europe/Paris,entertainment,,2026-12-21,2027-01-02
 ch_z3arrmb9pv,bravo.nz,Bravo,,nz,active,,,Pacific/Auckland,,http://www.bravotv.co.nz/,2026-11-23,
 ch_yg6hdzbbez,bravo.us,Bravo,,us,active,,,America/New_York,entertainment,https://www.bravotv.com/,2026-11-23,2026-12-17
 ch_43kzqzqhph,brazi-tv.us,Brazi TV,BRZTV,us,active,,,America/New_York,knowledge,https://www.brazitv.com/,2026-11-23,
@@ -21245,6 +21245,7 @@ ch_5zy1kgz3y5,pluto-tv-shows-por-stingray.us,Pluto TV Shows por Stingray,,us,act
 ch_55sm6ca4m8,pluto-tv-sitcoms-dach-plus.de,Pluto TV Sitcoms DACH+,,de,active,ch_4712dfgz9b,,Europe/Berlin,,https://pluto.tv/live-tv/pluto-tv-sitcoms-de-1/details,2026-11-23,
 ch_6ky3fp64ke,pluto-tv-sitcoms-gb.de,Pluto TV Sitcoms GB,,de,active,ch_4712dfgz9b,,Europe/London,,https://pluto.tv/live-tv/pluto-tv-sitcoms-de-1/details,2026-11-23,
 ch_4712dfgz9b,pluto-tv-sitcoms.de,Pluto TV Sitcoms,Pluto TV Sitcoms+,de,active,,,Europe/Berlin,movies,https://pluto.tv/live-tv/pluto-tv-sitcoms-de-1/details,2026-11-23,
+ch_ewxrswc5xn,pluto-tv-snooker-900.fr,Pluto TV Snooker 900,,fr,active,,,Europe/Paris,sports,https://pluto.tv/fr/live-tv,2027-01-02,
 ch_d8arwm5tqg,pluto-tv-snooker-900.se,Pluto TV Snooker 900,,se,active,,,Europe/Stockholm,sports,https://pluto.tv/live-tv/pluto-tv-snooker-900/details,2026-11-23,
 ch_h7yrjkvqt1,pluto-tv-snooker-900.us,Pluto TV Snooker 900,,us,active,,,America/Toronto,sports,https://pluto.tv/live-tv/pluto-tv-snooker-900-ca/details,2026-11-23,
 ch_wyny4eamyh,pluto-tv-soaps.us,Pluto TV Soaps,,us,active,,,America/New_York,entertainment,https://pluto.tv/en/live-tv/pluto-tv-soaps,2026-11-23,
@@ -26118,7 +26119,7 @@ ch_php3tnjest,swaraj-express-smbc.in,Swaraj Express SMBC,,in,active,,,Asia/Kolka
 ch_n70dm8fhm8,swerve-combat.us,Swerve Combat,,us,active,,,America/New_York,sports,https://www.swerve.tv/,2026-11-23,
 ch_6ncc7kqqx1,swerve-sports.us,Swerve Sports,,us,active,,,America/New_York,sports,https://www.swerve.tv/,2026-11-23,
 ch_m0zzzgmk1t,swiebodzin-tv.pl,Swiebodzin TV,,pl,active,,,Europe/Warsaw,general,https://www.swiebodzin.tv/,2026-11-23,
-ch_4nx86wqx8d,swiss-1.ch,Swiss 1,,ch,active,,,Europe/Zurich,,https://www.swiss1.tv/,2026-11-23,
+ch_4nx86wqx8d,swiss-1.ch,Swiss 1,,ch,active,,,Europe/Zurich,entertainment,https://www.swiss1.tv/,2026-11-23,2027-01-02
 ch_x760ry7k11,swiss-sport-tv.ch,Swiss Sport TV,,ch,active,,,Europe/Zurich,sports,,2026-11-23,
 ch_nr7gf0ptjw,swissrock-tv.ch,SwissRock.TV,,ch,active,,,Europe/Zurich,music,https://swissrock.tv/,2026-11-23,
 ch_1tpewyp8m2,switch-tv.ke,Switch TV,,ke,active,,,Africa/Nairobi,general,https://www.switchtv.ke/,2026-11-23,
